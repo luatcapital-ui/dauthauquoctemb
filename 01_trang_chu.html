@@ -229,6 +229,30 @@ table.the-bang td[data-nhan]::before{color:var(--vang-dam)}
 html.trong-khung body{padding-bottom:16px}html.trong-khung .duoi{display:none}
 
 .doc.doc-chu{min-height:40px;width:auto;height:auto;font-size:.9rem;padding:.25em .9em}
+/* Công cụ chọn hình thức */
+.cc-form fieldset{border:1px solid var(--ke);border-radius:10px;padding:.6em .9em .8em;margin:0 0 .9em;background:#fff}
+.cc-form legend{font-weight:bold;color:var(--nau);padding:0 .3em}
+.cc-form label{display:block;margin:.45em 0}
+.cc-form select,.cc-form input[type=text],.cc-form input[type=date]{display:block;width:100%;max-width:560px;min-height:40px;margin-top:.2em;font:inherit;padding:.3em .5em;border:1px solid #b9b0a7;border-radius:6px;background:#fff}
+.cc-form .cc-r,.cc-form .cc-ck{display:flex;gap:.5em;align-items:flex-start;text-align:left}
+.cc-form .cc-ck input,.cc-form .cc-r input{margin-top:.3em;min-width:18px;min-height:18px}
+.cc-form .cc-ck small{display:block;color:var(--xam)}
+.cc-form .cc-con{margin-left:1.6em}
+.cc-vd .nut{margin:0 .3em .4em 0;font-size:.88rem;min-height:34px;padding:.2em .7em}
+.cc-tom{border:2px solid var(--nau);border-radius:12px;padding:.8em 1em;background:#fbf8f2;margin:.4em 0 1em}
+.cc-nhan{font-size:.85rem;text-transform:uppercase;letter-spacing:.04em;color:var(--xam);margin:0 0 .4em;text-align:left}
+.cc-dong{display:flex;gap:.8em;margin:.25em 0;text-align:left}.cc-dong span{min-width:6.5em;color:var(--xam)}
+.cc-ly{font-style:italic}
+.cc-bang{display:grid;gap:.5em}
+.cc-ht{border:1px solid var(--ke);border-left:5px solid #9aa39d;border-radius:8px;padding:.45em .7em;background:#fff}
+.cc-ht p{margin:.15em 0}
+.cc-ht.cc-ok{border-left-color:#2f7d4f}.cc-ht.cc-xem{border-left-color:#c99a45}.cc-ht.cc-khong{border-left-color:#b5463a;opacity:.8}
+.cc-ht.cc-chon{box-shadow:0 0 0 2px #c99a45 inset;background:#fffaf0}
+.cc-tt{font-size:.82rem;color:var(--xam)}
+.cc-cc{font-size:.9rem;color:#3d3a36}
+.cc-nguon{font-size:.8rem;color:var(--xam)}
+.cc-luu{background:#f3f1ee;border-radius:6px;padding:.4em .6em}
+.cc-canh{background:#fbe8e4;border-left:4px solid #b5463a;border-radius:6px;padding:.4em .6em}
 /* Căn đều chữ (justify) cho toàn bộ thân văn */
 p,li,dd,blockquote,td,.phu,.the p,.hs-muc p{text-align:justify;text-justify:inter-word;-webkit-hyphens:none;hyphens:none;word-spacing:normal}
 .chan,.chan p,.bia,.bia p,.sodo,.sodo p,.bao-cho,.bao-cho p,.luong .mui,th,td.giua{text-align:center}
@@ -253,7 +277,7 @@ p,li,dd,blockquote,td,.phu,.the p,.hs-muc p{text-align:justify;text-justify:inte
 <p class="khong-doc">Nhãn màu dùng trên các trang: <span class="nhan nhan-bb">Quy định bắt buộc</span> <span class="nhan nhan-nb">Quy định nội bộ giả định</span> <span class="nhan nhan-kn">Khuyến nghị thực hành</span> <span class="nhan nhan-tl">Thông lệ quốc tế</span> <span class="nhan nhan-cl">Vấn đề chưa có kết luận</span></p>
 <p class="hang-nut khong-doc"><a class="nut" id="ban-kia" href="https://sites.google.com/view/dauthauquocte" target="_blank" rel="noopener">Bản máy tính</a></p>
 </section>
-<section id="tc-tab"><h2>Các tab của trang <button type="button" class="doc khong-doc" data-doc="tc-tab" aria-label="Đọc to mục này" title="Đọc to mục này">🔊</button></h2><p class="phu">Mở các tab dưới đây trên thanh menu của trang (tên tab đúng như ô).</p><div class="luoi-tab"><div class="chip-tab">Lưu đồ 12 khâu<small>Bấm vào khâu để xem các bước</small></div><div class="chip-tab">Biểu mẫu<small>45 biểu mẫu, tải mẫu Word</small></div><div class="chip-tab">Hỏi đáp<small>Tra cứu câu hỏi thường gặp</small></div><div class="chip-tab">Tình huống<small>Cách xử lý từng bước</small></div><div class="chip-tab">Vụ việc – bài học<small>Vụ việc đã công bố, bài học</small></div><div class="chip-tab">Cẩm nang<small>Đọc sổ tay theo chương, xem PDF</small></div><div class="chip-tab">Mẫu HSMT<small>Khung hồ sơ mời thầu quốc tế song ngữ</small></div><div class="chip-tab">Văn bản<small>Văn bản pháp luật trong nước và quốc tế</small></div></div></section>
+<section id="tc-tab"><h2>Các tab của trang <button type="button" class="doc khong-doc" data-doc="tc-tab" aria-label="Đọc to mục này" title="Đọc to mục này">🔊</button></h2><p class="phu">Mở các tab dưới đây trên thanh menu của trang (tên tab đúng như ô).</p><div class="luoi-tab"><div class="chip-tab">Lưu đồ 12 khâu<small>Bấm vào khâu để xem các bước</small></div><div class="chip-tab">Biểu mẫu<small>45 biểu mẫu, tải mẫu Word</small></div><div class="chip-tab">Hỏi đáp<small>Tra cứu câu hỏi thường gặp</small></div><div class="chip-tab">Tình huống<small>Cách xử lý từng bước</small></div><div class="chip-tab">Vụ việc – bài học<small>Vụ việc đã công bố, bài học</small></div><div class="chip-tab">Cẩm nang<small>Đọc sổ tay theo chương, xem PDF</small></div><div class="chip-tab">Mẫu HSMT<small>Khung hồ sơ mời thầu quốc tế song ngữ</small></div><div class="chip-tab">Văn bản<small>Văn bản pháp luật trong nước và quốc tế</small></div><div class="chip-tab">Chọn hình thức<small>Công cụ chọn hình thức, phương thức lựa chọn nhà thầu</small></div></div></section>
 <h2 id="tc-mucdich">Mục đích<button type="button" class="doc khong-doc" aria-label="Đọc to mục này" title="Đọc to mục này">🔊</button></h2>
 <p>Sổ tay này viết cho cán bộ mua sắm, ban quản lý dự án và lãnh đạo của tổng công ty nhà nước. Họ là người tổ chức các gói thầu quốc tế quy mô 2.000–3.000 tỷ đồng.</p>
 <p>Mục tiêu của sách rất cụ thể. Cán bộ mới đọc xong tự tổ chức được trọn vòng một gói thầu quốc tế. Đó là lập kế hoạch, lập hồ sơ mời thầu (HSMT), phát hành, làm rõ, mở thầu, đánh giá, thương thảo, trình duyệt, ký và quản lý hợp đồng. Người đọc nhận diện được sai sót thường gặp và biết ranh giới trách nhiệm pháp lý của mình.</p>
