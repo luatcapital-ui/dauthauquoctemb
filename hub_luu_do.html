@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lưu đồ 12 khâu</title><style>*{box-sizing:border-box}body{margin:0;font-family:"Times New Roman",serif;background:#fffdf9;color:#222}
+.bar{position:sticky;top:0;background:#fffdf9;border-bottom:2px solid #7a2e1f;padding:8px;display:flex;gap:6px;overflow-x:auto;z-index:2}
+.bar button{flex:0 0 auto;min-height:44px;padding:8px 12px;font:inherit;font-size:16px;border:1px solid #7a2e1f;border-radius:8px;background:#fff;color:#7a2e1f}
+.bar button.on{background:#7a2e1f;color:#fff}
+iframe{display:block;width:100%;height:calc(100vh - 64px);border:0}
+h1{font-size:20px;color:#7a2e1f;margin:10px 12px}</style></head><body>
+<div class="bar"><button data-u="02a_luu_do_khau_0-3.html" class=on>Khâu 0–3</button><button data-u="02b_luu_do_khau_4-7.html">Khâu 4–7</button><button data-u="02c_luu_do_khau_8-11.html">Khâu 8–11</button></div><iframe id="f" src="02a_luu_do_khau_0-3.html" title="Lưu đồ 12 khâu"></iframe>
+<script>document.querySelectorAll('.bar button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.bar button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('f').src=b.dataset.u;});</script></body></html>

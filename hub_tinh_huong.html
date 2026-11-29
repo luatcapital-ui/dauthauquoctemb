@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tình huống</title><style>*{box-sizing:border-box}body{margin:0;font-family:"Times New Roman",serif;background:#fffdf9;color:#222}
+.bar{position:sticky;top:0;background:#fffdf9;border-bottom:2px solid #7a2e1f;padding:8px;display:flex;gap:6px;overflow-x:auto;z-index:2}
+.bar button{flex:0 0 auto;min-height:44px;padding:8px 12px;font:inherit;font-size:16px;border:1px solid #7a2e1f;border-radius:8px;background:#fff;color:#7a2e1f}
+.bar button.on{background:#7a2e1f;color:#fff}
+iframe{display:block;width:100%;height:calc(100vh - 64px);border:0}
+h1{font-size:20px;color:#7a2e1f;margin:10px 12px}</style></head><body>
+<div class="bar"><button data-u="05a_tinh_huong_khau_0-6.html" class=on>Khâu 0–6</button><button data-u="05b_tinh_huong_khau_7-11.html">Khâu 7–11</button></div><iframe id="f" src="05a_tinh_huong_khau_0-6.html" title="Tình huống"></iframe>
+<script>document.querySelectorAll('.bar button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.bar button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('f').src=b.dataset.u;});</script></body></html>
