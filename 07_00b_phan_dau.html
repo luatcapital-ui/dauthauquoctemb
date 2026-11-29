@@ -9,7 +9,8 @@
 *{box-sizing:border-box}
 html{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--chu);background:var(--kem);-webkit-text-size-adjust:100%}
 body{margin:0}
-.khung{max-width:980px;margin:0 auto;padding:0 18px 32px}
+td.stt{text-align:center;font-weight:700;width:3em}.stt-mb{display:none}.dem{background:#fff;border-left:4px solid var(--vang,#c99a45);padding:.45em .8em}
+.khung{max-width:none;margin:0 auto;padding:0 clamp(18px,2.5vw,40px) 32px}
 a{color:var(--nau);text-underline-offset:2px}a:visited{color:var(--nau2)}
 :focus-visible{outline:3px solid #b5651d;outline-offset:2px}
 button,input,select{font:inherit;color:inherit}
@@ -107,7 +108,7 @@ button.chip-tab:hover{background:var(--nau-nhat)}
 .muc-luc>summary{font-weight:bold;color:var(--nau);padding:.4em 0}
 .muc-luc{border:1px solid var(--ke);border-radius:8px;padding:.2em 1em .5em;background:var(--nen);margin:.6em 0 1em}
 .bao-cho{background:#f3f1ee;border:1px dashed #a9a097;border-radius:8px;padding:1em;text-align:center;color:#444}
-.ld-svg{width:100%;max-width:780px;height:auto;display:block;margin:0 auto}
+.ld-svg{width:100%;max-width:1100px;height:auto;display:block;margin:0 auto}
 .ld-svg .nut-ld{cursor:pointer}.ld-svg .nut-ld:hover rect,.ld-svg .nut-ld:hover polygon,.ld-svg .nut-ld:focus rect,.ld-svg .nut-ld:focus polygon{fill:#f5e9d2}
 .ld-svg text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 .vu{scroll-margin-top:70px}
@@ -201,6 +202,7 @@ main{overflow-wrap:break-word}.tts .tts-toc span{font-size:.8rem;white-space:now
 dl.tt-buoc{display:block}dl.tt-buoc dt{margin-top:.3em}
 table{font-size:.95rem}
 table.the-bang thead{display:none}
+table.the-bang td.stt{display:none !important}.stt-mb{display:inline}
 table.the-bang,table.the-bang tbody,table.the-bang tr,table.the-bang td{display:block;width:100% !important}
 table.the-bang tr{border:1px solid #b9b0a7;border-radius:8px;margin:0 0 .6em;padding:.3em .1em;background:#fff}
 table.the-bang td{border:0;border-bottom:1px dotted #d3cbc3;padding:4px 8px}
@@ -305,7 +307,7 @@ p,li,dd,blockquote,td,.phu,.the p,.hs-muc p{text-align:justify;text-justify:inte
 </tr>
 <tr class="odd">
 <td>Phiên bản</td>
-<td>v1.1 (29/11/2026: ví dụ xuyên suốt dùng Quy chế đầu tư, mua sắm của TCT Alpha, dự thảo v02; chuyển sang dự án cảng)</td>
+<td>v1.1 (29/11/2026: ví dụ xuyên suốt dùng Quy chế đầu tư, mua sắm của TCT Alpha, chuyển sang dự án cảng)</td>
 </tr>
 <tr class="even">
 <td>Văn bản cập nhật đến</td>
@@ -330,7 +332,7 @@ p,li,dd,blockquote,td,.phu,.the p,.hs-muc p{text-align:justify;text-justify:inte
 <p>Mục tiêu của sách rất cụ thể. Cán bộ mới đọc xong tự tổ chức được trọn vòng một gói thầu quốc tế. Đó là lập kế hoạch, lập hồ sơ mời thầu (HSMT), phát hành, làm rõ, mở thầu, đánh giá, thương thảo, trình duyệt, ký và quản lý hợp đồng. Người đọc nhận diện được sai sót thường gặp và biết ranh giới trách nhiệm pháp lý của mình.</p>
 <p>Nhiều gói thầu của tổng công ty dùng vốn doanh nghiệp, không dùng vốn ngân sách nhà nước. Khi đó, tổng công ty lựa chọn nhà thầu theo quy chế do mình ban hành. Luật vẫn ràng buộc ở bốn yêu cầu: công khai, minh bạch, hiệu quả và trách nhiệm giải trình (xem 2.2.1). Luật Đấu thầu và Nghị định 214/2025/NĐ-CP là chuẩn tham chiếu, trừ phần quy chế chọn áp dụng (xem 2.2.3).</p>
 <p>Sách ra đời trong giai đoạn chuyển tiếp. Quốc hội thông qua Luật Đấu thầu (sửa đổi) ngày 21/11/2026. Theo thông tin đang được công bố, luật có hiệu lực từ 01/3/2027. Tại ngày cập nhật, luật chưa có toàn văn chính thức. Vì vậy, sách tách hai mốc thời gian và gắn nhãn mức chắc chắn cho từng kết luận.</p>
-<p>Ví dụ xuyên suốt là Công ty trách nhiệm hữu hạn một thành viên Tổng công ty Alpha (TCT Alpha), doanh nghiệp nhà nước khai thác cảng biển. TCT Alpha làm Dự án Cảng Alpha giai đoạn 2 với ba gói TB-01, XL-02, EPC-03. Đây là ví dụ giả định. Quy chế đầu tư, mua sắm của TCT Alpha (dự thảo v02) dùng làm ví dụ là quy định nội bộ giả định, không phải quy định pháp luật. PL7 tóm tắt Quy chế này và rà soát nó với Luật Đấu thầu hiện hành, luật mới.</p>
+<p>Ví dụ xuyên suốt là Công ty trách nhiệm hữu hạn một thành viên Tổng công ty Alpha (TCT Alpha), doanh nghiệp nhà nước khai thác cảng biển. TCT Alpha làm Dự án Cảng Alpha giai đoạn 2 với ba gói TB-01, XL-02, EPC-03. Đây là ví dụ giả định. Quy chế đầu tư, mua sắm của TCT Alpha dùng làm ví dụ là quy định nội bộ giả định, không phải quy định pháp luật. PL7 tóm tắt Quy chế này và rà soát nó với Luật Đấu thầu hiện hành, luật mới.</p>
 <p>Mỗi chương mở bằng khối cho biết ai dùng, dùng khi nào, đầu ra là gì. Mỗi chương kết bằng việc phải làm ngay và phần dành cho lãnh đạo. Bản tra cứu nhanh in rời giúp lãnh đạo, cán bộ mới và cán bộ từng khâu tìm đúng việc trong vài phút.</p>
 <p>Tác giả mong nhận góp ý của người đọc qua thư điện tử info@luatcapital.com để hoàn thiện các phiên bản sau.</p>
 <p>Thành phố Hồ Chí Minh, ngày 28 tháng 11 năm 2026</p>
@@ -374,7 +376,7 @@ p,li,dd,blockquote,td,.phu,.the p,.hs-muc p{text-align:justify;text-justify:inte
 <h2 id="pd-m5">Giới hạn trách nhiệm<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
 <ol type="1">
 <li><strong>Ví dụ giả định.</strong> TCT Alpha, Dự án Cảng Alpha giai đoạn 2, ba gói thầu, nhà thầu, ngân hàng và mọi số liệu ví dụ đều giả định. Chúng không mô tả doanh nghiệp thật nào.</li>
-<li><strong>Quy chế dùng làm ví dụ.</strong> Quy chế đầu tư, mua sắm của TCT Alpha (dự thảo v02) và ma trận thẩm quyền <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> là quy định nội bộ giả định, không phải quy định pháp luật. Tên doanh nghiệp, cơ quan chủ quản, người ký của bản gốc đã được thay bằng tên giả định. Tổng công ty của bạn dùng con số trong quy chế của mình.</li>
+<li><strong>Quy chế dùng làm ví dụ.</strong> Quy chế đầu tư, mua sắm của TCT Alpha và ma trận thẩm quyền <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> là quy định nội bộ giả định, không phải quy định pháp luật. Tên doanh nghiệp, cơ quan chủ quản, người ký của bản gốc đã được thay bằng tên giả định. Tổng công ty của bạn dùng con số trong quy chế của mình.</li>
 <li><strong>Mốc cập nhật.</strong> Văn bản được cập nhật đến ngày 28/11/2026. Văn bản ban hành hoặc sửa đổi sau ngày này chưa được phản ánh.</li>
 <li><strong>Nội dung chưa có toàn văn chính thức.</strong> Nội dung ghi <em>theo thông tin đang được công bố</em> chưa có toàn văn chính thức. Người dùng phải kiểm lại khi có toàn văn chính thức, trước khi dùng làm căn cứ.</li>
 <li><strong>Không thay thế tư vấn pháp lý.</strong> Sổ tay không thay thế tư vấn pháp lý cho từng gói thầu, từng hợp đồng. Mỗi việc cần xem văn bản có hiệu lực tại thời điểm sự kiện, quy chế của đơn vị và hồ sơ thực tế.</li>
@@ -456,7 +458,7 @@ p,li,dd,blockquote,td,.phu,.the p,.hs-muc p{text-align:justify;text-justify:inte
 <li><strong>PL4</strong> – Bảng thuật ngữ Anh – Việt.</li>
 <li><strong>PL5</strong> – Danh mục văn bản pháp luật và chuẩn quốc tế.</li>
 <li><strong>PL6</strong> – Bảng đối chiếu Luật Đấu thầu hiện hành – Luật Đấu thầu (sửa đổi) – Quy chế TCT Alpha.</li>
-<li><strong>PL7</strong> – Quy chế đầu tư, mua sắm của TCT Alpha (dự thảo v02): tóm tắt và rà soát.</li>
+<li><strong>PL7</strong> – Quy chế đầu tư, mua sắm của TCT Alpha: tóm tắt và rà soát.</li>
 </ul>
 <h3 id="pd-m9">Đọc theo vai trò<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h3>
 <div class="cuon"><table class="the-bang">
@@ -582,7 +584,7 @@ p,li,dd,blockquote,td,.phu,.the p,.hs-muc p{text-align:justify;text-justify:inte
 </tr>
 <tr class="even">
 <td><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong></td>
-<td>Quy định trong Quy chế đầu tư, mua sắm của TCT Alpha (dự thảo v02) dùng làm ví dụ; ma trận thẩm quyền <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>; không phải quy định pháp luật</td>
+<td>Quy định trong Quy chế đầu tư, mua sắm của TCT Alpha dùng làm ví dụ; ma trận thẩm quyền <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>; không phải quy định pháp luật</td>
 <td>Thay bằng con số trong quy chế của đơn vị bạn. Chỗ Quy chế không quy định, sách ghi <em>Khuyến nghị thực hành</em></td>
 </tr>
 <tr class="odd">

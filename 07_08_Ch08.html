@@ -9,7 +9,8 @@
 *{box-sizing:border-box}
 html{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--chu);background:var(--kem);-webkit-text-size-adjust:100%}
 body{margin:0}
-.khung{max-width:980px;margin:0 auto;padding:0 18px 32px}
+td.stt{text-align:center;font-weight:700;width:3em}.stt-mb{display:none}.dem{background:#fff;border-left:4px solid var(--vang,#c99a45);padding:.45em .8em}
+.khung{max-width:none;margin:0 auto;padding:0 clamp(18px,2.5vw,40px) 32px}
 a{color:var(--nau);text-underline-offset:2px}a:visited{color:var(--nau2)}
 :focus-visible{outline:3px solid #b5651d;outline-offset:2px}
 button,input,select{font:inherit;color:inherit}
@@ -107,7 +108,7 @@ button.chip-tab:hover{background:var(--nau-nhat)}
 .muc-luc>summary{font-weight:bold;color:var(--nau);padding:.4em 0}
 .muc-luc{border:1px solid var(--ke);border-radius:8px;padding:.2em 1em .5em;background:var(--nen);margin:.6em 0 1em}
 .bao-cho{background:#f3f1ee;border:1px dashed #a9a097;border-radius:8px;padding:1em;text-align:center;color:#444}
-.ld-svg{width:100%;max-width:780px;height:auto;display:block;margin:0 auto}
+.ld-svg{width:100%;max-width:1100px;height:auto;display:block;margin:0 auto}
 .ld-svg .nut-ld{cursor:pointer}.ld-svg .nut-ld:hover rect,.ld-svg .nut-ld:hover polygon,.ld-svg .nut-ld:focus rect,.ld-svg .nut-ld:focus polygon{fill:#f5e9d2}
 .ld-svg text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 .vu{scroll-margin-top:70px}
@@ -201,6 +202,7 @@ main{overflow-wrap:break-word}.tts .tts-toc span{font-size:.8rem;white-space:now
 dl.tt-buoc{display:block}dl.tt-buoc dt{margin-top:.3em}
 table{font-size:.95rem}
 table.the-bang thead{display:none}
+table.the-bang td.stt{display:none !important}.stt-mb{display:inline}
 table.the-bang,table.the-bang tbody,table.the-bang tr,table.the-bang td{display:block;width:100% !important}
 table.the-bang tr{border:1px solid #b9b0a7;border-radius:8px;margin:0 0 .6em;padding:.3em .1em;background:#fff}
 table.the-bang td{border:0;border-bottom:1px dotted #d3cbc3;padding:4px 8px}
@@ -281,7 +283,7 @@ Khối mở chương
 <strong>Dùng khi nào:</strong> Khâu 4 – Phát hành, làm rõ, sửa đổi HSMT; sơ tuyển EPC-03: cuối Khâu 3 – Lập HSMT.<br/>
 <strong>Đầu ra cần đạt:</strong> danh sách ngắn; thông báo đã đăng; ngày đóng thầu có bảng tính ngược; làm rõ, sửa đổi, gia hạn gửi mọi nhà thầu; ma trận phân quyền.<br/>
 <strong>Biểu mẫu liên quan:</strong> <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a>, <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>, <a class="bm" href="https://drive.google.com/file/d/1G1Qb4v7kKQ9c3CJnTTDNsOxLRlP7bx2j/view" target="_blank">BM-08</a>, <a class="bm" href="https://drive.google.com/file/d/1VPvKKZm7_dtmWEvg3iW56mEJ7ExDN0_x/view" target="_blank">BM-12</a>, <a class="bm" href="https://drive.google.com/file/d/1PkDbgQmyd-xPnFTZyRnIrfwvoF61XEUm/view" target="_blank">BM-13</a>, <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a>, <a class="bm" href="https://drive.google.com/file/d/1fzjm5MMiN0shrEJOW3_XSk0ZVgt8b-pp/view" target="_blank">BM-20</a>, <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a>, <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>, <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>, <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>.<br/>
-<strong>Khung pháp lý tại thời điểm ví dụ:</strong> Căn cứ trực tiếp: Quy chế đầu tư, mua sắm của TCT Alpha (dự thảo v02, hiệu lực 01/01/2026). Đây là quy định nội bộ giả định của ví dụ, không phải quy định pháp luật. Kèm theo là KHLCNT, HSMT của từng gói do TGĐ duyệt. · Chỉ tham chiếu, đến hết 28/02/2027: Luật Đấu thầu số 22/2023/QH15 (VBHN số 74/VBHN-VPQH), Nghị định 214/2025/NĐ-CP (đã sửa đổi; VBHN 36/2026/VBHN-NĐ-BTC), TT 79/2025/TT-BTC. · Phạm vi riêng: NĐ 374/2026/NĐ-CP (FTA); BLHS số 100/2015/QH13 (hành vi đến hết 28/02/2027). · Dự kiến thay đổi (chưa có toàn văn chính thức): Luật Đấu thầu (sửa đổi), BLHS (sửa đổi), hiệu lực từ 01/3/2027 theo thông tin đang được công bố.</p>
+<strong>Khung pháp lý tại thời điểm ví dụ:</strong> Căn cứ trực tiếp: Quy chế đầu tư, mua sắm của TCT Alpha (hiệu lực 01/01/2026). Đây là quy định nội bộ giả định của ví dụ, không phải quy định pháp luật. Kèm theo là KHLCNT, HSMT của từng gói do TGĐ duyệt. · Chỉ tham chiếu, đến hết 28/02/2027: Luật Đấu thầu số 22/2023/QH15 (VBHN số 74/VBHN-VPQH), Nghị định 214/2025/NĐ-CP (đã sửa đổi; VBHN 36/2026/VBHN-NĐ-BTC), TT 79/2025/TT-BTC. · Phạm vi riêng: NĐ 374/2026/NĐ-CP (FTA); BLHS số 100/2015/QH13 (hành vi đến hết 28/02/2027). · Dự kiến thay đổi (chưa có toàn văn chính thức): Luật Đấu thầu (sửa đổi), BLHS (sửa đổi), hiệu lực từ 01/3/2027 theo thông tin đang được công bố.</p>
 </div>
 <p>Viết tắt về hồ sơ: Chỉ dẫn nhà thầu (CDNT, Instructions to Bidders – ITB); Bảng dữ liệu đấu thầu (BDL, Bid Data Sheet – BDS); hồ sơ dự thầu (HSDT). Hồ sơ sơ tuyển, kế hoạch: hồ sơ mời sơ tuyển (HSMST); hồ sơ dự sơ tuyển (HSDST); kế hoạch lựa chọn nhà thầu (KHLCNT). Viết tắt về chủ thể, hệ thống: Chủ tịch Tổng công ty (Chủ tịch TCT); doanh nghiệp nhà nước (DNNN); ngân sách nhà nước (NSNN); Hệ thống mạng đấu thầu quốc gia (HTMĐTQG).</p>
 <p><strong>Cách đọc.</strong> Trong chương, NĐ 214 là Nghị định 214/2025/NĐ-CP (được sửa đổi, bổ sung bởi NĐ 165/2026, NĐ 170/2026 và NĐ 349/2026; VBHN 36/2026/VBHN-NĐ-BTC). Phần Căn cứ trích Luật Đấu thầu, NĐ 214 đến hết 28/02/2027. Đây là <strong class="nhan nhan-bb">Quy định bắt buộc</strong> với gói thuộc phạm vi Luật. Với TCT Alpha (DNNN, dự án không dùng vốn NSNN), đây là <strong>chuẩn tham chiếu</strong>.</p>

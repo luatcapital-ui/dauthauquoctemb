@@ -9,7 +9,8 @@
 *{box-sizing:border-box}
 html{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--chu);background:var(--kem);-webkit-text-size-adjust:100%}
 body{margin:0}
-.khung{max-width:980px;margin:0 auto;padding:0 18px 32px}
+td.stt{text-align:center;font-weight:700;width:3em}.stt-mb{display:none}.dem{background:#fff;border-left:4px solid var(--vang,#c99a45);padding:.45em .8em}
+.khung{max-width:none;margin:0 auto;padding:0 clamp(18px,2.5vw,40px) 32px}
 a{color:var(--nau);text-underline-offset:2px}a:visited{color:var(--nau2)}
 :focus-visible{outline:3px solid #b5651d;outline-offset:2px}
 button,input,select{font:inherit;color:inherit}
@@ -107,7 +108,7 @@ button.chip-tab:hover{background:var(--nau-nhat)}
 .muc-luc>summary{font-weight:bold;color:var(--nau);padding:.4em 0}
 .muc-luc{border:1px solid var(--ke);border-radius:8px;padding:.2em 1em .5em;background:var(--nen);margin:.6em 0 1em}
 .bao-cho{background:#f3f1ee;border:1px dashed #a9a097;border-radius:8px;padding:1em;text-align:center;color:#444}
-.ld-svg{width:100%;max-width:780px;height:auto;display:block;margin:0 auto}
+.ld-svg{width:100%;max-width:1100px;height:auto;display:block;margin:0 auto}
 .ld-svg .nut-ld{cursor:pointer}.ld-svg .nut-ld:hover rect,.ld-svg .nut-ld:hover polygon,.ld-svg .nut-ld:focus rect,.ld-svg .nut-ld:focus polygon{fill:#f5e9d2}
 .ld-svg text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 .vu{scroll-margin-top:70px}
@@ -201,6 +202,7 @@ main{overflow-wrap:break-word}.tts .tts-toc span{font-size:.8rem;white-space:now
 dl.tt-buoc{display:block}dl.tt-buoc dt{margin-top:.3em}
 table{font-size:.95rem}
 table.the-bang thead{display:none}
+table.the-bang td.stt{display:none !important}.stt-mb{display:inline}
 table.the-bang,table.the-bang tbody,table.the-bang tr,table.the-bang td{display:block;width:100% !important}
 table.the-bang tr{border:1px solid #b9b0a7;border-radius:8px;margin:0 0 .6em;padding:.3em .1em;background:#fff}
 table.the-bang td{border:0;border-bottom:1px dotted #d3cbc3;padding:4px 8px}
@@ -281,7 +283,7 @@ Khối mở chương
 <strong>Dùng khi nào:</strong> Khâu 0–1 (chuẩn bị nội bộ, kế hoạch); khi nhận gói mới ở khâu bất kỳ (1.2).<br/>
 <strong>Đầu ra cần đạt:</strong> <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a> có Phòng Pháp chế ký; lý do đấu thầu quốc tế có khảo sát; bảng tám quyết định; thẻ gói thầu; bảng kiểm tra chứng chỉ; <a class="bm" href="https://drive.google.com/file/d/1AqVj8ByxtQ8KI-UYIC_iqvKrtoK4lmjn/view" target="_blank">BM-03</a>.<br/>
 <strong>Biểu mẫu liên quan:</strong> <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a>, <a class="bm" href="https://drive.google.com/file/d/1AqVj8ByxtQ8KI-UYIC_iqvKrtoK4lmjn/view" target="_blank">BM-03</a> đến <a class="bm" href="https://drive.google.com/file/d/1UXETRtKE2evHSJMnggANtcL7PpKRWkXq/view" target="_blank">BM-07</a>, <a class="bm" href="https://drive.google.com/file/d/16q4KYspqljM2Xe9QJLu1LqB2NbuvKcTO/view" target="_blank">BM-10</a>, <a class="bm" href="https://drive.google.com/file/d/1PkDbgQmyd-xPnFTZyRnIrfwvoF61XEUm/view" target="_blank">BM-13</a>, <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a>, <a class="bm" href="https://drive.google.com/file/d/1y2L-QBpbmOM5aocNGPhzibsT80OsGeB0/view" target="_blank">BM-21</a>, <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a>, <a class="bm" href="https://drive.google.com/file/d/1GvWwtdhTdCaafpKp69RTKPGe8lsuPuoJ/view" target="_blank">BM-28</a>, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>.<br/>
-<strong>Khung pháp lý tại thời điểm ví dụ:</strong> Đang có hiệu lực: Luật Đấu thầu số 22/2023/QH15 (VBHN 74/VBHN-VPQH), đến hết 28/02/2027. Nghị định 214/2025/NĐ-CP (được sửa đổi, bổ sung bởi NĐ 165/2026, NĐ 170/2026 và NĐ 349/2026; VBHN 36/2026/VBHN-NĐ-BTC). Luật 68/2025, NĐ 366; Quy chế đầu tư, mua sắm của TCT Alpha (dự thảo v02; trong ví dụ có hiệu lực từ 01/01/2026). · Chỉ tham chiếu: điều Luật, NĐ 214 ở chỗ Quy chế không dẫn chiếu; FIDIC, URDG 758, Incoterms® 2020, quy định Ngân hàng Thế giới. · Dự kiến thay đổi (chưa có toàn văn chính thức): Luật Đấu thầu (sửa đổi), Bộ luật Hình sự (sửa đổi), theo thông tin đang được công bố cùng có hiệu lực 01/3/2027. · Chưa có hiệu lực: Luật số 11/2026/QH16 (01/3/2027). Từng ngày: 2.10.</p>
+<strong>Khung pháp lý tại thời điểm ví dụ:</strong> Đang có hiệu lực: Luật Đấu thầu số 22/2023/QH15 (VBHN 74/VBHN-VPQH), đến hết 28/02/2027. Nghị định 214/2025/NĐ-CP (được sửa đổi, bổ sung bởi NĐ 165/2026, NĐ 170/2026 và NĐ 349/2026; VBHN 36/2026/VBHN-NĐ-BTC). Luật 68/2025, NĐ 366; Quy chế đầu tư, mua sắm của TCT Alpha (trong ví dụ có hiệu lực từ 01/01/2026). · Chỉ tham chiếu: điều Luật, NĐ 214 ở chỗ Quy chế không dẫn chiếu; FIDIC, URDG 758, Incoterms® 2020, quy định Ngân hàng Thế giới. · Dự kiến thay đổi (chưa có toàn văn chính thức): Luật Đấu thầu (sửa đổi), Bộ luật Hình sự (sửa đổi), theo thông tin đang được công bố cùng có hiệu lực 01/3/2027. · Chưa có hiệu lực: Luật số 11/2026/QH16 (01/3/2027). Từng ngày: 2.10.</p>
 </div>
 <div class="hop thuatngu">
 <div class="hop-nhan">
@@ -345,7 +347,7 @@ Thuật ngữ
 <li><em>NĐ 214</em>: Nghị định 214/2025/NĐ-CP ngày 04/8/2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà thầu. Văn bản sửa đổi, bổ sung: Nghị định 165/2026/NĐ-CP, Nghị định 170/2026/NĐ-CP (cùng ngày 15/5/2026, hiệu lực 01/7/2026) và Nghị định 349/2026/NĐ-CP ngày 09/9/2026. Bản hợp nhất: Văn bản hợp nhất số 36/2026/VBHN-NĐ-BTC ngày 23/9/2026 (VBHN 36).</li>
 <li><em>Cách trích NĐ 214</em>: đoạn trích Điều 28, Điều 37 lấy theo bản ký số gốc; điều khoản khác chỉ được diễn đạt. Trước khi viện dẫn trong hồ sơ, đối chiếu điều đó với VBHN 36.</li>
 <li><em>Luật Đấu thầu (sửa đổi)</em>: luật Quốc hội thông qua ngày 21/11/2026; tại ngày 28/11/2026 chưa có số hiệu và toàn văn chính thức.</li>
-<li><em>Quy chế</em>: Quy chế đầu tư, mua sắm của TCT Alpha (dự thảo v02; Chủ tịch TCT ban hành; 10 chương, 51 điều; trong ví dụ có hiệu lực từ 01/01/2026). Đây là quy định nội bộ dùng làm ví dụ, không phải quy định pháp luật. Các lần sau ghi <em>Điều x Quy chế</em>. Chỗ Quy chế không quy định, sách ghi rõ và dẫn đề xuất sửa Quy chế ở PL7 phần B.</li>
+<li><em>Quy chế</em>: Quy chế đầu tư, mua sắm của TCT Alpha (Chủ tịch TCT ban hành; 10 chương, 51 điều; trong ví dụ có hiệu lực từ 01/01/2026). Đây là quy định nội bộ dùng làm ví dụ, không phải quy định pháp luật. Các lần sau ghi <em>Điều x Quy chế</em>. Chỗ Quy chế không quy định, sách ghi rõ và dẫn đề xuất sửa Quy chế ở PL7 phần B.</li>
 <li><em>2.10</em>: mục 2.10 (Ma trận áp dụng pháp luật theo thời gian) ở Chương 2; vấn đề chưa có kết luận của ma trận ghi <em>2.10.7, Vấn đề n</em>.</li>
 <li><em>Viết tắt</em>: Tổng công ty (TCT); doanh nghiệp nhà nước (DNNN); ngân sách nhà nước (NSNN); văn bản hợp nhất (VBHN). Chủ tịch Tổng công ty (Chủ tịch TCT); Tổng Giám đốc (TGĐ); Ban Quản lý dự án Cảng Alpha giai đoạn 2 (Ban QLDA). Hệ thống mạng đấu thầu quốc gia (HTMĐTQG); Bộ luật Hình sự (BLHS).</li>
 </ul>
@@ -1050,7 +1052,7 @@ Ví dụ
 </tr>
 <tr class="odd">
 <td>Quy chế</td>
-<td>Quy chế đầu tư, mua sắm của TCT Alpha (dự thảo v02), do Chủ tịch TCT ban hành; 10 chương, 51 điều; hiệu lực từ 01/01/2026 (giả định của ví dụ). Quy chế dẫn <em>pháp luật về đấu thầu</em> cho quy trình đấu thầu rộng rãi, không có phụ lục điều chọn áp dụng. Rà soát, đề xuất sửa: PL7 phần B</td>
+<td>Quy chế đầu tư, mua sắm của TCT Alpha, do Chủ tịch TCT ban hành; 10 chương, 51 điều; hiệu lực từ 01/01/2026 (giả định của ví dụ). Quy chế dẫn <em>pháp luật về đấu thầu</em> cho quy trình đấu thầu rộng rãi, không có phụ lục điều chọn áp dụng. Rà soát, đề xuất sửa: PL7 phần B</td>
 </tr>
 <tr class="even">
 <td>Dự án đang triển khai</td>
@@ -2353,7 +2355,7 @@ Sai sót thường gặp
 <ul>
 <li><strong>Không phải</strong> <em>gói lớn thì đấu thầu quốc tế</em>, <strong>mà là</strong> thị trường trong nước không đáp ứng, có bảng khảo sát làm bằng chứng (1.1.2).</li>
 <li><strong>Không phải</strong> <em>TCT tự quyết thì không cần theo Luật</em>, <strong>mà là</strong> Luật vẫn ràng buộc ở bốn yêu cầu của khoản 7 Điều 3. Luật còn ràng buộc ở chỗ Quy chế dẫn <em>pháp luật về đấu thầu</em> (1.1.1).</li>
-<li><strong>Không phải</strong> Quy chế TCT Alpha là quy định pháp luật, <strong>mà là</strong> quy định nội bộ dùng làm ví dụ (dự thảo v02). Điều của Quy chế không tạo nghĩa vụ hay ngoại lệ pháp lý.</li>
+<li><strong>Không phải</strong> Quy chế TCT Alpha là quy định pháp luật, <strong>mà là</strong> quy định nội bộ dùng làm ví dụ. Điều của Quy chế không tạo nghĩa vụ hay ngoại lệ pháp lý.</li>
 <li><strong>Không phải</strong> ngưỡng 5.000 tỷ đồng tính theo gói thầu, <strong>mà là</strong> tính theo dự án (9.200 tỷ đồng). Vì vậy Chủ tịch TCT phải báo cáo Bộ chủ quản trước khi quyết định đầu tư (1.3.1).</li>
 <li><strong>Không phải</strong> cột <em>Từ 01/3/2027</em> là luật đã có hiệu lực, <strong>mà là</strong> thông tin đang được công bố; chưa có toàn văn chính thức (2.10).</li>
 <li><strong>Không phải</strong> chuyên gia chuyên ngành là thành viên tổ chuyên gia, <strong>mà là</strong> người cho ý kiến, không ký báo cáo đánh giá với tư cách thành viên (1.4.3).</li>

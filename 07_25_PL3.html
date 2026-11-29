@@ -9,7 +9,8 @@
 *{box-sizing:border-box}
 html{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--chu);background:var(--kem);-webkit-text-size-adjust:100%}
 body{margin:0}
-.khung{max-width:980px;margin:0 auto;padding:0 18px 32px}
+td.stt{text-align:center;font-weight:700;width:3em}.stt-mb{display:none}.dem{background:#fff;border-left:4px solid var(--vang,#c99a45);padding:.45em .8em}
+.khung{max-width:none;margin:0 auto;padding:0 clamp(18px,2.5vw,40px) 32px}
 a{color:var(--nau);text-underline-offset:2px}a:visited{color:var(--nau2)}
 :focus-visible{outline:3px solid #b5651d;outline-offset:2px}
 button,input,select{font:inherit;color:inherit}
@@ -107,7 +108,7 @@ button.chip-tab:hover{background:var(--nau-nhat)}
 .muc-luc>summary{font-weight:bold;color:var(--nau);padding:.4em 0}
 .muc-luc{border:1px solid var(--ke);border-radius:8px;padding:.2em 1em .5em;background:var(--nen);margin:.6em 0 1em}
 .bao-cho{background:#f3f1ee;border:1px dashed #a9a097;border-radius:8px;padding:1em;text-align:center;color:#444}
-.ld-svg{width:100%;max-width:780px;height:auto;display:block;margin:0 auto}
+.ld-svg{width:100%;max-width:1100px;height:auto;display:block;margin:0 auto}
 .ld-svg .nut-ld{cursor:pointer}.ld-svg .nut-ld:hover rect,.ld-svg .nut-ld:hover polygon,.ld-svg .nut-ld:focus rect,.ld-svg .nut-ld:focus polygon{fill:#f5e9d2}
 .ld-svg text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 .vu{scroll-margin-top:70px}
@@ -201,6 +202,7 @@ main{overflow-wrap:break-word}.tts .tts-toc span{font-size:.8rem;white-space:now
 dl.tt-buoc{display:block}dl.tt-buoc dt{margin-top:.3em}
 table{font-size:.95rem}
 table.the-bang thead{display:none}
+table.the-bang td.stt{display:none !important}.stt-mb{display:inline}
 table.the-bang,table.the-bang tbody,table.the-bang tr,table.the-bang td{display:block;width:100% !important}
 table.the-bang tr{border:1px solid #b9b0a7;border-radius:8px;margin:0 0 .6em;padding:.3em .1em;background:#fff}
 table.the-bang td{border:0;border-bottom:1px dotted #d3cbc3;padding:4px 8px}
@@ -283,7 +285,7 @@ Khối mở chương
 <strong>Biểu mẫu liên quan:</strong> <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>, <a class="bm" href="https://drive.google.com/file/d/1PkDbgQmyd-xPnFTZyRnIrfwvoF61XEUm/view" target="_blank">BM-13</a>, <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19</a>, <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>, <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>, <a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a>, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>.<br/>
 <strong>Khung pháp lý tại thời điểm ví dụ:</strong> mốc là lịch dự kiến của ví dụ, ghi trong KHLCNT, HSMT của gói (Quy chế TCT Alpha chỉ quy định mốc đăng tải 5 ngày làm việc); mốc 01/3/2027 và văn bản từng khâu: 2.10.</p>
 </div>
-<p>Phụ lục này là bảng mẫu cho cách lập tiến độ ngược ở 4.5. Mọi ngày là giả định của ví dụ Công ty trách nhiệm hữu hạn một thành viên Tổng công ty Alpha (TCT Alpha), Dự án Cảng Alpha giai đoạn 2. Quy chế đầu tư, mua sắm của TCT Alpha (dự thảo v02; quy định nội bộ giả định, không phải quy định pháp luật) có hiệu lực từ 01/01/2026 nhưng không quy định thời gian từng bước. Vì vậy các mốc là lịch dự kiến của ví dụ, do TGĐ duyệt cùng KHLCNT, HSMT. Bảng 1 cho mốc dự kiến từng bước; Bảng 2 đến Bảng 4 cho lịch lựa chọn nhà thầu từng gói; Bảng 5 so sánh ba gói; Bảng 6 cho các mốc thực hiện hợp đồng.</p>
+<p>Phụ lục này là bảng mẫu cho cách lập tiến độ ngược ở 4.5. Mọi ngày là giả định của ví dụ Công ty trách nhiệm hữu hạn một thành viên Tổng công ty Alpha (TCT Alpha), Dự án Cảng Alpha giai đoạn 2. Quy chế đầu tư, mua sắm của TCT Alpha (quy định nội bộ giả định, không phải quy định pháp luật) có hiệu lực từ 01/01/2026 nhưng không quy định thời gian từng bước. Vì vậy các mốc là lịch dự kiến của ví dụ, do TGĐ duyệt cùng KHLCNT, HSMT. Bảng 1 cho mốc dự kiến từng bước; Bảng 2 đến Bảng 4 cho lịch lựa chọn nhà thầu từng gói; Bảng 5 so sánh ba gói; Bảng 6 cho các mốc thực hiện hợp đồng.</p>
 <p>Quy ước:</p>
 <ul>
 <li>Việc phải làm (phát hành, đóng thầu, phê duyệt, ký, nộp) đặt vào ngày làm việc, không đặt vào thứ Bảy, Chủ nhật, tuần Tết Nguyên đán. Mùng 1 Tết là thứ Bảy 06/02/2027 và thứ Tư 26/01/2028.</li>

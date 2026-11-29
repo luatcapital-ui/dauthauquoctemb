@@ -9,7 +9,8 @@
 *{box-sizing:border-box}
 html{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--chu);background:var(--kem);-webkit-text-size-adjust:100%}
 body{margin:0}
-.khung{max-width:980px;margin:0 auto;padding:0 18px 32px}
+td.stt{text-align:center;font-weight:700;width:3em}.stt-mb{display:none}.dem{background:#fff;border-left:4px solid var(--vang,#c99a45);padding:.45em .8em}
+.khung{max-width:none;margin:0 auto;padding:0 clamp(18px,2.5vw,40px) 32px}
 a{color:var(--nau);text-underline-offset:2px}a:visited{color:var(--nau2)}
 :focus-visible{outline:3px solid #b5651d;outline-offset:2px}
 button,input,select{font:inherit;color:inherit}
@@ -107,7 +108,7 @@ button.chip-tab:hover{background:var(--nau-nhat)}
 .muc-luc>summary{font-weight:bold;color:var(--nau);padding:.4em 0}
 .muc-luc{border:1px solid var(--ke);border-radius:8px;padding:.2em 1em .5em;background:var(--nen);margin:.6em 0 1em}
 .bao-cho{background:#f3f1ee;border:1px dashed #a9a097;border-radius:8px;padding:1em;text-align:center;color:#444}
-.ld-svg{width:100%;max-width:780px;height:auto;display:block;margin:0 auto}
+.ld-svg{width:100%;max-width:1100px;height:auto;display:block;margin:0 auto}
 .ld-svg .nut-ld{cursor:pointer}.ld-svg .nut-ld:hover rect,.ld-svg .nut-ld:hover polygon,.ld-svg .nut-ld:focus rect,.ld-svg .nut-ld:focus polygon{fill:#f5e9d2}
 .ld-svg text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 .vu{scroll-margin-top:70px}
@@ -201,6 +202,7 @@ main{overflow-wrap:break-word}.tts .tts-toc span{font-size:.8rem;white-space:now
 dl.tt-buoc{display:block}dl.tt-buoc dt{margin-top:.3em}
 table{font-size:.95rem}
 table.the-bang thead{display:none}
+table.the-bang td.stt{display:none !important}.stt-mb{display:inline}
 table.the-bang,table.the-bang tbody,table.the-bang tr,table.the-bang td{display:block;width:100% !important}
 table.the-bang tr{border:1px solid #b9b0a7;border-radius:8px;margin:0 0 .6em;padding:.3em .1em;background:#fff}
 table.the-bang td{border:0;border-bottom:1px dotted #d3cbc3;padding:4px 8px}
@@ -281,7 +283,7 @@ Khối mở chương
 <strong>Dùng khi nào:</strong> Khâu 5 (Đóng thầu, mở thầu), từ một tuần trước đóng thầu đến khi trả túi tài chính.<br/>
 <strong>Đầu ra cần đạt:</strong> sổ tiếp nhận đã ký; <a class="bm" href="https://drive.google.com/file/d/1fzjm5MMiN0shrEJOW3_XSk0ZVgt8b-pp/view" target="_blank">BM-20</a> gửi trong 24 giờ; thư bảo lãnh gốc vào <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a> trong ngày; <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> (nếu có); túi tài chính cất két.<br/>
 <strong>Biểu mẫu liên quan:</strong> <a class="bm" href="https://drive.google.com/file/d/1fzjm5MMiN0shrEJOW3_XSk0ZVgt8b-pp/view" target="_blank">BM-20</a>, <a class="bm" href="https://drive.google.com/file/d/1qDB-V6jnL476su-MTzBDwHztQT2a0szp/view" target="_blank">BM-16</a>, <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>, <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>, <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a>, <a class="bm" href="https://drive.google.com/file/d/1g3EQ0WPG8dThIra-Js0_Zio0l9bz-SYA/view" target="_blank">BM-42</a>, <a class="bm" href="https://drive.google.com/file/d/1mXIk1nJ2ZcBihppo3qrs-RoSzDFrbdDL/view" target="_blank">BM-23</a>, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>.<br/>
-<strong>Khung pháp lý tại thời điểm ví dụ:</strong> Đang có hiệu lực năm 2027: Quy chế đầu tư, mua sắm của TCT Alpha (dự thảo v02, hiệu lực 01/01/2026). Đây là quy định nội bộ giả định của ví dụ, không phải quy định pháp luật. Kèm theo là HSMT của từng gói do TGĐ duyệt. · Chỉ tham chiếu: Luật Đấu thầu số 22/2023/QH15, đến hết 28/02/2027; Nghị định 214/2025/NĐ-CP (sửa đổi, hợp nhất: xem dưới). · Dự kiến thay đổi, chưa có toàn văn chính thức: Luật Đấu thầu (sửa đổi), Bộ luật Hình sự (sửa đổi); theo thông tin đang được công bố, hiệu lực 01/3/2027. Nghị định thay NĐ 214: chưa có.</p>
+<strong>Khung pháp lý tại thời điểm ví dụ:</strong> Đang có hiệu lực năm 2027: Quy chế đầu tư, mua sắm của TCT Alpha (hiệu lực 01/01/2026). Đây là quy định nội bộ giả định của ví dụ, không phải quy định pháp luật. Kèm theo là HSMT của từng gói do TGĐ duyệt. · Chỉ tham chiếu: Luật Đấu thầu số 22/2023/QH15, đến hết 28/02/2027; Nghị định 214/2025/NĐ-CP (sửa đổi, hợp nhất: xem dưới). · Dự kiến thay đổi, chưa có toàn văn chính thức: Luật Đấu thầu (sửa đổi), Bộ luật Hình sự (sửa đổi); theo thông tin đang được công bố, hiệu lực 01/3/2027. Nghị định thay NĐ 214: chưa có.</p>
 </div>
 <p>Tên gọi, viết tắt trong chương:</p>
 <ul>
@@ -290,7 +292,7 @@ Khối mở chương
 <li><em>BLHS 2015</em>: Bộ luật Hình sự số 100/2015/QH13, Văn bản hợp nhất số 135/VBHN-VPQH ngày 05/9/2025.</li>
 <li><em>NĐ 122</em>: Nghị định 122/2021/NĐ-CP, được sửa đổi, bổ sung bởi Nghị định 288/2026/NĐ-CP.</li>
 <li><em>TCT Alpha</em>: Công ty trách nhiệm hữu hạn một thành viên Tổng công ty Alpha, doanh nghiệp nhà nước (DNNN), tổ chức theo mô hình Chủ tịch công ty. Dự án Cảng Alpha giai đoạn 2 không dùng vốn ngân sách nhà nước (NSNN).</li>
-<li><em>Quy chế TCT Alpha</em>: Quy chế đầu tư, mua sắm của TCT Alpha (dự thảo v02; Chủ tịch TCT ban hành; 10 chương, 51 điều). Điều Quy chế ghi là <em>Điều x Quy chế TCT Alpha</em>.</li>
+<li><em>Quy chế TCT Alpha</em>: Quy chế đầu tư, mua sắm của TCT Alpha (Chủ tịch TCT ban hành; 10 chương, 51 điều). Điều Quy chế ghi là <em>Điều x Quy chế TCT Alpha</em>.</li>
 <li>Tổng công ty (TCT), Chủ tịch Tổng công ty (Chủ tịch TCT), Tổng Giám đốc (TGĐ), Phó Tổng Giám đốc (Phó TGĐ), gói thiết kế – cung cấp thiết bị – xây lắp (EPC).</li>
 </ul>
 <div class="hop luuy">

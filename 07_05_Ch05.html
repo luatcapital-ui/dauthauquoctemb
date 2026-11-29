@@ -9,7 +9,8 @@
 *{box-sizing:border-box}
 html{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--chu);background:var(--kem);-webkit-text-size-adjust:100%}
 body{margin:0}
-.khung{max-width:980px;margin:0 auto;padding:0 18px 32px}
+td.stt{text-align:center;font-weight:700;width:3em}.stt-mb{display:none}.dem{background:#fff;border-left:4px solid var(--vang,#c99a45);padding:.45em .8em}
+.khung{max-width:none;margin:0 auto;padding:0 clamp(18px,2.5vw,40px) 32px}
 a{color:var(--nau);text-underline-offset:2px}a:visited{color:var(--nau2)}
 :focus-visible{outline:3px solid #b5651d;outline-offset:2px}
 button,input,select{font:inherit;color:inherit}
@@ -107,7 +108,7 @@ button.chip-tab:hover{background:var(--nau-nhat)}
 .muc-luc>summary{font-weight:bold;color:var(--nau);padding:.4em 0}
 .muc-luc{border:1px solid var(--ke);border-radius:8px;padding:.2em 1em .5em;background:var(--nen);margin:.6em 0 1em}
 .bao-cho{background:#f3f1ee;border:1px dashed #a9a097;border-radius:8px;padding:1em;text-align:center;color:#444}
-.ld-svg{width:100%;max-width:780px;height:auto;display:block;margin:0 auto}
+.ld-svg{width:100%;max-width:1100px;height:auto;display:block;margin:0 auto}
 .ld-svg .nut-ld{cursor:pointer}.ld-svg .nut-ld:hover rect,.ld-svg .nut-ld:hover polygon,.ld-svg .nut-ld:focus rect,.ld-svg .nut-ld:focus polygon{fill:#f5e9d2}
 .ld-svg text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 .vu{scroll-margin-top:70px}
@@ -201,6 +202,7 @@ main{overflow-wrap:break-word}.tts .tts-toc span{font-size:.8rem;white-space:now
 dl.tt-buoc{display:block}dl.tt-buoc dt{margin-top:.3em}
 table{font-size:.95rem}
 table.the-bang thead{display:none}
+table.the-bang td.stt{display:none !important}.stt-mb{display:inline}
 table.the-bang,table.the-bang tbody,table.the-bang tr,table.the-bang td{display:block;width:100% !important}
 table.the-bang tr{border:1px solid #b9b0a7;border-radius:8px;margin:0 0 .6em;padding:.3em .1em;background:#fff}
 table.the-bang td{border:0;border-bottom:1px dotted #d3cbc3;padding:4px 8px}
@@ -281,13 +283,13 @@ Khối mở chương
 <strong>Dùng khi nào:</strong> Khâu 2 – Giá gói thầu (sau Chương 4, trước Chương 6, 7); tính lại trong 28 ngày trước ngày mở thầu (thuộc Khâu 4).<br/>
 <strong>Đầu ra cần đạt:</strong> <a class="bm" href="https://drive.google.com/file/d/1nJVhWWquClHWVugFlxgdGs453cRZVsCY/view" target="_blank">BM-06</a> đã ký, kèm tờ trình KHLCNT; báo cáo khảo sát; Bảng phạm vi thuế; biên bản hoặc tờ trình cập nhật; <a class="bm" href="https://drive.google.com/file/d/16q4KYspqljM2Xe9QJLu1LqB2NbuvKcTO/view" target="_blank">BM-10</a> Phần A; hồ sơ giá.<br/>
 <strong>Biểu mẫu liên quan:</strong> <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>, <a class="bm" href="https://drive.google.com/file/d/1nJVhWWquClHWVugFlxgdGs453cRZVsCY/view" target="_blank">BM-06</a>, <a class="bm" href="https://drive.google.com/file/d/1UXETRtKE2evHSJMnggANtcL7PpKRWkXq/view" target="_blank">BM-07</a>, <a class="bm" href="https://drive.google.com/file/d/16q4KYspqljM2Xe9QJLu1LqB2NbuvKcTO/view" target="_blank">BM-10</a>, <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>.<br/>
-<strong>Khung pháp lý tại thời điểm ví dụ:</strong> Đang có hiệu lực khi lập giá (15/01–02/02/2027): Luật Đấu thầu số 22/2023/QH15 (Văn bản hợp nhất số 74/VBHN-VPQH ngày 25/3/2026). Cùng có hiệu lực: Nghị định 214/2025/NĐ-CP (đã sửa đổi); Luật Giá; BLHS 2015; Quy chế đầu tư, mua sắm của TCT Alpha. Quy chế là dự thảo v02, hiệu lực từ 01/01/2026 (giả định của ví dụ). · Chỉ tham chiếu với TCT Alpha: Luật Đấu thầu, NĐ 214; Incoterms® 2020. · Chưa có hiệu lực: Luật số 11/2026/QH16 sửa đổi Luật Hải quan (từ 01/3/2027). · Dự kiến thay đổi (chưa có toàn văn chính thức): Luật Đấu thầu (sửa đổi), BLHS (sửa đổi), thông qua 21/11/2026, 20/11/2026; theo thông tin đang được công bố, hiệu lực từ 01/3/2027.</p>
+<strong>Khung pháp lý tại thời điểm ví dụ:</strong> Đang có hiệu lực khi lập giá (15/01–02/02/2027): Luật Đấu thầu số 22/2023/QH15 (Văn bản hợp nhất số 74/VBHN-VPQH ngày 25/3/2026). Cùng có hiệu lực: Nghị định 214/2025/NĐ-CP (đã sửa đổi); Luật Giá; BLHS 2015; Quy chế đầu tư, mua sắm của TCT Alpha. Quy chế là hiệu lực từ 01/01/2026 (giả định của ví dụ). · Chỉ tham chiếu với TCT Alpha: Luật Đấu thầu, NĐ 214; Incoterms® 2020. · Chưa có hiệu lực: Luật số 11/2026/QH16 sửa đổi Luật Hải quan (từ 01/3/2027). · Dự kiến thay đổi (chưa có toàn văn chính thức): Luật Đấu thầu (sửa đổi), BLHS (sửa đổi), thông qua 21/11/2026, 20/11/2026; theo thông tin đang được công bố, hiệu lực từ 01/3/2027.</p>
 </div>
 <p>Trong chương, <em>Luật Đấu thầu</em> là Luật Đấu thầu số 22/2023/QH15 (Văn bản hợp nhất số 74/VBHN-VPQH ngày 25/3/2026). <em>NĐ 214</em> là Nghị định 214/2025/NĐ-CP ngày 04/8/2025, được sửa đổi, bổ sung bởi Nghị định 165/2026/NĐ-CP, Nghị định 170/2026/NĐ-CP và Nghị định 349/2026/NĐ-CP (Văn bản hợp nhất số 36/2026/VBHN-NĐ-BTC ngày 23/9/2026). Điều khoản đã bị sửa chỉ được diễn đạt, không trích nguyên văn. <em>Luật mới</em> là Luật Đấu thầu (sửa đổi) Quốc hội thông qua ngày 21/11/2026.</p>
 <p>Viết tắt: Tổng công ty (TCT), doanh nghiệp nhà nước (DNNN), ngân sách nhà nước (NSNN), hồ sơ dự thầu (HSDT). Cũng dùng: Hệ thống mạng đấu thầu quốc gia (HTMĐTQG), thuế giá trị gia tăng (thuế GTGT), Tòa án nhân dân (TAND).</p>
 <p>Ví dụ xuyên suốt là Công ty trách nhiệm hữu hạn một thành viên Tổng công ty Alpha (TCT Alpha), một DNNN tổ chức theo mô hình Chủ tịch công ty. Dự án Cảng Alpha giai đoạn 2 không dùng vốn NSNN (xem 1.3.1). Phòng Kỹ thuật – Công nghệ là phòng Nghiệp vụ của ba gói (khoản 33 Điều 3, Điều 44 Quy chế).</p>
 <p><strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Câu dẫn và điểm d khoản 7 Điều 3 Luật Đấu thầu: DNNN lựa chọn nhà thầu không dùng vốn NSNN được tự quyết định việc mua sắm (xem 2.2). Việc tự quyết phải bảo đảm công khai, minh bạch, hiệu quả và trách nhiệm giải trình. Theo thông tin đang được công bố, luật mới giữ cơ chế này; chưa thể kết luận cho đến khi có toàn văn chính thức.</p>
-<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Nhãn này dùng cho quy định trong Quy chế đầu tư, mua sắm của TCT Alpha (dự thảo v02) dùng làm ví dụ, gọi tắt là Quy chế. TCT Alpha lập giá gói thầu theo điểm b khoản 4 Điều 18 và Điều 14 Quy chế. Quy chế ghi: giá gói thầu tính đúng, tính đủ; căn cứ tối thiểu 01 báo giá; cập nhật trong 28 ngày trước ngày mở thầu nếu cần thiết. Quy chế không có mức riêng cho gói lớn (số báo giá, xuất xứ, quy tắc 30%, ngưỡng cập nhật) và không quy định đồng tiền, tỷ giá. Các mức đó sách ghi ở tầng <em>Khuyến nghị thực hành</em> hoặc là nội dung HSMT do TGĐ duyệt; đề xuất bổ sung Quy chế ở PL7 phần B. Với gói thuộc phạm vi Luật (xem 2.3), các điều luật trong chương là quy định bắt buộc.</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Nhãn này dùng cho quy định trong Quy chế đầu tư, mua sắm của TCT Alpha dùng làm ví dụ, gọi tắt là Quy chế. TCT Alpha lập giá gói thầu theo điểm b khoản 4 Điều 18 và Điều 14 Quy chế. Quy chế ghi: giá gói thầu tính đúng, tính đủ; căn cứ tối thiểu 01 báo giá; cập nhật trong 28 ngày trước ngày mở thầu nếu cần thiết. Quy chế không có mức riêng cho gói lớn (số báo giá, xuất xứ, quy tắc 30%, ngưỡng cập nhật) và không quy định đồng tiền, tỷ giá. Các mức đó sách ghi ở tầng <em>Khuyến nghị thực hành</em> hoặc là nội dung HSMT do TGĐ duyệt; đề xuất bổ sung Quy chế ở PL7 phần B. Với gói thuộc phạm vi Luật (xem 2.3), các điều luật trong chương là quy định bắt buộc.</p>
 <p><strong class="nhan nhan-cl">Vấn đề chưa có kết luận.</strong> TGĐ duyệt KHLCNT ba gói ngày 02/02/2027, khi Luật Đấu thầu và NĐ 214 còn hiệu lực. Ba gói phát hành HSMT từ 22/3/2027; TB-01 tính lại giá ngày 26/4/2027. Theo thông tin đang được công bố, khi đó Luật Đấu thầu chỉ áp dụng theo điều khoản chuyển tiếp; tình trạng NĐ 214 chưa xác định. Khoản 6 Điều 49 Quy chế tự áp dụng văn bản mới thay văn bản được dẫn chiếu (PL7 phần B). Phương án an toàn tạm thời: dùng con số Quy chế ghi thẳng (mốc 28 ngày) và con số đã ghi trong HSMT. Cách hiểu, rủi ro, câu hỏi xin ý kiến Bộ Tài chính: xem 2.10.7, Vấn đề 1, 2.</p>
 <hr/>
 <h2 id="s5-1">5.1. Giá gói thầu <em>tính đúng, tính đủ</em><button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>

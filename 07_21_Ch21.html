@@ -9,7 +9,8 @@
 *{box-sizing:border-box}
 html{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--chu);background:var(--kem);-webkit-text-size-adjust:100%}
 body{margin:0}
-.khung{max-width:980px;margin:0 auto;padding:0 18px 32px}
+td.stt{text-align:center;font-weight:700;width:3em}.stt-mb{display:none}.dem{background:#fff;border-left:4px solid var(--vang,#c99a45);padding:.45em .8em}
+.khung{max-width:none;margin:0 auto;padding:0 clamp(18px,2.5vw,40px) 32px}
 a{color:var(--nau);text-underline-offset:2px}a:visited{color:var(--nau2)}
 :focus-visible{outline:3px solid #b5651d;outline-offset:2px}
 button,input,select{font:inherit;color:inherit}
@@ -107,7 +108,7 @@ button.chip-tab:hover{background:var(--nau-nhat)}
 .muc-luc>summary{font-weight:bold;color:var(--nau);padding:.4em 0}
 .muc-luc{border:1px solid var(--ke);border-radius:8px;padding:.2em 1em .5em;background:var(--nen);margin:.6em 0 1em}
 .bao-cho{background:#f3f1ee;border:1px dashed #a9a097;border-radius:8px;padding:1em;text-align:center;color:#444}
-.ld-svg{width:100%;max-width:780px;height:auto;display:block;margin:0 auto}
+.ld-svg{width:100%;max-width:1100px;height:auto;display:block;margin:0 auto}
 .ld-svg .nut-ld{cursor:pointer}.ld-svg .nut-ld:hover rect,.ld-svg .nut-ld:hover polygon,.ld-svg .nut-ld:focus rect,.ld-svg .nut-ld:focus polygon{fill:#f5e9d2}
 .ld-svg text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 .vu{scroll-margin-top:70px}
@@ -201,6 +202,7 @@ main{overflow-wrap:break-word}.tts .tts-toc span{font-size:.8rem;white-space:now
 dl.tt-buoc{display:block}dl.tt-buoc dt{margin-top:.3em}
 table{font-size:.95rem}
 table.the-bang thead{display:none}
+table.the-bang td.stt{display:none !important}.stt-mb{display:inline}
 table.the-bang,table.the-bang tbody,table.the-bang tr,table.the-bang td{display:block;width:100% !important}
 table.the-bang tr{border:1px solid #b9b0a7;border-radius:8px;margin:0 0 .6em;padding:.3em .1em;background:#fff}
 table.the-bang td{border:0;border-bottom:1px dotted #d3cbc3;padding:4px 8px}
@@ -281,9 +283,9 @@ Khối mở chương
 <strong>Dùng khi nào:</strong> khi nhận gói; trước mỗi mốc phê duyệt (Khâu 1–10); Khâu 11 Kiểm tra, kiểm toán.<br/>
 <strong>Đầu ra cần đạt:</strong> phiếu đọc vụ việc; danh sách điều khoản, biểu mẫu cần sửa; hồ sơ trình đối chiếu bảng 21.7.<br/>
 <strong>Biểu mẫu liên quan:</strong> <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>, <a class="bm" href="https://drive.google.com/file/d/1nJVhWWquClHWVugFlxgdGs453cRZVsCY/view" target="_blank">BM-06</a>, <a class="bm" href="https://drive.google.com/file/d/1MkoR4y2kjbX39CfobgxAwIqyXk9DHpQV/view" target="_blank">BM-09</a>, <a class="bm" href="https://drive.google.com/file/d/1EmLQIhvbS36Bo5wDIR6iCDWYQc5VroY5/view" target="_blank">BM-17</a>, <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19</a>, <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a>, <a class="bm" href="https://drive.google.com/file/d/16Exk0mvaXRvi_L_BuX0YkLr--SDb-JgD/view" target="_blank">BM-27</a>, <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a> đến <a class="bm" href="https://drive.google.com/file/d/1fFyeAQcgyZ4vOfwlGRRtO2yGkIndjDBW/view" target="_blank">BM-37</a>, <a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a>, <a class="bm" href="https://drive.google.com/file/d/1qP53L4l3c5ECZipKvLXXeLC9SvwPRKRy/view" target="_blank">BM-40</a>, <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>.<br/>
-<strong>Khung pháp lý tại thời điểm ví dụ:</strong> Đang có hiệu lực: Quy chế đầu tư, mua sắm của TCT Alpha (dự thảo v02), quy định nội bộ, không phải quy định pháp luật. Trong ví dụ, Quy chế có hiệu lực từ 01/01/2026. Luật 68/2025, NĐ 366; Bộ luật Hình sự (BLHS) 2015 cho hành vi đến hết 28/02/2027. · Chỉ tham chiếu: Luật Đấu thầu số 22/2023/QH15 (Văn bản hợp nhất số 74/VBHN-VPQH ngày 25/3/2026), đến hết 28/02/2027. NĐ 214 (chỗ Quy chế dẫn chung <em>pháp luật về đấu thầu</em>: xem 2.2.3); văn bản cũ, bản án nước ngoài của vụ việc. · Dự kiến thay đổi (chưa có toàn văn chính thức): Luật Đấu thầu (sửa đổi), BLHS (sửa đổi), hiệu lực 01/3/2027 theo thông tin đang được công bố. Xem 2.10.</p>
+<strong>Khung pháp lý tại thời điểm ví dụ:</strong> Đang có hiệu lực: Quy chế đầu tư, mua sắm của TCT Alpha, quy định nội bộ, không phải quy định pháp luật. Trong ví dụ, Quy chế có hiệu lực từ 01/01/2026. Luật 68/2025, NĐ 366; Bộ luật Hình sự (BLHS) 2015 cho hành vi đến hết 28/02/2027. · Chỉ tham chiếu: Luật Đấu thầu số 22/2023/QH15 (Văn bản hợp nhất số 74/VBHN-VPQH ngày 25/3/2026), đến hết 28/02/2027. NĐ 214 (chỗ Quy chế dẫn chung <em>pháp luật về đấu thầu</em>: xem 2.2.3); văn bản cũ, bản án nước ngoài của vụ việc. · Dự kiến thay đổi (chưa có toàn văn chính thức): Luật Đấu thầu (sửa đổi), BLHS (sửa đổi), hiệu lực 01/3/2027 theo thông tin đang được công bố. Xem 2.10.</p>
 </div>
-<p><strong>Văn bản và tên gọi.</strong> Ví dụ xuyên suốt là Công ty trách nhiệm hữu hạn một thành viên Tổng công ty Alpha (TCT Alpha), khai thác cảng biển, dịch vụ logistics. Dự án Cảng Alpha giai đoạn 2 không dùng vốn ngân sách nhà nước (NSNN). Gói của TCT Alpha theo Quy chế đầu tư, mua sắm của TCT Alpha (dự thảo v02; gọi là Quy chế TCT Alpha). Nhãn <strong class="nhan nhan-nb">Quy định nội bộ giả định</strong> dùng cho quy định trong Quy chế này, dùng làm ví dụ.</p>
+<p><strong>Văn bản và tên gọi.</strong> Ví dụ xuyên suốt là Công ty trách nhiệm hữu hạn một thành viên Tổng công ty Alpha (TCT Alpha), khai thác cảng biển, dịch vụ logistics. Dự án Cảng Alpha giai đoạn 2 không dùng vốn ngân sách nhà nước (NSNN). Gói của TCT Alpha theo Quy chế đầu tư, mua sắm của TCT Alpha (gọi là Quy chế TCT Alpha). Nhãn <strong class="nhan nhan-nb">Quy định nội bộ giả định</strong> dùng cho quy định trong Quy chế này, dùng làm ví dụ.</p>
 <p>Văn bản tham chiếu:</p>
 <ul>
 <li>Luật Đấu thầu số 22/2023/QH15 (Văn bản hợp nhất số 74/VBHN-VPQH ngày 25/3/2026), sau đây gọi là Luật Đấu thầu.</li>

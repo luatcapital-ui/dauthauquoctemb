@@ -9,7 +9,8 @@
 *{box-sizing:border-box}
 html{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--chu);background:var(--kem);-webkit-text-size-adjust:100%}
 body{margin:0}
-.khung{max-width:980px;margin:0 auto;padding:0 18px 32px}
+td.stt{text-align:center;font-weight:700;width:3em}.stt-mb{display:none}.dem{background:#fff;border-left:4px solid var(--vang,#c99a45);padding:.45em .8em}
+.khung{max-width:none;margin:0 auto;padding:0 clamp(18px,2.5vw,40px) 32px}
 a{color:var(--nau);text-underline-offset:2px}a:visited{color:var(--nau2)}
 :focus-visible{outline:3px solid #b5651d;outline-offset:2px}
 button,input,select{font:inherit;color:inherit}
@@ -107,7 +108,7 @@ button.chip-tab:hover{background:var(--nau-nhat)}
 .muc-luc>summary{font-weight:bold;color:var(--nau);padding:.4em 0}
 .muc-luc{border:1px solid var(--ke);border-radius:8px;padding:.2em 1em .5em;background:var(--nen);margin:.6em 0 1em}
 .bao-cho{background:#f3f1ee;border:1px dashed #a9a097;border-radius:8px;padding:1em;text-align:center;color:#444}
-.ld-svg{width:100%;max-width:780px;height:auto;display:block;margin:0 auto}
+.ld-svg{width:100%;max-width:1100px;height:auto;display:block;margin:0 auto}
 .ld-svg .nut-ld{cursor:pointer}.ld-svg .nut-ld:hover rect,.ld-svg .nut-ld:hover polygon,.ld-svg .nut-ld:focus rect,.ld-svg .nut-ld:focus polygon{fill:#f5e9d2}
 .ld-svg text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 .vu{scroll-margin-top:70px}
@@ -201,6 +202,7 @@ main{overflow-wrap:break-word}.tts .tts-toc span{font-size:.8rem;white-space:now
 dl.tt-buoc{display:block}dl.tt-buoc dt{margin-top:.3em}
 table{font-size:.95rem}
 table.the-bang thead{display:none}
+table.the-bang td.stt{display:none !important}.stt-mb{display:inline}
 table.the-bang,table.the-bang tbody,table.the-bang tr,table.the-bang td{display:block;width:100% !important}
 table.the-bang tr{border:1px solid #b9b0a7;border-radius:8px;margin:0 0 .6em;padding:.3em .1em;background:#fff}
 table.the-bang td{border:0;border-bottom:1px dotted #d3cbc3;padding:4px 8px}
@@ -295,7 +297,7 @@ Cảnh báo
 <li>Viết tắt: TCT Alpha (Công ty trách nhiệm hữu hạn một thành viên Tổng công ty Alpha, ví dụ giả định); TGĐ (Tổng giám đốc); DNNN (doanh nghiệp nhà nước); NSNN (ngân sách nhà nước); KHLCNT (kế hoạch lựa chọn nhà thầu); HSMT, HSDT (hồ sơ mời thầu, hồ sơ dự thầu); HTMĐTQG (Hệ thống mạng đấu thầu quốc gia).</li>
 <li>Cột <em>Hiện hành</em> dẫn Luật Đấu thầu số 22/2023/QH15 (Văn bản hợp nhất số 74/VBHN-VPQH ngày 25/3/2026), gọi tắt là Luật Đấu thầu. Cột này dẫn cả NĐ 214/2025 (được sửa đổi, bổ sung bởi NĐ 165/2026, NĐ 170/2026 và NĐ 349/2026; VBHN 36/2026/VBHN-NĐ-BTC), gọi tắt là NĐ 214.</li>
 <li>Cột <em>Từ 01/3/2027</em> không ghi số điều, khoản của luật mới, không ngoặc kép. Câu <em>chưa thấy thay đổi</em> chỉ là tình trạng thông tin hiện có.</li>
-<li>Cột <em>Quy chế TCT Alpha</em> ghi điều tương ứng của Quy chế đầu tư, mua sắm của TCT Alpha (dự thảo v02; quy định nội bộ giả định, không phải quy định pháp luật; hiệu lực 01/01/2026). <em>Không quy định</em> nghĩa là Quy chế không có điều về chủ đề đó. Tóm tắt từng điều: PL7 phần A.</li>
+<li>Cột <em>Quy chế TCT Alpha</em> ghi điều tương ứng của Quy chế đầu tư, mua sắm của TCT Alpha (quy định nội bộ giả định, không phải quy định pháp luật; hiệu lực 01/01/2026). <em>Không quy định</em> nghĩa là Quy chế không có điều về chủ đề đó. Tóm tắt từng điều: PL7 phần A.</li>
 <li>Cột cuối là việc TCT Alpha nên làm (khuyến nghị thực hành). Đề xuất sửa Quy chế: PL7 phần B.</li>
 <li>Văn bản áp dụng cho từng sự kiện của ba gói: xem 2.10.</li>
 </ul>
