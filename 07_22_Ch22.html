@@ -229,6 +229,33 @@ table.the-bang td[data-nhan]::before{color:var(--vang-dam)}
 html.trong-khung body{padding-bottom:16px}html.trong-khung .duoi{display:none}
 
 .doc.doc-chu{min-height:40px;width:auto;height:auto;font-size:.9rem;padding:.25em .9em}
+/* Công cụ chọn hình thức */
+.cc-form fieldset{border:1px solid var(--ke);border-radius:10px;padding:.6em .9em .8em;margin:0 0 .9em;background:#fff}
+.cc-form legend{font-weight:bold;color:var(--nau);padding:0 .3em}
+.cc-form label{display:block;margin:.45em 0}
+.cc-form select,.cc-form input[type=text],.cc-form input[type=date]{display:block;width:100%;max-width:560px;min-height:40px;margin-top:.2em;font:inherit;padding:.3em .5em;border:1px solid #b9b0a7;border-radius:6px;background:#fff}
+.cc-form .cc-r,.cc-form .cc-ck{display:flex;gap:.5em;align-items:flex-start;text-align:left}
+.cc-form .cc-ck input,.cc-form .cc-r input{margin-top:.3em;min-width:18px;min-height:18px}
+.cc-form .cc-ck small{display:block;color:var(--xam)}
+.cc-form .cc-con{margin-left:1.6em}
+.cc-vd .nut{margin:0 .3em .4em 0;font-size:.88rem;min-height:34px;padding:.2em .7em}
+.cc-tom{border:2px solid var(--nau);border-radius:12px;padding:.8em 1em;background:#fbf8f2;margin:.4em 0 1em}
+.cc-nhan{font-size:.85rem;text-transform:uppercase;letter-spacing:.04em;color:var(--xam);margin:0 0 .4em;text-align:left}
+.cc-dong{display:flex;gap:.8em;margin:.25em 0;text-align:left}.cc-dong span{min-width:6.5em;color:var(--xam)}
+.cc-ly{font-style:italic}
+.cc-bang{display:grid;gap:.5em}
+.cc-ht{border:1px solid var(--ke);border-left:5px solid #9aa39d;border-radius:8px;padding:.45em .7em;background:#fff}
+.cc-ht p{margin:.15em 0}
+.cc-ht.cc-ok{border-left-color:#2f7d4f}.cc-ht.cc-xem{border-left-color:#c99a45}.cc-ht.cc-khong{border-left-color:#b5463a;opacity:.8}
+.cc-ht.cc-chon{box-shadow:0 0 0 2px #c99a45 inset;background:#fffaf0}
+.cc-tt{font-size:.82rem;color:var(--xam)}
+.cc-cc{font-size:.9rem;color:#3d3a36}
+.cc-nguon{font-size:.8rem;color:var(--xam)}
+.cc-luu{background:#f3f1ee;border-radius:6px;padding:.4em .6em}
+.cc-canh{background:#fbe8e4;border-left:4px solid #b5463a;border-radius:6px;padding:.4em .6em}
+/* Căn đều chữ (justify) cho toàn bộ thân văn */
+p,li,dd,blockquote,td,.phu,.the p,.hs-muc p{text-align:justify;text-justify:inter-word;-webkit-hyphens:none;hyphens:none;word-spacing:normal}
+.chan,.chan p,.bia,.bia p,.sodo,.sodo p,.bao-cho,.bao-cho p,.luong .mui,th,td.giua{text-align:center}
 </style>
 </head>
 <body>
@@ -241,20 +268,20 @@ html.trong-khung body{padding-bottom:16px}html.trong-khung .duoi{display:none}
 <span class="tts-tt" aria-live="polite"></span>
 </div>
 <div class="khung">
-<header class="dau"><p class="ten-sach">Sổ tay công tác đấu thầu mua sắm quốc tế · Hãng Luật Capital · v1.0</p><h1 id="dau-trang">Chương 22. Trách nhiệm pháp lý của cá nhân và tổ chức</h1></header>
+<header class="dau"><p class="ten-sach">Sổ tay công tác đấu thầu mua sắm quốc tế · Hãng Luật Capital · v1.1</p><h1 id="dau-trang">Chương 22. Trách nhiệm pháp lý của cá nhân và tổ chức</h1></header>
 <p id="tts-canh" class="tts-canh khong-doc" hidden>Máy này chưa có giọng đọc tiếng Việt nên nút đọc to chưa dùng được. Hãy mở trang bằng Chrome hoặc Edge. Trên Windows: Cài đặt › Thời gian và ngôn ngữ › Giọng nói › Thêm giọng › Tiếng Việt. Trên Android: Cài đặt › Hệ thống › Ngôn ngữ › Đầu ra chuyển văn bản thành giọng nói › Công cụ của Google › cài dữ liệu giọng nói tiếng Việt. Trên iPhone, iPad: Cài đặt › Trợ năng › Nội dung được đọc › Giọng nói › Tiếng Việt.</p>
 <main>
-<details class="muc-luc khong-doc" id="muc-luc"><summary>Mục lục chương</summary><ul><li><a href="#s22-1">22.1. Kỷ luật lao động và kỷ luật trong doanh nghiệp nhà nước</a></li><li><a href="#s22-2">22.2. Xử phạt vi phạm hành chính</a></li><li><a href="#s22-3">22.3. Cấm tham gia hoạt động đấu thầu</a></li><li><a href="#s22-4">22.4. Trách nhiệm dân sự, bồi thường thiệt hại; trách nhiệm của HĐTV</a></li><li><a href="#s22-5">22.5. Trách nhiệm hình sự</a></li><li><a href="#s22-6">22.6. Vấn đề còn mở: vi phạm Quy chế nội bộ và Điều 222 BLHS</a></li><li><a href="#s22-7">22.7. Tự bảo vệ trong công việc: ý kiến bằng văn bản, lưu vết, từ chối chỉ đạo trái</a></li><li><a href="#s22-8">22.8. Thanh tra, kiểm toán; phát hiện sai sót sau khi ký hợp đồng</a></li><li><a href="#c22-m1">Không được nhầm</a></li><li><a href="#c22-m2">Việc phải làm ngay</a></li><li><a href="#c22-m3">Checklist chương</a></li><li><a href="#c22-m4">Dành cho lãnh đạo</a></li><li><a href="#c22-m5">Tóm tắt 10 dòng</a></li><li><a href="#c22-m6">Tự kiểm tra</a></li></ul></details>
+<details class="muc-luc khong-doc" id="muc-luc"><summary>Mục lục chương</summary><ul><li><a href="#s22-1">22.1. Kỷ luật lao động và kỷ luật trong doanh nghiệp nhà nước</a></li><li><a href="#s22-2">22.2. Xử phạt vi phạm hành chính</a></li><li><a href="#s22-3">22.3. Cấm tham gia hoạt động đấu thầu</a></li><li><a href="#s22-4">22.4. Trách nhiệm dân sự, bồi thường thiệt hại; trách nhiệm của Chủ tịch công ty, HĐTV</a></li><li><a href="#s22-5">22.5. Trách nhiệm hình sự</a></li><li><a href="#s22-6">22.6. Vấn đề còn mở: vi phạm Quy chế nội bộ và Điều 222 BLHS</a></li><li><a href="#s22-7">22.7. Tự bảo vệ trong công việc: ý kiến bằng văn bản, lưu vết, từ chối chỉ đạo trái</a></li><li><a href="#s22-8">22.8. Thanh tra, kiểm toán; phát hiện sai sót sau khi ký hợp đồng</a></li><li><a href="#c22-m1">Không được nhầm</a></li><li><a href="#c22-m2">Việc phải làm ngay</a></li><li><a href="#c22-m3">Checklist chương</a></li><li><a href="#c22-m4">Dành cho lãnh đạo</a></li><li><a href="#c22-m5">Tóm tắt 10 dòng</a></li><li><a href="#c22-m6">Tự kiểm tra</a></li></ul></details>
 <div class="hop mochuong">
 <div class="hop-nhan">
 Khối mở chương
 </div>
 <p><strong>Mục tiêu:</strong> tách năm loại trách nhiệm và biện pháp cấm tham gia hoạt động đấu thầu; biết việc phải làm khi có vi phạm, sai sót sau ký.<br/>
-<strong>Ai dùng:</strong> cán bộ mới Phòng Mua sắm; tổ chuyên gia, tổ thẩm định; Ban Quản lý dự án Nhà máy Alpha (Ban QLDA); Ban Pháp chế; lãnh đạo.<br/>
+<strong>Ai dùng:</strong> cán bộ mới của Đơn vị mua sắm; tổ chuyên gia, tổ thẩm định; Ban Quản lý dự án Cảng Alpha giai đoạn 2 (Ban QLDA); Phòng Pháp chế; lãnh đạo.<br/>
 <strong>Dùng khi nào:</strong> phổ biến ở Khâu 0 – Chuẩn bị nội bộ; tra lại ở Khâu 6, 8, 9, 11.<br/>
 <strong>Đầu ra cần đạt:</strong> biên bản vi phạm trong ngày; kết quả tra danh sách cấm có lưu; thiệt hại tính bằng số; thư xác nhận chỉ đạo miệng; <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> cho sai sót sau ký.<br/>
 <strong>Biểu mẫu liên quan:</strong> <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a>, <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a>, <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>, <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>, <a class="bm" href="https://drive.google.com/file/d/13__61DDaKEo5wIqpaDpPfcNK-EaW0ZiO/view" target="_blank">BM-36</a>, <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>, <a class="bm" href="https://drive.google.com/file/d/1KSuv2ihz_D_Aq9jQX5StA0zwVEKh1EMi/view" target="_blank">BM-44</a>, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> (xem PL1).<br/>
-<strong>Khung pháp lý tại thời điểm ví dụ:</strong> Đang có hiệu lực: Quy chế lựa chọn nhà thầu của TCT Alpha (quy định nội bộ giả định, không phải quy định pháp luật). Bản sửa đổi áp dụng từ 01/3/2027. Bộ luật Hình sự 2015 (hành vi đến hết 28/02/2027) và các luật chung ở bảng dưới. · Chỉ tham chiếu: Luật Đấu thầu số 22/2023/QH15 (VBHN 74/VBHN-VPQH; đến hết 28/02/2027), Nghị định 214/2025/NĐ-CP, trừ điều Quy chế chọn áp dụng. · Dự kiến thay đổi (chưa có toàn văn chính thức): Luật Đấu thầu (sửa đổi), Bộ luật Hình sự (sửa đổi), hiệu lực 01/3/2027 theo thông tin đang được công bố. Xem 2.10.</p>
+<strong>Khung pháp lý tại thời điểm ví dụ:</strong> Đang có hiệu lực: Quy chế đầu tư, mua sắm của TCT Alpha (dự thảo v02, dùng làm ví dụ; hiệu lực từ 01/01/2026). Bộ luật Hình sự 2015 (hành vi đến hết 28/02/2027) và các luật chung ở bảng dưới. · Chỉ tham chiếu: Luật Đấu thầu số 22/2023/QH15 (VBHN 74/VBHN-VPQH; đến hết 28/02/2027), Nghị định 214/2025/NĐ-CP, trừ chỗ Quy chế dẫn chiếu. · Dự kiến thay đổi (chưa có toàn văn chính thức): Luật Đấu thầu (sửa đổi), Bộ luật Hình sự (sửa đổi), hiệu lực 01/3/2027 theo thông tin đang được công bố. Xem 2.10.</p>
 </div>
 <p>Một gói 2.000–3.000 tỷ đồng có nhiều người ký. Khi sai sót bị phát hiện, mỗi người chịu trách nhiệm theo phần việc của mình.</p>
 <p>Văn bản và chữ viết tắt trong chương:</p>
@@ -272,15 +299,15 @@ Khối mở chương
 <tbody>
 <tr class="odd">
 <td>TCT Alpha; TCT</td>
-<td>Tổng công ty Công nghiệp Alpha – Công ty trách nhiệm hữu hạn một thành viên (giả định); Tổng công ty</td>
+<td>Công ty trách nhiệm hữu hạn một thành viên Tổng công ty Alpha (giả định); Tổng công ty</td>
 </tr>
 <tr class="even">
 <td>DNNN; NSNN</td>
 <td>Doanh nghiệp nhà nước; ngân sách nhà nước</td>
 </tr>
 <tr class="odd">
-<td>HĐTV; TGĐ</td>
-<td>Hội đồng thành viên; Tổng giám đốc</td>
+<td>HĐTV; Chủ tịch TCT; TGĐ</td>
+<td>Hội đồng thành viên (chỉ dùng khi nói về luật chung); Chủ tịch Tổng công ty; Tổng Giám đốc</td>
 </tr>
 <tr class="even">
 <td>HSMT; HSDT; KHLCNT</td>
@@ -291,8 +318,8 @@ Khối mở chương
 <td>Hệ thống mạng đấu thầu quốc gia</td>
 </tr>
 <tr class="even">
-<td>Quy chế TCT Alpha (giả định)</td>
-<td>Quy chế lựa chọn nhà thầu của TCT Alpha (quy định nội bộ giả định, không phải quy định pháp luật)</td>
+<td>Quy chế; Quy chế TCT Alpha</td>
+<td>Quy chế đầu tư, mua sắm của TCT Alpha (dự thảo v02; Chủ tịch TCT ban hành; 10 chương, 51 điều). Quy định nội bộ dùng làm ví dụ, không phải quy định pháp luật</td>
 </tr>
 <tr class="odd">
 <td>Luật Đấu thầu</td>
@@ -329,9 +356,9 @@ Khối mở chương
 </tbody>
 </table></div>
 <p><strong>Khung áp dụng cho TCT Alpha.</strong></p>
-<p><strong class="nhan nhan-bb">Quy định bắt buộc.</strong> TCT Alpha là DNNN; Dự án Nhà máy Alpha không dùng vốn NSNN. Đến hết 28/02/2027, TCT được tự quyết việc lựa chọn nhà thầu (điểm d khoản 7 Điều 3 Luật Đấu thầu; xem 2.2). TCT được chọn áp dụng điều, khoản, điểm của Luật (khoản 4 Điều 2). Từ 01/3/2027, theo thông tin đang được công bố, luật mới giữ cơ chế tự quyết; chưa thể kết luận cho đến khi có toàn văn chính thức. BLHS 2015, BLDS, Luật Doanh nghiệp, Luật 68/2025, Luật PCTN áp dụng trực tiếp theo hiệu lực của từng văn bản. Gói có phần vốn NSNN thuộc phạm vi bắt buộc của Luật Đấu thầu (xem 2.3).</p>
-<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Luật Đấu thầu, NĐ 214 chỉ ràng buộc gói qua điều khoản Quy chế TCT Alpha (giả định) chọn áp dụng (Phụ lục 1 của Quy chế; xem 2.2.3). Điều 8 Quy chế chọn áp dụng toàn bộ Điều 16 Luật Đấu thầu. Điều 38 về xử lý vi phạm lấy Điều 87 Luật Đấu thầu, Điều 133 NĐ 214 làm tham chiếu.</p>
-<p>Các tình huống TCT Alpha trong chương xảy ra từ tháng 4/2027 đến năm 2028, sau 01/3/2027, nên căn cứ trực tiếp là Quy chế TCT Alpha (giả định) sửa đổi. Sự kiện trước mốc này, như duyệt KHLCNT ngày 02/02/2027, theo Quy chế trước sửa đổi (xem 2.10.4). Văn bản áp dụng cho từng sự kiện: xem 2.10.</p>
+<p><strong class="nhan nhan-bb">Quy định bắt buộc.</strong> TCT Alpha là DNNN; Dự án Cảng Alpha giai đoạn 2 không dùng vốn NSNN. Đến hết 28/02/2027, TCT được tự quyết việc lựa chọn nhà thầu (điểm d khoản 7 Điều 3 Luật Đấu thầu; xem 2.2). TCT được chọn áp dụng điều, khoản, điểm của Luật (khoản 4 Điều 2). Từ 01/3/2027, theo thông tin đang được công bố, luật mới giữ cơ chế tự quyết; chưa thể kết luận cho đến khi có toàn văn chính thức. BLHS 2015, BLDS, Luật Doanh nghiệp, Luật 68/2025, Luật PCTN áp dụng trực tiếp theo hiệu lực của từng văn bản. Gói có phần vốn NSNN thuộc phạm vi bắt buộc của Luật Đấu thầu (xem 2.3).</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Gói không dùng NSNN của TCT áp dụng Quy chế TCT Alpha. Luật Đấu thầu, NĐ 214 áp dụng qua Quy chế ở chỗ Quy chế dẫn <em>pháp luật về đấu thầu</em> (khoản 3 Điều 21, 25, 26, Điều 27, khoản 1 Điều 29; xem 2.2.3). Chỗ Quy chế không quy định, luật là chuẩn tham chiếu. Về trách nhiệm, Quy chế có ba chỗ. Khoản 1 Điều 49: người vi phạm bị xử lý kỷ luật hoặc bị truy cứu trách nhiệm, gây thiệt hại phải bồi thường. Điểm e khoản 2 Điều 42: Người có thẩm quyền, Chủ đầu tư xử lý vi phạm về đấu thầu. Khoản 3 Điều 30: người vi phạm dẫn tới hủy thầu đền bù chi phí. Quy chế không có danh mục hành vi bị cấm; Điều 16, Điều 87 Luật Đấu thầu, Điều 133 NĐ 214 là chuẩn tham chiếu.</p>
+<p>Các tình huống TCT Alpha trong chương xảy ra từ tháng 4/2027 đến năm 2028, sau 01/3/2027. Quy chế TCT Alpha có hiệu lực từ 01/01/2026 nên là căn cứ trực tiếp cho mọi sự kiện, kể cả duyệt KHLCNT ngày 02/02/2027 (xem 2.10.4). Từ 01/3/2027, chỗ Quy chế dẫn <em>pháp luật về đấu thầu</em> chuyển sang luật mới (khoản 6 Điều 49 Quy chế). Văn bản áp dụng cho từng sự kiện: xem 2.10.</p>
 <div class="hop thuatngu">
 <div class="hop-nhan">
 Thuật ngữ
@@ -403,7 +430,7 @@ Thuật ngữ
 </tbody>
 </table></div>
 <p><strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Với hành vi đến hết 28/02/2027, phần mở đầu khoản 1 Điều 222 BLHS 2015 có đoạn “hoặc dưới 100.000.000 đồng nhưng đã bị xử lý kỷ luật hoặc xử phạt vi phạm hành chính về hành vi này”. Khoản 1 Điều 219 có trường hợp tương tự. Vì vậy quyết định kỷ luật có thể là dữ kiện cần đánh giá sau này. Hành vi từ 01/3/2027: xem Vấn đề chưa có kết luận ở 22.5.</p>
-<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 38 Quy chế TCT Alpha (giả định) lấy khoản 1 Điều 87 Luật Đấu thầu làm thước đo cho kỷ luật. Vi phạm Quy chế được xem xét kỷ luật theo Nội quy lao động. Thay thành viên tổ chuyên gia, tổ thẩm định do cấp đã thành lập tổ quyết định (Điều 13, 14; <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 2). Quyết định kỷ luật liên quan đến gói được lưu vào hồ sơ gói (Điều 10).</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Khoản 1 Điều 49 Quy chế TCT Alpha: người vi phạm Quy chế bị xử lý kỷ luật tùy tính chất, mức độ; gây thiệt hại phải bồi thường. Khoản 1 Điều 87 Luật Đấu thầu là chuẩn tham chiếu. Vi phạm Quy chế được xem xét kỷ luật theo Nội quy lao động. Thay thành viên tổ chuyên gia, tổ thẩm định do người đã thành lập tổ quyết định (cách đọc khoản 15, 34 Điều 3 Quy chế; <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 2). <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Quyết định kỷ luật liên quan đến gói được lưu vào hồ sơ gói (khoản 3 Điều 46 Quy chế: Đơn vị mua sắm lưu hồ sơ mua sắm).</p>
 <p><strong>Người chịu trách nhiệm.</strong></p>
 <div class="cuon"><table class="the-bang">
 <colgroup>
@@ -424,19 +451,19 @@ Thuật ngữ
 <tr class="odd">
 <td>Lập biên bản vi phạm</td>
 <td>Trưởng phòng Mua sắm; Ban QLDA; tổ trưởng tổ chuyên gia</td>
-<td>Ban Pháp chế</td>
+<td>Phòng Pháp chế</td>
 <td>–</td>
 </tr>
 <tr class="even">
 <td>Phân loại vi phạm, báo cáo</td>
-<td>Ban Pháp chế</td>
+<td>Phòng Pháp chế</td>
 <td>–</td>
 <td>TGĐ</td>
 </tr>
 <tr class="odd">
 <td>Thủ tục kỷ luật</td>
-<td>Phòng Tổ chức – Nhân sự</td>
-<td>Ban Pháp chế</td>
+<td>Bộ phận nhân sự của TCT</td>
+<td>Phòng Pháp chế</td>
 <td>Người có thẩm quyền theo Nội quy lao động</td>
 </tr>
 </tbody>
@@ -450,12 +477,12 @@ Mẫu
 <p><strong>Mẫu biên bản ghi nhận vi phạm Quy chế (lưu theo <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43.1</a>, dòng 17)</strong></p>
 <p><em>Gói thầu: [mã gói]. Thời gian, địa điểm lập: [giờ, ngày, nơi]. Người lập: [họ tên, chức danh]; người chứng kiến: [họ tên].</em></p>
 <p><em>1. Ai, làm gì, khi nào: [người liên quan; hành vi; thời điểm].</em></p>
-<p><em>2. Trái điều nào: [Điều … Quy chế TCT Alpha (giả định); mục … HSMT].</em></p>
+<p><em>2. Trái điều nào: [Điều … Quy chế TCT Alpha; mục … HSMT; quy định nội bộ do TGĐ ban hành].</em></p>
 <p><em>3. Thiệt hại ước tính: [số tiền hoặc chưa xác định]; tài liệu, chứng cứ kèm theo: [danh mục]. Chữ ký người lập, người liên quan, người chứng kiến.</em></p>
 </div>
 <p><strong>Bước 2. Tạm rút người liên quan khỏi gói</strong> cho đến khi có kết luận.</p>
-<p><strong>Bước 3. Ban Pháp chế phân loại:</strong> chỉ trái Quy chế; có dấu hiệu hành vi bị cấm ở Điều 16 Luật Đấu thầu (xem 3.5); hay có dấu hiệu tội phạm (xem 22.5). Trường hợp cuối thì báo cáo TGĐ bằng văn bản ngay.</p>
-<p><strong>Bước 4. Lấy giải trình bằng văn bản,</strong> chuyển hồ sơ cho Phòng Tổ chức – Nhân sự, lưu quyết định vào hồ sơ gói (<a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>).</p>
+<p><strong>Bước 3. Phòng Pháp chế phân loại:</strong> chỉ trái Quy chế; có dấu hiệu hành vi bị cấm ở Điều 16 Luật Đấu thầu (xem 3.5); hay có dấu hiệu tội phạm (xem 22.5). Trường hợp cuối thì báo cáo TGĐ bằng văn bản ngay.</p>
+<p><strong>Bước 4. Lấy giải trình bằng văn bản,</strong> chuyển hồ sơ cho bộ phận nhân sự của TCT, lưu quyết định vào hồ sơ gói (<a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>).</p>
 <div class="hop tinhhuong">
 <div class="hop-nhan">
 Tình huống
@@ -464,17 +491,17 @@ Tình huống
 <p><strong>Câu hỏi.</strong> Tháng 6/2027, khi đánh giá HSDT TB-01, một thành viên tổ chuyên gia chụp bảng giá HSDT của Lambda để <em>xem tiếp ở nhà</em>. Chưa có thiệt hại. Xử lý thế nào?</p>
 <p><strong>Phân tích.</strong></p>
 <ul>
-<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 10 Quy chế TCT Alpha (giả định) cấm dùng thiết bị cá nhân cho tài liệu mật. Chụp bảng giá bằng điện thoại cá nhân là vi phạm Quy chế về bảo mật.</li>
-<li>Chưa có dấu hiệu tiết lộ cho nhà thầu khác. Điều 38 Quy chế vẫn yêu cầu lập biên bản (Bước 1).</li>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Khoản 4 Điều 47 Quy chế TCT Alpha buộc thành viên tổ chuyên gia bảo mật thông tin, hồ sơ trong quá trình đánh giá. Quy chế không nói về thiết bị cá nhân; quy định bảo mật của gói (3.7) cấm dùng thiết bị cá nhân cho tài liệu mật. Chụp bảng giá bằng điện thoại cá nhân là trái khoản 4 Điều 47.</li>
+<li>Chưa có dấu hiệu tiết lộ cho nhà thầu khác. Vẫn nên lập biên bản (Bước 1; khuyến nghị thực hành).</li>
 </ul>
 <p><strong>Cách xử lý từng bước.</strong></p>
 <ol type="1">
-<li>Tổ trưởng tổ chuyên gia lập biên bản. Ảnh được chuyển Ban Pháp chế lưu, rồi xóa khỏi máy cá nhân, có người làm chứng.</li>
+<li>Tổ trưởng tổ chuyên gia lập biên bản. Ảnh được chuyển Phòng Pháp chế lưu, rồi xóa khỏi máy cá nhân, có người làm chứng.</li>
 <li>Kiểm tra cả bản lưu tự động (đám mây, ứng dụng nhắn tin), ghi vào biên bản. Người vi phạm cam kết bằng văn bản không còn bản lưu.</li>
-<li>TGĐ thay thành viên tổ chuyên gia (Điều 13 Quy chế).</li>
-<li>Người vi phạm giải trình; Phòng Tổ chức – Nhân sự xem xét kỷ luật; lưu hồ sơ.</li>
+<li>TGĐ thay thành viên tổ chuyên gia (khoản 34 Điều 3 Quy chế; <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 2).</li>
+<li>Người vi phạm giải trình; bộ phận nhân sự xem xét kỷ luật (khoản 1 Điều 49 Quy chế); lưu hồ sơ.</li>
 </ol>
-<p><strong>Căn cứ.</strong> Điều 10, 13, 38 Quy chế TCT Alpha (giả định); Điều 38 lấy khoản 1 Điều 87 Luật Đấu thầu làm tham chiếu.</p>
+<p><strong>Căn cứ.</strong> Khoản 34 Điều 3, khoản 4 Điều 47, khoản 1 Điều 49 Quy chế TCT Alpha; khoản 1 Điều 87 Luật Đấu thầu (chuẩn tham chiếu).</p>
 </div>
 <div class="hop saisot">
 <div class="hop-nhan">
@@ -486,9 +513,9 @@ Sai sót thường gặp
 <li><strong>Người đang bị xem xét vẫn ký văn bản của gói.</strong> Cách phòng: Bước 2.</li>
 </ul>
 </div>
-<p><strong>Hồ sơ.</strong> Biên bản; giải trình; ý kiến Ban Pháp chế; quyết định kỷ luật; <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a> (xem 3.6). Lưu theo <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43.1</a>, dòng 17 (xem 15.14).</p>
-<p><strong>Thời hạn.</strong> Biên bản: trong ngày phát hiện (khuyến nghị). Báo cáo dấu hiệu vi phạm: 1 ngày làm việc kể từ khi biết (Điều 8 Quy chế TCT Alpha, giả định; xem 3.5). Thời hiệu kỷ luật: theo pháp luật lao động, sổ tay không trích.</p>
-<p><strong>Rủi ro.</strong> Không có hồ sơ xử lý thì TCT khó chứng minh đã kiểm soát rủi ro. Kỷ luật không thay bồi thường; HĐTV, Chủ tịch công ty có trách nhiệm riêng theo Luật 68/2025 (xem 22.4).</p>
+<p><strong>Hồ sơ.</strong> Biên bản; giải trình; ý kiến Phòng Pháp chế; quyết định kỷ luật; <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a> (xem 3.6). Lưu theo <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43.1</a>, dòng 17 (xem 15.14).</p>
+<p><strong>Thời hạn.</strong> Biên bản: trong ngày phát hiện (khuyến nghị). Báo cáo dấu hiệu vi phạm: 1 ngày làm việc kể từ khi biết (khuyến nghị; Quy chế TCT Alpha không đặt mốc; xem 3.5). Thời hiệu kỷ luật: theo pháp luật lao động, sổ tay không trích.</p>
+<p><strong>Rủi ro.</strong> Không có hồ sơ xử lý thì TCT khó chứng minh đã kiểm soát rủi ro. Kỷ luật không thay bồi thường; Chủ tịch công ty (ở TCT Alpha: Chủ tịch TCT) có trách nhiệm riêng theo Luật 68/2025 (xem 22.4).</p>
 <p><strong>Đầu ra.</strong> Biên bản, giải trình, quyết định kỷ luật lưu trong hồ sơ gói.</p>
 <hr/>
 <h2 id="s22-2">22.2. Xử phạt vi phạm hành chính<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
@@ -530,20 +557,20 @@ Sai sót thường gặp
 </tr>
 </tbody>
 </table></div>
-<p><strong class="nhan nhan-bb">Quy định bắt buộc</strong> với gói thuộc phạm vi Luật Đấu thầu: NĐ 122/2021 (được sửa đổi, bổ sung bởi NĐ 288/2026) đang có hiệu lực. Nội dung Điều 4, Điều 37 ghi theo bản đăng tải trên cơ sở dữ liệu văn bản. Trước khi dẫn mức phạt cho việc cụ thể, Ban Pháp chế đối chiếu Công báo. Với gói TCT tự quyết: Vấn đề chưa có kết luận dưới đây.</p>
-<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Quy chế TCT Alpha (giả định) không quy định chế tài hành chính. Điều 38 giao Ban Pháp chế làm đầu mối khi cơ quan nhà nước yêu cầu giải trình hoặc lập biên bản.</p>
+<p><strong class="nhan nhan-bb">Quy định bắt buộc</strong> với gói thuộc phạm vi Luật Đấu thầu: NĐ 122/2021 (được sửa đổi, bổ sung bởi NĐ 288/2026) đang có hiệu lực. Nội dung Điều 4, Điều 37 ghi theo bản đăng tải trên cơ sở dữ liệu văn bản. Trước khi dẫn mức phạt cho việc cụ thể, Phòng Pháp chế đối chiếu Công báo. Với gói TCT tự quyết: Vấn đề chưa có kết luận dưới đây.</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Quy chế TCT Alpha không có quyền đặt chế tài hành chính. Khoản 1 Điều 49 có nhắc <em>xử phạt hành chính</em>, nhưng việc này do cơ quan nhà nước áp dụng (PL7 phần B đề xuất sửa câu chữ). Quy chế không giao đầu mối làm việc với cơ quan nhà nước. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Phòng Pháp chế làm đầu mối khi cơ quan nhà nước yêu cầu giải trình hoặc lập biên bản.</p>
 <p><strong class="nhan nhan-cl">Vấn đề chưa có kết luận.</strong> Phần đấu thầu của NĐ 122/2021 có áp dụng cho gói tự quyết không?</p>
 <ul>
-<li><strong>Các cách hiểu.</strong> (1) Áp dụng cho mọi hoạt động đấu thầu, kể cả gói tự quyết. (2) Chỉ áp dụng cho gói thuộc phạm vi bắt buộc của Luật hoặc phần Quy chế chọn áp dụng. Chưa có hướng dẫn.</li>
+<li><strong>Các cách hiểu.</strong> (1) Áp dụng cho mọi hoạt động đấu thầu, kể cả gói tự quyết. (2) Chỉ áp dụng cho gói thuộc phạm vi bắt buộc của Luật hoặc phần Quy chế dẫn chiếu. Chưa có hướng dẫn.</li>
 <li><strong>Rủi ro.</strong> Cán bộ coi vi phạm Quy chế chỉ là việc nội bộ, bỏ qua giải trình khi cơ quan nhà nước yêu cầu.</li>
-<li><strong>Phương án an toàn tạm thời.</strong> Coi vi phạm Quy chế có thể dẫn tới cả trách nhiệm hành chính; lưu vết ý kiến theo Điều 38.</li>
+<li><strong>Phương án an toàn tạm thời.</strong> Coi vi phạm Quy chế có thể dẫn tới cả trách nhiệm hành chính; lưu vết ý kiến (22.7).</li>
 <li><strong>Việc cần xin ý kiến.</strong> Bộ Tài chính: phạm vi xử phạt với gói của DNNN không dùng vốn NSNN, trước và sau 01/3/2027 (xem 2.10.7, Vấn đề 12).</li>
 </ul>
-<p><strong>Người chịu trách nhiệm.</strong> Ban Pháp chế làm đầu mối, soạn giải trình; TGĐ ký. Phòng Mua sắm, Ban QLDA tập hợp hồ sơ gói (<a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>); Ban Pháp chế kiểm tra.</p>
+<p><strong>Người chịu trách nhiệm.</strong> Phòng Pháp chế làm đầu mối, soạn giải trình; TGĐ ký. Đơn vị mua sắm, Ban QLDA tập hợp hồ sơ gói (<a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>); Phòng Pháp chế kiểm tra.</p>
 <p><strong>Trình tự.</strong></p>
-<p><strong>Bước 1. Chuyển ngay văn bản cho Ban Pháp chế,</strong> ghi ngày nhận.</p>
-<p><strong>Bước 2. Xác định khung áp dụng của gói</strong> theo <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a>: theo Luật, theo Quy chế, hay Quy chế chọn áp dụng điều nào của Luật.</p>
-<p><strong>Bước 3. Giải trình bằng văn bản</strong> trong thời hạn được yêu cầu, kèm hồ sơ theo <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>; báo cáo TGĐ, HĐTV.</p>
+<p><strong>Bước 1. Chuyển ngay văn bản cho Phòng Pháp chế,</strong> ghi ngày nhận.</p>
+<p><strong>Bước 2. Xác định khung áp dụng của gói</strong> theo <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a>: theo Luật, theo Quy chế, hay Quy chế dẫn chiếu điều nào của Luật.</p>
+<p><strong>Bước 3. Giải trình bằng văn bản</strong> trong thời hạn được yêu cầu, kèm hồ sơ theo <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>; báo cáo TGĐ, Chủ tịch TCT.</p>
 <div class="hop tinhhuong">
 <div class="hop-nhan">
 Tình huống
@@ -552,17 +579,17 @@ Tình huống
 <p><strong>Câu hỏi.</strong> XL-02 đóng thầu 10 giờ 00 ngày 15/12/2027. Lịch gói đặt mốc báo cáo đánh giá HSDT ngày 11/02/2028 (PL3). Giả sử một tuần trước mốc, tổ trưởng tổ chuyên gia thấy không kịp. Có bị xử phạt hành chính không?</p>
 <p><strong>Phân tích.</strong></p>
 <ul>
-<li>Trả lời ngắn: rủi ro chính là trách nhiệm nội bộ (Điều 38 Quy chế, giả định) và hiệu lực HSDT; xử phạt hành chính: chưa có hướng dẫn.</li>
-<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 21 Quy chế đặt trần đánh giá gói một túi 70 ngày, tức đến 23/02/2028 (xem 4.5). Chậm mốc của lịch gói dù chưa vượt trần vẫn là căn cứ xem xét trách nhiệm theo Điều 38.</li>
+<li>Trả lời ngắn: rủi ro chính là trách nhiệm nội bộ (khoản 1 Điều 49 Quy chế) và hiệu lực HSDT; xử phạt hành chính: chưa có hướng dẫn.</li>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Quy chế TCT Alpha không đặt thời gian đánh giá. KHLCNT XL-02 do TGĐ duyệt ghi thời gian đánh giá tối đa 70 ngày, tức đến 23/02/2028 (xem 4.5). Chậm mốc của lịch gói dù chưa vượt mức này vẫn có thể bị xem xét trách nhiệm (khoản 1 Điều 49 Quy chế).</li>
 <li>VV-7: theo Báo Đấu thầu (28/02/2025), gói 03 cầu Giải Phóng 9 đánh giá 103 ngày, vượt 60 ngày của KHLCNT. Hội đồng tư vấn đề nghị xử phạt bên mời thầu về vi phạm thời gian, đề nghị xem xét xử lý tổ chuyên gia.</li>
 </ul>
 <p><strong>Cách xử lý từng bước.</strong></p>
 <ol type="1">
-<li>Trước 11/02/2028, tổ chuyên gia lập văn bản nêu lý do, mốc mới; bên mời thầu trình điều chỉnh mốc (Điều 22 Quy chế).</li>
-<li>Bên mời thầu báo người phê duyệt KHLCNT (HĐTV, theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>) bằng văn bản; mốc mới không vượt 23/02/2028.</li>
+<li>Trước 11/02/2028, tổ chuyên gia lập văn bản nêu lý do, mốc mới; Phòng Kế hoạch Đầu tư (Đơn vị mua sắm của XL-02) trình điều chỉnh mốc.</li>
+<li>Đơn vị mua sắm báo TGĐ (người phê duyệt KHLCNT, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 1 và dòng 21) bằng văn bản; mốc mới không vượt 23/02/2028.</li>
 <li>Kiểm tra hiệu lực: HSDT đến hết 12/6/2028, bảo đảm dự thầu đến hết 12/7/2028 (xem 10.2).</li>
 </ol>
-<p><strong>Căn cứ.</strong> Điều 21, 22, 38 Quy chế TCT Alpha (giả định); NĐ 122/2021 (phạm vi chưa có hướng dẫn); VV-7 theo Báo Đấu thầu.</p>
+<p><strong>Căn cứ.</strong> Điều 18, khoản 1 Điều 49 Quy chế TCT Alpha; KHLCNT XL-02; NĐ 122/2021 (phạm vi chưa có hướng dẫn); VV-7 theo Báo Đấu thầu.</p>
 </div>
 <div class="hop saisot">
 <div class="hop-nhan">
@@ -575,12 +602,12 @@ Sai sót thường gặp
 </ul>
 </div>
 <p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a>; <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>; văn bản giải trình; quyết định xử phạt (nếu có).</p>
-<p><strong>Thời hạn.</strong> Theo văn bản yêu cầu và pháp luật về xử lý vi phạm hành chính. <strong>Khuyến nghị thực hành:</strong> Ban Pháp chế nhận văn bản trong ngày.</p>
+<p><strong>Thời hạn.</strong> Theo văn bản yêu cầu và pháp luật về xử lý vi phạm hành chính. <strong>Khuyến nghị thực hành:</strong> Phòng Pháp chế nhận văn bản trong ngày.</p>
 <p><strong>Rủi ro.</strong> Với gói thuộc phạm vi Luật, TCT có thể bị phạt tiền, ảnh hưởng uy tín. Mức tối đa 300 triệu đồng là nhỏ so với gói 2.000–3.000 tỷ đồng; hệ quả lớn hơn ở trách nhiệm cá nhân (xem 22.5).</p>
-<p><strong>Đầu ra.</strong> Văn bản giải trình đúng hạn, kèm hồ sơ theo <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>, có ý kiến Ban Pháp chế.</p>
+<p><strong>Đầu ra.</strong> Văn bản giải trình đúng hạn, kèm hồ sơ theo <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>, có ý kiến Phòng Pháp chế.</p>
 <hr/>
 <h2 id="s22-3">22.3. Cấm tham gia hoạt động đấu thầu<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
-<p><strong>Việc cần làm.</strong> Tra danh sách cấm cho từng thành viên liên danh, lưu bằng chứng. Cấm tham gia hoạt động đấu thầu (debarment) là biện pháp của Luật Đấu thầu cho <strong>tổ chức, cá nhân</strong> thực hiện hành vi bị cấm. Với gói theo Luật, cán bộ bên mời thầu, tổ chuyên gia cũng là <em>cá nhân</em> thuộc khoản 2 Điều 87. Với gói theo Quy chế, vi phạm được xử lý theo Điều 38 Quy chế TCT Alpha (giả định). Đừng nhầm với hình phạt bổ sung của tòa án: ở VV-12, theo VnEconomy (24/12/2025), bị cáo bị cấm hoạt động đấu thầu 2 năm sau khi chấp hành xong án tù.</p>
+<p><strong>Việc cần làm.</strong> Tra danh sách cấm cho từng thành viên liên danh, lưu bằng chứng. Cấm tham gia hoạt động đấu thầu (debarment) là biện pháp của Luật Đấu thầu cho <strong>tổ chức, cá nhân</strong> thực hiện hành vi bị cấm. Với gói theo Luật, cán bộ bên mời thầu, tổ chuyên gia cũng là <em>cá nhân</em> thuộc khoản 2 Điều 87. Với gói theo Quy chế, vi phạm được xử lý theo điểm e khoản 2 Điều 42, khoản 1 Điều 49 Quy chế TCT Alpha. Đừng nhầm với hình phạt bổ sung của tòa án: ở VV-12, theo VnEconomy (24/12/2025), bị cáo bị cấm hoạt động đấu thầu 2 năm sau khi chấp hành xong án tù.</p>
 <p><strong>Căn cứ.</strong></p>
 <div class="cuon"><table class="the-bang">
 <colgroup>
@@ -614,8 +641,8 @@ Sai sót thường gặp
 </tbody>
 </table></div>
 <p>Khoản 2 Điều 87: “… tùy theo tính chất, mức độ vi phạm, tổ chức, cá nhân thực hiện hành vi bị cấm quy định tại Luật này còn bị cấm tham gia hoạt động đấu thầu …”.</p>
-<p><strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Với gói theo Luật, Điều 87 Luật Đấu thầu, Điều 133 NĐ 214 áp dụng trực tiếp. Theo bản đăng tải của NĐ 349, Điều 133 không bị sửa; cần soát Công báo số 517. Ban Pháp chế soát Văn bản hợp nhất số 36/2026/VBHN-NĐ-BTC trước khi dẫn cho việc cụ thể.</p>
-<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 38 Quy chế TCT Alpha (giả định) lấy Điều 87 Luật Đấu thầu, Điều 133 NĐ 214 làm thước đo. Thước đo này dùng cho kỷ luật và danh sách nhà thầu bị hạn chế nội bộ, chỉ có hiệu lực trong TCT (xem 2.2.3, 3.5). Kết quả đánh giá nhà thầu sau hợp đồng (<a class="bm" href="https://drive.google.com/file/d/1KSuv2ihz_D_Aq9jQX5StA0zwVEKh1EMi/view" target="_blank">BM-44</a>, xem 15.14) là một nguồn để Ban Pháp chế đề xuất đưa vào danh sách.</p>
+<p><strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Với gói theo Luật, Điều 87 Luật Đấu thầu, Điều 133 NĐ 214 áp dụng trực tiếp. Theo bản đăng tải của NĐ 349, Điều 133 không bị sửa; cần soát Công báo số 517. Phòng Pháp chế soát Văn bản hợp nhất số 36/2026/VBHN-NĐ-BTC trước khi dẫn cho việc cụ thể.</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Quy chế TCT Alpha không có danh sách nhà thầu bị hạn chế nội bộ. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Lấy Điều 87 Luật Đấu thầu, Điều 133 NĐ 214 làm thước đo cho kỷ luật và danh sách nhà thầu bị hạn chế nội bộ. Danh sách chỉ có hiệu lực trong TCT (xem 2.2.3, 3.5). Kết quả đánh giá nhà thầu sau hợp đồng (<a class="bm" href="https://drive.google.com/file/d/1KSuv2ihz_D_Aq9jQX5StA0zwVEKh1EMi/view" target="_blank">BM-44</a>, xem 15.14) là một nguồn để Phòng Pháp chế đề xuất đưa vào danh sách.</p>
 <p><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Tổ chuyên gia tra danh sách nhà thầu bị cấm trên HTMĐTQG cho từng thành viên liên danh, lưu kết quả kèm báo cáo đánh giá (3.5, Bước 6).</p>
 <p><strong>Người chịu trách nhiệm.</strong></p>
 <div class="cuon"><table class="the-bang">
@@ -642,15 +669,15 @@ Sai sót thường gặp
 </tr>
 <tr class="even">
 <td>Lưu kết quả tra vào hồ sơ gói</td>
-<td>Phòng Mua sắm</td>
+<td>Đơn vị mua sắm</td>
 <td>–</td>
 <td>–</td>
 </tr>
 <tr class="odd">
 <td>Danh sách nhà thầu bị hạn chế nội bộ</td>
-<td>Ban Pháp chế</td>
+<td>Phòng Pháp chế</td>
 <td>Ban Kiểm toán nội bộ</td>
-<td>TGĐ; HĐTV nếu liên quan kết quả gói từ 1.000 tỷ đồng (xem 3.5)</td>
+<td>TGĐ; báo cáo Chủ tịch TCT nếu liên quan kết quả gói thuộc Dự án (khuyến nghị; xem 3.5)</td>
 </tr>
 </tbody>
 </table></div>
@@ -658,7 +685,7 @@ Sai sót thường gặp
 <p><strong>Bước 1. Tra trước khi đánh giá chi tiết</strong> từng thành viên liên danh trên HTMĐTQG; nhà thầu nước ngoài tra thêm các danh sách ở 3.8.2.</p>
 <p><strong>Bước 2. Lưu bằng chứng:</strong> ảnh chụp màn hình có ngày giờ tra, số quyết định cấm (nếu có), tên và chữ ký người tra.</p>
 <p><strong>Bước 3. Tra lại trước khi trình kết quả và trước khi ký hợp đồng.</strong></p>
-<p><strong>Bước 4. Phát hiện nhà thầu đang bị cấm</strong> thì báo tổ trưởng, Ban Pháp chế; xử lý theo HSMT và Quy chế (xem Chương 11).</p>
+<p><strong>Bước 4. Phát hiện nhà thầu đang bị cấm</strong> thì báo tổ trưởng, Phòng Pháp chế; xử lý theo HSMT và Quy chế (xem Chương 11).</p>
 <div class="hop tinhhuong">
 <div class="hop-nhan">
 Tình huống
@@ -667,16 +694,16 @@ Tình huống
 <p><strong>Câu hỏi.</strong> Giả sử tháng 6/2027, một thành viên Liên danh Beta – Gamma có tên trong quyết định cấm đã hết hạn. Có loại không?</p>
 <p><strong>Phân tích.</strong></p>
 <ul>
-<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 38 Quy chế TCT Alpha (giả định) lấy khoản 2 Điều 87 Luật Đấu thầu làm thước đo: biện pháp cấm có thời hạn. Việc tra danh sách cấm làm theo 3.5, Bước 6.</li>
+<li><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Quy chế TCT Alpha không có biện pháp cấm. Nên lấy khoản 2 Điều 87 Luật Đấu thầu làm thước đo cho danh sách hạn chế nội bộ: biện pháp cấm có thời hạn. Việc tra danh sách cấm làm theo 3.5, Bước 6.</li>
 <li><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Thời hạn đã hết. Không nên loại chỉ vì từng bị cấm, trừ khi HSMT có tiêu chí riêng. HSMT có yêu cầu kê khai lịch sử vi phạm thì đối chiếu kê khai.</li>
 </ul>
 <p><strong>Cách xử lý từng bước.</strong></p>
 <ol type="1">
 <li>Lưu kết quả tra, ghi rõ thời hạn cấm đã hết.</li>
 <li>Đối chiếu kê khai trong HSDT; khai không trung thực thì xử lý theo 3.5.</li>
-<li>Không tự thêm tiêu chí; chưa chắc thì hỏi Ban Pháp chế bằng văn bản.</li>
+<li>Không tự thêm tiêu chí; chưa chắc thì hỏi Phòng Pháp chế bằng văn bản.</li>
 </ol>
-<p><strong>Căn cứ.</strong> Điều 38 Quy chế TCT Alpha (giả định); tham chiếu Điều 87 Luật Đấu thầu, Điều 133 NĐ 214; cách tra: 3.5, Bước 6.</p>
+<p><strong>Căn cứ.</strong> Điểm e khoản 2 Điều 42 Quy chế TCT Alpha; tham chiếu Điều 87 Luật Đấu thầu, Điều 133 NĐ 214; cách tra: 3.5, Bước 6.</p>
 </div>
 <div class="hop saisot">
 <div class="hop-nhan">
@@ -694,7 +721,7 @@ Sai sót thường gặp
 <p><strong>Rủi ro.</strong> Ký với nhà thầu đang bị cấm là sai sót dễ bị phát hiện; kết quả, hợp đồng phải xử lý lại (xem 22.8). <strong>Khuyến nghị thực hành:</strong> thời hạn lưu hồ sơ gói nên tính cả thời hiệu truy cứu trách nhiệm hình sự, không chỉ thời hiệu 10 năm của biện pháp cấm (<a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>).</p>
 <p><strong>Đầu ra.</strong> Kết quả tra của mọi thành viên liên danh ở ba thời điểm, lưu trong hồ sơ gói.</p>
 <hr/>
-<h2 id="s22-4">22.4. Trách nhiệm dân sự, bồi thường thiệt hại; trách nhiệm của HĐTV<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<h2 id="s22-4">22.4. Trách nhiệm dân sự, bồi thường thiệt hại; trách nhiệm của Chủ tịch công ty, HĐTV<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
 <p><strong>Việc cần làm.</strong> Lượng hóa thiệt hại bằng số; đòi bên thứ ba trước; xác định người liên quan; báo cáo cấp quyết định. Trách nhiệm dân sự trả lời câu hỏi <strong>ai trả tiền cho thiệt hại</strong>: TCT với nhà thầu (22.8); nhà thầu, ngân hàng với TCT (Chương 10, 15); cá nhân với TCT. Con số thiệt hại cũng quyết định khoản áp dụng ở nhiều tội (22.5).</p>
 <p><strong>Căn cứ.</strong></p>
 <div class="cuon"><table class="the-bang">
@@ -740,7 +767,7 @@ Sai sót thường gặp
 </table></div>
 <p>Khoản 5 Điều 86 Luật Doanh nghiệp: “Hợp đồng, giao dịch bị vô hiệu theo quyết định của Tòa án và xử lý theo quy định của pháp luật …”; “Người ký kết hợp đồng, giao dịch và người có liên quan là các bên của hợp đồng, giao dịch liên đới …”.</p>
 <p><strong class="nhan nhan-bb">Quy định bắt buộc.</strong> BLDS, Luật Doanh nghiệp, Luật 68/2025 áp dụng trực tiếp. Nội dung Điều 360 BLDS, Điều 36 và Điều 49 Luật 68/2025 ghi theo bản đăng tải trên cơ sở dữ liệu pháp luật.</p>
-<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 38 Quy chế TCT Alpha (giả định) quy định trình tự xem xét bồi hoàn: báo cáo thiệt hại, giải trình, TGĐ quyết định. Nếu liên quan thành viên HĐTV hoặc TGĐ thì HĐTV quyết định. Mức bồi hoàn theo pháp luật lao động, Nội quy lao động.</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Khoản 1 Điều 49 Quy chế TCT Alpha: người vi phạm gây thiệt hại phải bồi thường theo quy định của pháp luật. Quy chế không có trình tự xem xét bồi hoàn. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Trình tự: báo cáo thiệt hại, giải trình, TGĐ quyết định; nếu liên quan TGĐ thì Chủ tịch TCT quyết định. Mức bồi hoàn theo pháp luật lao động, Nội quy lao động.</p>
 <p><strong>Người chịu trách nhiệm.</strong></p>
 <div class="cuon"><table class="the-bang">
 <colgroup>
@@ -766,15 +793,15 @@ Sai sót thường gặp
 </tr>
 <tr class="even">
 <td>Đòi bên thứ ba (bảo lãnh, bảo hiểm, nhà thầu)</td>
-<td>Ban QLDA; Ban Pháp chế</td>
+<td>Ban QLDA; Phòng Pháp chế</td>
 <td>–</td>
 <td>TGĐ</td>
 </tr>
 <tr class="odd">
 <td>Báo cáo trách nhiệm cá nhân</td>
-<td>Ban Pháp chế</td>
+<td>Phòng Pháp chế</td>
 <td>–</td>
-<td>TGĐ hoặc HĐTV</td>
+<td>TGĐ hoặc Chủ tịch TCT</td>
 </tr>
 </tbody>
 </table></div>
@@ -782,28 +809,28 @@ Sai sót thường gặp
 <p><strong>Bước 1. Lượng hóa thiệt hại bằng số,</strong> có bảng tính, chứng từ.</p>
 <p><strong>Bước 2. Đòi bên thứ ba trước:</strong> bảo lãnh, bảo hiểm, nhà thầu vi phạm.</p>
 <p><strong>Bước 3. Xác định nguyên nhân, người liên quan</strong> bằng biên bản (xem 22.1).</p>
-<p><strong>Bước 4. Báo cáo cấp quyết định;</strong> thiệt hại về vốn, tài sản thì báo cáo HĐTV. Lưu <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>.</p>
+<p><strong>Bước 4. Báo cáo cấp quyết định;</strong> thiệt hại về vốn, tài sản thì báo cáo Chủ tịch TCT. Lưu <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>.</p>
 <div class="hop tinhhuong">
 <div class="hop-nhan">
 Tình huống
 </div>
 <p><strong>Tình huống thực hành. Gói TB-01: thư bảo lãnh dự thầu 40 tỷ đồng hết hạn</strong></p>
-<p><strong>Câu hỏi.</strong> Giả sử (khác ví dụ xuyên suốt ở Chương 13), Công ty Kappa xếp thứ nhất TB-01. Đầu tháng 11/2027, khi HSDT còn hiệu lực (đến hết 20/11/2027), Kappa từ chối ký bằng văn bản. Bên mời thầu chờ thương lượng. Thư bảo lãnh 40 tỷ đồng của Ngân hàng TMCP Zeta hết hiệu lực ngày 20/12/2027. Sau ngày đó bên mời thầu mới gửi yêu cầu thanh toán; ngân hàng từ chối. Hệ quả?</p>
+<p><strong>Câu hỏi.</strong> Giả sử (khác ví dụ xuyên suốt ở Chương 13), Công ty Kappa xếp thứ nhất TB-01. Đầu tháng 11/2027, khi HSDT còn hiệu lực (đến hết 20/11/2027), Kappa từ chối ký bằng văn bản. Đơn vị mua sắm chờ thương lượng. Thư bảo lãnh 40 tỷ đồng của Ngân hàng TMCP Zeta hết hiệu lực ngày 20/12/2027. Sau ngày đó Đơn vị mua sắm mới gửi yêu cầu thanh toán; ngân hàng từ chối. Hệ quả?</p>
 <p><strong>Phân tích.</strong></p>
 <ul>
-<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Từ chối ký khi HSDT còn hiệu lực là trường hợp không hoàn trả bảo đảm mà HSMT ghi theo Điều 24 Quy chế (xem 10.2, Bước 9). Sai lầm bắt đầu từ ngày Kappa từ chối mà chưa đòi ngay.</li>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> HSMT TB-01 ghi từ chối ký khi HSDT còn hiệu lực là trường hợp không hoàn trả bảo đảm. Quy chế không quy định bảo đảm dự thầu (xem 10.2, Bước 9). Sai lầm bắt đầu từ ngày Kappa từ chối mà chưa đòi ngay.</li>
 <li><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Yêu cầu thanh toán nên đến ngân hàng phát hành trước khi thư hết hiệu lực. Kiểm tra quy tắc áp dụng ghi trong thư (xem 10.2).</li>
-<li>Thiệt hại: 40 tỷ đồng, cộng chênh lệch giá nếu ký với nhà thầu thứ hai. Theo Điều 38 Quy chế, người để thư hết hạn bị xem xét bồi hoàn.</li>
+<li>Thiệt hại: 40 tỷ đồng, cộng chênh lệch giá nếu ký với nhà thầu thứ hai. Theo khoản 1 Điều 49 Quy chế, người để thư hết hạn có thể phải bồi thường.</li>
 <li>Sự việc tháng 11–12/2027, sau 01/3/2027: chưa xác định điều tương ứng trong Bộ luật mới (xem 22.5). Để nhận biết dấu hiệu: theo điểm d khoản 1 Điều 360 BLHS 2015, thiếu trách nhiệm gây thiệt hại tài sản từ 100 triệu đồng có thể bị xem xét.</li>
 </ul>
 <p><strong>Cách xử lý từng bước.</strong></p>
 <ol type="1">
-<li>Phòng Tài chính – Kế toán lập bảng thiệt hại; Ban Pháp chế đánh giá khả năng đòi Kappa ngoài bảo lãnh. Yêu cầu thanh toán bảo lãnh do TGĐ ký (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 12).</li>
+<li>Phòng Tài chính – Kế toán lập bảng thiệt hại; Phòng Pháp chế đánh giá khả năng đòi Kappa ngoài bảo lãnh. Yêu cầu thanh toán bảo lãnh do TGĐ ký (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 12).</li>
 <li>Lập biên bản: ai theo dõi hạn (<a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>), vì sao không đòi ngay khi Kappa từ chối.</li>
 <li>Từ nay, <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a> ghi cả hạn HSDT; mốc nhắc 60 ngày trước hạn thư (với thư này: 21/10/2027).</li>
-<li>Báo cáo TGĐ, HĐTV; xem xét trách nhiệm theo Điều 38 Quy chế.</li>
+<li>Báo cáo TGĐ, Chủ tịch TCT; xem xét trách nhiệm theo khoản 1 Điều 49 Quy chế.</li>
 </ol>
-<p><strong>Căn cứ.</strong> Điều 360 BLDS; Điều 24, 38 Quy chế TCT Alpha (giả định); thông số TB-01 ở 1.3.2; theo dõi hạn ở 10.2, 10.6. Điều 360 BLHS 2015 chỉ dùng nhận biết dấu hiệu; hành vi từ 01/3/2027: xem 22.5.</p>
+<p><strong>Căn cứ.</strong> Điều 360 BLDS; HSMT TB-01; khoản 1 Điều 49 Quy chế TCT Alpha; thông số TB-01 ở 1.3.2; theo dõi hạn ở 10.2, 10.6. Điều 360 BLHS 2015 chỉ dùng nhận biết dấu hiệu; hành vi từ 01/3/2027: xem 22.5.</p>
 </div>
 <div class="hop saisot">
 <div class="hop-nhan">
@@ -816,9 +843,9 @@ Sai sót thường gặp
 </ul>
 </div>
 <p><strong>Hồ sơ.</strong> Bảng tính thiệt hại, chứng từ; <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>; <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>.</p>
-<p><strong>Thời hạn.</strong> Theo dõi trước tiên hạn hiệu lực HSDT, hạn bảo lãnh, bảo hiểm, thời hiệu khởi kiện. Bồi hoàn: theo Điều 38 Quy chế TCT Alpha (giả định).</p>
+<p><strong>Thời hạn.</strong> Theo dõi trước tiên hạn hiệu lực HSDT, hạn bảo lãnh, bảo hiểm, thời hiệu khởi kiện. Bồi hoàn: Quy chế TCT Alpha không đặt thời hạn; theo pháp luật lao động.</p>
 <p><strong>Điểm kiểm soát.</strong> Yêu cầu thanh toán bảo lãnh có biên nhận trước ngày hết hiệu lực.</p>
-<p><strong>Rủi ro.</strong> TCT mất tiền, có thể bị nhà thầu kiện. Cá nhân bồi hoàn theo Quy chế (giả định); HĐTV, Chủ tịch công ty chịu trách nhiệm theo khoản 8 Điều 36 Luật 68/2025. Chậm xử lý làm thiệt hại lớn lên.</p>
+<p><strong>Rủi ro.</strong> TCT mất tiền, có thể bị nhà thầu kiện. Cá nhân bồi thường theo khoản 1 Điều 49 Quy chế; Chủ tịch TCT chịu trách nhiệm theo khoản 8 Điều 36 Luật 68/2025 (quy định cho HĐTV, Chủ tịch công ty). Chậm xử lý làm thiệt hại lớn lên.</p>
 <p><strong>Đầu ra.</strong> Bảng tính thiệt hại; văn bản đòi bên thứ ba; báo cáo trách nhiệm trình đúng cấp.</p>
 <hr/>
 <h2 id="s22-5">22.5. Trách nhiệm hình sự<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
@@ -908,18 +935,18 @@ Sai sót thường gặp
 </tr>
 </tbody>
 </table></div>
-<p>Bảng chỉ giữ nguyên văn ở dòng Điều 360; các dòng khác là tóm tắt. Trước khi dùng cho việc cụ thể, Ban Pháp chế đối chiếu Văn bản hợp nhất số 135/VBHN-VPQH trên Công báo.</p>
+<p>Bảng chỉ giữ nguyên văn ở dòng Điều 360; các dòng khác là tóm tắt. Trước khi dùng cho việc cụ thể, Phòng Pháp chế đối chiếu Văn bản hợp nhất số 135/VBHN-VPQH trên Công báo.</p>
 <p><strong class="nhan nhan-cl">Vấn đề chưa có kết luận.</strong> Trách nhiệm hình sự với hành vi từ 01/3/2027.</p>
 <ul>
 <li><strong>Các cách hiểu.</strong> (1) Hành vi đến hết 28/02/2027: BLHS 2015, trừ quy định có lợi của Bộ luật mới. (2) Hành vi từ 01/3/2027: Bộ luật Hình sự (sửa đổi) đã được Quốc hội thông qua ngày 20/11/2026; theo thông tin đang được công bố, có hiệu lực từ 01/3/2027. Chưa thể xác định số điều, dấu hiệu và hình phạt tương ứng với các Điều 219, 222, 353–356, 360 BLHS 2015 cho đến khi có toàn văn chính thức. (3) Một nguồn công an địa phương ghi mốc 01/7/2027, khác mốc Bộ Công an công bố.</li>
 <li><strong>Rủi ro.</strong> Mọi tình huống TCT Alpha trong chương xảy ra năm 2027–2028. Dẫn bảng trên như căn cứ chắc chắn cho các sự việc này là sai mốc.</li>
 <li><strong>Phương án an toàn tạm thời.</strong> Dùng bảng để nhận biết dấu hiệu, luôn ghi mốc thời gian. Chỉ nói <em>có thể bị xem xét</em>, <em>dấu hiệu cần đánh giá</em>; không kết luận một hành vi cụ thể có tội.</li>
-<li><strong>Việc cần xin ý kiến.</strong> Bộ Công an: ngày hiệu lực chính thức của Bộ luật mới. Khi có toàn văn, Ban Pháp chế nhờ luật sư hình sự lập bảng đối chiếu điều cũ – điều mới (xem 2.10.7, Vấn đề 8).</li>
+<li><strong>Việc cần xin ý kiến.</strong> Bộ Công an: ngày hiệu lực chính thức của Bộ luật mới. Khi có toàn văn, Phòng Pháp chế nhờ luật sư hình sự lập bảng đối chiếu điều cũ – điều mới (xem 2.10.7, Vấn đề 8).</li>
 </ul>
-<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Quy chế TCT Alpha (giả định) không có quy định riêng về trách nhiệm hình sự. Điều 38 yêu cầu ghi ý kiến bằng văn bản, lưu vết ở mọi bước trình, ký (xem 22.7); chuyển hồ sơ cho cơ quan có thẩm quyền khi có dấu hiệu tội phạm.</p>
-<p><strong>Người chịu trách nhiệm.</strong> Ban Pháp chế làm đầu mối với cơ quan có thẩm quyền; TGĐ quyết định. Phòng Mua sắm, Ban QLDA giao tài liệu; Ban Pháp chế kiểm tra.</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Quy chế TCT Alpha không có quy định riêng về trách nhiệm hình sự; khoản 1 Điều 49 chỉ nhắc <em>truy cứu trách nhiệm</em>. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Ghi ý kiến bằng văn bản, lưu vết ở mọi bước trình, ký (xem 22.7); chuyển hồ sơ cho cơ quan có thẩm quyền khi có dấu hiệu tội phạm.</p>
+<p><strong>Người chịu trách nhiệm.</strong> Phòng Pháp chế làm đầu mối với cơ quan có thẩm quyền; TGĐ quyết định. Đơn vị mua sắm, Ban QLDA giao tài liệu; Phòng Pháp chế kiểm tra.</p>
 <p><strong>Trình tự.</strong> <strong>Khuyến nghị thực hành:</strong> khi cơ quan có thẩm quyền làm việc về một gói thầu:</p>
-<p><strong>Bước 1. Báo ngay Ban Pháp chế;</strong> không trả lời riêng lẻ khi chưa có đầu mối.</p>
+<p><strong>Bước 1. Báo ngay Phòng Pháp chế;</strong> không trả lời riêng lẻ khi chưa có đầu mối.</p>
 <p><strong>Bước 2. Giao tài liệu, không sửa hồ sơ:</strong> làm như 20.3, Bước 3–5 (Sổ giao nhận hồ sơ <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43.2</a>); giữ một bộ lưu tại TCT.</p>
 <p><strong>Bước 3. Trình bày đúng việc mình làm, mình biết;</strong> cân nhắc trao đổi với luật sư nếu bạn có thể là người liên quan.</p>
 <div class="hop vidu">
@@ -927,7 +954,7 @@ Sai sót thường gặp
 Ví dụ
 </div>
 <p><strong>Ví dụ TCT Alpha – Gói TB-01: chuyến khảo sát trước đóng thầu</strong></p>
-<p>Tháng 4/2027, trước đóng thầu, Lambda mời hai thành viên tổ chuyên gia sang Hàn Quốc <em>xem dây chuyền mẫu của Iota</em>. Lambda trả vé và khách sạn, vài chục triệu đồng mỗi người. Điều 8 Quy chế (giả định) cấm nhận quà, lời mời từ nhà thầu của gói từ khi lập KHLCNT đến khi thanh lý hợp đồng (xem 3.6). Hai cán bộ từ chối bằng văn bản, báo cáo Ban Pháp chế trong 1 ngày làm việc.</p>
+<p>Tháng 4/2027, trước đóng thầu, Lambda mời hai thành viên tổ chuyên gia sang Hàn Quốc <em>xem cẩu mẫu của Iota</em>. Lambda trả vé và khách sạn, vài chục triệu đồng mỗi người. Quy định riêng TCT áp dụng cấm nhận quà, lời mời từ nhà thầu của gói từ khi lập KHLCNT đến khi thanh lý hợp đồng (xem 3.6). Hai cán bộ từ chối bằng văn bản, báo cáo Phòng Pháp chế trong 1 ngày làm việc.</p>
 <p>Theo BLHS 2015, khoản lợi ích như vậy nằm trong khoảng từ 2 triệu đến dưới 100 triệu đồng ở khoản 1 Điều 354. Có phải nhận hối lộ hay không còn tùy dấu hiệu làm hoặc không làm một việc vì lợi ích hoặc theo yêu cầu của người đưa. Lời mời diễn ra sau 01/3/2027, nên điều áp dụng chưa xác định (Vấn đề chưa có kết luận ở trên), nhưng rủi ro là có thật. Chuyến đi này khác thử nghiệm tại xưởng (Factory Acceptance Test, FAT) sau khi ký, có trong hợp đồng.</p>
 </div>
 <div class="hop saisot">
@@ -948,7 +975,7 @@ Sai sót thường gặp
 <hr/>
 <h2 id="s22-6">22.6. Vấn đề còn mở: vi phạm Quy chế nội bộ và Điều 222 BLHS<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
 <p>Cán bộ hay hỏi: làm sai Quy chế, tôi có bị xử theo Điều 222 không? Mục này nêu câu chữ điều luật, điều đã biết và cách làm việc an toàn; <strong>không kết luận</strong>.</p>
-<p><strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Tên Điều 222 BLHS 2015 và bảy hành vi ở khoản 1: xem 22.5. Đến hết 28/02/2027, DNNN không dùng vốn NSNN tự quyết việc lựa chọn nhà thầu (điểm d khoản 7 Điều 3 Luật Đấu thầu; xem 2.2). <strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 8 Quy chế TCT Alpha (giả định) chọn áp dụng toàn bộ Điều 16 Luật Đấu thầu (xem 3.5).</p>
+<p><strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Tên Điều 222 BLHS 2015 và bảy hành vi ở khoản 1: xem 22.5. Đến hết 28/02/2027, DNNN không dùng vốn NSNN tự quyết việc lựa chọn nhà thầu (điểm d khoản 7 Điều 3 Luật Đấu thầu; xem 2.2). <strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Quy chế TCT Alpha không có danh mục hành vi bị cấm; Điều 16 Luật Đấu thầu là chuẩn tham chiếu cho mọi người tham gia gói (xem 3.5). Quy trình đấu thầu rộng rãi theo pháp luật về đấu thầu (khoản 3 Điều 26 Quy chế).</p>
 <p><strong>Câu chữ cho thấy gì.</strong> Bốn quan sát dưới đây là về <strong>câu chữ</strong>, không phải cách hiểu chính thức:</p>
 <ol type="1">
 <li>Tên điều dùng cụm <em>quy định về đấu thầu</em>; tên điều không có chữ <em>pháp luật</em>.</li>
@@ -958,39 +985,39 @@ Sai sót thường gặp
 </ol>
 <p><strong class="nhan nhan-cl">Vấn đề chưa có kết luận.</strong></p>
 <ul>
-<li><strong>Các cách hiểu.</strong> (1) Hành vi trái Quy chế có thể bị coi là vi phạm quy định về đấu thầu. Căn cứ: tên điều không có chữ <em>pháp luật</em>; Quy chế chọn áp dụng nguyên Điều 16 Luật Đấu thầu. (2) Chỉ vi phạm pháp luật về đấu thầu mới thuộc Điều 222. Căn cứ: Quy chế không phải quy định pháp luật; điểm a, đ dùng chữ <em>pháp luật</em>. (3) Với hành vi từ 01/3/2027, câu hỏi chuyển sang điều tương ứng của Bộ luật Hình sự (sửa đổi), chưa có toàn văn chính thức. Đến 28/11/2026, tác giả chưa tìm thấy hướng dẫn chính thức về câu hỏi này.</li>
+<li><strong>Các cách hiểu.</strong> (1) Hành vi trái Quy chế có thể bị coi là vi phạm quy định về đấu thầu. Căn cứ: tên điều không có chữ <em>pháp luật</em>; Quy chế dẫn quy trình theo pháp luật về đấu thầu (khoản 3 Điều 26). (2) Chỉ vi phạm pháp luật về đấu thầu mới thuộc Điều 222. Căn cứ: Quy chế không phải quy định pháp luật; điểm a, đ dùng chữ <em>pháp luật</em>. (3) Với hành vi từ 01/3/2027, câu hỏi chuyển sang điều tương ứng của Bộ luật Hình sự (sửa đổi), chưa có toàn văn chính thức. Đến 28/11/2026, tác giả chưa tìm thấy hướng dẫn chính thức về câu hỏi này.</li>
 <li><strong>Rủi ro.</strong> Dù theo cách hiểu nào, rủi ro hình sự của người làm sai Quy chế <strong>không mất đi</strong>. Các tội ở Điều 219, 356, 360, các tội tham nhũng, hối lộ vẫn có thể được xem xét khi có đủ dấu hiệu và ngưỡng (xem 22.5). Ý kiến pháp lý kết luận một chiều dễ làm cán bộ chủ quan.</li>
 <li><strong>Phương án an toàn tạm thời.</strong> Làm việc như thể mọi bước của gói có thể bị xem xét theo BLHS (bốn việc dưới).</li>
-<li><strong>Việc cần xin ý kiến.</strong> Ban Pháp chế xin ý kiến bằng văn bản của luật sư hình sự độc lập; theo dõi hướng dẫn, án lệ của Tòa án nhân dân tối cao. Câu hỏi: hành vi trái Quy chế đã chọn áp dụng Điều 16 Luật Đấu thầu có thuộc khoản 1 Điều 222 không? Điều tương ứng của Bộ luật mới là điều nào?</li>
+<li><strong>Việc cần xin ý kiến.</strong> Phòng Pháp chế xin ý kiến bằng văn bản của luật sư hình sự độc lập; theo dõi hướng dẫn, án lệ của Tòa án nhân dân tối cao. Câu hỏi: hành vi trái Quy chế dẫn chiếu pháp luật về đấu thầu có thuộc khoản 1 Điều 222 không? Điều tương ứng của Bộ luật mới là điều nào?</li>
 </ul>
 <p><strong>Cách làm việc an toàn.</strong> <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong></p>
 <ol type="1">
-<li>Coi các hành vi ở khoản 1 Điều 222 là <em>vùng cấm</em> của mình, dù gói theo Quy chế (Điều 8 Quy chế).</li>
+<li>Coi các hành vi ở khoản 1 Điều 222 là <em>vùng cấm</em> của mình, dù gói theo Quy chế.</li>
 <li>Mọi ngoại lệ so với Quy chế nên có văn bản chấp thuận của người có thẩm quyền, kèm lý do, trước khi làm.</li>
 <li>Ghi ý kiến của mình ở mỗi bước trình, ký (xem 22.7).</li>
-<li>Ban Pháp chế cập nhật khi có hướng dẫn hoặc toàn văn Bộ luật mới, trình HĐTV cách viết Điều 8, Điều 38 Quy chế.</li>
+<li>Phòng Pháp chế cập nhật khi có hướng dẫn hoặc toàn văn Bộ luật mới. Phòng Pháp chế đề xuất Chủ tịch TCT bổ sung điều về liêm chính và sửa khoản 1 Điều 49 Quy chế (PL7 phần B).</li>
 </ol>
 <div class="hop tinhhuong">
 <div class="hop-nhan">
 Tình huống
 </div>
 <p><strong>Tình huống thực hành. Gói EPC-03: coi một chỉ tiêu là đạt</strong></p>
-<p><strong>Câu hỏi.</strong> Tháng 10/2027, một thành viên tổ chuyên gia đề nghị coi suất tiêu hao nhiệt của Xi là đạt. Công ty Xi chào chỉ tiêu này ở điều kiện khác Yêu cầu của Chủ đầu tư (Employer’s Requirements, ER). Thành viên đó nói <em>nghe đâu giá của Xi rất tốt</em>. Điều 27 Quy chế (giả định) không cho dùng tham số ngoài HSMT khi đánh giá. Chỉ là vi phạm Quy chế?</p>
+<p><strong>Câu hỏi.</strong> Tháng 10/2027, một thành viên tổ chuyên gia đề nghị coi suất tiêu hao nhiệt của Xi là đạt. Công ty Xi chào chỉ tiêu này ở điều kiện khác Yêu cầu của Chủ đầu tư (Employer’s Requirements, ER). Thành viên đó nói <em>nghe đâu giá của Xi rất tốt</em>. HSMT EPC-03 không cho dùng tham số ngoài HSMT khi đánh giá. Chỉ là vi phạm Quy chế?</p>
 <p><strong>Phân tích.</strong></p>
 <ul>
-<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Đề nghị này trái Điều 27 Quy chế. Túi tài chính EPC-03 còn niêm phong đến 26/11/2027. Một thông tin về giá lúc này là dấu hiệu bất thường: có thể đã lộ thông tin hoặc có tác động từ bên ngoài (xem 9.5, 20.4). Điều 8 yêu cầu báo dấu hiệu này.</li>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Đề nghị này trái HSMT và trái yêu cầu đánh giá trung thực, khách quan, công bằng ở khoản 2 Điều 47 Quy chế. Túi tài chính EPC-03 còn niêm phong đến 26/11/2027. Một thông tin về giá lúc này là dấu hiệu bất thường: có thể đã lộ thông tin hoặc có tác động từ bên ngoài (xem 9.5, 20.4). Nên báo dấu hiệu này (khuyến nghị thực hành; xem 3.5).</li>
 <li>Hành vi tháng 10/2027 xảy ra sau 01/3/2027. Theo thông tin đang được công bố, Bộ luật Hình sự (sửa đổi) có hiệu lực từ 01/3/2027; chưa xác định điều tương ứng (Vấn đề chưa có kết luận ở 22.5). Áp dụng cho gói theo Quy chế: Vấn đề chưa có kết luận ở trên.</li>
 <li>Để nhận biết dấu hiệu: điểm đ khoản 1 Điều 222 BLHS 2015 nêu hành vi “Vi phạm quy định của pháp luật về bảo đảm công bằng, minh bạch trong hoạt động đấu thầu;”. Nếu hành vi tương tự xảy ra đến hết 28/02/2027, có thiệt hại thì Điều 356, 360 có thể được xem xét; có lợi ích từ nhà thầu thì Điều 354.</li>
 <li><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Xi đã nộp đường cong hiệu chỉnh theo yêu cầu HSMT thì quy đổi theo dữ liệu đó; không có thì không coi là đạt (xem 19.4).</li>
 </ul>
 <p><strong>Cách xử lý từng bước.</strong></p>
 <ol type="1">
-<li>Tổ trưởng từ chối bằng văn bản, nêu Điều 27 Quy chế; ghi vào biên bản họp.</li>
-<li>Báo cáo bên mời thầu, Ban Pháp chế trong 1 ngày làm việc (Điều 8 Quy chế), ghi lại nguồn của câu nói về giá.</li>
-<li>Bên mời thầu kiểm tra niêm phong và sổ giữ két túi tài chính (xem 9.5); không tự hỏi nhà thầu.</li>
+<li>Tổ trưởng từ chối bằng văn bản, nêu tiêu chuẩn đánh giá của HSMT và khoản 2 Điều 47 Quy chế; ghi vào biên bản họp.</li>
+<li>Báo cáo Ban QLDA (Đơn vị mua sắm), Phòng Pháp chế trong 1 ngày làm việc (khuyến nghị thực hành), ghi lại nguồn của câu nói về giá.</li>
+<li>Ban QLDA (Đơn vị mua sắm) kiểm tra niêm phong và sổ giữ két túi tài chính (xem 9.5); không tự hỏi nhà thầu.</li>
 <li>Đánh giá tiếp đúng HSMT đã phát hành. Theo ví dụ xuyên suốt, Xi không đáp ứng kỹ thuật, túi tài chính không mở (xem 9.5).</li>
 </ol>
-<p><strong>Căn cứ.</strong> Điều 8, 27, 38 Quy chế TCT Alpha (giả định). BLHS 2015 (khoản 1 Điều 222, Điều 354, 356, 360) chỉ dùng nhận biết dấu hiệu; hành vi từ 01/3/2027: xem 22.5.</p>
+<p><strong>Căn cứ.</strong> Khoản 2, khoản 4 Điều 47, khoản 1 Điều 49 Quy chế TCT Alpha; HSMT EPC-03. BLHS 2015 (khoản 1 Điều 222, Điều 354, 356, 360) chỉ dùng nhận biết dấu hiệu; hành vi từ 01/3/2027: xem 22.5.</p>
 </div>
 <div class="hop saisot">
 <div class="hop-nhan">
@@ -1033,7 +1060,7 @@ Sai sót thường gặp
 </tbody>
 </table></div>
 <p><strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Luật PCTN đang có hiệu lực. Luật số 15/2026/QH16 có sửa một số điều Luật PCTN, hiệu lực 01/3/2027. Điều bị sửa chưa xác định; nên kiểm tra khoản 1 Điều 23 trước khi áp dụng từ 01/3/2027. Khoản 7 Điều 364 áp dụng cho hành vi đến hết 28/02/2027 (xem 22.5).</p>
-<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 38 Quy chế TCT Alpha (giả định): ý kiến khác của thành viên tổ chuyên gia, tổ thẩm định được ghi vào biên bản, báo cáo. Chỉ đạo khác Quy chế phải bằng văn bản. Người nhận chỉ đạo miệng gửi văn bản xác nhận trong ngày.</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Thành viên tổ chuyên gia chịu trách nhiệm về kết quả đánh giá và có trách nhiệm giải trình (khoản 3, khoản 5 Điều 47 Quy chế TCT Alpha). Quy chế không quy định ghi ý kiến khác, chỉ đạo bằng văn bản. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Ý kiến khác của thành viên tổ chuyên gia, tổ thẩm định được ghi vào biên bản, báo cáo. Chỉ đạo khác Quy chế nên bằng văn bản. Người nhận chỉ đạo miệng gửi văn bản xác nhận trong ngày.</p>
 <p><strong>Người chịu trách nhiệm.</strong></p>
 <div class="cuon"><table class="the-bang">
 <colgroup>
@@ -1062,21 +1089,21 @@ Sai sót thường gặp
 <tr class="odd">
 <td>Báo cáo xung đột lợi ích (<a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a>)</td>
 <td>Người có xung đột lợi ích</td>
-<td>Ban Pháp chế</td>
+<td>Phòng Pháp chế</td>
 </tr>
 </tbody>
 </table></div>
 <p><strong>Trình tự.</strong></p>
 <p><strong>Bước 1. Chỉ đạo miệng thì xác nhận bằng văn bản trong ngày:</strong> người chỉ đạo, ngày giờ, nội dung (mẫu dưới).</p>
 <p><strong>Bước 2. Không đồng ý thì ghi ý kiến khác,</strong> nêu điều Quy chế, mục HSMT, số liệu; ký tên; không phán xét người khác.</p>
-<p><strong>Bước 3. Chỉ đạo trái Quy chế thì đề nghị chỉ đạo bằng văn bản,</strong> báo cáo Ban Pháp chế. Nghi cấp trên trực tiếp thì báo Ban Kiểm toán nội bộ (Điều 8 Quy chế; xem 3.5). <strong>Khuyến nghị thực hành:</strong> chưa có văn bản thì chưa làm.</p>
+<p><strong>Bước 3. Chỉ đạo trái Quy chế thì đề nghị chỉ đạo bằng văn bản,</strong> báo cáo Phòng Pháp chế. Nghi cấp trên trực tiếp thì báo Ban Kiểm toán nội bộ (xem 3.5). <strong>Khuyến nghị thực hành:</strong> chưa có văn bản thì chưa làm.</p>
 <p><strong>Bước 4. Có xung đột lợi ích thì báo cáo ngay</strong> (<a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a>), rút khỏi phần việc liên quan. Mọi văn bản lưu vào hồ sơ gói (<a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43.1</a>, dòng 17), không chỉ trong hộp thư cá nhân.</p>
 <div class="hop mau">
 <div class="hop-nhan">
 Mẫu
 </div>
 <p><strong>Mẫu văn bản xác nhận chỉ đạo (thư điện tử nội bộ)</strong></p>
-<p><em>Kính gửi [chức danh người chỉ đạo]. Tôi xin xác nhận nội dung được chỉ đạo qua điện thoại lúc [giờ] ngày [ngày]: [nội dung]. Theo Điều [số] Quy chế lựa chọn nhà thầu và mục [số] HSMT, nội dung này [phù hợp / cần làm rõ vì: lý do]. Đề nghị cho ý kiến bằng văn bản để tôi thực hiện và lưu hồ sơ gói thầu [mã gói]. Đến [giờ] ngày [ngày] chưa nhận được ý kiến bằng văn bản, tôi thực hiện theo HSMT và Quy chế. Trân trọng.</em></p>
+<p><em>Kính gửi [chức danh người chỉ đạo]. Tôi xin xác nhận nội dung được chỉ đạo qua điện thoại lúc [giờ] ngày [ngày]: [nội dung]. Theo Điều [số] Quy chế đầu tư, mua sắm và mục [số] HSMT, nội dung này [phù hợp / cần làm rõ vì: lý do]. Đề nghị cho ý kiến bằng văn bản để tôi thực hiện và lưu hồ sơ gói thầu [mã gói]. Đến [giờ] ngày [ngày] chưa nhận được ý kiến bằng văn bản, tôi thực hiện theo HSMT và Quy chế. Trân trọng.</em></p>
 </div>
 <div class="hop tinhhuong">
 <div class="hop-nhan">
@@ -1088,16 +1115,16 @@ Tình huống
 <ul>
 <li>Chấm đạt khi HSDT không đáp ứng HSMT là đánh giá sai. Ở VV-8, theo Báo Đấu thầu (23/4/2025), kết quả có hàng hóa không đáp ứng mà vẫn kết luận đạt đã không được công nhận.</li>
 <li>Ở VV-18, cựu Trưởng phòng thẩm định bị 11 năm tù ở sơ thẩm, còn 10 năm ở phúc thẩm (Nhân Dân, 03/02/2026; Báo Đầu tư, 02/6/2026). Người làm chuyên môn ký các bước cũng bị xem xét trách nhiệm.</li>
-<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 38 Quy chế yêu cầu chỉ đạo khác Quy chế phải bằng văn bản.</li>
+<li><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Quy chế TCT Alpha không quy định hình thức chỉ đạo; chỉ đạo khác Quy chế nên bằng văn bản (22.7). Thành viên tổ chịu trách nhiệm về kết quả đánh giá của mình (khoản 3 Điều 47 Quy chế).</li>
 </ul>
 <p><strong>Cách xử lý từng bước.</strong></p>
 <ol type="1">
 <li>Tổ trưởng gửi thư xác nhận chỉ đạo theo mẫu, trong ngày, có hạn trả lời.</li>
 <li>Tổ chuyên gia đánh giá đúng HSMT; HSMT cho phép làm rõ thì làm rõ, không <em>bổ sung</em> thay nhà thầu.</li>
-<li>Đến hạn mà lãnh đạo không trả lời bằng văn bản: tổ đánh giá theo HSMT và Quy chế, báo Ban Pháp chế.</li>
-<li>Có văn bản chỉ đạo trái Quy chế thì báo cáo Ban Pháp chế, ghi ý kiến khác vào báo cáo đánh giá.</li>
+<li>Đến hạn mà lãnh đạo không trả lời bằng văn bản: tổ đánh giá theo HSMT và Quy chế, báo Phòng Pháp chế.</li>
+<li>Có văn bản chỉ đạo trái Quy chế thì báo cáo Phòng Pháp chế, ghi ý kiến khác vào báo cáo đánh giá.</li>
 </ol>
-<p><strong>Căn cứ.</strong> Điều 27, 38 Quy chế TCT Alpha (giả định); VV-8, VV-18 theo báo chí đưa tin.</p>
+<p><strong>Căn cứ.</strong> Khoản 2, khoản 3 Điều 47 Quy chế TCT Alpha; HSMT; VV-8, VV-18 theo báo chí đưa tin.</p>
 </div>
 <div class="hop saisot">
 <div class="hop-nhan">
@@ -1111,13 +1138,13 @@ Sai sót thường gặp
 </ul>
 </div>
 <p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a>; thư xác nhận chỉ đạo; biên bản có ý kiến khác; <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>.</p>
-<p><strong>Thời hạn.</strong> Xác nhận chỉ đạo miệng: trong ngày (Điều 38 Quy chế TCT Alpha, giả định). Báo cáo xung đột lợi ích: ngay khi biết (khoản 1 Điều 23 Luật PCTN; <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a>).</p>
+<p><strong>Thời hạn.</strong> Xác nhận chỉ đạo miệng: trong ngày (khuyến nghị thực hành). Báo cáo xung đột lợi ích: ngay khi biết (khoản 1 Điều 23 Luật PCTN; <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a>).</p>
 <p><strong>Điểm kiểm soát.</strong> Mỗi chỉ đạo miệng có thư xác nhận trong hồ sơ gói. Tờ trình có mục ý kiến khác.</p>
 <p><strong>Rủi ro.</strong> Không lưu vết thì không chứng minh được mình đã phản đối; người làm chuyên môn cũng có thể bị kết án (VV-16, xem 22.5). <strong>Khuyến nghị thực hành:</strong> lời lẽ ôn hòa, nội dung rõ; văn bản xác nhận bảo vệ cả người chỉ đạo.</p>
 <p><strong>Đầu ra.</strong> Thư xác nhận chỉ đạo, biên bản có ý kiến khác, <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a> lưu trong hồ sơ gói.</p>
 <hr/>
 <h2 id="s22-8">22.8. Thanh tra, kiểm toán; phát hiện sai sót sau khi ký hợp đồng<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
-<p><strong>Việc cần làm.</strong> Kiểm toán nhà nước, thanh tra, cơ quan đại diện chủ sở hữu hay Ban Kiểm toán nội bộ có thể xem lại gói khi hợp đồng đang thực hiện. Việc của bạn có hai phần. Một là <strong>chuẩn bị hồ sơ</strong> để giải trình từng quyết định (họ hay soi gì: xem 20.3). Hai là <strong>xử lý đúng</strong> sai sót phát hiện sau ký (hướng chung: xem 15.13).</p>
+<p><strong>Việc cần làm.</strong> Kiểm toán nhà nước, thanh tra, Bộ chủ quản hay Ban Kiểm toán nội bộ có thể xem lại gói khi hợp đồng đang thực hiện. Việc của bạn có hai phần. Một là <strong>chuẩn bị hồ sơ</strong> để giải trình từng quyết định (họ hay soi gì: xem 20.3). Hai là <strong>xử lý đúng</strong> sai sót phát hiện sau ký (hướng chung: xem 15.13).</p>
 <p><strong>Căn cứ.</strong></p>
 <div class="cuon"><table class="the-bang">
 <colgroup>
@@ -1140,19 +1167,19 @@ Sai sót thường gặp
 </tr>
 <tr class="even">
 <td>Kiểm tra hoạt động đấu thầu</td>
-<td>Không có quy định riêng cho DNNN tự quyết; kiểm tra nội bộ theo Điều 37 Quy chế TCT Alpha (giả định)</td>
+<td>Không có quy định riêng cho DNNN tự quyết; kiểm tra, giám sát nội bộ theo điểm h khoản 2 Điều 42 Quy chế TCT Alpha</td>
 <td>Theo thông tin đang được công bố, kiểm tra hoạt động đấu thầu được thực hiện theo kế hoạch định kỳ hoặc đột xuất; chưa thể kết luận cho đến khi có toàn văn chính thức.</td>
 </tr>
 </tbody>
 </table></div>
 <p>Theo bản đăng tải của NĐ 349, khoản 20, 21 Điều 140 không bị sửa; cần soát Công báo số 517 trước khi dùng.</p>
-<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 37 Quy chế TCT Alpha (giả định): kiểm tra nội bộ, hậu kiểm trước thanh toán đợt 1 (<a class="bm" href="https://drive.google.com/file/d/13__61DDaKEo5wIqpaDpPfcNK-EaW0ZiO/view" target="_blank">BM-36</a>). Điều 31: xử lý tình huống bằng <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>, ít nhất hai phương án, lập trong 5 ngày làm việc. Điều 34: quản lý, sửa đổi hợp đồng. Điều 10: lưu trữ (<a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>). Khoản 20, 21 Điều 140 NĐ 214 là chuẩn tham chiếu.</p>
-<p><strong>Người chịu trách nhiệm.</strong> Ban Kiểm toán nội bộ, Ban Pháp chế làm đầu mối với đoàn; TGĐ quyết định. Phòng Mua sắm, Ban QLDA cung cấp hồ sơ (<a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>). Ban QLDA, Ban Pháp chế lập <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>; tổ thẩm định kiểm tra; người có thẩm quyền theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> quyết định.</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Theo điểm h khoản 2 Điều 42 Quy chế TCT Alpha, Người có thẩm quyền, Chủ đầu tư tổ chức kiểm tra, giám sát, theo dõi. Đối tượng là công tác đấu thầu, thực hiện hợp đồng. Quy chế không quy định xử lý tình huống sau khi ký hợp đồng; khoản 1 Điều 29 chỉ áp cho quá trình lựa chọn nhà thầu. Sửa đổi, điều chỉnh hợp đồng theo pháp luật (khoản 2 Điều 34); quản lý hợp đồng theo Điều 35; lưu trữ theo khoản 2 Điều 4. Khoản 20, 21 Điều 140 NĐ 214 là chuẩn tham chiếu. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Hậu kiểm trước thanh toán đợt 1 (<a class="bm" href="https://drive.google.com/file/d/13__61DDaKEo5wIqpaDpPfcNK-EaW0ZiO/view" target="_blank">BM-36</a>). Sai sót sau ký xử lý bằng tờ trình <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>, thẩm quyền theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>; tờ trình có ít nhất hai phương án, lập trong 5 ngày làm việc.</p>
+<p><strong>Người chịu trách nhiệm.</strong> Ban Kiểm toán nội bộ, Phòng Pháp chế làm đầu mối với đoàn; TGĐ quyết định. Đơn vị mua sắm, Ban QLDA cung cấp hồ sơ (<a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>). Ban QLDA, Phòng Pháp chế lập <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>; tổ thẩm định kiểm tra; người có thẩm quyền theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> quyết định.</p>
 <p><strong>Trình tự.</strong></p>
 <p><strong>Bước 1. Chuẩn bị trước:</strong> đóng gói hồ sơ theo <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a> ngay khi ký hợp đồng (xem 15.14).</p>
 <p><strong>Bước 2. Khi đoàn làm việc,</strong> làm như 20.3, Bước 3–5: giải trình bằng văn bản, giao qua Sổ giao nhận (<a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43.2</a>), không sửa hồ sơ.</p>
 <p><strong>Bước 3. Khi phát hiện sai sót sau ký,</strong> xác định lỗi do nhà thầu hay do bên mình.</p>
-<p><strong>Bước 4. Lập tờ trình <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> trong 5 ngày làm việc</strong> (Điều 31 Quy chế): tiếp tục, sửa đổi hay chấm dứt hợp đồng; xử lý bảo đảm thực hiện hợp đồng; chi phí từng phương án. Ban Pháp chế đối chiếu khoản 20, 21 Điều 140 NĐ 214 bản đang có hiệu lực.</p>
+<p><strong>Bước 4. Lập tờ trình <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> trong 5 ngày làm việc</strong> (khuyến nghị thực hành): tiếp tục, sửa đổi hay chấm dứt hợp đồng; xử lý bảo đảm thực hiện hợp đồng; chi phí từng phương án. Phòng Pháp chế đối chiếu khoản 20, 21 Điều 140 NĐ 214 bản đang có hiệu lực.</p>
 <p><strong>Bước 5. Xem xét trách nhiệm cá nhân</strong> theo 22.1, 22.4.</p>
 <div class="hop tinhhuong" id="TH-62">
 <div class="hop-nhan">
@@ -1163,7 +1190,7 @@ Tình huống · TH-62
 <p><strong>Phân tích.</strong></p>
 <ul>
 <li>Đây là lỗi của tổ chuyên gia, tổ thẩm định, không phải nhà thầu khai sai. Vì vậy khó dùng căn cứ chấm dứt do nhà thầu vi phạm.</li>
-<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> XL-02 theo Quy chế, nên phương án xử lý theo Điều 31, 34 Quy chế; khoản 20, 21 Điều 140 NĐ 214 là chuẩn tham chiếu.</li>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Quy chế TCT Alpha không quy định xử lý tình huống sau khi ký hợp đồng (khoản 1 Điều 29 chỉ áp cho quá trình lựa chọn nhà thầu). Phương án sửa đổi, chấm dứt hợp đồng theo khoản 2 Điều 34 (theo pháp luật), Điều 35 Quy chế và hợp đồng XL-02. Khoản 20, 21 Điều 140 NĐ 214 là chuẩn tham chiếu.</li>
 <li><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> So ba phương án bằng số; kiểm tra chi phí chấm dứt theo hợp đồng (xem 15.10).</li>
 </ul>
 <div class="cuon"><table class="the-bang">
@@ -1199,14 +1226,14 @@ Tình huống · TH-62
 </table></div>
 <p><strong>Cách xử lý từng bước.</strong></p>
 <ol type="1">
-<li>Ban Kiểm toán nội bộ, Ban Pháp chế nhận biên bản của đoàn, gửi TGĐ.</li>
+<li>Ban Kiểm toán nội bộ, Phòng Pháp chế nhận biên bản của đoàn, gửi TGĐ.</li>
 <li>Ban QLDA và Kỹ sư (Engineer, Liên danh tư vấn Vega – Lyra) báo cáo năng lực thực tế của Mu – Nu. Kỹ sư xác nhận giá trị đã thực hiện.</li>
 <li>Ban QLDA lập <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> trong 5 ngày làm việc: khối lượng đã làm, giá trị đã thanh toán, các phương án và chi phí như bảng trên.</li>
-<li>Ban Pháp chế cho ý kiến về khoản 20, 21 Điều 140 NĐ 214 và Quy chế.</li>
-<li>Người có thẩm quyền theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> quyết định bằng văn bản; chấm dứt hợp đồng gói từ 1.000 tỷ đồng do HĐTV quyết định (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 16).</li>
+<li>Phòng Pháp chế cho ý kiến về khoản 20, 21 Điều 140 NĐ 214 và Quy chế.</li>
+<li>Người có thẩm quyền theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> quyết định bằng văn bản; chấm dứt hợp đồng do TGĐ quyết định, báo cáo Chủ tịch TCT (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 16, khuyến nghị thực hành).</li>
 <li>Xem xét trách nhiệm cá nhân; lưu <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>.</li>
 </ol>
-<p><strong>Căn cứ.</strong> Điều 31, 34, 37, 38 Quy chế TCT Alpha (giả định); <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>; khoản 20, 21 Điều 140 NĐ 214 (tham chiếu); SS-24.</p>
+<p><strong>Căn cứ.</strong> Khoản 2 Điều 34, Điều 35, điểm h khoản 2 Điều 42, khoản 1 Điều 49 Quy chế TCT Alpha; <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>; khoản 20, 21 Điều 140 NĐ 214 (tham chiếu); SS-24.</p>
 </div>
 <div class="hop saisot" id="SS-24">
 <div class="hop-nhan">
@@ -1226,8 +1253,8 @@ Sai sót thường gặp
 </ul>
 </div>
 <p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>, <a class="bm" href="https://drive.google.com/file/d/13__61DDaKEo5wIqpaDpPfcNK-EaW0ZiO/view" target="_blank">BM-36</a>, <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> (xem PL1); biên bản làm việc với đoàn; văn bản giải trình.</p>
-<p><strong>Thời hạn.</strong> Giải trình: theo văn bản yêu cầu của đoàn. Báo cáo sai sót phát hiện: 1 ngày làm việc (Điều 8 Quy chế TCT Alpha, giả định). Tờ trình <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>: 5 ngày làm việc kể từ khi phát hiện (Điều 31).</p>
-<p><strong>Điểm kiểm soát.</strong> Hồ sơ gói đã đóng theo <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a> trước khi đoàn đến. <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> có ít nhất hai phương án tính bằng số và ý kiến Ban Pháp chế.</p>
+<p><strong>Thời hạn.</strong> Giải trình: theo văn bản yêu cầu của đoàn. Báo cáo sai sót phát hiện: 1 ngày làm việc. Tờ trình <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>: 5 ngày làm việc kể từ khi phát hiện. Hai mốc này là khuyến nghị thực hành; Quy chế TCT Alpha không đặt mốc.</p>
+<p><strong>Điểm kiểm soát.</strong> Hồ sơ gói đã đóng theo <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a> trước khi đoàn đến. <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> có ít nhất hai phương án tính bằng số và ý kiến Phòng Pháp chế.</p>
 <p><strong>Rủi ro.</strong> TCT gánh chi phí xử lý khi lỗi ở bên mình; dự án chậm. Cá nhân: kỷ luật, bồi hoàn; có dấu hiệu tội phạm thì xem 22.5, 22.6. <strong>Khuyến nghị thực hành:</strong> tự phát hiện và tự xử lý có hồ sơ luôn tốt hơn để người khác phát hiện.</p>
 <p><strong>Đầu ra.</strong> Biên bản làm việc với đoàn; Sổ giao nhận; <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> có quyết định bằng văn bản của cấp có thẩm quyền.</p>
 <hr/>
@@ -1237,20 +1264,20 @@ Sai sót thường gặp
 <li>Không phải <em>vi phạm Quy chế chỉ là việc nội bộ</em> mà là có thể kéo theo trách nhiệm hành chính và các tội độc lập như Điều 219, 356, 360.</li>
 <li>Không phải <em>bảng tra BLHS 2015 áp dụng chắc chắn cho sự việc năm 2027–2028</em> mà là hành vi từ 01/3/2027 xét theo Bộ luật mới, chưa xác định điều tương ứng.</li>
 <li>Không phải <em>tên Điều 222 là vi phạm quy định của pháp luật về đấu thầu</em> mà là <em>tội vi phạm quy định về đấu thầu gây hậu quả nghiêm trọng</em>.</li>
-<li>Không phải <em>làm theo chỉ đạo miệng là an toàn</em> mà là xác nhận chỉ đạo bằng văn bản trong ngày (Điều 38 Quy chế, giả định).</li>
+<li>Không phải <em>làm theo chỉ đạo miệng là an toàn</em> mà là xác nhận chỉ đạo bằng văn bản trong ngày (khuyến nghị thực hành; 22.7).</li>
 <li>Không phải <em>từng bị cấm là loại</em> mà là chỉ xử lý khi nhà thầu đang trong thời hạn cấm hoặc HSMT có tiêu chí riêng.</li>
-<li>Không phải <em>thấy sai sót sau ký thì chờ đoàn kiểm tra</em> mà là lập <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> trong 5 ngày làm việc (Điều 31 Quy chế, giả định).</li>
+<li>Không phải <em>thấy sai sót sau ký thì chờ đoàn kiểm tra</em> mà là lập <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> trong 5 ngày làm việc (khuyến nghị thực hành; Quy chế không quy định).</li>
 </ul>
 <h2 id="c22-m2">Việc phải làm ngay<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
 <ol type="1">
 <li>Trưởng phòng Mua sắm – phổ biến bảng tra ở 22.5, vấn đề ở 22.6 cho hai tổ – ở cuộc họp đầu tiên của mỗi tổ – <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a>.</li>
 <li>Tổ chuyên gia – tra danh sách cấm cho từng thành viên liên danh, lưu ảnh chụp có ngày giờ – trước đánh giá chi tiết, trình kết quả, ký hợp đồng – <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>.</li>
-<li>Người phát hiện vi phạm – lập biên bản, báo Ban Pháp chế – biên bản trong ngày, báo cáo trong 1 ngày làm việc – <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>.</li>
+<li>Người phát hiện vi phạm – lập biên bản, báo Phòng Pháp chế – biên bản trong ngày, báo cáo trong 1 ngày làm việc – <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>.</li>
 <li>Người nhận chỉ đạo miệng – gửi thư xác nhận chỉ đạo – trong ngày – mẫu ở 22.7; <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>.</li>
 <li>Phòng Tài chính – Kế toán – ghi cả hạn HSDT vào sổ, nhắc 60 ngày trước hạn thư – ngày nhận thư – <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>.</li>
-<li>Ban QLDA, Phòng Mua sắm – đóng hồ sơ gói theo danh mục – ngay khi ký hợp đồng – <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>.</li>
-<li>Ban QLDA, Ban Pháp chế – lập tờ trình khi phát hiện sai sót sau ký – trong 5 ngày làm việc – <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>.</li>
-<li>Ban Pháp chế – đối chiếu điều cũ, điều mới của Bộ luật Hình sự – khi có toàn văn chính thức – bảng tra 22.5.</li>
+<li>Ban QLDA, Đơn vị mua sắm – đóng hồ sơ gói theo danh mục – ngay khi ký hợp đồng – <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>.</li>
+<li>Ban QLDA, Phòng Pháp chế – lập tờ trình khi phát hiện sai sót sau ký – trong 5 ngày làm việc – <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>.</li>
+<li>Phòng Pháp chế – đối chiếu điều cũ, điều mới của Bộ luật Hình sự – khi có toàn văn chính thức – bảng tra 22.5.</li>
 </ol>
 <h2 id="c22-m3">Checklist chương<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
 <div class="hop checklist">
@@ -1275,8 +1302,8 @@ Checklist
 Dành cho lãnh đạo
 </div>
 <ol type="1">
-<li><strong>Quyết định cần đưa ra:</strong> HĐTV giữ Điều 8, Điều 38 Quy chế TCT Alpha (giả định): chọn áp dụng Điều 16 Luật Đấu thầu; chỉ đạo khác Quy chế phải bằng văn bản.</li>
-<li><strong>Khi có sai sót sau ký:</strong> quyết định trên <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> bằng văn bản; chấm dứt hợp đồng gói từ 1.000 tỷ đồng do HĐTV quyết định (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 16).</li>
+<li><strong>Quyết định cần đưa ra:</strong> Chủ tịch TCT bổ sung Quy chế điều về liêm chính (hành vi bị cấm theo Điều 16 Luật Đấu thầu, xung đột lợi ích). Chủ tịch TCT sửa khoản 1 Điều 49 (bỏ <em>xử phạt hành chính</em>). TGĐ ban hành quy định chỉ đạo bằng văn bản, lưu vết ý kiến (PL7 phần B).</li>
+<li><strong>Khi có sai sót sau ký:</strong> quyết định trên <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> bằng văn bản; chấm dứt hợp đồng do TGĐ quyết định, báo cáo Chủ tịch TCT (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 16).</li>
 <li><strong>Rủi ro lớn nhất:</strong> chỉ đạo miệng không có văn bản; bảo lãnh hết hạn khi chưa đòi; ý kiến pháp lý kết luận một chiều về Điều 222.</li>
 <li><strong>Câu hỏi cho cấp dưới:</strong> tờ trình có ý kiến khác không? Nếu sai, thiệt hại bao nhiêu tiền? Đã tra danh sách cấm cho từng thành viên liên danh chưa?</li>
 <li><strong>Dấu hiệu bất thường:</strong> biên bản luôn <em>thống nhất</em>; tin về giá khi túi tài chính còn niêm phong; lời mời <em>khảo sát</em> từ nhà thầu đang dự thầu; văn bản ký lùi ngày.</li>
@@ -1284,7 +1311,7 @@ Dành cho lãnh đạo
 </div>
 <h2 id="c22-m5">Tóm tắt 10 dòng<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
 <ol type="1">
-<li>Năm loại trách nhiệm: hình sự, hành chính, dân sự, kỷ luật, theo Quy chế; thêm biện pháp cấm tham gia hoạt động đấu thầu.</li>
+<li>Năm loại trách nhiệm: hình sự, hành chính, dân sự, kỷ luật, theo Quy chế (khoản 1 Điều 49); thêm biện pháp cấm tham gia hoạt động đấu thầu.</li>
 <li>Theo Điều 219, 222 BLHS 2015, người đã bị kỷ luật, xử phạt mà còn vi phạm có thể bị truy cứu dù thiệt hại dưới 100 triệu đồng.</li>
 <li>NĐ 122/2021: mức phạt tối đa trong lĩnh vực đấu thầu 300 triệu đồng; áp dụng cho gói theo Quy chế chưa có hướng dẫn.</li>
 <li>Cấm tham gia từ 6 tháng đến 5 năm; thời hiệu 10 năm (NĐ 214). Tra danh sách cấm cho từng thành viên liên danh (3.5, Bước 6).</li>
@@ -1292,7 +1319,7 @@ Dành cho lãnh đạo
 <li>Theo BLHS 2015, ngưỡng khoản 1 từ 2 triệu đồng với tham ô, nhận hối lộ; từ 100 triệu đồng với Điều 219, 222, 360.</li>
 <li>Hành vi từ 01/3/2027 xét theo Bộ luật Hình sự (sửa đổi); chưa xác định điều tương ứng cho đến khi có toàn văn chính thức.</li>
 <li>Vi phạm Quy chế có thuộc Điều 222 không: chưa có hướng dẫn; các tội độc lập vẫn có thể được xem xét.</li>
-<li>Xác nhận chỉ đạo miệng trong ngày, ghi ý kiến khác (Quy chế, giả định); báo cáo xung đột lợi ích (Luật PCTN).</li>
+<li>Xác nhận chỉ đạo miệng trong ngày, ghi ý kiến khác (khuyến nghị thực hành); báo cáo xung đột lợi ích (Luật PCTN).</li>
 <li>Sai sót sau ký: xác định lỗi thuộc bên nào; lập <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> trong 5 ngày làm việc, lưu <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>.</li>
 </ol>
 <h2 id="c22-m6">Tự kiểm tra<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
@@ -1306,7 +1333,7 @@ Dành cho lãnh đạo
 <p>Có thể bị xem xét. Khoản 1 Điều 222 gồm trường hợp thiệt hại dưới 100 triệu đồng nhưng đã bị kỷ luật về hành vi này mà còn vi phạm. Đây là dấu hiệu cần đánh giá, không phải kết luận có tội (22.1, 22.5).</p>
 </div>
 <ol start="2" type="1">
-<li>Tháng 6/2027, một cán bộ nhận chuyến đi do nhà thầu trả tiền. Ban Pháp chế dẫn Điều 354 BLHS 2015 làm căn cứ chắc chắn. Đúng không?</li>
+<li>Tháng 6/2027, một cán bộ nhận chuyến đi do nhà thầu trả tiền. Phòng Pháp chế dẫn Điều 354 BLHS 2015 làm căn cứ chắc chắn. Đúng không?</li>
 </ol>
 <div class="hop dapan">
 <div class="hop-nhan">
@@ -1321,7 +1348,7 @@ Dành cho lãnh đạo
 <div class="hop-nhan">
 Đáp án
 </div>
-<p>Gửi thư xác nhận chỉ đạo theo mẫu ở 22.7, nêu điều Quy chế, mục HSMT, hạn trả lời. Đến hạn không có văn bản thì đánh giá theo HSMT, báo Ban Pháp chế (Điều 38 Quy chế, giả định).</p>
+<p>Gửi thư xác nhận chỉ đạo theo mẫu ở 22.7, nêu điều Quy chế, mục HSMT, hạn trả lời. Đến hạn không có văn bản thì đánh giá theo HSMT, báo Phòng Pháp chế (khuyến nghị thực hành; khoản 2 Điều 47 Quy chế).</p>
 </div>
 <ol start="4" type="1">
 <li>Thanh tra phát hiện đánh giá sai XL-02 sau khi ký. Có ký với Xây lắp Alpha (xếp thứ hai) được không?</li>
@@ -1330,11 +1357,11 @@ Dành cho lãnh đạo
 <div class="hop-nhan">
 Đáp án
 </div>
-<p>Không khả thi: HSDT chỉ có hiệu lực đến hết 12/6/2028. Ban QLDA lập <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> trong 5 ngày làm việc, so phương án bằng số; chấm dứt do HĐTV quyết định (TH-62).</p>
+<p>Không khả thi: HSDT chỉ có hiệu lực đến hết 12/6/2028. Ban QLDA lập <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> trong 5 ngày làm việc, so phương án bằng số; chấm dứt do TGĐ quyết định, báo cáo Chủ tịch TCT (TH-62).</p>
 </div>
 
 </main>
-<footer class="chan"><p>Hãng luật Capital - www.luatcapital.com - 0918762086 · info@luatcapital.com</p><p>Tác giả: ThS. LS Lê Văn Lên · v1.0 · Cập nhật văn bản đến ngày 28/11/2026</p></footer>
+<footer class="chan"><p>Hãng luật Capital - www.luatcapital.com - 0918762086 · info@luatcapital.com</p><p>Tác giả: ThS. LS Lê Văn Lên · v1.1 · Cập nhật văn bản đến ngày 28/11/2026</p></footer>
 </div>
 <nav class="duoi khong-doc" aria-label="Các mục của trang"><a href="#muc-luc">Mục lục</a><a href="#">Đầu trang</a></nav>
 <script>
@@ -1342,9 +1369,10 @@ Dành cho lãnh đạo
 "use strict";
 /* ---------- chuẩn hóa chữ để đọc to (doc_tu_nhien.js) ---------- */
 var DTN=(function(){
-var BANG={"VT": {"ADB": "Ngân hàng Phát triển châu Á", "ALB": "HSDT có giá thấp bất thường", "APG": "Bảo lãnh tạm ứng", "B/L": "Vận đơn", "BCTC": "Báo cáo tài chính", "BDL": "Bảng dữ liệu đấu thầu", "BĐDT": "Bảo đảm dự thầu", "BLDS": "Bộ luật Dân sự", "BLHS": "Bộ luật Hình sự", "BLTTDS": "Bộ luật Tố tụng dân sự", "BoQ": "Bảng tiên lượng mời thầu", "BTC": "Bộ Tài chính", "C/O": "Giấy chứng nhận xuất xứ", "CDNT": "Chỉ dẫn nhà thầu", "CIF": "Tiền hàng, bảo hiểm và cước", "CIP": "Cước phí và bảo hiểm trả tới", "COA": "Giấy chứng nhận phân tích", "CP": "cổ phần", "CPTPP": "Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương", "CQ": "Giấy chứng nhận chất lượng", "DAAB": "Ban xử lý và phòng tránh tranh chấp", "DAP": "Giao tại nơi đến", "DDP": "Giao hàng đã nộp thuế", "DNNN": "Doanh nghiệp nhà nước", "DNP": "Thời hạn thông báo sai sót", "DOA": "Bảng phân quyền phê duyệt", "DPU": "Giao tại nơi đến đã dỡ xuống", "EBRD": "Ngân hàng Tái thiết và Phát triển châu Âu", "EC": "Thiết kế và xây lắp", "ĐDCSH": "Đại diện chủ sở hữu", "ĐKC": "Điều kiện chung của hợp đồng", "ĐKCT": "Điều kiện cụ thể của hợp đồng", "EOT": "Gia hạn thời gian hoàn thành", "EP": "Thiết kế và cung cấp hàng hóa", "EPC": "Thiết kế – cung cấp thiết bị – xây lắp", "ER": "Yêu cầu của Chủ đầu tư", "EU": "Liên minh châu Âu", "EVFTA": "Hiệp định Thương mại tự do Việt Nam – Liên minh châu Âu", "FAT": "Thử nghiệm tại xưởng", "FCA": "Giao cho người chuyên chở", "FCPA": "Luật Chống tham nhũng ở nước ngoài của Hoa Kỳ", "FCT": "Thuế nhà thầu nước ngoài", "FEED": "Thiết kế kỹ thuật tổng thể", "FOB": "Giao lên tàu", "FTA": "Hiệp định thương mại tự do", "GP": "nguyên tắc vàng", "GTGT": "Giá trị gia tăng", "HĐQT": "Hội đồng quản trị", "HĐTV": "Hội đồng thành viên", "HSDST": "Hồ sơ dự sơ tuyển", "HSDT": "Hồ sơ dự thầu", "HSMST": "Hồ sơ mời sơ tuyển", "HSMT": "Hồ sơ mời thầu", "HTMĐTQG": "Hệ thống mạng đấu thầu quốc gia", "IDB": "Ngân hàng Phát triển Liên Mỹ", "IPF": "Khoản vay tài trợ dự án đầu tư", "ITP": "Kế hoạch kiểm tra và thử nghiệm", "KHLCNT": "Kế hoạch lựa chọn nhà thầu", "KTNN": "Kiểm toán nhà nước", "L/C": "Thư tín dụng", "LCNT": "Lựa chọn nhà thầu", "LOA": "Thư chấp thuận HSDT", "LTM": "Luật Thương mại", "MAB": "HSDT có lợi nhất", "MAF": "Giấy ủy quyền bán hàng của nhà sản xuất", "MTV": "Một thành viên", "NĐ": "Nghị định", "NHNN": "Ngân hàng Nhà nước", "NOD": "Thông báo không đồng ý", "NOITA": "Thông báo ý định trao hợp đồng", "NSNN": "Ngân sách nhà nước", "O&M": "Vận hành và bảo trì", "ODA": "Hỗ trợ phát triển chính thức", "OECD": "Tổ chức Hợp tác và Phát triển Kinh tế", "OFAC": "Văn phòng Kiểm soát tài sản nước ngoài", "PC": "Cung cấp hàng hóa và xây lắp", "PCTN": "Phòng, chống tham nhũng", "PPP": "Đối tác công tư", "QCVN": "Quy chuẩn kỹ thuật quốc gia", "QĐ": "Quyết định", "QLDA": "quản lý dự án", "RACI": "Ma trận phân vai", "RFB": "Mời thầu", "RFQ": "Yêu cầu chào giá", "SBD": "Mẫu hồ sơ mời thầu", "SDN": "Danh sách công dân bị chỉ định đặc biệt", "TAND": "Tòa án nhân dân", "TBMT": "Thông báo mời thầu", "TCT": "Tổng công ty", "TGĐ": "Tổng giám đốc", "TMCP": "Thương mại cổ phần", "TNDN": "Thu nhập doanh nghiệp", "TNHH": "Trách nhiệm hữu hạn", "TT": "Thông tư", "TTTM": "Trọng tài thương mại", "UK": "Vương quốc Anh", "UKVFTA": "Hiệp định Thương mại tự do Việt Nam – Vương quốc Anh", "UN": "Liên hợp quốc", "VBHN": "Văn bản hợp nhất", "VfM": "Giá trị đồng tiền", "WB": "Ngân hàng Thế giới", "WTO": "Tổ chức Thương mại Thế giới", "KC": "đã kiểm chứng trên nguồn chính thức", "CTV": "chưa có toàn văn chính thức", "VPQH": "Văn phòng Quốc hội", "BQLDA": "Ban quản lý dự án", "BLDA": "Ban quản lý dự án", "LQ": "luật", "TTg": "Thủ tướng Chính phủ", "BKHCN": "Bộ Khoa học và Công nghệ", "BKHĐT": "Bộ Kế hoạch và Đầu tư", "BNV": "Bộ Nội vụ", "BNG": "Bộ Ngoại giao", "UBND": "Ủy ban nhân dân", "CTN": "Chủ tịch nước", "STT": "số thứ tự", "LS": "Luật sư", "TP": "Thành phố", "HCM": "Hồ Chí Minh", "USD": "đô la Mỹ", "EUR": "ơ rô", "VND": "đồng", "JPY": "yên Nhật", "MW": "mê ga oát", "MWh": "mê ga oát giờ", "kWh": "ki lô oát giờ", "kW": "ki lô oát", "GJ": "gi ga jun", "kJ": "ki lô jun", "FAQ": "câu hỏi", "VCCI": "Phòng Thương mại và Công nghiệp Việt Nam", "SGGP": "Sài Gòn Giải Phóng", "NĐ-CP": "Nghị định Chính phủ", "V/v": "về việc", "PL": "Phụ lục", "NQ": "Nghị quyết", "BCT": "Bộ Công Thương", "BXD": "Bộ Xây dựng", "BTP": "Bộ Tư pháp", "VBQPPL": "văn bản quy phạm pháp luật"}, "EN": {"BDS": "Bid Data Sheet", "ITB": "Instructions to Bidders", "GCC": "General Conditions", "PCC": "Particular Conditions"}, "GIU": ["FIDIC", "ICC", "SIAC", "ISO", "SWIFT", "UCP", "URDG", "ISP98", "CISG", "UNCITRAL"]};
+var BANG={"VT": {"ADB": "Ngân hàng Phát triển châu Á", "ALB": "HSDT có giá thấp bất thường", "APG": "Bảo lãnh tạm ứng", "B/L": "Vận đơn", "BCTC": "Báo cáo tài chính", "BDL": "Bảng dữ liệu đấu thầu", "BĐDT": "Bảo đảm dự thầu", "BLDS": "Bộ luật Dân sự", "BLHS": "Bộ luật Hình sự", "BLTTDS": "Bộ luật Tố tụng dân sự", "BoQ": "Bảng tiên lượng mời thầu", "BTC": "Bộ Tài chính", "C/O": "Giấy chứng nhận xuất xứ", "CDNT": "Chỉ dẫn nhà thầu", "CIF": "Tiền hàng, bảo hiểm và cước", "CIP": "Cước phí và bảo hiểm trả tới", "COA": "Giấy chứng nhận phân tích", "CP": "cổ phần", "CPTPP": "Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương", "CQ": "Giấy chứng nhận chất lượng", "DAAB": "Ban xử lý và phòng tránh tranh chấp", "DAP": "Giao tại nơi đến", "DDP": "Giao hàng đã nộp thuế", "DNNN": "Doanh nghiệp nhà nước", "DNP": "Thời hạn thông báo sai sót", "DOA": "Bảng phân quyền phê duyệt", "DPU": "Giao tại nơi đến đã dỡ xuống", "EBRD": "Ngân hàng Tái thiết và Phát triển châu Âu", "EC": "Thiết kế và xây lắp", "ĐDCSH": "Đại diện chủ sở hữu", "ĐKC": "Điều kiện chung của hợp đồng", "ĐKCT": "Điều kiện cụ thể của hợp đồng", "EOT": "Gia hạn thời gian hoàn thành", "EP": "Thiết kế và cung cấp hàng hóa", "EPC": "Thiết kế – cung cấp thiết bị – xây lắp", "ER": "Yêu cầu của Chủ đầu tư", "EU": "Liên minh châu Âu", "EVFTA": "Hiệp định Thương mại tự do Việt Nam – Liên minh châu Âu", "FAT": "Thử nghiệm tại xưởng", "FCA": "Giao cho người chuyên chở", "FCPA": "Luật Chống tham nhũng ở nước ngoài của Hoa Kỳ", "FCT": "Thuế nhà thầu nước ngoài", "FEED": "Thiết kế kỹ thuật tổng thể", "FOB": "Giao lên tàu", "FTA": "Hiệp định thương mại tự do", "GP": "nguyên tắc vàng", "GTGT": "Giá trị gia tăng", "HĐQT": "Hội đồng quản trị", "HĐTV": "Hội đồng thành viên", "HSDST": "Hồ sơ dự sơ tuyển", "HSDT": "Hồ sơ dự thầu", "HSMST": "Hồ sơ mời sơ tuyển", "HSMT": "Hồ sơ mời thầu", "HTMĐTQG": "Hệ thống mạng đấu thầu quốc gia", "IDB": "Ngân hàng Phát triển Liên Mỹ", "IPF": "Khoản vay tài trợ dự án đầu tư", "ITP": "Kế hoạch kiểm tra và thử nghiệm", "KHLCNT": "Kế hoạch lựa chọn nhà thầu", "KTNN": "Kiểm toán nhà nước", "L/C": "Thư tín dụng", "LCNT": "Lựa chọn nhà thầu", "LOA": "Thư chấp thuận HSDT", "LTM": "Luật Thương mại", "MAB": "HSDT có lợi nhất", "MAF": "Giấy ủy quyền bán hàng của nhà sản xuất", "MTV": "Một thành viên", "NĐ": "Nghị định", "NHNN": "Ngân hàng Nhà nước", "NOD": "Thông báo không đồng ý", "NOITA": "Thông báo ý định trao hợp đồng", "NSNN": "Ngân sách nhà nước", "O&M": "Vận hành và bảo trì", "ODA": "Hỗ trợ phát triển chính thức", "OECD": "Tổ chức Hợp tác và Phát triển Kinh tế", "OFAC": "Văn phòng Kiểm soát tài sản nước ngoài", "PC": "Cung cấp hàng hóa và xây lắp", "PCTN": "Phòng, chống tham nhũng", "PPP": "Đối tác công tư", "QCVN": "Quy chuẩn kỹ thuật quốc gia", "QĐ": "Quyết định", "QLDA": "quản lý dự án", "RACI": "Ma trận phân vai", "RFB": "Mời thầu", "RFQ": "Yêu cầu chào giá", "SBD": "Mẫu hồ sơ mời thầu", "SDN": "Danh sách công dân bị chỉ định đặc biệt", "TAND": "Tòa án nhân dân", "TBMT": "Thông báo mời thầu", "TCT": "Tổng công ty", "TGĐ": "Tổng giám đốc", "TMCP": "Thương mại cổ phần", "TNDN": "Thu nhập doanh nghiệp", "TNHH": "Trách nhiệm hữu hạn", "TT": "Thông tư", "TTTM": "Trọng tài thương mại", "UK": "Vương quốc Anh", "UKVFTA": "Hiệp định Thương mại tự do Việt Nam – Vương quốc Anh", "UN": "Liên hợp quốc", "VBHN": "Văn bản hợp nhất", "VfM": "Giá trị đồng tiền", "WB": "Ngân hàng Thế giới", "WTO": "Tổ chức Thương mại Thế giới", "KC": "đã kiểm chứng trên nguồn chính thức", "CTV": "chưa có toàn văn chính thức", "VPQH": "Văn phòng Quốc hội", "BQLDA": "Ban quản lý dự án", "BLDA": "Ban quản lý dự án", "LQ": "luật", "TTg": "Thủ tướng Chính phủ", "BKHCN": "Bộ Khoa học và Công nghệ", "BKHĐT": "Bộ Kế hoạch và Đầu tư", "BNV": "Bộ Nội vụ", "BNG": "Bộ Ngoại giao", "UBND": "Ủy ban nhân dân", "CTN": "Chủ tịch nước", "STT": "số thứ tự", "LS": "Luật sư", "TP": "Thành phố", "HCM": "Hồ Chí Minh", "USD": "đô la Mỹ", "EUR": "ơ rô", "VND": "đồng", "JPY": "yên Nhật", "MW": "mê ga oát", "MWh": "mê ga oát giờ", "kWh": "ki lô oát giờ", "kW": "ki lô oát", "GJ": "gi ga jun", "kJ": "ki lô jun", "FAQ": "câu hỏi", "VCCI": "Phòng Thương mại và Công nghiệp Việt Nam", "SGGP": "Sài Gòn Giải Phóng", "NĐ-CP": "Nghị định Chính phủ", "V/v": "về việc", "PL": "Phụ lục", "NQ": "Nghị quyết", "BCT": "Bộ Công Thương", "BXD": "Bộ Xây dựng", "BTP": "Bộ Tư pháp", "VBQPPL": "văn bản quy phạm pháp luật", "QC": "Quy chế", "TCVN": "Tiêu chuẩn quốc gia", "PCCC": "phòng cháy chữa cháy", "KHL": "kết luận", "BM": "biểu mẫu", "VV": "vụ việc", "TH": "tình huống", "SS": "sai sót"}, "EN": {"BDS": "Bid Data Sheet", "ITB": "Instructions to Bidders", "GCC": "General Conditions", "PCC": "Particular Conditions"}, "GIU": ["FIDIC", "ICC", "SIAC", "ISO", "SWIFT", "UCP", "URDG", "ISP98", "CISG", "UNCITRAL"]};
 var VT=BANG.VT,EN=BANG.EN,GIU=BANG.GIU,PA={"a": "ơ", "abnormally": "áp no mơ li", "accept": "ác xép", "acceptance": "ác xép tần", "access": "ác xét", "accordance": "ơ co đần", "accordingly": "ơ co đinh li", "accountable": "ơ cao tơ bồ", "acknowledge": "ác no lịt", "act": "ác", "action": "ác sần", "added": "át địt", "addenda": "ơ đen đa", "addendum": "ơ đen đâm", "adjudication": "ơ giu đi kê sần", "adjustable": "ơ giát tơ bồ", "adjustment": "ơ giát mần", "administered": "át min nít tợt", "administrative": "át min nít tra típ", "adb": "ây đi bi", "advance": "át van", "advanced": "át van", "advantageous": "át van tê giợt", "advised": "át vai", "after": "áp tơ", "agent": "ây giần", "agree": "ơ gri", "agreement": "ơ gri mần", "alfa": "an pha", "all": "on", "alternative": "on tơ na típ", "amendments": "ơ men mần", "amicable": "a mi cơ bồ", "analysis": "ơ na li xít", "and": "en", "android": "an đờ roi", "annex": "a néc", "anti-bribery": "an ti bờ rai bơ ri", "any": "e ni", "apostille": "a pốt tin", "appraisal": "ơ prây giồ", "april": "ây pờ rồ", "arbitral": "a bi trồ", "arbitration": "a bi trê sần", "arbitrators": "a bi trê tơ", "are": "a", "arithmetical": "e rít me ti cồ", "as-built": "ét biu", "aside": "ơ xai", "at": "ét", "auction": "óc sần", "audit": "o đít", "authority": "o tho ri ti", "authorization": "o thơ rai dê sần", "avoidance": "ơ voi đần", "award": "ơ uốt", "bac": "bắc", "bank": "banh", "bar": "ba", "base": "bết", "baseline": "bết lai", "basis": "bây xít", "battery": "bát tơ ri", "be": "bi", "before": "bi pho", "behalf": "bi háp", "beijing": "bây ging", "being": "bi inh", "beneficial": "be nơ phi sồ", "beneficiary": "be nơ phi si ơ ri", "between": "bi tuyn", "beyond": "bi giông", "bid": "bít", "bid-securing": "bít xi kiu rinh", "bidder": "bít đơ", "bidders": "bít đơ", "bidding": "bít đinh", "bids": "bít", "bill": "biu", "board": "bo", "book": "búc", "borrowers": "bo râu ơ", "bribery": "bờ rai bơ ri", "buildings": "biu đinh", "business": "bít nít", "but": "bát", "by": "bai", "calibration": "ca li bờ rê sần", "cap": "cáp", "capital": "ca pi tồ", "captive": "cáp típ", "cargo": "ca gô", "carriage": "ca rít", "carrier": "ca ri ơ", "case": "kết", "certificate": "xơ ti phi kịt", "change": "chên", "china": "chai na", "chinhphu": "chính phủ", "chrome": "cờ rôm", "city": "xi ti", "claim": "cờ lem", "clarification": "cờ la ri phi kê sần", "clarify": "cờ la ri phai", "class": "cờ lát", "clause": "cờ lo", "clauses": "cờ lo", "clyde": "cờ lai", "collusion": "cơ lu giần", "com": "com", "commencement": "cơ men mần", "committee": "cơ mít ti", "company": "com pa ni", "competitive": "com pét ti típ", "complaint": "com plên", "completion": "com pli sần", "complied": "com plai", "compliance": "com plai ần", "concurrent": "con cơ rần", "conditions": "cơn đi sần", "conducted": "con đắc tịt", "confirmation": "con phơ mê sần", "conflict": "con phờ líc", "consider": "con xi đơ", "considered": "con xi đợt", "consist": "con xít", "consortium": "con xo si âm", "construction": "con trắc sần", "construed": "con xờ trút", "consular": "con xiu lơ", "consultants": "con xăn tần", "consulted": "con xăn tịt", "contemporary": "con tem pơ re ri", "contingency": "con tin giần xi", "contract": "con trác", "contractor": "con trác tơ", "contracts": "con trác", "convenience": "con vi ni ần", "convention": "con ven sần", "corporation": "co pơ rê sần", "correct": "cơ réc", "correction": "cơ réc sần", "corrupt": "cơ rắp", "cost": "cót", "council": "cao xồ", "country": "căn tri", "credit": "cờ re đít", "crimea": "cờ rai mi a", "criteria": "cờ rai tia ri a", "critical": "cờ ri ti cồ", "cross-debarment": "cờ rốt đi ba mần", "daab": "đi ây ây bi", "damages": "đa mít", "dap": "đi ây pi", "dau": "đẩu", "data": "đây ta", "datafiles": "đây ta phai", "date": "đết", "day": "đây", "days": "đây", "deadline": "đét lai", "debarment": "đi ba mần", "debriefing": "đi bờ ri phinh", "december": "đi xem bơ", "decisions": "đi xi giần", "declaration": "đe cờ la rê sần", "defects": "đi phéc", "delay": "đi lây", "delegation": "đe li ghê sần", "delivered": "đi li vợt", "demand": "đi man", "design": "đi dai", "design-build": "đi dai biu", "designated": "đe dích nây tịt", "detailed": "đi têu", "determination": "đi tơ mi nê sần", "determine": "đi tơ min", "development": "đi ve lốp mần", "deviation": "đi vi ê sần", "deviations": "đi vi ê sần", "difficulties": "đíp phi cồ ti", "diligence": "đi li giần", "directive": "đai réc típ", "director": "đai réc tơ", "disciplinary": "đít xi pli nơ ri", "disclosure": "đít cờ lâu giơ", "discount": "đít cao", "discrepancy": "đít cờ rép pần xi", "dispute": "đít piu", "dissatisfaction": "đít xát tít phắc sần", "document": "đốc kiu mần", "documents": "đốc kiu mần", "domestic": "đơ mét tích", "drawing": "đờ ro inh", "drive": "đờ rai", "drives": "đờ rai", "dtinews": "đi ti ai niu", "due": "điu", "duplex": "điu pléc", "duty": "điu ti", "each": "ích", "edge": "ét", "edition": "ơ đi sần", "efficiency": "i phi sần xi", "e-gp": "i gi pi", "electronic": "i léc trô ních", "eligibility": "e li gi bi li ti", "elliott": "e li ợt", "email": "i meo", "employer": "em ploi ơ", "enforcement": "en pho mần", "engineer": "en gi nia", "engineering": "en gi nia rinh", "english": "inh lít", "entity": "en ti ti", "environment": "en vai rần mần", "eot": "i âu ti", "e-procurement": "i pờ rô kiu mần", "equipment": "i quíp mần", "errors": "e rơ", "escrow": "ét cờ râu", "estimate": "ét ti mết", "ethanol": "e tha non", "evaluated": "i va liu ê tịt", "evaluation": "i va liu ê sần", "event": "i ven", "examined": "ích xa min", "exceptional": "ếch xép sơ nồ", "excel": "ích xeo", "exclusive": "ích cờ lu xíp", "eximbank": "ếch xim banh", "expert": "ếch pớt", "expression": "ích pờ rét sần", "extend": "ích ten", "extended": "ích ten đít", "extension": "ích ten sần", "factory": "phéc tơ ri", "fenwick": "phen uých", "file": "phai", "final": "phai nồ", "finally": "phai nơ li", "financial": "phai nan sồ", "firms": "phơm", "first": "phớt", "fit": "phít", "flags": "phờ lác", "flycam": "phờ lai cam", "for": "pho", "force": "pho", "foreign": "pho rần", "form": "phom", "forms": "phom", "four-eyes": "pho ai", "framework": "phờ rem uớc", "frankfurt": "phờ ranh phớt", "fraud": "phờ rốt", "free": "phờ ri", "freight": "phờ rây", "frequency": "phờ ri quần xi", "from": "phờ rom", "front-end": "phờ rân en", "front-loaded": "phờ rân lâu đít", "fully": "phu li", "funds": "phăn", "gearbox": "gia bóc", "general": "gien nơ rồ", "ghella": "ghen la", "gives": "ghíp", "golden": "gâu đần", "golf": "gôn", "google": "gu gồ", "gov": "gáp", "governed": "ga vơn", "governing": "ga vơ ninh", "gross-up": "gờ rốt ắp", "group": "gờ rúp", "guarantee": "ga ran ti", "guaranteed": "ga ran tịt", "guarantees": "ga ran ti", "have": "hép", "heat": "hít", "heavy-lift": "he vi líp", "hold": "hâu", "if": "íp", "impact": "im pác", "in": "in", "including": "in cờ lu đinh", "incoterms": "in câu tơm", "individuals": "in đi vi giu ồ", "industrial": "in đát tri ồ", "ineligible": "in e li gi bồ", "informed": "in phom", "infrastructure": "in phờ ra trắc chơ", "inspection": "in péc sần", "installation": "in tơ lê sần", "institute": "in xti tút", "institution": "in xti tiu sần", "instructions": "in trắc sần", "insurance": "in su rần", "intention": "in ten sần", "interest": "in tơ rét", "interface": "in tơ phết", "international": "in tơ ne sơ nồ", "invitation": "in vi tê sần", "investment": "in vét mần", "ipad": "ai pét", "iphone": "ai phôn", "is": "ít", "issued": "i siu", "it": "ít", "item": "ai tầm", "its": "ít", "japan": "gia pan", "joint": "giôn", "key": "ki", "kick-off": "kích óp", "language": "leng guých", "lading": "lây đinh", "late": "lết", "laval": "la van", "law": "lo", "laws": "lo", "lead": "lít", "least": "lít", "legalization": "li gơ lai dê sần", "letter": "lét tơ", "level": "le vồ", "liability": "lai ơ bi li ti", "life-cycle": "lai phờ xai cồ", "likelihood": "lai cơ li hút", "limited": "li mi tịt", "limits": "li mít", "line": "lai", "list": "lít", "listing": "lít tinh", "logistics": "lô gít tích", "low": "lâu", "lowest": "lâu ít", "luatcapital": "luật ca pi tồ", "lump-sum": "lâm xâm", "machines": "mơ sin", "made": "mết", "main": "mên", "majeure": "ma giơ", "management": "ma nít mần", "manuals": "ma niu ồ", "manufacturer": "ma niu phéc chơ rơ", "material": "mơ tia ri ồ", "matrix": "mê trích", "measurement": "me giơ mần", "meeting": "mi tinh", "member": "mem bơ", "method": "me thợt", "mobifone": "mô bi phôn", "modification": "mo đi phi kê sần", "module": "mô điu", "money": "ma ni", "most": "mốt", "mutual": "miu chu ồ", "national": "ne sơ nồ", "nationals": "ne sơ nồ", "negotiation": "ni gâu si ê sần", "new": "niu", "news": "niu", "newstech": "niu téc", "no": "nâu", "no-objection": "nâu ốp giéc sần", "nominated": "no mi nê tịt", "not": "nót", "notice": "nâu tít", "notices": "nâu tít", "notification": "nâu ti phi kê sần", "number": "năm bơ", "obligation": "ốp bli ghê sần", "obstruction": "ốp trắc sần", "obtained": "ốp tên", "of": "ốp", "on": "on", "one": "oăn", "one-envelope": "oăn en vơ lốp", "open": "âu pần", "opening": "âu pần ninh", "option": "óp sần", "optional": "óp sơ nồ", "or": "o", "org": "o rơ", "origin": "o ri gin", "original": "ơ ri gi nồ", "out-of-gauge": "ao ốp ghết", "output": "ao pút", "overall": "âu vơ ron", "owner": "âu nơ", "ownership": "âu nơ síp", "pacific": "pa xi phích", "package": "pác kịt", "paid": "pết", "panel": "pa nồ", "part": "pát", "particular": "pơ tíc kiu lơ", "parties": "pa tì", "parts": "pát", "party": "pa ti", "path": "pát", "pay": "pây", "payment": "pây mần", "penalty": "pen nồ ti", "performance": "pơ pho mần", "performance-based": "pơ pho mần bết", "period": "pia ri ợt", "personnel": "pơ xơ nen", "petrochemical": "pét trâu ke mi cồ", "physical": "phi di cồ", "place": "pờ lây", "plan": "pờ lan", "plant": "pờ lan", "please": "pờ li", "policy": "po li xi", "polyester": "po li ét tơ", "post": "pốt", "power": "pao ơ", "practices": "pờ rác tít", "pre-bid": "pờ ri bít", "pre-shipment": "pờ ri síp mần", "preference": "pờ rép phơ rần", "prequalification": "pờ ri qua li phi kê sần", "prevail": "pờ ri vêu", "price": "pờ rai", "principle": "pờ rin xi pồ", "principles": "pờ rin xi pồ", "prior": "pờ rai ơ", "procurement": "pờ rô kiu mần", "procuring": "pờ rô kiu rinh", "production": "pờ rô đắc sần", "programme": "pờ râu gram", "project": "pờ rô giéc", "projects": "pờ rô giéc", "proposal": "pờ rơ pâu dồ", "provisional": "pờ rô vi giơ nồ", "public": "páp blíc", "publication": "páp bli kê sần", "purpose": "pơ pợt", "qualification": "qua li phi kê sần", "quality": "quo li ti", "quantities": "quan ti tì", "question": "quét sần", "quotations": "quâu tê sần", "railway": "rêu uây", "rate": "rết", "rated": "rê tịt", "receipt": "ri xít", "recognition": "re cốc ni sần", "records": "re cọt", "red": "rét", "refer": "ri phơ", "register": "re gít tơ", "regulations": "rê giu lê sần", "rejection": "ri giéc sần", "relieve": "ri líp", "remain": "ri mên", "representative": "rép pri den ta típ", "reprinted": "ri pờ rin tịt", "republic": "ri páp blíc", "request": "ri quét", "requested": "ri quét tịt", "requirements": "ri quai mần", "reservation": "re dơ vê sần", "reservations": "re dơ vê sần", "response": "rét pon", "responsibility": "rét pon xi bi li ti", "responsible": "rét pon xi bồ", "responsive": "rét pon xíp", "retention": "ri ten sần", "reverse": "ri vớt", "review": "ri viu", "revision": "ri vi giần", "right": "rai", "risk": "rít", "routine": "ru tin", "rules": "ru", "sanctions": "xanh sần", "sao": "sao", "scan": "xờ can", "schedule": "xờ ke điu", "schedules": "xờ ke điu", "search": "xớt", "seat": "xít", "second": "xe cần", "section": "xéc sần", "security": "xi kiu ri ti", "selection": "xơ léc sần", "serial": "xia ri ồ", "setting": "xét tinh", "settled": "xét tồ", "settlement": "xét tồ mần", "seventh": "xe vần", "shall": "seo", "sheet": "sít", "shortlist": "sót lít", "should": "sút", "signature": "xích na chơ", "silver": "xiu vơ", "similar": "xi mi lơ", "singapore": "xinh ga po", "single-stage": "xinh gồ xì tết", "site": "xai", "sixth": "xích", "socialist": "xâu sơ lít", "sole": "xâu", "source": "xo", "spare": "xì pe", "specially": "xì pe sơ li", "specialist": "xì pe sơ lít", "specific": "xì pơ xi phích", "specification": "xì pe xi phi kê sần", "specifications": "xì pe xi phi kê sần", "specified": "xì pe xi phai", "specifies": "xì pe xi phai", "standard": "xì tan đợt", "standby": "xì tan bai", "standstill": "xì tan xì tiu", "statement": "xì tết mần", "stock": "xì tốc", "strategy": "xì tra tơ gi", "sub-clauses": "xấp cờ lo", "subcontractor": "xấp con trác tơ", "subject": "xấp giéc", "submission": "xấp mi sần", "submit": "xấp mít", "submitted": "xấp mít tịt", "substance": "xấp xtần", "substantially": "xấp tan sơ li", "substitution": "xấp xti tiu sần", "sum": "xâm", "supply": "xơ plai", "supporting": "xơ po tinh", "swift": "xuýt", "system": "xít tầm", "table": "tê bồ", "taking-over": "tây kinh âu vơ", "tax": "tách", "team": "tim", "technical": "téc ni cồ", "technologies": "téc nô lô gi", "technology": "téc nô lô gi", "tender": "ten đơ", "termination": "tơ mi nê sần", "test": "tét", "tests": "tét", "that": "đát", "the": "đờ", "thedocs": "đờ đốc", "their": "đe", "this": "đít", "three": "thờ ri", "time": "tai", "times": "tai", "to": "tu", "tolerance": "to lơ rần", "trading": "tờ rây đinh", "trail": "tờ rêu", "translation": "tran lê sần", "transportation": "tran pót tê sần", "treasury": "tre giơ ri", "tribunal": "trai biu nồ", "turnkey": "tơn ki", "two": "tu", "two-envelope": "tu en vơ lốp", "two-stage": "tu xì tết", "type": "tai", "unbalanced": "ăn ba lần", "under": "ăn đơ", "unforeseeable": "ăn pho xi ơ bồ", "uniform": "iu ni phom", "unit": "iu nít", "unloaded": "ăn lâu đít", "until": "ăn tin", "use": "iu", "uzbekistan": "u dơ bê ki tan", "valid": "va lít", "validity": "va li đi ti", "value": "va liu", "variable": "ve ri ơ bồ", "variation": "ve ri ê sần", "vendor": "ven đơ", "venture": "ven chơ", "version": "vơ sần", "versions": "vơ sần", "viet": "việt", "vietnam": "việt nam", "vietnamese": "việt na mi", "vietnamnet": "việt nam nét", "vietnamplus": "việt nam plát", "visit": "vi dít", "vnexpress": "vi en ếch pờ rét", "vneid": "vi en i ai đi", "warranty": "uo rần ti", "water": "uo tơ", "we": "uy", "who": "hu", "will": "uyn", "windows": "uyn đâu", "with": "uýt", "withdrawal": "uýt đờ ro ồ", "within": "uýt đin", "witness": "uýt nét", "word": "uơt", "working": "uơ kinh", "works": "uớc", "world": "uơn", "worldbank": "uơn banh", "yellow": "ye lâu", "york": "doóc", "boq": "bi âu kiu", "cisg": "xi ai ét gi", "coi": "xi âu ai", "epc": "i pi xi", "fidic": "phi đích", "icc": "ai xi xi", "iccwbo": "ai xi xi đắp liu bi âu", "ifc": "ai ép xi", "ipf": "ai pi ép", "iso": "i xô", "isp": "ai ét pi", "oecd": "âu i xi đi", "ofac": "âu phác", "pdf": "pi đi ép", "pvtex": "pi vi téc", "sgca": "ét gi xi ây", "siac": "xi ai ây xi", "ucp": "iu xi pi", "uk": "iu kây", "un": "iu en", "uncitral": "an xi trồ", "urdg": "iu a đi gi", "www": "vê kép vê kép vê kép", "vn": "vê en"};
 var CHU='A-Za-zÀ-ỹĐđ';
+var DA_GD=false;
 function esc(s){return s.replace(/[.*+?^${}()|[\]\\\/&-]/g,'\\$&');}
 /* mã trong số hiệu văn bản */
 var MA={'NĐ':'Nghị định','CP':'Chính phủ','TT':'Thông tư','QĐ':'Quyết định','NQ':'Nghị quyết','TTg':'Thủ tướng Chính phủ',
@@ -1352,6 +1380,8 @@ var MA={'NĐ':'Nghị định','CP':'Chính phủ','TT':'Thông tư','QĐ':'Quy�
  'BNV':'Bộ Nội vụ','BNG':'Bộ Ngoại giao','BCT':'Bộ Công Thương','BXD':'Bộ Xây dựng','BTP':'Bộ Tư pháp',
  'VBHN':'Văn bản hợp nhất','VPQH':'Văn phòng Quốc hội','LQ':'luật','UBND':'Ủy ban nhân dân','CTN':'Chủ tịch nước',
  'L':'Lệnh','HĐTP':'Hội đồng Thẩm phán','TANDTC':'Tòa án nhân dân tối cao','UBTVQH':'Ủy ban Thường vụ Quốc hội'};
+var CHU_CAI={A:'a',B:'bê',C:'xê',D:'đê',E:'e',F:'ép',G:'giê',H:'hát',I:'i',J:'gi',K:'ca',L:'lờ',M:'em',N:'en',O:'ô',P:'pê',Q:'qui',R:'rờ',S:'ét',T:'tê',U:'u',V:'vê',W:'vê kép',X:'ích',Y:'i',Z:'dét'};
+function danhVan(k){return k.split('').map(function(c){return CHU_CAI[c]||c;}).join(' ');}
 function bo0(s){return String(+s);}
 function docMa(ma){return ma.split('-').map(function(p){var m=p.match(/^(QH|UBTVQH)(\d+)$/);if(m)return (m[1]==='QH'?'Quốc hội':'Ủy ban Thường vụ Quốc hội')+' khóa '+m[2];return MA[p]||p;}).join(' ');}
 /* từ điển viết tắt: bung lồng nhau một lần */
@@ -1360,6 +1390,7 @@ var RE_VT=new RegExp('(^|[^'+CHU+'0-9])('+KHOA.map(esc).join('|')+')(?=$|[^'+CHU
 function bungVT(s){return s.replace(RE_VT,function(_,a,k){return a+VT[k];});}
 KHOA.forEach(function(k){VT[k]=bungVT(VT[k]);});
 var KHOA_EN=Object.keys(EN).concat(GIU).sort(function(a,b){return b.length-a.length;});
+var GIU_SET={};GIU.concat(Object.keys(EN)).forEach(function(k){GIU_SET[k]=1;});
 var RE_EN=new RegExp('(^|[^'+CHU+'0-9])('+KHOA_EN.map(esc).join('|')+')(?=$|[^'+CHU+'0-9])','g');
 /* La Mã */
 var LM={I:1,II:2,III:3,IV:4,V:5,VI:6,VII:7,VIII:8,IX:9,X:10,XI:11,XII:12};
@@ -1395,6 +1426,8 @@ function danhDauAnh(t){var w=t.split(/(\s+)/);var ra=[],i=0;
 function chuanHoaViet(t){
  /* ký hiệu */
  t=t.replace(/[®™©]/g,'').replace(/±/g,' cộng trừ ').replace(/≥/g,' lớn hơn hoặc bằng ').replace(/≤/g,' nhỏ hơn hoặc bằng ').replace(/·/g,', ').replace(/§/g,' mục ');
+ /* số hiệu tiêu chuẩn: QCVN 01:2021/BXD, ISO 9001:2015 */
+ t=t.replace(/\b(\d{1,5}):(\d{4})\/([A-ZĐ][A-ZĐa-z]*)/g,function(_,a,b,c){return bo0(a)+' năm '+b+' '+(VT[c]||c);}).replace(/\b(\d{1,5}):(\d{4})\b/g,function(_,a,b){return a+' năm '+b;});
  /* số hiệu văn bản: 178/2021/NĐ-CP, 22/2023/QH15, 01/VBHN-VPQH */
  t=t.replace(/\b(\d{1,4})\/(\d{4})\/([A-ZĐ][A-Za-zĐđ0-9]*(?:-[A-ZĐ][A-Za-zĐđ0-9]*)*)/g,function(_,s,n,m){return bo0(s)+', '+n+', '+docMa(m);});
  t=t.replace(/\b(\d{1,4})\/((?:VBHN|NĐ|QĐ|TT|NQ|L)-[A-Za-zĐđ0-9-]+)/g,function(_,s,m){return bo0(s)+', '+docMa(m);});
@@ -1417,7 +1450,7 @@ function chuanHoaViet(t){
  t=t.replace(/\bQT[-.\s]?\s?(\d+)/g,function(_,n){return 'Vụ quốc tế '+bo0(n);});
  t=t.replace(/\bFAQ[-.]([A-Z])[-.](\d+)/g,function(_,k,n){return 'Câu hỏi '+k+' '+bo0(n);});
  t=t.replace(/\bPL[.\s]?(\d)\b/g,'Phụ lục $1').replace(/\bGP(\d)\b/g,'nguyên tắc vàng $1').replace(/\bCh\.?\s?0?(\d+)\b/g,'Chương $1');
- t=t.replace(/\b(Chương|Mục|Phần|Phụ lục|quý|Quý)\s+(I{1,3}|IV|V|VI{1,3}|IX|X|XI{0,2})\b/g,function(_,a,r){return a+' '+(LM[r]||r);});
+ t=t.replace(/\b(Chương|chương|Mục|mục|Phần|phần|Phụ lục|phụ lục|quý|Quý)\s+(I{1,3}|IV|V|VI{1,3}|IX|X|XI{0,2})\b/g,function(_,a,r){return a+' '+(LM[r]||r);});
  t=t.replace(/\bThS\.\s?/g,'Thạc sĩ ').replace(/\bTS\.\s?/g,'Tiến sĩ ').replace(/\bPGS\.\s?/g,'Phó Giáo sư ');
  t=t.replace(/\bv(\d+)\.(\d+)\b/g,'phiên bản $1 chấm $2');
  /* chữ viết tắt có ký tự đặc biệt trước khi xử lý gạch chéo */
@@ -1428,13 +1461,22 @@ function chuanHoaViet(t){
   var ds=tr.split(/\s*,\s*/);return ds.every(function(x){return x&&truoc.indexOf(x)>=0;})?'':m0;});
  /* gạch chéo giữa chữ */
  t=t.replace(new RegExp('(['+CHU+'0-9])\\/(?=['+CHU+'])','g'),'$1 hoặc ');
+ /* mã gói thầu: TB-01, EPC-03, XL-02 -> đánh vần chữ + số */
+ t=t.replace(/\b(TB|EPC|XL|HH|TV|PC|EP|EC|PK|CP)-(\d+)\b/g,function(_,a,n){return danhVan(a)+' '+bo0(n);});
+ t=t.replace(/([Kk]hóa)\s+QH(\d+)\b/g,'$1 $2').replace(/\bQH(\d+)\b/g,'Quốc hội khóa $1');
  /* viết tắt */
  t=bungVT(t);
+ /* chữ viết tắt lạ còn lại (PVN, PDF, GMT…): đọc từng chữ cái kiểu Việt */
+ t=t.replace(/(^|[^A-Za-z0-9\/\-À-ỹ])([A-Z]{2,4})(?=$|[^A-Za-z0-9\/\-À-ỹ])/g,function(m0,a,k){if(LM[k]||GIU_SET[k]||/^(I{1,3}|IV|VI{0,3}|IX|XI{0,3})$/.test(k))return m0;return a+danhVan(k);});
  /* số mục 1.2.3 (không đụng số có dấu chấm hàng nghìn) */
  t=t.replace(/\b\d+(?:\.\d{1,2})+\b(?!\.\d)/g,function(m){return m.split('.').join(' chấm ');});
  /* gạch nối */
  t=t.replace(/(\d)\s*[–—]\s*(\d)/g,'$1 đến $2').replace(/\s[–—]\s/g,', ').replace(/[–—]/g,', ');
  t=t.replace(/\b([A-ZĐ]{1,6})-(\d)/g,'$1 $2');
+ /* "Quy" (Quy định, Quy chế): một số giọng đọc thành "Qờ"; viết theo lối cũ "qui", đọc giống hệt */
+ t=t.replace(/(^|[^A-Za-zÀ-ỹĐđ])([Qq])uy(?![A-Za-zÀ-ỹĐđ])/g,function(_,a){return a+'qui';});
+ /* "(giả định)": chỉ đọc lần đầu trong một lượt nghe */
+ t=t.replace(/\s*\(\s*giả định\s*\)/g,function(m){if(DA_GD)return '';DA_GD=true;return ' (giả định)';});
  t=t.replace(/\s+([,.;:])/g,'$1').replace(/([,.;:])(\s*,)+/g,'$1').replace(/^\s*,\s*/,'').replace(/\s{2,}/g,' ');
  return t;}
 /* tên giả định trong sách: đọc theo phiên âm tiếng Việt */
@@ -1460,7 +1502,7 @@ function tuPA(w){var l=w.toLowerCase().replace(/['’]s$/,'');if(PA[l])return PA
  if(/s$/.test(l)&&PA[l.slice(0,-1)])return PA[l.slice(0,-1)];return w;}
 function phienAm(t){t=t.replace(/([A-Za-z0-9])\.(?=[A-Za-z])/g,'$1 chấm ').replace(/&/g,' en ').replace(/\//g,' ');
  return t.replace(/[A-Za-z][A-Za-z'’-]*[A-Za-z]|[A-Za-z]/g,tuPA).replace(/\s{2,}/g,' ');}
-return {tach:tach,chuanHoaViet:chuanHoaViet,phienAm:phienAm};
+return {moi:function(){DA_GD=false;},tach:tach,chuanHoaViet:chuanHoaViet,phienAm:phienAm};
 })();
 
 var D=document,W=window,MOBI=D.documentElement.getAttribute('data-che-do')==='mobile';try{if(W.top!==W.self)D.documentElement.classList.add('trong-khung');}catch(e){D.documentElement.classList.add('trong-khung');}
@@ -1482,13 +1524,13 @@ function cat(t){var ra=[];var cau=t.replace(/([.!?;:])\s+/g,'$1\u0003').split('\
  cau.forEach(function(c){if((bo+' '+c).length<=200){bo+=(bo?' ':'')+c;}else{day(bo);bo=c;}});day(bo);return ra;}
 function khoi(goc,hienThoi){var ds=$$(SEL,goc);if(goc.matches&&goc.matches(SEL))ds.unshift(goc);
  return ds.filter(function(el){if(el.closest('.khong-doc'))return false;if(el.tagName!=='TR'&&el.parentElement&&el.parentElement.closest('tr'))return false;if(hienThoi&&!hien(el))return false;return true;});}
-function hangDoi(ds){var q=[];ds.forEach(function(el){var t=sach(chuRieng(el));if(!/[0-9A-Za-zÀ-ỹ]/.test(t))return;var ph;try{ph=DTN.tach(t);}catch(e){ph=[{t:t,en:false}];}
+function hangDoi(ds){var q=[];try{DTN.moi();}catch(e){}ds.forEach(function(el){var t=sach(chuRieng(el));if(!/[0-9A-Za-zÀ-ỹ]/.test(t))return;var ph;try{ph=DTN.tach(t);}catch(e){ph=[{t:t,en:false}];}
  var da=laDaNgu();ph.forEach(function(p){var t=p.t;if(p.en&&!da){try{t=DTN.phienAm(t);}catch(e){}}cat(t).forEach(function(c){if(/[0-9A-Za-zÀ-ỹ]/.test(c))q.push({t:c,el:el});});});});return q;}
 function laDaNgu(){return !!(S.giong&&/Multilingual|Đa ngôn ngữ/i.test(S.giong.name||''));}
 /* ---------- giọng ---------- */
 function chonGiong(){if(!SS)return;try{var vs=SS.getVoices()||[];var vi=vs.filter(function(v){return /^vi([-_]|$)/i.test(v.lang||'');});
  vi.sort(function(a,b){function d(v){var n=v.name||'';return (/HoaiMy|NamMinh/i.test(n)?0:/Google/i.test(n)?1:/Natural|Online/i.test(n)?2:3);}return d(a)-d(b);});
- var da=vs.filter(function(v){return /Multilingual/i.test(v.name||'');});var ds=vi.concat(da);var luu='';try{luu=W.localStorage.getItem('dtqt-giong')||'';}catch(e){}
+ var ds=vi;var luu='';try{luu=W.localStorage.getItem('dtqt-giong')||'';}catch(e){}
  S.giong=ds.filter(function(v){return v.name===luu;})[0]||vi[0]||null;S.dsGiong=ds;veChonGiong();var en=vs.filter(function(v){return /^en([-_]|$)/i.test(v.lang||'');});
  en.sort(function(a,b){function d(v){var n=v.name||'',l=v.lang||'';return (/Google/i.test(n)?0:/Natural|Online|Samantha|Daniel|Karen/i.test(n)?1:2)+(/en[-_]US/i.test(l)?0:/en[-_]GB/i.test(l)?0.5:1);}return d(a)-d(b);});S.giongEn=en[0]||null;var tt=$('.tts-tt');if(tt)tt.textContent=S.giong?('Giọng: '+S.giong.name):'';var c=$('#tts-canh');if(c&&vs.length)c.hidden=!!S.giong;}catch(e){}}
 function tenNgan(v){return (v.name||'').replace(/\s*[-–(].*$/,'').replace(/^Microsoft\s+/,'')+(/Multilingual/i.test(v.name||'')?' (đa ngôn ngữ)':'');}
@@ -1496,7 +1538,7 @@ function veChonGiong(){var sel=$('#tts-giong');if(!sel||!S.dsGiong)return;sel.in
 function danhDau(el){if(S.el&&S.el!==el)S.el.classList.remove('dang-doc');S.el=el;if(!el)return;el.classList.add('dang-doc');
  try{var r=el.getBoundingClientRect();var tren=thanhTren();var duoi=MOBI?80:10;if(r.top<tren||r.bottom>W.innerHeight-duoi)cuonToi(el);}catch(e){}}
 function noi(){if(!S.dang||S.tam||!SS)return;if(S.i>=S.q.length){dung();return;}var m=S.q[S.i];danhDau(m.el);
- var tok=++S.tok;try{var u=new SpeechSynthesisUtterance(m.t);u.lang=(S.giong&&S.giong.lang)||'vi-VN';if(S.giong)u.voice=S.giong;u.rate=S.toc;
+ var tok=++S.tok;try{var u=new SpeechSynthesisUtterance(m.t);u.lang='vi-VN';if(S.giong)u.voice=S.giong;u.rate=S.toc;
  u.onend=function(){if(tok!==S.tok)return;S.i++;noi();};
  u.onerror=function(ev){if(tok!==S.tok)return;if(ev&&(ev.error==='interrupted'||ev.error==='canceled'))return;S.i++;setTimeout(noi,50);};
  SS.speak(u);}catch(e){S.i++;setTimeout(noi,50);}}

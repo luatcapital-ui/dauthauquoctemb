@@ -229,6 +229,33 @@ table.the-bang td[data-nhan]::before{color:var(--vang-dam)}
 html.trong-khung body{padding-bottom:16px}html.trong-khung .duoi{display:none}
 
 .doc.doc-chu{min-height:40px;width:auto;height:auto;font-size:.9rem;padding:.25em .9em}
+/* Công cụ chọn hình thức */
+.cc-form fieldset{border:1px solid var(--ke);border-radius:10px;padding:.6em .9em .8em;margin:0 0 .9em;background:#fff}
+.cc-form legend{font-weight:bold;color:var(--nau);padding:0 .3em}
+.cc-form label{display:block;margin:.45em 0}
+.cc-form select,.cc-form input[type=text],.cc-form input[type=date]{display:block;width:100%;max-width:560px;min-height:40px;margin-top:.2em;font:inherit;padding:.3em .5em;border:1px solid #b9b0a7;border-radius:6px;background:#fff}
+.cc-form .cc-r,.cc-form .cc-ck{display:flex;gap:.5em;align-items:flex-start;text-align:left}
+.cc-form .cc-ck input,.cc-form .cc-r input{margin-top:.3em;min-width:18px;min-height:18px}
+.cc-form .cc-ck small{display:block;color:var(--xam)}
+.cc-form .cc-con{margin-left:1.6em}
+.cc-vd .nut{margin:0 .3em .4em 0;font-size:.88rem;min-height:34px;padding:.2em .7em}
+.cc-tom{border:2px solid var(--nau);border-radius:12px;padding:.8em 1em;background:#fbf8f2;margin:.4em 0 1em}
+.cc-nhan{font-size:.85rem;text-transform:uppercase;letter-spacing:.04em;color:var(--xam);margin:0 0 .4em;text-align:left}
+.cc-dong{display:flex;gap:.8em;margin:.25em 0;text-align:left}.cc-dong span{min-width:6.5em;color:var(--xam)}
+.cc-ly{font-style:italic}
+.cc-bang{display:grid;gap:.5em}
+.cc-ht{border:1px solid var(--ke);border-left:5px solid #9aa39d;border-radius:8px;padding:.45em .7em;background:#fff}
+.cc-ht p{margin:.15em 0}
+.cc-ht.cc-ok{border-left-color:#2f7d4f}.cc-ht.cc-xem{border-left-color:#c99a45}.cc-ht.cc-khong{border-left-color:#b5463a;opacity:.8}
+.cc-ht.cc-chon{box-shadow:0 0 0 2px #c99a45 inset;background:#fffaf0}
+.cc-tt{font-size:.82rem;color:var(--xam)}
+.cc-cc{font-size:.9rem;color:#3d3a36}
+.cc-nguon{font-size:.8rem;color:var(--xam)}
+.cc-luu{background:#f3f1ee;border-radius:6px;padding:.4em .6em}
+.cc-canh{background:#fbe8e4;border-left:4px solid #b5463a;border-radius:6px;padding:.4em .6em}
+/* Căn đều chữ (justify) cho toàn bộ thân văn */
+p,li,dd,blockquote,td,.phu,.the p,.hs-muc p{text-align:justify;text-justify:inter-word;-webkit-hyphens:none;hyphens:none;word-spacing:normal}
+.chan,.chan p,.bia,.bia p,.sodo,.sodo p,.bao-cho,.bao-cho p,.luong .mui,th,td.giua{text-align:center}
 </style>
 </head>
 <body>
@@ -241,7 +268,7 @@ html.trong-khung body{padding-bottom:16px}html.trong-khung .duoi{display:none}
 <span class="tts-tt" aria-live="polite"></span>
 </div>
 <div class="khung">
-<header class="dau"><p class="ten-sach">Sổ tay công tác đấu thầu mua sắm quốc tế · Hãng Luật Capital · v1.0</p><h1 id="dau-trang">Chương 4. Kế hoạch tổng thể, chia gói và kế hoạch lựa chọn nhà thầu</h1></header>
+<header class="dau"><p class="ten-sach">Sổ tay công tác đấu thầu mua sắm quốc tế · Hãng Luật Capital · v1.1</p><h1 id="dau-trang">Chương 4. Kế hoạch tổng thể, chia gói và kế hoạch lựa chọn nhà thầu</h1></header>
 <p id="tts-canh" class="tts-canh khong-doc" hidden>Máy này chưa có giọng đọc tiếng Việt nên nút đọc to chưa dùng được. Hãy mở trang bằng Chrome hoặc Edge. Trên Windows: Cài đặt › Thời gian và ngôn ngữ › Giọng nói › Thêm giọng › Tiếng Việt. Trên Android: Cài đặt › Hệ thống › Ngôn ngữ › Đầu ra chuyển văn bản thành giọng nói › Công cụ của Google › cài dữ liệu giọng nói tiếng Việt. Trên iPhone, iPad: Cài đặt › Trợ năng › Nội dung được đọc › Giọng nói › Tiếng Việt.</p>
 <main>
 <details class="muc-luc khong-doc" id="muc-luc"><summary>Mục lục chương</summary><ul><li><a href="#s4-1">4.1. Chiến lược mua sắm cho dự án</a></li><li><a href="#s4-2">4.2. Chia gói: thiết bị riêng, xây lắp riêng hay gộp EPC; chia phần</a></li><li><a href="#s4-3">4.3. Hình thức và phương thức lựa chọn nhà thầu; khi nào sơ tuyển</a></li><li><a href="#s4-4">4.4. Chọn loại hợp đồng: trọn gói, đơn giá điều chỉnh, hỗn hợp</a></li><li><a href="#s4-5">4.5. Lập tiến độ ngược từ ngày ký hợp đồng; hiệu lực HSDT đủ dài</a></li><li><a href="#s4-6">4.6. Nội dung, trình, thẩm định, phê duyệt Kế hoạch tổng thể và KHLCNT</a></li><li><a href="#s4-7">4.7. Chỉ định thầu và lựa chọn nhà thầu trong trường hợp đặc biệt</a></li><li><a href="#c04-m1">Không được nhầm</a></li><li><a href="#c04-m2">Việc phải làm ngay</a></li><li><a href="#c04-m3">Checklist chương</a></li><li><a href="#c04-m4">Dành cho lãnh đạo</a></li><li><a href="#c04-m5">Tóm tắt 10 dòng</a></li><li><a href="#c04-m6">Tự kiểm tra</a></li></ul></details>
@@ -249,22 +276,23 @@ html.trong-khung body{padding-bottom:16px}html.trong-khung .duoi{display:none}
 <div class="hop-nhan">
 Khối mở chương
 </div>
-<p><strong>Mục tiêu:</strong> lập chiến lược mua sắm, chia gói, chọn hình thức, phương thức, loại hợp đồng, lịch ngược. Trình, phê duyệt kế hoạch lựa chọn nhà thầu (KHLCNT) đúng thẩm quyền; sàng lọc đề xuất chỉ định thầu.<br/>
-<strong>Ai dùng:</strong> Phòng Mua sắm lập; Ban Quản lý dự án Nhà máy Alpha (Ban QLDA), Ban Pháp chế, tổ thẩm định kiểm tra; Tổng giám đốc (TGĐ) trình; Hội đồng thành viên (HĐTV) duyệt.<br/>
-<strong>Dùng khi nào:</strong> Khâu 1 Kế hoạch, từ quyết định đầu tư đến khi duyệt KHLCNT; khi điều chỉnh KHLCNT hoặc có đề xuất chỉ định thầu.<br/>
+<p><strong>Mục tiêu:</strong> lập chiến lược mua sắm, chia gói, chọn hình thức, phương thức, loại hợp đồng, lịch ngược. Trình, phê duyệt kế hoạch lựa chọn nhà thầu (KHLCNT) đúng thẩm quyền; sàng lọc đề xuất chỉ định thầu và các hình thức không cạnh tranh của Quy chế.<br/>
+<strong>Ai dùng:</strong> Đơn vị mua sắm lập: Ban Quản lý dự án Cảng Alpha giai đoạn 2 (Ban QLDA) với TB-01, EPC-03; Phòng Kế hoạch Đầu tư với XL-02. Phòng Kỹ thuật – Công nghệ (phòng Nghiệp vụ) chủ trì tờ trình. Ba phòng chức năng kiểm tra. Tổng Giám đốc (TGĐ) duyệt.<br/>
+<strong>Dùng khi nào:</strong> Khâu 1 Kế hoạch, từ kế hoạch đầu tư, mua sắm năm đến khi duyệt KHLCNT. Khi điều chỉnh KHLCNT, khi có đề xuất giao thẳng.<br/>
 <strong>Đầu ra cần đạt:</strong> <a class="bm" href="https://drive.google.com/file/d/1d74tK8y4ANjkdwj_9XvZkh_k9DtcqEWy/view" target="_blank">BM-02</a>, <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>, <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a> (KHLCNT kèm thẻ gói thầu, lịch ngược, sổ rủi ro) được duyệt trước khi phát hành hồ sơ; <a class="bm" href="https://drive.google.com/file/d/1AqVj8ByxtQ8KI-UYIC_iqvKrtoK4lmjn/view" target="_blank">BM-03</a> Phần B đạt.<br/>
 <strong>Biểu mẫu liên quan:</strong> <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a> đến <a class="bm" href="https://drive.google.com/file/d/1UXETRtKE2evHSJMnggANtcL7PpKRWkXq/view" target="_blank">BM-07</a>, <a class="bm" href="https://drive.google.com/file/d/1PkDbgQmyd-xPnFTZyRnIrfwvoF61XEUm/view" target="_blank">BM-13</a>, <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>, <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>.<br/>
-<strong>Khung pháp lý tại thời điểm ví dụ:</strong> Đang có hiệu lực (KHLCNT duyệt 02/02/2027): Luật Đấu thầu; Bộ luật Hình sự 2015; Quy chế TCT Alpha (giả định). Nghị định 214/2025/NĐ-CP (được sửa đổi, bổ sung bởi NĐ 165/2026, NĐ 170/2026 và NĐ 349/2026; VBHN 36/2026/VBHN-NĐ-BTC). · Chỉ tham chiếu: điều Luật, NĐ 214 không chọn áp dụng; TT 79/2025/TT-BTC; FIDIC 2017; Ngân hàng Thế giới. · Dự kiến thay đổi (chưa có toàn văn chính thức): Luật Đấu thầu (sửa đổi), Bộ luật Hình sự (sửa đổi), theo thông tin đang được công bố có hiệu lực 01/3/2027. Quy chế sửa đổi (giả định) cũng vậy.</p>
+<strong>Khung pháp lý tại thời điểm ví dụ:</strong> Đang có hiệu lực (KHLCNT duyệt 02/02/2027): Luật Đấu thầu; Bộ luật Hình sự 2015; Quy chế đầu tư, mua sắm của TCT Alpha. Quy chế là dự thảo v02, hiệu lực từ 01/01/2026 (giả định của ví dụ). Nghị định 214/2025/NĐ-CP (được sửa đổi, bổ sung bởi NĐ 165/2026, NĐ 170/2026 và NĐ 349/2026; VBHN 36/2026/VBHN-NĐ-BTC). · Chỉ tham chiếu: điều Luật, NĐ 214 mà Quy chế không tự quy định; TT 79/2025/TT-BTC; FIDIC 2017; Ngân hàng Thế giới. · Dự kiến thay đổi (chưa có toàn văn chính thức): Luật Đấu thầu (sửa đổi), Bộ luật Hình sự (sửa đổi), theo thông tin đang được công bố có hiệu lực 01/3/2027.</p>
 </div>
-<p><strong>Ví dụ xuyên suốt.</strong> Tổng công ty Công nghiệp Alpha – Công ty trách nhiệm hữu hạn một thành viên (TCT Alpha) là doanh nghiệp nhà nước (DNNN). Dự án Nhà máy Alpha (tổng mức đầu tư 9.200 tỷ đồng) không dùng vốn ngân sách nhà nước (NSNN). TCT Alpha lựa chọn nhà thầu theo Quy chế lựa chọn nhà thầu của TCT Alpha (quy định nội bộ giả định, không phải quy định pháp luật). Các lần sau ghi <em>Điều x Quy chế TCT Alpha (giả định)</em>.</p>
+<p><strong>Ví dụ xuyên suốt.</strong> Công ty trách nhiệm hữu hạn một thành viên Tổng công ty Alpha (TCT Alpha; Alpha Port Corporation) là doanh nghiệp nhà nước (DNNN). Nhà nước nắm 100% vốn điều lệ. TCT tổ chức theo mô hình Chủ tịch công ty: Chủ tịch TCT, TGĐ, Kiểm soát viên. Chủ sở hữu là Bộ chủ quản. Dự án Cảng Alpha giai đoạn 2 (bến container nước sâu và hệ thống năng lượng tự dùng; tổng mức đầu tư 9.200 tỷ đồng) không dùng vốn ngân sách nhà nước (NSNN). TCT Alpha lựa chọn nhà thầu theo Quy chế đầu tư, mua sắm của TCT Alpha (10 chương, 51 điều; Chủ tịch TCT ban hành). Các lần sau ghi <em>Điều x Quy chế TCT Alpha</em> hoặc <em>Điều x Quy chế</em>.</p>
 <p><strong>Văn bản.</strong> <em>Luật Đấu thầu</em> là Luật Đấu thầu số 22/2023/QH15 (Văn bản hợp nhất số 74/VBHN-VPQH ngày 25/3/2026), còn hiệu lực đến hết 28/02/2027. <em>NĐ 214</em> là Nghị định 214/2025/NĐ-CP ngày 04/8/2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà thầu. Nghị định này được sửa đổi, bổ sung bởi Nghị định 165/2026/NĐ-CP, Nghị định 170/2026/NĐ-CP và Nghị định 349/2026/NĐ-CP (Văn bản hợp nhất số 36/2026/VBHN-NĐ-BTC ngày 23/9/2026). Điều khoản đã bị sửa chỉ được diễn đạt. <em>BLHS 2015</em> là Bộ luật Hình sự số 100/2015/QH13 (Văn bản hợp nhất số 135/VBHN-VPQH ngày 05/9/2025).</p>
 <p>Quốc hội đã thông qua <em>Luật Đấu thầu (sửa đổi)</em> ngày 21/11/2026. Theo thông tin đang được công bố, luật có hiệu lực từ 01/3/2027. Nội dung điều khoản chỉ viết theo thông tin đang được công bố; chưa thể kết luận cho đến khi có toàn văn chính thức. Văn bản áp dụng theo thời điểm từng sự kiện: xem 2.10 (Ma trận áp dụng pháp luật theo thời gian).</p>
-<p><strong>Nhãn.</strong> Theo điểm d khoản 7 Điều 3 Luật Đấu thầu, DNNN không sử dụng vốn NSNN tự quyết định việc lựa chọn nhà thầu. Việc này phải bảo đảm công khai, minh bạch, hiệu quả, trách nhiệm giải trình (xem 2.2). Nhãn <em>Quy định bắt buộc</em> chỉ dùng cho quy định áp dụng trực tiếp với TCT Alpha, như điểm d khoản 7 Điều 3 hoặc luật chung như BLHS. Điều Luật, NĐ 214 mà Quy chế <em>chọn áp dụng</em> (danh sách ở Phụ lục 1 của Quy chế, xem 2.2.3) ràng buộc TCT Alpha qua Quy chế. Đoạn nói về các điều đó mang nhãn <em>Quy định nội bộ giả định</em>, như mọi điều của Quy chế. Điều chỉ <em>tham chiếu</em> là chuẩn để so. Các nhãn khác: <em>Khuyến nghị thực hành</em>, <em>Thông lệ quốc tế</em>, <em>Vấn đề chưa có kết luận</em> (luôn có bốn ý).</p>
+<p><strong>Nhãn.</strong> Theo điểm d khoản 7 Điều 3 Luật Đấu thầu, DNNN không sử dụng vốn NSNN tự quyết định việc lựa chọn nhà thầu. Việc này phải bảo đảm công khai, minh bạch, hiệu quả, trách nhiệm giải trình (xem 2.2). Nhãn <em>Quy định bắt buộc</em> chỉ dùng cho quy định áp dụng trực tiếp với TCT Alpha. Nhãn <em>Quy định nội bộ giả định</em> dùng cho quy định trong Quy chế đầu tư, mua sắm của TCT Alpha (dự thảo v02) dùng làm ví dụ. Quy chế không có phụ lục điều chọn áp dụng. Quy chế dẫn <em>pháp luật về đấu thầu</em> ở khoản 3 Điều 21, 25, 26, Điều 27, khoản 1 Điều 29; ở các chỗ đó luật áp dụng qua Quy chế. Chỗ Quy chế không quy định, luật là chuẩn tham chiếu. Nội dung KHLCNT, HSMT, hợp đồng do TGĐ duyệt của ví dụ cũng mang nhãn <em>Quy định nội bộ giả định</em>. Các nhãn khác: <em>Khuyến nghị thực hành</em>, <em>Thông lệ quốc tế</em>, <em>Vấn đề chưa có kết luận</em> (luôn có bốn ý). Đề xuất sửa Quy chế: xem PL7 phần B.</p>
 <p><strong>Viết tắt:</strong></p>
 <ul>
 <li>hồ sơ mời thầu (HSMT), hồ sơ dự thầu (HSDT), hồ sơ mời sơ tuyển (HSMST);</li>
 <li>Bảng tiên lượng mời thầu (BoQ), Yêu cầu của Chủ đầu tư (ER);</li>
-<li>thư tín dụng (L/C), Hệ thống mạng đấu thầu quốc gia (HTMĐTQG).</li>
+<li>thư tín dụng (L/C), Hệ thống mạng đấu thầu quốc gia (HTMĐTQG);</li>
+<li>cẩu giàn bờ (STS), cẩu khung bánh lốp chạy điện (e-RTG).</li>
 </ul>
 <div class="hop thuatngu">
 <div class="hop-nhan">
@@ -355,8 +383,8 @@ Thuật ngữ
 </tr>
 </tbody>
 </table></div>
-<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 22 Quy chế TCT Alpha (giả định): dự án có gói từ 1.000 tỷ đồng phải lập kế hoạch tổng thể. Mô hình là Điều 17 NĐ 214. Hai điều trong bảng là chuẩn tham chiếu.</p>
-<p><strong class="nhan nhan-tl">Thông lệ quốc tế.</strong> Đoạn 1.3 Quy định mua sắm của Ngân hàng Thế giới (WB) cho bên vay tài trợ dự án đầu tư (IPF) nêu các nguyên tắc cốt lõi. Bản dùng: Procurement Regulations for IPF Borrowers (Seventh Edition, 9/2025; tham khảo). Trong đó có giá trị đồng tiền (value for money) và phù hợp mục đích (fit for purpose).</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Bước trước chiến lược: Dự án phải có trong kế hoạch đầu tư, mua sắm hằng năm do Chủ tịch TCT duyệt. Phát sinh ngoài kế hoạch phải được Người có thẩm quyền duyệt trước (khoản 1 Điều 4 Quy chế TCT Alpha). Quy chế chỉ nhắc kế hoạch tổng thể <em>được duyệt (nếu có)</em> (điểm b khoản 1 Điều 18); không quy định khi nào lập, ai duyệt. Hai điều trong bảng là chuẩn tham chiếu.</p>
+<p><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Dự án có gói quốc tế lớn như ba gói nên lập kế hoạch tổng thể. Người duyệt nên là TGĐ, cùng cấp duyệt KHLCNT (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 1; xem 3.2).</p>
 <p><strong>Người chịu trách nhiệm.</strong></p>
 <div class="cuon"><table class="the-bang">
 <colgroup>
@@ -375,21 +403,27 @@ Thuật ngữ
 </thead>
 <tbody>
 <tr class="odd">
-<td>Đề xuất lập kế hoạch tổng thể; gom dữ liệu dự án</td>
-<td>Ban QLDA</td>
-<td>Phòng Mua sắm</td>
-<td>TGĐ trình HĐTV</td>
+<td>Đưa Dự án vào kế hoạch đầu tư, mua sắm năm</td>
+<td>Phòng Kỹ thuật – Công nghệ (phòng Nghiệp vụ)</td>
+<td>Phòng Kế hoạch Đầu tư tổng hợp</td>
+<td>Chủ tịch TCT (khoản 1 Điều 4 Quy chế)</td>
 </tr>
 <tr class="even">
+<td>Đề xuất lập kế hoạch tổng thể; gom dữ liệu dự án</td>
+<td>Ban QLDA</td>
+<td>Phòng Kế hoạch Đầu tư</td>
+<td>TGĐ (khuyến nghị; Quy chế không quy định)</td>
+</tr>
+<tr class="odd">
 <td>Tham vấn thị trường; sổ rủi ro; chiến lược</td>
-<td>Phòng Mua sắm</td>
-<td>Phòng Kỹ thuật – Công nghệ; Ban Pháp chế</td>
-<td>Cùng kế hoạch tổng thể (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>)</td>
+<td>Đơn vị mua sắm (Ban QLDA; Phòng Kế hoạch Đầu tư với XL-02)</td>
+<td>Phòng Kỹ thuật – Công nghệ; Phòng Pháp chế</td>
+<td>Cùng kế hoạch tổng thể</td>
 </tr>
 </tbody>
 </table></div>
 <p><strong>Trình tự.</strong></p>
-<p><strong>Bước 1. Gom đầu vào:</strong> báo cáo nghiên cứu khả thi hoặc quyết định đầu tư; thiết kế cơ sở; tổng mức đầu tư, cơ cấu vốn, tiến độ tổng; thiết bị chính, giấy phép. Lấy cả điều kiện của hợp đồng tín dụng về mua sắm, bảo lãnh, bảo hiểm. Tài liệu thiếu ghi vào sổ rủi ro.</p>
+<p><strong>Bước 1. Gom đầu vào.</strong> Dự án trên 20 tỷ đồng phải lập báo cáo nghiên cứu khả thi (BCNCKT; khoản 1 Điều 10 Quy chế). Gom BCNCKT hoặc quyết định đầu tư; thiết kế cơ sở; tổng mức đầu tư, cơ cấu vốn, tiến độ tổng; thiết bị chính, giấy phép. Lấy cả điều kiện của hợp đồng tín dụng về mua sắm, bảo lãnh, bảo hiểm. Tài liệu thiếu ghi vào sổ rủi ro.</p>
 <p><strong>Bước 2. Phân tích năng lực của TCT.</strong> Đã quản lý hợp đồng FIDIC chưa? Ban QLDA quản lý được bao nhiêu giao diện? Đã có Kỹ sư (Engineer) hoặc Đại diện Chủ đầu tư (Employer’s Representative) chưa? <strong class="nhan nhan-tl">Thông lệ quốc tế.</strong> FIDIC Red, Yellow dùng Kỹ sư do Chủ đầu tư chỉ định; FIDIC Silver dùng Đại diện Chủ đầu tư (xem 14.3). <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Năng lực yếu thì nên gộp nhiều hơn; mạnh thì tách để tăng cạnh tranh.</p>
 <p><strong>Bước 3. Tham vấn thị trường.</strong> Gửi thư hỏi thông tin kèm bảng câu hỏi chung cho mọi hãng (<a class="bm" href="https://drive.google.com/file/d/1UXETRtKE2evHSJMnggANtcL7PpKRWkXq/view" target="_blank">BM-07</a>, xem 5.3). Gặp hãng thì đi ít nhất hai cán bộ, có biên bản. Tra danh sách cấm, lệnh trừng phạt từ đầu, cả thầu phụ chủ chốt (xem 3.8).</p>
 <p><strong>Bước 4. Lập sổ rủi ro mua sắm.</strong> Khoảng mười rủi ro là đủ; mỗi rủi ro có biện pháp làm được và người theo dõi.</p>
@@ -406,10 +440,10 @@ Thuật ngữ
 <li>Quản lý công tác lựa chọn nhà thầu.</li>
 </ol>
 <p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1d74tK8y4ANjkdwj_9XvZkh_k9DtcqEWy/view" target="_blank">BM-02</a>, <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>, <a class="bm" href="https://drive.google.com/file/d/1UXETRtKE2evHSJMnggANtcL7PpKRWkXq/view" target="_blank">BM-07</a>; biên bản tham vấn; kết quả tra danh sách cấm có ngày, người tra; sổ rủi ro.</p>
-<p><strong>Thời hạn.</strong> Không có quy định riêng. Kế hoạch tổng thể được duyệt sau báo cáo nghiên cứu khả thi, trước KHLCNT (xem 4.6).</p>
-<p><strong>Điểm kiểm soát.</strong> Tổ thẩm định kiểm tra: dữ liệu thị trường có ngày, nguồn; rủi ro có biện pháp, người theo dõi; mục tiêu có con số, ngày.</p>
+<p><strong>Thời hạn.</strong> Không có quy định riêng. Kế hoạch tổng thể được duyệt sau BCNCKT, trước KHLCNT (xem 4.6).</p>
+<p><strong>Điểm kiểm soát.</strong> Ba phòng chức năng kiểm tra. Dữ liệu thị trường có ngày, nguồn. Rủi ro có biện pháp, người theo dõi. Mục tiêu có con số, ngày.</p>
 <p><strong>Rủi ro.</strong> Thiếu chiến lược thì gói thiếu nhà thầu, phải gia hạn đóng thầu, giá vượt, giao diện hở.</p>
-<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 8 Quy chế TCT Alpha (giả định) chọn áp dụng Điều 16 Luật Đấu thầu (Phụ lục 1 của Quy chế). Vì vậy hành vi bị cấm ràng buộc gói của TCT Alpha qua Quy chế. Khoản 7 Điều 16 cấm “Tiết lộ những tài liệu, thông tin về quá trình lựa chọn nhà thầu, nhà đầu tư, trừ trường hợp …”. Trường hợp được tiết lộ: xem 3.5, 3.7.</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Quy chế TCT Alpha không có danh mục hành vi bị cấm; Điều 47 buộc tổ chuyên gia trung thực, khách quan, bảo mật. Danh mục tham chiếu Điều 16 Luật Đấu thầu (xem 3.5). Khoản 7 Điều 16 cấm “Tiết lộ những tài liệu, thông tin về quá trình lựa chọn nhà thầu, nhà đầu tư, trừ trường hợp …”. Trường hợp được tiết lộ: xem 3.5, 3.7.</p>
 <p><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Tham vấn là hỏi, không phải hứa. Hãng xin gặp riêng để <em>giúp viết thông số</em> thì chỉ gặp trong tham vấn chung, có biên bản; không đưa dự thảo thông số, giá gói thầu (xem 7.1, 7.2).</p>
 <p><strong>Đầu ra.</strong> Chương Chiến lược mua sắm trong <a class="bm" href="https://drive.google.com/file/d/1d74tK8y4ANjkdwj_9XvZkh_k9DtcqEWy/view" target="_blank">BM-02</a>; sổ rủi ro; danh sách hãng đã hỏi, đã trả lời.</p>
 <div class="hop vidu">
@@ -417,7 +451,8 @@ Thuật ngữ
 Ví dụ
 </div>
 <p><strong>Ví dụ TCT Alpha – Thị trường, mục tiêu và rủi ro</strong></p>
-<p>Khảo sát sơ bộ (giả định): TB-01 gửi thư cho 6 nhà sản xuất từ 5 nước (xem 5.3). XL-02: nhà thầu trong nước làm được phần lớn; lý do đấu thầu quốc tế là hiệu quả, giảm giao diện (Điều 18 Quy chế TCT Alpha (giả định); TH-05, xem 1.1.2). EPC-03 có 5 tổng thầu quốc tế quan tâm.</p>
+<p>Giả định của ví dụ: Dự án đã có trong kế hoạch đầu tư, mua sắm năm 2027 do Chủ tịch TCT duyệt trước ngày quyết định đầu tư.</p>
+<p>Khảo sát sơ bộ (giả định): TB-01 (4 cẩu STS, 12 cẩu e-RTG) gửi thư cho 6 nhà sản xuất từ 5 nước (xem 5.3). XL-02: nhà thầu trong nước làm được phần lớn cầu cảng, bãi; lý do đấu thầu quốc tế là hiệu quả, giảm giao diện (TH-05, xem 1.1.2). Quy chế TCT Alpha không quy định điều kiện đấu thầu quốc tế; lý do ghi trong tờ trình KHLCNT (xem 4.3). EPC-03 có 5 tổng thầu quốc tế quan tâm.</p>
 <p><em>Mục tiêu đã duyệt:</em> ký đủ ba hợp đồng trước 31/3/2028. Mỗi gói ít nhất ba HSDT đáp ứng kỹ thuật. Không gói nào hủy thầu vì giá vượt.</p>
 <p><em>Thực tế về sau:</em> TB-01 chỉ có hai HSDT đáp ứng kỹ thuật (Liên danh Beta – Gamma, Công ty Kappa); Công ty Lambda không hợp lệ, Omega nộp muộn (xem Chương 11). Beta, Kappa không có trong danh sách khảo sát. <em>Bài học:</em> danh sách khảo sát nên lấy thêm từ dự án tham chiếu, hiệp hội ngành.</p>
 <p><em>Sổ rủi ro (trích bảy dòng)</em></p>
@@ -442,21 +477,21 @@ Ví dụ
 <tr class="odd">
 <td>Giao tua-bin khí, lò thu hồi nhiệt EPC-03 chậm</td>
 <td>Cao</td>
-<td>Chậm bàn giao EPC-03, chậm cấp hơi chạy thử TB-01</td>
+<td>Chậm bàn giao EPC-03, chậm cấp điện chạy thử có tải TB-01 (từ 01/4/2030)</td>
 <td>Hỏi lịch trống của xưởng chế tạo khi tham vấn; HSMT đòi thư nhà sản xuất xác nhận ngày giao</td>
 <td>Phòng Kỹ thuật – Công nghệ</td>
 </tr>
 <tr class="even">
-<td>EPC-03 cấp hơi chậm cho chạy thử TB-01</td>
+<td>Dùng điện EPC-03 cho chạy thử có tải TB-01 trước nghiệm thu bàn giao EPC-03</td>
 <td>Trung bình</td>
-<td>Chậm chạy thử có tải (<a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a>)</td>
-<td>Ghi mốc vào Yêu cầu của Chủ đầu tư (Employer’s Requirements, ER) của EPC-03; nồi hơi tạm dự phòng</td>
+<td>Bị coi là đã nhận một phần công trình EPC-03 (bảo hiểm, sửa chữa sai sót, bồi thường do chậm trễ)</td>
+<td>Thỏa thuận sử dụng tạm bằng văn bản; ghi mốc vào Yêu cầu của Chủ đầu tư (Employer’s Requirements, ER) của EPC-03</td>
 <td>Ban QLDA</td>
 </tr>
 <tr class="odd">
-<td>Thỏa thuận đấu nối, công suất đăng ký với đơn vị cấp điện khu công nghiệp chậm</td>
+<td>Thỏa thuận đấu nối, công suất đăng ký với đơn vị cấp điện khu bến cảng chậm</td>
 <td>Trung bình</td>
-<td>Không có điện chạy thử TB-01</td>
+<td>Không có điện lắp dựng, chạy thử không tải TB-01</td>
 <td>Ký thỏa thuận cấp điện trước khi phát hành HSMT TB-01</td>
 <td>Ban QLDA</td>
 </tr>
@@ -465,13 +500,13 @@ Ví dụ
 <td>Trung bình</td>
 <td>Thay thầu phụ, chậm</td>
 <td>Sàng lọc từ sơ tuyển (xem 3.8, VV-17)</td>
-<td>Phòng Mua sắm</td>
+<td>Ban QLDA (Đơn vị mua sắm)</td>
 </tr>
 <tr class="odd">
-<td>Số liệu móng TB-01 cấp chậm cho XL-02</td>
+<td>Số liệu tải trọng bánh xe, ray cẩu TB-01 cấp chậm cho XL-02</td>
 <td>Trung bình</td>
 <td>XL-02 đòi gia hạn</td>
-<td>Ghi hạn 60 ngày vào hai hợp đồng; móng thiết bị là khối lượng tạm tính trong BoQ XL-02 (xem 4.5)</td>
+<td>Ghi hạn 60 ngày vào hai hợp đồng; dầm ray cẩu, móng là khối lượng tạm tính trong BoQ XL-02 (xem 4.5)</td>
 <td>Ban QLDA</td>
 </tr>
 <tr class="even">
@@ -543,7 +578,8 @@ Ví dụ
 </tbody>
 </table></div>
 <p>Theo bản đăng tải của Nghị định 349/2026/NĐ-CP, điểm d khoản 2 Điều 18 NĐ 214 được sửa, khoản 10 Điều 140 không bị sửa; cần soát Công báo.</p>
-<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 8 Quy chế TCT Alpha (giả định) chọn áp dụng Điều 16 Luật Đấu thầu. Vì vậy điểm l khoản 6 ràng buộc việc chia gói của TCT Alpha qua Quy chế. Điều 8 còn cấm ghép, tách, làm tròn giá trị để đổi cấp thẩm quyền. Điều 22 yêu cầu tờ trình KHLCNT dự án có gói từ 1.000 tỷ đồng kèm <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>. Các điều NĐ 214 trong bảng là chuẩn tham chiếu.</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Khoản 2 Điều 18 Quy chế TCT Alpha đặt ba nguyên tắc chia gói. Một: bảo đảm đồng bộ kỹ thuật, công nghệ, không chia gói quá nhỏ làm mất đồng bộ. Hai: bảo đảm tiến độ. Ba: quy mô hợp lý, phù hợp năng lực nhà thầu và thị trường trong nước. Điểm a khoản 4 Điều 18: gói gồm nhiều phần thì tên gói nêu nội dung từng phần; điểm b: nêu giá trị ước tính từng phần. Quy chế TCT Alpha không có câu cấm chia nhỏ gói. Cấm chia nhỏ là chuẩn tham chiếu ở điểm l khoản 6 Điều 16 Luật Đấu thầu; đề xuất bổ sung điểm d khoản 2 Điều 18 (PL7 phần B). Các điều NĐ 214 trong bảng là chuẩn tham chiếu.</p>
+<p><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Tờ trình KHLCNT của dự án có gói quốc tế lớn nên kèm <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>.</p>
 <p><strong>Người chịu trách nhiệm.</strong></p>
 <div class="cuon"><table class="the-bang">
 <colgroup>
@@ -569,9 +605,9 @@ Ví dụ
 </tr>
 <tr class="even">
 <td>Phương án chia gói, tên, phạm vi gói (<a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a> Phần B–D, G)</td>
-<td>Phòng Mua sắm</td>
-<td>Ban Pháp chế (<em>đèn đỏ</em>); tổ thẩm định</td>
-<td>Cùng KHLCNT (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>)</td>
+<td>Đơn vị mua sắm</td>
+<td>Phòng Pháp chế (<em>đèn đỏ</em>); Phòng Kế hoạch Đầu tư</td>
+<td>Cùng KHLCNT (TGĐ, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 1)</td>
 </tr>
 </tbody>
 </table></div>
@@ -581,20 +617,20 @@ Ví dụ
 <p><strong>Bước 3. Lập 2–3 phương án và chấm điểm</strong> theo sáu tiêu chí ở <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a> Phần B; đổi trọng số thì ghi lý do. Thang 1–5 có mô tả để hai người chấm ra cùng kết quả. Ví dụ, cạnh tranh: 5 = từ 5 nhà thầu đủ sức; 3 = 3–4; 1 = 1–2.</p>
 <p><strong>Bước 4. Kiểm tra <em>đèn đỏ</em></strong> (<a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a> Phần C). Một câu <em>có</em> thì giải trình bằng văn bản hoặc đổi phương án:</p>
 <ol type="1">
-<li>Có gói nào sát dưới một ngưỡng (hạn mức chỉ định thầu, ngưỡng thẩm quyền) mà không có lý do kỹ thuật?</li>
+<li>Có gói nào sát dưới một hạn mức của Quy chế mà không có lý do kỹ thuật? Hạn mức: 300 triệu đồng (Điều 19); 2 tỷ đồng (điểm e khoản 2 Điều 21, điểm ad khoản 2 Điều 24); 05 tỷ đồng (Điều 22, 23).</li>
 <li>Có công việc cùng tính chất, cùng thời gian bị tách thành nhiều gói?</li>
 <li>Có gói chỉ một, hai nhà thầu đủ sức, trong khi tách ra thì nhiều nhà thầu làm được?</li>
 <li>Có phần việc nào không thuộc gói nào?</li>
 </ol>
 <p><strong>Bước 5. Quyết định có chia phần không</strong> (<a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a> Phần D). <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Chỉ chia khi các phần độc lập về kỹ thuật, có thị trường nhà cung cấp khác nhau, không làm mất trách nhiệm hiệu suất chung. Nếu chia, HSMT nêu: điều kiện chào (một hay nhiều phần, giảm giá khi trúng nhiều phần); bảo đảm dự thầu từng phần; giá ước tính từng phần; cách xét, phê duyệt từng phần (TH-10).</p>
-<p><strong>Bước 6. Đặt tên, mô tả phạm vi từng gói</strong> theo khoản 1 Điều 39 Luật Đấu thầu. Tên <em>Gói thầu số 3</em> không đạt; tên XL-02 (xem 1.3.2) cho biết ngay gói có lắp đặt dây chuyền. Kèm dòng <em>Không gồm</em> và danh sách giao diện.</p>
+<p><strong>Bước 6. Đặt tên, mô tả phạm vi từng gói</strong> theo điểm a khoản 4 Điều 18 Quy chế (mô hình khoản 1 Điều 39 Luật Đấu thầu). Tên <em>Gói thầu số 3</em> không đạt; tên XL-02 (xem 1.3.2) cho biết ngay gói có lắp đặt ray cẩu, đấu nối thiết bị TB-01. Kèm dòng <em>Không gồm</em> (XL-02: không gồm nạo vét) và danh sách giao diện.</p>
 <p><strong>Bước 7. Ghi lý do vào tờ trình</strong> (<a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a> Phần G): phương án chọn, phương án bị loại và vì sao.</p>
-<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>, <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>; bản đồ giao diện, bảng chấm phương án, kết quả <em>đèn đỏ</em>, ý kiến Ban Pháp chế.</p>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>, <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>; bản đồ giao diện, bảng chấm phương án, kết quả <em>đèn đỏ</em>, ý kiến Phòng Pháp chế.</p>
 <p><strong>Thời hạn.</strong> Không có quy định riêng; chia gói xong trước khi trình KHLCNT (xem 4.6).</p>
-<p><strong>Điểm kiểm soát.</strong> Ban Pháp chế ký kết quả <em>đèn đỏ</em>. Mỗi giao diện có người chịu và ngày, ghi vào phạm vi của cả hai gói. Thiếu ngày này, nhà thầu xây lắp đòi gia hạn vì thiết bị chậm số liệu mà TCT không đòi lại được bên thiết bị.</p>
-<p><strong>Rủi ro.</strong> Với TCT: gộp lớn thì giá cao, ít nhà thầu, dễ bị kiến nghị; tách nhỏ thì tranh chấp giao diện. Với cá nhân (gói thuộc phạm vi Luật Đấu thầu, xem 2.3), khoản 2 Điều 87 quy định: tùy mức độ vi phạm, người có hành vi bị cấm “… còn bị cấm tham gia hoạt động đấu thầu từ 06 tháng đến 05 năm”. Gói theo Quy chế: Điều 38 Quy chế TCT Alpha (giả định) tham chiếu Điều 87. Xử phạt hành chính với gói tự quyết: xem 22.2.</p>
-<p><strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Điểm đ khoản 1 Điều 222 BLHS 2015 nêu hành vi “Vi phạm quy định của pháp luật về bảo đảm công bằng, minh bạch trong hoạt động đấu thầu;”. Điều này áp dụng cho hành vi đến hết 28/02/2027. Khung thấp nhất bắt đầu từ thiệt hại 100 triệu đồng. Trường hợp dưới mức này và các khung cao hơn: xem 22.5. Bộ luật Hình sự (sửa đổi) thông qua ngày 20/11/2026; theo thông tin đang được công bố, có hiệu lực từ 01/3/2027. Chưa thể xác định điều tương ứng cho đến khi có toàn văn chính thức. Sách không kết luận hành vi cụ thể có tội; chỉ nêu <em>dấu hiệu cần đánh giá</em>.</p>
-<p>Việc vi phạm Quy chế có bị coi là vi phạm <em>quy định của pháp luật về đấu thầu</em> theo Điều 222 BLHS 2015 hay không là vấn đề chưa có kết luận. Các cách hiểu, rủi ro, phương án an toàn tạm thời, việc cần xin ý kiến: xem 22.6; năm loại trách nhiệm: 2.10.6. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Trong khi chờ hướng dẫn, nên tuân thủ điều Quy chế chọn áp dụng như quy định pháp luật. Nên lưu vết mọi ý kiến (Điều 38 Quy chế TCT Alpha (giả định)).</p>
+<p><strong>Điểm kiểm soát.</strong> Phòng Pháp chế ký kết quả <em>đèn đỏ</em>. Mỗi giao diện có người chịu và ngày, ghi vào phạm vi của cả hai gói. Thiếu ngày này, nhà thầu xây lắp đòi gia hạn vì thiết bị chậm số liệu mà TCT không đòi lại được bên thiết bị.</p>
+<p><strong>Rủi ro.</strong> Với TCT: gộp lớn thì giá cao, ít nhà thầu, dễ bị kiến nghị; tách nhỏ thì tranh chấp giao diện. Với cá nhân (gói thuộc phạm vi Luật Đấu thầu, xem 2.3), khoản 2 Điều 87 quy định: tùy mức độ vi phạm, người có hành vi bị cấm “… còn bị cấm tham gia hoạt động đấu thầu từ 06 tháng đến 05 năm”. Gói theo Quy chế: khoản 1 Điều 49 Quy chế TCT Alpha cho xử lý kỷ luật, bồi thường thiệt hại; không có danh sách nhà thầu bị hạn chế. Xử phạt hành chính với gói tự quyết: xem 22.2.</p>
+<p><strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Điểm đ khoản 1 Điều 222 BLHS 2015 nêu hành vi “Vi phạm quy định của pháp luật về bảo đảm công bằng, minh bạch trong hoạt động đấu thầu;”. Điều này áp dụng cho hành vi đến hết 28/02/2027. Khung thấp nhất bắt đầu từ thiệt hại 100 triệu đồng; khung, ngưỡng khác: xem 22.5. Bộ luật Hình sự (sửa đổi) thông qua ngày 20/11/2026; theo thông tin đang được công bố, có hiệu lực từ 01/3/2027. Chưa thể xác định điều tương ứng cho đến khi có toàn văn chính thức. Sách không kết luận hành vi cụ thể có tội; chỉ nêu <em>dấu hiệu cần đánh giá</em>.</p>
+<p>Vi phạm Quy chế có bị coi là vi phạm <em>quy định của pháp luật về đấu thầu</em> theo Điều 222 hay không là vấn đề chưa có kết luận (xem 22.6; 2.10.6). <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Nên tuân thủ các điều luật mà Quy chế dẫn <em>theo quy định của pháp luật về đấu thầu</em> như quy định pháp luật; lưu vết mọi ý kiến (xem 22.7).</p>
 <p><strong>Đầu ra.</strong> <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a> có chữ ký, kèm tờ trình KHLCNT; tên, phạm vi, danh sách giao diện từng gói.</p>
 <div class="hop vidu">
 <div class="hop-nhan">
@@ -662,15 +698,15 @@ Ví dụ
 </tr>
 </tbody>
 </table></div>
-<p><em>Lý do chọn PA1.</em> Rất ít tổng thầu nhận một hợp đồng EPC 7.650 tỷ đồng gồm cả dây chuyền, nhà xưởng, nhà máy năng lượng. PA3 thêm hai giao diện mà Ban QLDA chưa đủ người. PA1 giữ một đầu mối cho nhà máy năng lượng, chọn được nhà sản xuất dây chuyền tốt nhất.</p>
+<p><em>Lý do chọn PA1.</em> Rất ít tổng thầu nhận một hợp đồng EPC 7.650 tỷ đồng gồm cả thiết bị bốc xếp, cầu cảng, bãi container và nhà máy năng lượng. PA3 thêm hai giao diện mà Ban QLDA chưa đủ người. PA1 giữ một đầu mối cho nhà máy năng lượng, chọn được nhà sản xuất cẩu STS, e-RTG tốt nhất. Ba nguyên tắc ở khoản 2 Điều 18 Quy chế (đồng bộ, tiến độ, quy mô hợp lý) được ghi thành ba dòng lý do trong <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a> Phần G.</p>
 <p><em>Giao diện ở PA1 (ghi vào cả hai gói):</em></p>
 <ul>
-<li>Số liệu tải trọng, bu lông neo: TB-01 cấp cho XL-02 trong 60 ngày kể từ ngày hợp đồng TB-01 có hiệu lực.</li>
-<li>Lắp đặt cơ khí dây chuyền: XL-02 làm, nhà thầu TB-01 giám sát.</li>
+<li>Số liệu tải trọng bánh xe, ray cẩu, điểm đấu nối điện: TB-01 cấp cho XL-02 trong 60 ngày kể từ ngày hợp đồng TB-01 có hiệu lực.</li>
+<li>Lắp đặt ray cẩu, đấu nối điện cho thiết bị TB-01: XL-02 làm, nhà thầu TB-01 giám sát.</li>
 <li>Trông giữ thiết bị tại công trường: XL-02 nhận từ biên bản giao nhận kiện hàng; nếu XL-02 không nhận, TCT Alpha mua bảo hiểm chặng này (xem 17.2).</li>
-<li>Phụ tải điện, hơi: HSMT TB-01 đặt trần; ER của EPC-03 (phát hành ngày 01/7/2027) thiết kế theo trần đó.</li>
-<li>Điện chạy thử TB-01: lấy từ lưới điện khu công nghiệp; EPC-03 không cấp điện chạy thử.</li>
-<li>Hơi chạy thử TB-01: EPC-03 cấp từ 01/4/2030 theo thỏa thuận sử dụng tạm, theo lượng, áp suất, giá ghi trong ER; nên có nồi hơi tạm dự phòng.</li>
+<li>Phụ tải điện: HSMT TB-01 đặt trần; ER của EPC-03 (phát hành ngày 01/7/2027) thiết kế theo trần đó.</li>
+<li>Điện lắp dựng, chạy thử không tải TB-01: lấy từ lưới điện khu bến cảng (nguồn tạm).</li>
+<li>Điện chạy thử có tải TB-01: EPC-03 cấp từ 01/4/2030 theo thỏa thuận sử dụng tạm bằng văn bản; lượng, giá ghi trong ER. Đây là dùng công trình EPC-03 trước nghiệm thu bàn giao.</li>
 <li>Mặt bằng, đường thi công: TCT Alpha giao từng nhà thầu theo ngày ghi trong hợp đồng.</li>
 </ul>
 <p><strong class="nhan nhan-tl">Thông lệ quốc tế.</strong> Muốn dùng một phần công trình EPC-03 trước nghiệm thu bàn giao thì nên đọc khoản 10.2 FIDIC Silver 2017 (tái bản có sửa đổi 2022). Xem cả hệ quả về bảo hiểm, sửa chữa sai sót, bồi thường do chậm trễ (xem 19.7).</p>
@@ -686,20 +722,21 @@ Ví dụ
 Tình huống · TH-10
 </div>
 <p><strong>Tình huống TH-10. Gói thiết bị lớn có nên chia phần?</strong></p>
-<p><strong>Câu hỏi.</strong> Phòng Kỹ thuật – Công nghệ đề nghị chia TB-01 (2.650 tỷ đồng) làm hai phần. Phần 1 là dây chuyền chính; Phần 2 là hệ thống cấp liệu, kho thành phẩm. Phần 2 chiếm khoảng 15% giá gói, nhiều nhà cung cấp hơn. Có nên chia không?</p>
+<p><strong>Câu hỏi.</strong> Phòng Kỹ thuật – Công nghệ đề nghị chia TB-01 (2.650 tỷ đồng) làm hai phần. Phần 1 là 4 cẩu STS và 12 cẩu e-RTG; Phần 2 là hệ thống điều khiển, giám sát từ xa. Phần 2 chiếm khoảng 15% giá gói, nhiều nhà cung cấp hơn. Có nên chia không?</p>
 <p><strong>Phân tích.</strong></p>
 <ul>
-<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 8 Quy chế TCT Alpha (giả định) chọn áp dụng Điều 16 Luật Đấu thầu. Điểm l khoản 6 Điều 16 chỉ cấm chia nhỏ nhằm chỉ định thầu hoặc nhằm hạn chế nhà thầu. Quy chế cho phép chia phần, không bắt buộc. NĐ 214 có quy định cho gói chia phần (tham chiếu).</li>
-<li>Rủi ro: hai phần điều khiển chung; dây chuyền không đạt công suất thì hai nhà thầu đổ lỗi cho nhau.</li>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Khoản 2 Điều 18 Quy chế TCT Alpha cho chia gói theo đồng bộ kỹ thuật, tiến độ, quy mô; không cấm, không bắt buộc chia phần. Điểm a, b khoản 4 Điều 18 yêu cầu gói nhiều phần nêu nội dung, giá ước tính từng phần. Quy chế TCT Alpha không quy định cách xét, phê duyệt từng phần; NĐ 214 có quy định cho gói chia phần (tham chiếu).</li>
+<li>Chuẩn tham chiếu: điểm l khoản 6 Điều 16 Luật Đấu thầu chỉ cấm chia nhỏ nhằm chỉ định thầu hoặc nhằm hạn chế nhà thầu.</li>
+<li>Rủi ro: hai phần điều khiển chung; cẩu không đạt năng suất bốc xếp thì hai nhà thầu đổ lỗi cho nhau.</li>
 </ul>
 <p><strong>Cách xử lý từng bước.</strong></p>
 <ol type="1">
-<li>Phòng Kỹ thuật – Công nghệ lập bảng giao diện giữa hai phần: điều khiển, công suất, phần mềm, bảo hành.</li>
-<li>Phòng Mua sắm khảo sát: nhà sản xuất dây chuyền có tự cấp hệ thống cấp liệu không; bao nhiêu hãng chỉ làm Phần 2.</li>
-<li>Phòng Mua sắm chấm hai phương án vào <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>. Thông số bảo đảm phụ thuộc cả hai phần thì không chia; HSMT yêu cầu chào giá tách riêng hạng mục cấp liệu. Ghi kết luận vào tờ trình KHLCNT.</li>
+<li>Phòng Kỹ thuật – Công nghệ lập bảng giao diện giữa hai phần: điều khiển, năng suất, phần mềm, bảo hành.</li>
+<li>Ban QLDA (Đơn vị mua sắm) khảo sát: nhà sản xuất cẩu có tự cấp hệ thống điều khiển, giám sát từ xa không; bao nhiêu hãng chỉ làm Phần 2.</li>
+<li>Ban QLDA chấm hai phương án vào <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>. Thông số bảo đảm phụ thuộc cả hai phần thì không chia; HSMT yêu cầu chào giá tách riêng hạng mục điều khiển. Ghi kết luận vào tờ trình KHLCNT.</li>
 </ol>
-<p><em>Kết quả ở TCT Alpha.</em> Công suất bảo đảm phụ thuộc hệ thống cấp liệu, nên TB-01 không chia phần. Bảo đảm dự thầu là một khoản 40 tỷ đồng cho cả gói (xem 10.2).</p>
-<p><strong>Căn cứ.</strong> Điểm l khoản 6 Điều 16 Luật Đấu thầu; khoản 1 Điều 18, khoản 8 Điều 26, khoản 10 Điều 140 NĐ 214 (tham chiếu); Điều 22 Quy chế TCT Alpha (giả định).</p>
+<p><em>Kết quả ở TCT Alpha.</em> Năng suất bảo đảm (30 container/giờ mỗi cẩu STS) phụ thuộc hệ thống điều khiển, nên TB-01 không chia phần. Bảo đảm dự thầu là một khoản 40 tỷ đồng cho cả gói, theo HSMT TB-01 (xem 10.2).</p>
+<p><strong>Căn cứ.</strong> Khoản 2, điểm a, b khoản 4 Điều 18 Quy chế TCT Alpha. Tham chiếu: điểm l khoản 6 Điều 16 Luật Đấu thầu; khoản 1 Điều 18, khoản 8 Điều 26, khoản 10 Điều 140 NĐ 214.</p>
 </div>
 <div class="hop saisot" id="SS-02">
 <div class="hop-nhan">
@@ -707,11 +744,11 @@ Sai sót thường gặp · SS-02
 </div>
 <p><strong>Sai sót thường gặp</strong></p>
 <ul>
-<li><strong>Chia nhỏ gói để chỉ định thầu, hoặc gộp gói làm hạn chế nhà thầu (SS-02).</strong> Dấu hiệu: nhiều gói cùng tính chất, cùng thời gian. Giá sát dưới hạn mức, ngưỡng thẩm quyền. Dạng gần: điều chỉnh tổng mức đầu tư cho vừa ngưỡng thẩm quyền (VV-15, xem 4.7). Cách phòng: <em>đèn đỏ</em> ở Bước 4, Ban Pháp chế ký.</li>
+<li><strong>Chia nhỏ gói để chỉ định thầu, hoặc gộp gói làm hạn chế nhà thầu (SS-02).</strong> Dấu hiệu: nhiều gói cùng tính chất, cùng thời gian. Giá sát dưới hạn mức của Quy chế (2 tỷ đồng, 05 tỷ đồng). Dạng gần: điều chỉnh tổng mức đầu tư cho vừa ngưỡng thẩm quyền đầu tư, như ngưỡng 5.000 tỷ đồng ở điểm a khoản 1 Điều 5 Quy chế (VV-15, xem 4.7). Cách phòng: <em>đèn đỏ</em> ở Bước 4, Phòng Pháp chế ký.</li>
 </ul>
 </div>
 <h2 id="s4-3">4.3. Hình thức và phương thức lựa chọn nhà thầu; khi nào sơ tuyển<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
-<p><strong>Việc cần làm.</strong> Với mỗi gói, KHLCNT trả lời bốn câu hỏi. Đấu thầu trong nước hay quốc tế (TH-05)? Hình thức, tức mời ai? Phương thức, tức nộp và mở hồ sơ thế nào? Có sơ tuyển không? Gói 2.000–3.000 tỷ đồng thường đấu thầu rộng rãi quốc tế; gói EPC lớn thường sơ tuyển.</p>
+<p><strong>Việc cần làm.</strong> Với mỗi gói, KHLCNT trả lời năm câu hỏi. Gói thuộc <em>dự án đầu tư xây dựng</em> hay <em>công tác mua sắm</em>? Đấu thầu trong nước hay quốc tế (TH-05)? Hình thức, tức mời ai? Phương thức, tức nộp và mở hồ sơ thế nào? Có sơ tuyển không? Câu đầu là câu của Quy chế TCT Alpha: Quy chế chia hệ hình thức theo hai loại việc. Xếp sai loại thì có thể chọn sai hình thức cho cả gói.</p>
 <p><strong>Căn cứ.</strong></p>
 <div class="cuon"><table class="the-bang">
 <colgroup>
@@ -760,7 +797,139 @@ Sai sót thường gặp · SS-02
 </tbody>
 </table></div>
 <p>Theo bản đăng tải của Nghị định 349/2026/NĐ-CP, Điều 98 NĐ 214 chỉ bị sửa đoạn đầu khoản 1 và khoản 2; cần soát Công báo.</p>
-<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 16 Quy chế TCT Alpha (giả định): gói từ 1.000 tỷ đồng mặc định đấu thầu rộng rãi. Điều 18 dùng bốn trường hợp của khoản 1 Điều 11 Luật làm tiêu chí tham chiếu. Gói không thuộc trường hợp nào mà vẫn đề xuất quốc tế thì tờ trình nêu lý do hiệu quả (xem 1.1.2). Điều 17 tham chiếu Điều 30–33 Luật, Điều 25 NĐ 214, và quy định gói EPC quốc tế dùng một giai đoạn hai túi.</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điểm d khoản 4 Điều 18 Quy chế TCT Alpha liệt kê tám hình thức, mỗi hình thức một điều. Đấu thầu rộng rãi là hình thức <em>còn lại</em>: khoản 2 Điều 26 áp dụng cho gói <em>không áp dụng các hình thức … từ Điều 19 đến Điều 25</em>. Quy chế không có ngưỡng giá trị bắt buộc đấu thầu rộng rãi.</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Điều</th>
+<th>Hình thức</th>
+<th>Dùng cho</th>
+<th>Điều kiện chính</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>19</td>
+<td>Mua sắm nhỏ lẻ; sửa chữa nhỏ</td>
+<td>Công tác mua sắm; sửa chữa sự cố</td>
+<td>Không quá 300 triệu đồng</td>
+</tr>
+<tr class="even">
+<td>20</td>
+<td>Mua sắm trực tiếp</td>
+<td>Hàng hóa, phi tư vấn</td>
+<td>Khối lượng không quá 200% hợp đồng trước; không quá 18 tháng</td>
+</tr>
+<tr class="odd">
+<td>21</td>
+<td>Chỉ định thầu rút gọn</td>
+<td>Chỉ gói thuộc dự án</td>
+<td>Bảy trường hợp; hạn mức 2 tỷ đồng, tư vấn 800 triệu đồng</td>
+</tr>
+<tr class="even">
+<td>22</td>
+<td>Chào giá cạnh tranh rút gọn</td>
+<td>Công tác mua sắm</td>
+<td>Không quá 05 tỷ đồng</td>
+</tr>
+<tr class="odd">
+<td>23</td>
+<td>Chào giá cạnh tranh thông thường</td>
+<td>Hàng hóa, phi tư vấn thuộc công tác mua sắm</td>
+<td>Lớn hơn 5 tỷ đồng, không có trần</td>
+</tr>
+<tr class="even">
+<td>24</td>
+<td>Đàm phán trực tiếp</td>
+<td>Hàng hóa, phi tư vấn, tư vấn; không giới hạn loại việc</td>
+<td>29 điểm (a đến ae), điểm ae để mở</td>
+</tr>
+<tr class="odd">
+<td>25</td>
+<td>Đấu thầu hạn chế</td>
+<td>Dự án, công tác mua sắm</td>
+<td>Chỉ một số nhà thầu đáp ứng; nhà tài trợ yêu cầu; cần hạn chế thông tin</td>
+</tr>
+<tr class="even">
+<td>26</td>
+<td>Đấu thầu rộng rãi</td>
+<td>Dự án, công tác mua sắm</td>
+<td>Gói không thuộc Điều 19–25</td>
+</tr>
+<tr class="odd">
+<td>27</td>
+<td>Hình thức khác</td>
+<td>–</td>
+<td>Theo Luật Đấu thầu, văn bản khác</td>
+</tr>
+</tbody>
+</table></div>
+<p>Phương thức (điểm đ khoản 4 Điều 18): một giai đoạn một túi là mặc định. Một giai đoạn hai túi dùng cho gói thuộc dự án khi đấu thầu rộng rãi, hạn chế <em>có yêu cầu phải đáp ứng kỹ thuật mới xem xét tài chính</em>. Gói tư vấn thuộc công tác mua sắm cũng dùng hai túi.</p>
+<p>Quy chế TCT Alpha không quy định: điều kiện đấu thầu quốc tế; phương thức hai giai đoạn; sơ tuyển; kênh tổ chức của đấu thầu quốc tế. Sách tham chiếu khoản 1 Điều 11 Luật cho đấu thầu quốc tế (đề xuất Điều 27a, PL7 phần B). Hai giai đoạn: Điều 32, 33 Luật. Sơ tuyển: Điều 25 NĐ 214 (tham chiếu). Câu <em>theo quy định của pháp luật về đấu thầu</em> ở khoản 3 Điều 26 Quy chế có làm điều này bắt buộc hay không là vấn đề chưa có kết luận (xem 2.2.3). Khoản 11 Điều 3 Quy chế gắn Điều 25, 26 với đấu thầu qua mạng, còn NĐ 214 cho đấu thầu quốc tế làm không qua mạng; KHLCNT ghi rõ kênh (PL7 phần B).</p>
+<p><strong>Phân biệt <em>dự án đầu tư xây dựng</em> và <em>công tác mua sắm</em> (quyết định hình thức)</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tiêu chí</th>
+<th>Gói thuộc dự án đầu tư xây dựng</th>
+<th>Gói thuộc công tác mua sắm</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Định nghĩa</td>
+<td>Khoản 8 Điều 3: xây dựng mới, sửa chữa, mở rộng công trình; nạo vét duy tu. Công trình gồm cả thiết bị lắp đặt vào công trình (khoản 5)</td>
+<td>Khoản 4, 29 Điều 3: mua hàng hóa, dịch vụ cho sản xuất kinh doanh, hoạt động thường xuyên</td>
+</tr>
+<tr class="even">
+<td>Căn cứ triển khai</td>
+<td>Dự án được duyệt (khoản 1 Điều 16)</td>
+<td>Dự toán, phương án mua sắm được duyệt (khoản 2 Điều 16; Điều 14)</td>
+</tr>
+<tr class="odd">
+<td>Hình thức không cạnh tranh</td>
+<td>Điều 20, 21, 24</td>
+<td>Điều 19, 20, 22, 23, 24</td>
+</tr>
+<tr class="even">
+<td>Hai túi</td>
+<td>Có yêu cầu đáp ứng kỹ thuật trước tài chính</td>
+<td>Gói tư vấn</td>
+</tr>
+<tr class="odd">
+<td>Rủi ro lớn nhất</td>
+<td>Điểm u, ae Điều 24 kéo gói thiết bị nhập khẩu sang đàm phán trực tiếp</td>
+<td>Gói hàng hóa trên 5 tỷ đồng đi chào giá theo Điều 23, không bao giờ đến đấu thầu rộng rãi</td>
+</tr>
+<tr class="even">
+<td>Ba gói</td>
+<td>Cả ba gói, căn cứ quyết định đầu tư ngày 08/01/2027</td>
+<td>Không gói nào</td>
+</tr>
+</tbody>
+</table></div>
+<div class="hop canhbao">
+<div class="hop-nhan">
+Cảnh báo
+</div>
+<p><strong>Cảnh báo: Điều 23 và Điều 24 Quy chế có thể kéo gói lớn ra khỏi đấu thầu rộng rãi</strong></p>
+<ul>
+<li><strong>Điều 23.</strong> Gói hàng hóa thuộc công tác mua sắm trên 5 tỷ đồng đi chào giá cạnh tranh thông thường, không có trần. Chuẩn tham chiếu: chào hàng cạnh tranh chỉ trong hạn mức (khoản 1 Điều 24 Luật Đấu thầu; Điều 81 NĐ 214 bản gốc: không quá 10 tỷ đồng). Xếp nhầm TB-01 vào <em>công tác mua sắm</em> thì gói 2.650 tỷ đồng rơi vào Điều 23. <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a> và tờ trình vì vậy ghi rõ: TB-01 thuộc dự án (khoản 1 Điều 16).</li>
+<li><strong>Điểm u khoản 2 Điều 24.</strong> Hàng hóa chuyên dùng, kỹ thuật cao, trong nước chưa sản xuất được, phải nhập ngoại: mô tả trùng TB-01. Khoản 1 không loại gói thuộc dự án.</li>
+<li>Bảng rà soát xếp Điều 23, 24 mức Đỏ: rủi ro bị kết luận né đấu thầu (PL7 phần B). Chuẩn tham chiếu chỉ cho chỉ định thầu theo danh mục đóng (khoản 1 Điều 23 Luật).</li>
+</ul>
+</div>
 <p><strong>Người chịu trách nhiệm.</strong></p>
 <div class="cuon"><table class="the-bang">
 <colgroup>
@@ -779,18 +948,19 @@ Sai sót thường gặp · SS-02
 </thead>
 <tbody>
 <tr class="odd">
-<td>Đề xuất trong nước hay quốc tế, hình thức, phương thức, sơ tuyển, kèm lý do (<a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a> mục IV)</td>
-<td>Phòng Mua sắm</td>
-<td>Phòng Kỹ thuật – Công nghệ; Ban Pháp chế (ý kiến bằng văn bản, Điều 18)</td>
-<td>Cùng KHLCNT (HĐTV)</td>
+<td>Xếp loại gói; rà Điều 19–25; đề xuất trong nước hay quốc tế, hình thức, phương thức, sơ tuyển, kèm lý do (<a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a> mục IV)</td>
+<td>Đơn vị mua sắm</td>
+<td>Phòng Pháp chế (ý kiến bằng văn bản); Phòng Kỹ thuật – Công nghệ</td>
+<td>Cùng KHLCNT (TGĐ)</td>
 </tr>
 </tbody>
 </table></div>
 <p><strong>Trình tự.</strong></p>
-<p><strong>Bước 1. Trong nước hay quốc tế.</strong> Dùng khoản 1 Điều 11 Luật Đấu thầu làm danh mục kiểm tra (xem 1.1.2). Ghi lý do bằng dữ liệu khảo sát. Gói không thuộc trường hợp nào thì ghi lý do hiệu quả, như XL-02.</p>
-<p><strong>Bước 2. Chọn hình thức.</strong> Mặc định đấu thầu rộng rãi. Đấu thầu hạn chế chỉ khi thật sự ít nhà thầu đáp ứng, có tên, lý do. Chỉ định thầu: xem 4.7.</p>
-<p><strong>Bước 3. Sơ tuyển hay không.</strong> <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Theo kinh nghiệm, sơ tuyển gói quốc tế thêm khoảng 8–13 tuần (EPC-03: 87 ngày, từ 05/4 đến 01/7/2027). Sơ tuyển có lợi khi HSDT rất tốn kém hoặc cần lọc năng lực, lệnh trừng phạt sớm (xem 8.1).</p>
-<p><strong>Bước 4. Chọn phương thức.</strong></p>
+<p><strong>Bước 1. Xếp loại gói</strong> theo khoản 1 Điều 16, khoản 5, 8 Điều 3 Quy chế; ghi trên <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a>.</p>
+<p><strong>Bước 2. Rà lần lượt Điều 19 đến Điều 25.</strong> Ghi bảng <em>có/không</em> vào tờ trình (Ví dụ dưới). Gói không thuộc điều nào thì đấu thầu rộng rãi (khoản 2 Điều 26). <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Gói lớn, có thị trường cạnh tranh thì nên đấu thầu rộng rãi dù chữ của Điều 24 cho đàm phán trực tiếp.</p>
+<p><strong>Bước 3. Trong nước hay quốc tế.</strong> Dùng khoản 1 Điều 11 Luật Đấu thầu làm danh mục kiểm tra (xem 1.1.2); ghi lý do bằng dữ liệu khảo sát. Gói không thuộc trường hợp nào thì ghi lý do hiệu quả, như XL-02 (TH-05).</p>
+<p><strong>Bước 4. Sơ tuyển hay không.</strong> <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Sơ tuyển gói quốc tế thêm khoảng 8–13 tuần (EPC-03: 87 ngày, từ 05/4 đến 01/7/2027). Sơ tuyển có lợi khi HSDT rất tốn kém hoặc cần lọc năng lực, lệnh trừng phạt sớm (xem 8.1). Ghi quyết định vào KHLCNT.</p>
+<p><strong>Bước 5. Chọn phương thức.</strong></p>
 <div class="cuon"><table class="the-bang">
 <colgroup>
 <col style="width: 33%"/>
@@ -807,31 +977,91 @@ Sai sót thường gặp · SS-02
 <tbody>
 <tr class="odd">
 <td>Một giai đoạn một túi hồ sơ</td>
-<td>Yêu cầu kỹ thuật rõ; xếp hạng bằng giá (xây lắp có BoQ; thiết bị đã chốt thông số)</td>
+<td>Mặc định; yêu cầu kỹ thuật rõ, xếp hạng bằng giá</td>
 <td>Nhanh nhất</td>
 </tr>
 <tr class="even">
 <td>Một giai đoạn hai túi hồ sơ</td>
-<td>Cần đánh giá xong kỹ thuật trước khi xem giá; giải pháp khác nhau nhiều (EPC)</td>
+<td>Gói thuộc dự án cần đánh giá xong kỹ thuật trước khi xem giá (EPC)</td>
 <td>Khách quan hơn về kỹ thuật; thêm khoảng 2–4 tuần</td>
 </tr>
 <tr class="odd">
 <td>Hai giai đoạn</td>
-<td>Chưa xác định được yêu cầu kỹ thuật đầy đủ</td>
-<td>Dài nhất, dễ bị cho là <em>may đo</em>; kiểm tra lại khi có toàn văn luật mới</td>
+<td>Chưa xác định được yêu cầu kỹ thuật; Quy chế không có</td>
+<td>Dài nhất, dễ bị cho là <em>may đo</em></td>
 </tr>
 </tbody>
 </table></div>
-<p>Báo cáo nghiên cứu khả thi đã chốt công nghệ, công suất thì EPC không cần hai giai đoạn.</p>
-<p><strong>Bước 5. Chọn kênh tổ chức.</strong> Gói quốc tế tổ chức không qua mạng (xem Căn cứ). KHLCNT ghi kênh phát hành, nhận HSDT (xem Bảng 3 ở 4.6; 8.2; 9.1).</p>
-<p><strong>Bước 6. Ghi lý do vào KHLCNT</strong> cho từng quyết định. Ví dụ EPC-03: <em>sơ tuyển vì HSDT tốn kém; hai túi vì cần đánh giá xong kỹ thuật trước khi xem giá</em>.</p>
-<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a> (mục IV, IV.1); dữ liệu khảo sát làm lý do đấu thầu quốc tế; ý kiến Ban Pháp chế.</p>
+<p><strong>Bước 6. Chọn kênh tổ chức.</strong> Gói quốc tế không qua mạng; đăng tải theo Điều 28 Quy chế (xem Bảng 3 ở 4.6; 8.2; 9.1).</p>
+<p><strong>Bước 7. Ghi lý do vào KHLCNT</strong> cho từng quyết định. Ví dụ EPC-03: <em>sơ tuyển vì HSDT tốn kém; hai túi theo điểm đ khoản 4 Điều 18 Quy chế</em>.</p>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Rà Điều 19 đến Điều 25 cho ba gói (trích tờ trình KHLCNT)</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Điều</th>
+<th>TB-01 (hàng hóa)</th>
+<th>XL-02 (xây lắp)</th>
+<th>EPC-03 (hỗn hợp)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>19, 22, 23</td>
+<td>Không: chỉ cho công tác mua sắm</td>
+<td>Không</td>
+<td>Không</td>
+</tr>
+<tr class="even">
+<td>20</td>
+<td>Không: chưa có hợp đồng trước</td>
+<td>Không</td>
+<td>Không</td>
+</tr>
+<tr class="odd">
+<td>21</td>
+<td>Không: ngoài điểm a–đ, g; vượt 2 tỷ đồng</td>
+<td>Không: xây mới, không phải nạo vét duy tu (điểm d)</td>
+<td>Không</td>
+</tr>
+<tr class="even">
+<td>24</td>
+<td>Chữ điểm u khớp; TCT <strong>không dùng</strong>: 6 hãng từ 5 nước (xem 4.1)</td>
+<td>Không: khoản 1 không gồm xây lắp</td>
+<td>Không: khoản 1 không gồm gói hỗn hợp</td>
+</tr>
+<tr class="odd">
+<td>25</td>
+<td>Không: nhiều nhà sản xuất đáp ứng</td>
+<td>Không</td>
+<td>Không: 5 tổng thầu quan tâm</td>
+</tr>
+<tr class="even">
+<td><strong>Kết luận</strong></td>
+<td>Đấu thầu rộng rãi quốc tế; một túi. Quốc tế: điểm d khoản 1 Điều 11 Luật (tham chiếu)</td>
+<td>Đấu thầu rộng rãi quốc tế; một túi. Quốc tế: lý do hiệu quả</td>
+<td>Đấu thầu rộng rãi quốc tế có sơ tuyển; hai túi</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Câu ghi trong tờ trình (TB-01).</em> <em>Gói có từ hai nhà cung cấp trở lên. TCT Alpha không áp dụng điểm u khoản 2 Điều 24 Quy chế. TCT áp dụng đấu thầu rộng rãi quốc tế để bảo đảm cạnh tranh, hiệu quả (điểm d khoản 7 Điều 3 Luật Đấu thầu).</em></p>
+</div>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a>, <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a> (mục IV, IV.1); bảng rà Điều 19–25; dữ liệu khảo sát; ý kiến Phòng Pháp chế.</p>
 <p><strong>Thời hạn.</strong> Không có quy định riêng; thời gian tăng do sơ tuyển, hai túi đưa vào lịch ngược (xem 4.5).</p>
 <p><strong>Điểm kiểm soát.</strong> Mỗi quyết định có một dòng lý do bằng dữ liệu. Túi tài chính niêm phong, lưu két đến ngày mở (xem 9.5).</p>
-<p><strong>Rủi ro.</strong> Với TCT: phương thức sai kéo dài lịch; một túi cho gói cần đánh giá kỹ thuật kỹ thì giá lấn át kỹ thuật. Với cá nhân: chọn đấu thầu hạn chế hoặc hai giai đoạn để <em>dẫn</em> gói về một nhà thầu có thể bị coi là hạn chế cạnh tranh (xem 3.5).</p>
-<p><strong>Đầu ra.</strong> Bảng 1 của KHLCNT và mục IV tờ trình (xem 4.6).</p>
+<p><strong>Rủi ro.</strong> Với TCT: xếp sai loại gói, hoặc dùng chữ điểm u, ae Điều 24 cho gói lớn, thì gói thoát cạnh tranh mà vẫn <em>đúng Quy chế</em>. Kiểm toán có thể kết luận né đấu thầu. Một túi cho gói cần đánh giá kỹ thuật kỹ thì giá lấn át kỹ thuật. Với cá nhân: chọn đấu thầu hạn chế, đàm phán trực tiếp để <em>dẫn</em> gói về một nhà thầu có thể bị coi là hạn chế cạnh tranh (xem 3.5).</p>
+<p><strong>Đầu ra.</strong> Bảng rà Điều 19–25, Bảng 1 của KHLCNT và mục IV tờ trình (xem 4.6).</p>
 <h2 id="s4-4">4.4. Chọn loại hợp đồng: trọn gói, đơn giá điều chỉnh, hỗn hợp<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
-<p><strong>Việc cần làm.</strong> Chọn loại hợp đồng cho từng gói ở KHLCNT, viết vào HSMT, ký đúng như vậy. Loại hợp đồng quyết định <strong>ai chịu rủi ro khối lượng và giá</strong>. Luật Đấu thầu có tám loại (Điều 64). Gói lớn thường chọn một trong ba loại dưới; cách ghép với mẫu FIDIC chỉ tương ứng gần đúng (xem 14.3).</p>
+<p><strong>Việc cần làm.</strong> Chọn loại hợp đồng cho từng gói ở KHLCNT, viết vào HSMT, ký đúng như vậy. Loại hợp đồng quyết định <strong>ai chịu rủi ro khối lượng và giá</strong>. Luật Đấu thầu có tám loại (Điều 64); điểm g khoản 4 Điều 18 Quy chế TCT Alpha cũng có tám loại, cùng tên. Gói lớn thường chọn một trong ba loại dưới; cách ghép với mẫu FIDIC chỉ tương ứng gần đúng (xem 14.3).</p>
 <ul>
 <li><strong>Trọn gói:</strong> nhà thầu chịu rủi ro khối lượng và giá; thiết bị, EPC (FIDIC Silver, Yellow).</li>
 <li><strong>Đơn giá điều chỉnh:</strong> TCT chịu rủi ro khối lượng, hai bên chia sẻ rủi ro giá; xây lắp có BoQ (FIDIC Red).</li>
@@ -889,8 +1119,9 @@ Sai sót thường gặp · SS-02
 </tr>
 </tbody>
 </table></div>
-<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 22 Quy chế TCT Alpha (giả định) tham chiếu Điều 64 Luật và quy định riêng. Gói trên 18 tháng mà chọn trọn gói thì tờ trình phân tích rủi ro trượt giá, nêu có điều chỉnh giá giới hạn không. Có điều chỉnh giá thì HSMT nêu đủ năm yếu tố (Bước 4).</p>
-<p>Điều 34 Quy chế TCT Alpha (giả định) quy định riêng: giá hợp đồng sau điều chỉnh không vượt giá gói thầu, trừ khi HĐTV quyết định khác. Ý này lấy từ điểm a khoản 5 Điều 70 Luật. Nhưng ở Luật, điểm a chỉ là điều kiện để không phải ký văn bản sửa đổi, không phải trần giá. Quy chế sửa đổi (giả định) giữ mức này từ 01/3/2027.</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điểm g khoản 4 Điều 18 Quy chế TCT Alpha mô tả tám loại hợp đồng theo mô hình Điều 64 Luật. Trọn gói (kể cả EPC, chìa khóa trao tay) dùng khi phạm vi rõ. Đơn giá điều chỉnh dùng cho gói dài; hợp đồng phải quy định phương pháp tính trượt giá. Giá gói thầu tính cả dự phòng trượt giá, phát sinh khối lượng (điểm b).</p>
+<p>Quy chế TCT Alpha không có trần giá hợp đồng sau điều chỉnh; khoản 2 Điều 34 dẫn về <em>các quy định của Pháp luật</em>. Điểm d khoản 2 Điều 13: dự toán điều chỉnh vượt dự toán đã duyệt, không vượt tổng mức đầu tư, thì báo cáo Chủ tịch TCT (Người quyết định đầu tư) chấp thuận trước. Ma trận thẩm quyền vận dụng điểm này cho sửa đổi hợp đồng tăng giá (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 9). Quy chế chưa có quy định trực tiếp cho sửa đổi hợp đồng (xem PL7 phần B, mẫu B5-5). Điểm a khoản 5 Điều 70 Luật chỉ là điều kiện để không phải ký văn bản sửa đổi.</p>
+<p><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Gói trên 18 tháng mà chọn trọn gói thì tờ trình nên phân tích rủi ro trượt giá, nêu có điều chỉnh giá giới hạn không. Có điều chỉnh giá thì HSMT nên nêu đủ năm yếu tố (Bước 4).</p>
 <p><strong>Người chịu trách nhiệm.</strong></p>
 <div class="cuon"><table class="the-bang">
 <colgroup>
@@ -916,9 +1147,9 @@ Sai sót thường gặp · SS-02
 </tr>
 <tr class="even">
 <td>Loại hợp đồng, điều chỉnh giá, dự phòng (<a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a> Phần E)</td>
-<td>Phòng Mua sắm; Phòng Tài chính – Kế toán</td>
-<td>Ban Pháp chế; tổ thẩm định</td>
-<td>Cùng KHLCNT</td>
+<td>Đơn vị mua sắm; Phòng Tài chính – Kế toán</td>
+<td>Phòng Pháp chế; Phòng Kế hoạch Đầu tư</td>
+<td>Cùng KHLCNT (TGĐ)</td>
 </tr>
 </tbody>
 </table></div>
@@ -934,15 +1165,15 @@ Sai sót thường gặp · SS-02
 <li>Ngưỡng: biến động dưới ngưỡng thì không điều chỉnh.</li>
 <li>Trần: tổng điều chỉnh tối đa bao nhiêu phần trăm giá hợp đồng.</li>
 </ol>
-<p><strong class="nhan nhan-tl">Thông lệ quốc tế.</strong> Mẫu FIDIC thường có điều khoản điều chỉnh do thay đổi chi phí. Ban Pháp chế nên đọc nguyên văn trước khi đưa vào Điều kiện cụ thể của hợp đồng (Particular Conditions) (xem Chương 14).</p>
-<p><strong>Bước 5. Kiểm tra dự phòng trong giá gói thầu</strong> (điểm b khoản 1 Điều 64). Có điều chỉnh giá thì giá gói thầu phải còn chỗ cho mức trần, vì Điều 34 Quy chế TCT Alpha (giả định) không cho vượt giá gói thầu (xem 5.6).</p>
+<p><strong class="nhan nhan-tl">Thông lệ quốc tế.</strong> Mẫu FIDIC thường có điều khoản điều chỉnh do thay đổi chi phí. Phòng Pháp chế nên đọc nguyên văn trước khi đưa vào Điều kiện cụ thể của hợp đồng (Particular Conditions) (xem Chương 14).</p>
+<p><strong>Bước 5. Kiểm tra dự phòng trong giá gói thầu</strong> (điểm b khoản 1 Điều 64). <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Có điều chỉnh giá thì giá gói thầu nên còn chỗ cho mức trần. Phần vượt dự toán gói: TGĐ báo cáo Chủ tịch TCT chấp thuận trước (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 9; xem 5.6). Đây là cách vận dụng điểm d khoản 2 Điều 13 Quy chế; Quy chế chưa có quy định trực tiếp cho sửa đổi hợp đồng (mẫu B5-5, PL7 phần B).</p>
 <p><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Nên tính cả <em>khoảng trống</em> cho thay đổi, khiếu nại, đo bóc lại.</p>
-<p>Theo giá hợp đồng về sau, XL-02 còn 2.100 − 2.040 = 60 tỷ đồng (khoảng 2,9% giá gói thầu). EPC-03 còn 2.900 − 2.850 = 50 tỷ đồng (khoảng 1,7%). <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> (giả định) cho TGĐ duyệt sửa đổi tăng giá đến 5%, cộng dồn. Với FIDIC Red có đo bóc lại, giá gói thầu sẽ bị chạm trước mức 5%, khi đó phải trình HĐTV. Phòng Mua sắm nên đề xuất HĐTV duyệt trước hạn mức thay đổi từng hợp đồng (xem 15.4, 15.5).</p>
+<p>Theo giá hợp đồng về sau, XL-02 còn 2.100 − 2.040 = 60 tỷ đồng (khoảng 2,9% giá gói thầu). EPC-03 còn 2.900 − 2.850 = 50 tỷ đồng (khoảng 1,7%). Theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> (Ma trận thẩm quyền theo Quy chế TCT Alpha) dòng 9, TGĐ duyệt sửa đổi tăng giá trong dự toán gói; vượt thì báo cáo Chủ tịch TCT chấp thuận trước. Với FIDIC Red có đo bóc lại, khoảng trống 60 tỷ đồng có thể hết sớm. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Nên đề xuất Chủ tịch TCT chấp thuận trước một hạn mức thay đổi cho từng hợp đồng (xem 15.4, 15.5).</p>
 <p><strong>Bước 6. Giữ nhất quán KHLCNT – HSMT – hợp đồng</strong> (khoản 2 Điều 67).</p>
 <p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a> Phần E, <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>; xác nhận phạm vi đã rõ; dữ liệu biến động giá; phương án điều chỉnh giá đã phân tích, kể cả phương án bị loại.</p>
 <p><strong>Thời hạn.</strong> Không có quy định riêng; cơ chế điều chỉnh giá xong trước khi phê duyệt HSMT.</p>
-<p><strong>Điểm kiểm soát.</strong> Tổ thẩm định kiểm tra loại hợp đồng khớp dự phòng. Trần điều chỉnh kiểm tra theo giá trúng thầu dự kiến, không chỉ theo giá gói thầu.</p>
-<p><strong>Rủi ro.</strong> Với TCT: trọn gói sai chỗ thì tranh chấp, dừng thi công; điều chỉnh giá không trần làm giá hợp đồng vượt giá gói thầu. Với cán bộ: thanh toán điều chỉnh giá mà hợp đồng không quy định là điểm kiểm toán thường kiểm tra. Vượt giá gói thầu khi chưa có quyết định của HĐTV cũng vậy.</p>
+<p><strong>Điểm kiểm soát.</strong> Phòng Tài chính – Kế toán (thẩm định giá gói thầu, khoản 2 Điều 43 Quy chế) kiểm tra loại hợp đồng khớp dự phòng. Trần điều chỉnh kiểm tra theo giá trúng thầu dự kiến, không chỉ theo giá gói thầu.</p>
+<p><strong>Rủi ro.</strong> Với TCT: trọn gói sai chỗ thì tranh chấp, dừng thi công; điều chỉnh giá không trần làm giá hợp đồng vượt giá gói thầu. Với cán bộ: thanh toán điều chỉnh giá mà hợp đồng không quy định là điểm kiểm toán thường kiểm tra. Vượt dự toán gói khi chưa có chấp thuận của Chủ tịch TCT (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 9, vận dụng điểm d khoản 2 Điều 13 Quy chế) cũng vậy.</p>
 <p><strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Hai gói có xây dựng (xây lắp, EPC) còn chịu Luật Xây dựng số 135/2025/QH15 (hiệu lực từ 01/7/2026). Hợp đồng xây dựng còn theo Nghị định 210/2026/NĐ-CP quy định chi tiết và hướng dẫn thi hành một số điều của Luật Xây dựng về hợp đồng xây dựng. Phạm vi áp dụng một số quy định của Luật Xây dựng 2025, NĐ 210 với dự án không dùng vốn NSNN: cần soát toàn văn (2.10.5; 2.10.7, Vấn đề 5; 18.1, 18.6, Chương 19).</p>
 <p><strong>Đầu ra.</strong> Loại hợp đồng từng gói ở Bảng 2 của KHLCNT; <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a> Phần E có phương án (a), (b) và lý do chọn.</p>
 <div class="hop vidu">
@@ -981,27 +1212,27 @@ Ví dụ
 </tr>
 </tbody>
 </table></div>
-<p><em>TB-01</em> tính đến chạy thử có tải thì dài hơn 18 tháng. Tờ trình phân tích theo Điều 22 Quy chế TCT Alpha (giả định). Giá giao hàng chốt cho 18 tháng; sau đợt giao cuối chủ yếu còn giám sát lắp đặt, chạy thử. TCT Alpha chịu rủi ro tỷ giá.</p>
+<p><em>TB-01</em> tính đến chạy thử có tải thì dài hơn 18 tháng. Tờ trình phân tích rủi ro trượt giá (khuyến nghị thực hành ở trên). Giá giao hàng chốt cho 18 tháng; sau đợt giao cuối chủ yếu còn giám sát lắp đặt, chạy thử. TCT Alpha chịu rủi ro tỷ giá.</p>
 <p><em>Phương án điều chỉnh giá đã phân tích cho EPC-03</em> (30 tháng). Phương án hỗn hợp (b) ở TH-09:</p>
 <ul>
 <li>Phạm vi: thép kết cấu, cáp điện, ống áp lực, khoảng 18% giá hợp đồng.</li>
 <li>Chỉ số: giá thép, cáp đồng, ống thép do một cơ quan thống kê công bố hằng tháng (giả định).</li>
-<li>Ngày cơ sở: 01/9/2027, ngày thứ 28 trước thời điểm đóng thầu 29/9/2027 (Điều 19 Quy chế TCT Alpha (giả định)).</li>
+<li>Ngày cơ sở: 01/9/2027, ngày thứ 28 trước thời điểm đóng thầu 29/9/2027 (quy ước ngày tỷ giá của HSMT ba gói do TGĐ duyệt; Quy chế TCT Alpha không quy định, xem 6.3).</li>
 <li>Ngưỡng: chỉ điều chỉnh phần biến động vượt ±5% so với ngày cơ sở.</li>
 <li>Trần: tổng điều chỉnh không quá ±3% giá hợp đồng.</li>
 </ul>
-<p><em>Kiểm tra với giá gói thầu.</em> Trần 3% chỉ nằm trong giá gói thầu 2.900 tỷ đồng khi mức giá ký không quá 2.900 / 1,03 ≈ 2.815,5 tỷ đồng. Giá hợp đồng thực tế về sau là 2.850 tỷ đồng (xem Chương 12). Khi đó 2.850 + 3% × 2.850 = 2.935,5 tỷ đồng, vượt giá gói thầu, trái Điều 34 Quy chế TCT Alpha (giả định). Phải hạ trần hoặc nêu trước cách xử lý phần vượt.</p>
+<p><em>Kiểm tra với giá gói thầu.</em> Trần 3% chỉ nằm trong giá gói thầu 2.900 tỷ đồng khi mức giá ký không quá 2.900 / 1,03 ≈ 2.815,5 tỷ đồng. Giá hợp đồng thực tế về sau là 2.850 tỷ đồng (xem Chương 12). Khi đó 2.850 + 3% × 2.850 = 2.935,5 tỷ đồng, vượt giá gói thầu. Phần vượt dự toán gói: TGĐ báo cáo Chủ tịch TCT chấp thuận trước (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 9). Đây là cách vận dụng điểm d khoản 2 Điều 13 Quy chế (mẫu B5-5, PL7 phần B). Nên hạ trần hoặc nêu trước cách xử lý phần vượt.</p>
 <p><em>Kết luận của TCT Alpha:</em> trọn gói, không điều chỉnh giá. Lý do: các tổng thầu được tham vấn chấp nhận giá cố định; dự phòng về giá thiết bị chính đủ (xem 5.2, 5.6); vốn vay 70% cần chắc chắn tổng chi phí. Phương án (b) lưu trong <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a> làm căn cứ giải trình.</p>
 </div>
 <div class="hop tinhhuong" id="TH-09">
 <div class="hop-nhan">
 Tình huống · TH-09
 </div>
-<p><strong>Tình huống TH-09. Chọn loại hợp đồng cho gói EPC nhà máy</strong></p>
+<p><strong>Tình huống TH-09. Chọn loại hợp đồng cho gói EPC nhà máy năng lượng</strong></p>
 <p><strong>Câu hỏi.</strong> EPC-03 (2.900 tỷ đồng) thực hiện trong 30 tháng. Ban QLDA muốn trọn gói <em>cho chắc giá</em>. Phòng Tài chính – Kế toán lo nhà thầu cộng dự phòng cao, giá dự thầu vượt giá gói thầu. Chọn loại nào?</p>
 <p><strong>Phân tích.</strong></p>
 <ul>
-<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 22 Quy chế TCT Alpha (giả định) tham chiếu Điều 64 Luật. Trọn gói hợp với gói rõ phạm vi; đơn giá điều chỉnh hợp với gói dài, rủi ro giá.</li>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điểm g khoản 4 Điều 18 Quy chế TCT Alpha: trọn gói hợp với gói rõ phạm vi, kể cả EPC. Đơn giá điều chỉnh hợp với gói dài, rủi ro giá.</li>
 <li>Thực tiễn: theo Báo Đấu thầu (12/02/2026), gói T08 Nhiệt điện Long Phú 1 (trọn gói, 22 tháng) có giá đánh giá của hai liên danh chênh khoảng 3.132 tỷ đồng (VV-5, xem 12.7).</li>
 <li><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Chênh lớn thường do khác phạm vi, công nghệ, cách định giá rủi ro. EPC-03 đã chốt công nghệ, công suất nên hợp với trọn gói.</li>
 </ul>
@@ -1009,12 +1240,12 @@ Tình huống · TH-09
 <ol type="1">
 <li>Phòng Kỹ thuật – Công nghệ xác nhận bằng văn bản ER đủ chi tiết để chào trọn gói (xem 7.5).</li>
 <li>Phòng Tài chính – Kế toán đánh dấu vật tư tỷ trọng lớn, biến động mạnh trong 3 năm gần nhất.</li>
-<li>Phòng Mua sắm lập hai phương án trong <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>: (a) trọn gói thuần; (b) hỗn hợp, có trần.</li>
-<li>Phòng Mua sắm kiểm tra trần với giá gói thầu (Bước 5).</li>
-<li>Ban Pháp chế xem cách viết HSMT, Điều kiện cụ thể của hợp đồng; Phòng Mua sắm ghi lý do vào tờ trình.</li>
+<li>Ban QLDA (Đơn vị mua sắm) lập hai phương án trong <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>: (a) trọn gói thuần; (b) hỗn hợp, có trần.</li>
+<li>Ban QLDA kiểm tra trần với giá gói thầu (Bước 5).</li>
+<li>Phòng Pháp chế xem cách viết HSMT, Điều kiện cụ thể của hợp đồng; Ban QLDA ghi lý do vào tờ trình.</li>
 </ol>
 <p><em>Kết quả ở TCT Alpha.</em> Trọn gói (FIDIC Silver), không điều chỉnh giá.</p>
-<p><strong>Căn cứ.</strong> Khoản 1, điểm a khoản 3 Điều 64 Luật Đấu thầu (tham chiếu); Điều 22, Điều 34 Quy chế TCT Alpha (giả định).</p>
+<p><strong>Căn cứ.</strong> Điểm b, điểm g khoản 4 Điều 18 Quy chế TCT Alpha; điểm d khoản 2 Điều 13 Quy chế (vận dụng, mẫu B5-5). Tham chiếu: khoản 1, điểm a khoản 3 Điều 64 Luật Đấu thầu.</p>
 </div>
 <div class="hop saisot" id="SS-03">
 <div class="hop-nhan">
@@ -1065,7 +1296,7 @@ Sai sót thường gặp · SS-03
 <tr class="odd">
 <td>Chuẩn bị HSDT tối thiểu</td>
 <td>Điểm a khoản 2 Điều 28 NĐ 214: “Thời gian chuẩn bị hồ sơ dự thầu tối thiểu là 18 ngày đối với đấu thầu trong nước, 35 ngày đối với đấu thầu quốc tế …”.</td>
-<td>Như dòng dưới.</td>
+<td>Theo thông tin đang được công bố, luật mới không ghi số ngày tối thiểu chung; chưa thể kết luận cho đến khi có toàn văn chính thức.</td>
 </tr>
 <tr class="even">
 <td>Chuẩn bị hồ sơ dự sơ tuyển tối thiểu</td>
@@ -1074,12 +1305,8 @@ Sai sót thường gặp · SS-03
 </tr>
 </tbody>
 </table></div>
-<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 22 Quy chế TCT Alpha (giả định) tham chiếu các điều trên của Luật, yêu cầu tờ trình kèm lịch ngược (<a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.4</a>). Điều 24: hiệu lực bảo đảm dự thầu bằng hiệu lực HSDT cộng 30 ngày. Điều 21 ghi các mức tối thiểu của NĐ 214 (35 ngày HSDT quốc tế, 18 ngày hồ sơ dự sơ tuyển quốc tế) và thêm ba mức riêng:</p>
-<ol type="1">
-<li>Gói quốc tế từ 1.000 tỷ đồng chuẩn bị HSDT tối thiểu 45 ngày; gói EPC 60 ngày.</li>
-<li>Trần thời gian từng bước từ đóng thầu đến ký (Bước 2; PL3, Bảng 1).</li>
-<li>Hiệu lực HSDT dài hơn thời gian từ đóng thầu đến ký ít nhất 30 ngày.</li>
-</ol>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Quy chế TCT Alpha chỉ có hai mốc. KHLCNT ghi thời gian bắt đầu lựa chọn nhà thầu (điểm e khoản 4 Điều 18). Thời gian thực hiện gói tính từ ngày hợp đồng có hiệu lực đến nghiệm thu (điểm g thứ hai). Quy chế không quy định thời gian chuẩn bị HSDT, đánh giá, thẩm định, phê duyệt, ký; không có điều về bảo đảm dự thầu. Khoản 3 Điều 26 dẫn quy trình đấu thầu rộng rãi <em>theo quy định của pháp luật về đấu thầu</em>. Các mức tối thiểu của NĐ 214 ở Căn cứ là chuẩn tham chiếu. Câu dẫn này có làm các mốc đó bắt buộc hay không là vấn đề chưa có kết luận (xem 2.2.3, PL7 phần B). Các mốc 63, 58, 90 ngày và mọi số ngày khác của ba gói là <strong>lịch dự kiến của ví dụ</strong>, ghi vào KHLCNT, HSMT do TGĐ duyệt.</p>
+<p><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Gói quốc tế lớn chuẩn bị HSDT tối thiểu 45 ngày, gói EPC 60 ngày. Đặt trần nội bộ từng bước (Bước 2). Hiệu lực HSDT dài hơn thời gian từ đóng thầu đến ký ít nhất 30 ngày. Đề xuất đưa thời gian chuẩn bị HSDT vào Điều 27a khoản 7 (PL7 phần B); hiệu lực HSDT ghi trong HSMT.</p>
 <p><strong>Người chịu trách nhiệm.</strong></p>
 <div class="cuon"><table class="the-bang">
 <colgroup>
@@ -1105,45 +1332,45 @@ Sai sót thường gặp · SS-03
 </tr>
 <tr class="even">
 <td>Lịch ngược, hiệu lực HSDT (<a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.4</a>)</td>
-<td>Phòng Mua sắm</td>
-<td>Ban QLDA; Ban Pháp chế</td>
-<td>Cùng KHLCNT</td>
+<td>Đơn vị mua sắm</td>
+<td>Phòng Kế hoạch Đầu tư; Phòng Pháp chế</td>
+<td>Cùng KHLCNT (TGĐ)</td>
 </tr>
 <tr class="odd">
 <td>Theo dõi hiệu lực HSDT, bảo đảm dự thầu (<a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>)</td>
 <td>Phòng Tài chính – Kế toán</td>
-<td>Phòng Mua sắm</td>
+<td>Đơn vị mua sắm</td>
 <td>–</td>
 </tr>
 </tbody>
 </table></div>
 <p><strong>Trình tự.</strong></p>
 <p><strong>Bước 1. Lấy hai ngày từ tiến độ tổng.</strong> Ban QLDA xác nhận <em>ngày hợp đồng cần có hiệu lực</em> của từng gói, có lý do, để không chậm đường găng (critical path). <em>Ngày ký mục tiêu</em> bằng ngày đó trừ thời gian nhà thầu nộp bảo đảm thực hiện. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Nên dành 7–10 ngày. Dành dài hơn nếu bảo lãnh qua ngân hàng nước ngoài hoặc còn điều kiện hiệu lực khác (bảo lãnh tạm ứng, L/C, chấp thuận của bên cho vay).</p>
-<p><strong>Bước 2. Liệt kê các việc từ đóng thầu đến ký,</strong> không vượt trần của Điều 21 Quy chế TCT Alpha (giả định) cho gói từ 1.000 tỷ đồng:</p>
+<p><strong>Bước 2. Liệt kê các việc từ đóng thầu đến ký</strong>, đặt trần nội bộ từng bước (khuyến nghị thực hành):</p>
 <ol type="1">
 <li>Đánh giá, làm rõ HSDT: một túi 70 ngày; hai túi 60 ngày đến danh sách đáp ứng kỹ thuật, 30 ngày cho túi tài chính.</li>
-<li>Thương thảo: 14 ngày.</li>
-<li>Thẩm định, phê duyệt kết quả: 14 ngày.</li>
-<li>Chờ, giải quyết kiến nghị: Điều 21 không đặt trần. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Nên dành ít nhất 14 ngày (Điều 35 Quy chế TCT Alpha (giả định); xem 13.5).</li>
+<li>Thương thảo: 14 ngày (khoản 5 Điều 17 Quy chế: thương thảo <em>nếu có</em>).</li>
+<li>Thẩm định, phê duyệt kết quả: 14 ngày (khoản 6 Điều 17: thẩm định <em>nếu có</em>).</li>
+<li>Chờ, giải quyết kiến nghị: ít nhất 14 ngày. Quy chế TCT Alpha không có quy trình kiến nghị (xem 13.5; PL7 phần B).</li>
 <li>Hoàn thiện, ký hợp đồng: 14 ngày.</li>
 </ol>
-<p><strong>Bước 3. Đặt hiệu lực HSDT</strong> bằng số ngày từ đóng thầu đến ký cộng dự phòng ít nhất 30 ngày (Điều 21). Hiệu lực bảo đảm dự thầu bằng hiệu lực HSDT cộng 30 ngày (Điều 24; xem 10.2). HSMT ghi cả số ngày và ngày hết hiệu lực.</p>
-<p><strong>Bước 4. Đặt thời gian chuẩn bị HSDT,</strong> từ ngày phát hành HSMT đến thời điểm đóng thầu (điểm a khoản 1 Điều 45 Luật, tham chiếu), không dưới mức của Điều 21. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Gói EPC nên 60–90 ngày.</p>
-<p><strong>Bước 5. Lùi tiếp các việc trước phát hành HSMT</strong> (sau KHLCNT). Gồm: lập HSMT (thiết bị, EPC thường 6–8 tuần); khảo sát nhà thầu trong nước (<a class="bm" href="https://drive.google.com/file/d/1PkDbgQmyd-xPnFTZyRnIrfwvoF61XEUm/view" target="_blank">BM-13</a>); thẩm định, phê duyệt HSMT. Nếu sơ tuyển thì thêm HSMST, đánh giá, danh sách ngắn.</p>
+<p><strong>Bước 3. Đặt hiệu lực HSDT</strong> bằng số ngày từ đóng thầu đến ký cộng ít nhất 30 ngày. Bảo đảm dự thầu bằng hiệu lực HSDT cộng 30 ngày (mô hình khoản 5 Điều 14 Luật; xem 10.2). HSMT ghi cả số ngày và ngày hết hiệu lực.</p>
+<p><strong>Bước 4. Đặt thời gian chuẩn bị HSDT,</strong> từ ngày phát hành HSMT đến thời điểm đóng thầu (điểm a khoản 1 Điều 45 Luật, tham chiếu). Không đặt dưới mức của NĐ 214 ở Căn cứ (chuẩn tham chiếu; có ràng buộc qua khoản 3 Điều 26 Quy chế hay không: vấn đề chưa có kết luận, xem 2.2.3). <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Gói EPC nên 60–90 ngày.</p>
+<p><strong>Bước 5. Lùi tiếp các việc trước phát hành HSMT</strong> (sau KHLCNT). Gồm: lập HSMT (thiết bị, EPC thường 6–8 tuần); khảo sát nhà thầu trong nước (<a class="bm" href="https://drive.google.com/file/d/1PkDbgQmyd-xPnFTZyRnIrfwvoF61XEUm/view" target="_blank">BM-13</a>); thẩm định (khuyến nghị cho gói lớn, xem 6.11), phê duyệt HSMT. Nếu sơ tuyển thì thêm HSMST, đánh giá, danh sách ngắn.</p>
 <p><strong>Bước 6. Thêm dự phòng</strong> cho Tết Nguyên đán, nghỉ lễ cuối năm ở châu Âu, Bắc Mỹ, thời gian ngân hàng nước ngoài phát hành bảo lãnh, mốc pháp lý (xem Cảnh báo).</p>
-<p><strong>Bước 7. Ghi vào KHLCNT và HSMT.</strong> KHLCNT ghi thời gian bắt đầu, thời gian thực hiện gói thầu. HSMT ghi đóng thầu, hiệu lực HSDT, bảo đảm dự thầu. Lịch mẫu: Phụ lục 3 (PL3).</p>
+<p><strong>Bước 7. Ghi vào KHLCNT và HSMT.</strong> KHLCNT ghi thời gian bắt đầu, thời gian thực hiện gói thầu (điểm e và điểm g thứ hai khoản 4 Điều 18 Quy chế). Quy chế trùng ký hiệu g (xem PL7 B.8). HSMT ghi đóng thầu, hiệu lực HSDT, bảo đảm dự thầu. Lịch mẫu: Phụ lục 3 (PL3).</p>
 <p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.4</a>, <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>, PL3; xác nhận ngày ký mục tiêu của Ban QLDA; các phiên bản lịch ngược.</p>
-<p><strong>Thời hạn.</strong> Mức tối thiểu, trần: xem Căn cứ, Bước 2–4 và cột cuối bảng lịch TB-01.</p>
-<p><strong>Điểm kiểm soát.</strong> Phòng Mua sắm cập nhật lịch hằng tuần. Một bước trễ quá 7 ngày thì báo Ban QLDA, tính lại dự phòng. Dự phòng hiệu lực HSDT còn dưới 30 ngày thì chuẩn bị đề nghị gia hạn cả HSDT và bảo đảm dự thầu (xem 10.2, TH-31). Mỗi lần gia hạn đóng thầu, chạy lại cả lịch.</p>
-<p><strong>Rủi ro.</strong> Với TCT: HSDT hết hiệu lực trước khi ký thì nhà thầu xếp thứ nhất có thể từ chối gia hạn. Với cán bộ: vi phạm thời gian có thể bị xem xét xử phạt hành chính theo Nghị định 122/2021/NĐ-CP. Đây là nghị định về xử phạt vi phạm hành chính trong lĩnh vực kế hoạch và đầu tư, được sửa đổi, bổ sung bởi Nghị định 288/2026/NĐ-CP. Phạm vi với gói tự quyết chưa có hướng dẫn (xem 22.2). Gói theo Quy chế: chậm so với KHLCNT là căn cứ xem xét trách nhiệm (Điều 38 Quy chế TCT Alpha (giả định)).</p>
+<p><strong>Thời hạn.</strong> Mức tham chiếu, mức khuyến nghị: xem Căn cứ, Bước 2–4 và cột cuối bảng lịch TB-01.</p>
+<p><strong>Điểm kiểm soát.</strong> Đơn vị mua sắm cập nhật lịch hằng tuần. Một bước trễ quá 7 ngày thì báo Ban QLDA, tính lại dự phòng. Dự phòng hiệu lực HSDT còn dưới 30 ngày thì chuẩn bị đề nghị gia hạn cả HSDT và bảo đảm dự thầu (xem 10.2, TH-31). Mỗi lần gia hạn đóng thầu, chạy lại cả lịch.</p>
+<p><strong>Rủi ro.</strong> Với TCT: HSDT hết hiệu lực trước khi ký thì nhà thầu xếp thứ nhất có thể từ chối gia hạn. Với cán bộ: vi phạm thời gian có thể bị xem xét xử phạt hành chính theo Nghị định 122/2021/NĐ-CP. Đây là nghị định về xử phạt vi phạm hành chính trong lĩnh vực kế hoạch và đầu tư, được sửa đổi, bổ sung bởi Nghị định 288/2026/NĐ-CP. Phạm vi với gói tự quyết chưa có hướng dẫn (xem 22.2). Gói theo Quy chế: chậm so với KHLCNT là căn cứ xem xét kỷ luật, bồi thường (khoản 1 Điều 49 Quy chế TCT Alpha).</p>
 <p><strong>Đầu ra.</strong> <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.4</a> cho từng gói, có Ban QLDA xác nhận ngày ký mục tiêu; Bảng 2 của KHLCNT.</p>
 <div class="hop vidu">
 <div class="hop-nhan">
 Ví dụ
 </div>
 <p><strong>Ví dụ TCT Alpha – Lịch ngược gói TB-01 (một giai đoạn một túi, không sơ tuyển)</strong></p>
-<p>Theo kế hoạch, hợp đồng cần có hiệu lực ngày 06/10/2027. Ngày ký mục tiêu là 27/9/2027, dành 9 ngày cho bảo đảm thực hiện. Lý do: dây chuyền cần 12–14 tháng chế tạo. Dữ liệu thiết bị của HSDT trúng thầu TB-01 là đầu vào cho HSMT XL-02 (phát hành 18/10/2027).</p>
-<p><em>Kiểm tra bằng số.</em> Theo kế hoạch, số liệu móng đến 06/10/2027 + 60 ngày = 05/12/2027 (Chủ nhật). Ngày phát hành sửa đổi HSMT XL-02 chậm nhất là 03/12/2027 (xem 8.6). Số liệu đến sau hạn đó. Vì vậy lịch không dựa vào sửa đổi HSMT: móng là khối lượng tạm tính trong BoQ XL-02, đo bóc lại theo số liệu TB-01.</p>
+<p>Theo kế hoạch, hợp đồng cần có hiệu lực ngày 06/10/2027. Ngày ký mục tiêu là 27/9/2027, dành 9 ngày cho bảo đảm thực hiện. Lý do: cẩu STS cần 12–14 tháng chế tạo. Dữ liệu thiết bị của HSDT trúng thầu TB-01 là đầu vào cho HSMT XL-02 (phát hành 18/10/2027).</p>
+<p><em>Kiểm tra bằng số.</em> Theo kế hoạch, số liệu tải trọng bánh xe, ray cẩu đến 06/10/2027 + 60 ngày = 05/12/2027 (Chủ nhật). Ngày phát hành sửa đổi HSMT XL-02 chậm nhất là 03/12/2027 (xem 8.6). Số liệu đến sau hạn đó. Vì vậy lịch không dựa vào sửa đổi HSMT: dầm ray cẩu, móng là khối lượng tạm tính trong BoQ XL-02, đo bóc lại theo số liệu TB-01.</p>
 <div class="cuon"><table class="the-bang" style="width:100%;">
 <colgroup>
 <col style="width: 16%"/>
@@ -1160,13 +1387,13 @@ Ví dụ
 <th>Từ</th>
 <th>Đến</th>
 <th>Số ngày</th>
-<th>Trần hoặc mức tối thiểu (Điều 20, 21, 23 Quy chế TCT Alpha, giả định)</th>
+<th>Mức tham chiếu hoặc khuyến nghị</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>1</td>
-<td>Phê duyệt KHLCNT ba gói (xem 4.6)</td>
+<td>TGĐ phê duyệt KHLCNT ba gói (xem 4.6)</td>
 <td></td>
 <td>02/02/2027</td>
 <td></td>
@@ -1186,7 +1413,7 @@ Ví dụ
 <td>22/02/2027</td>
 <td>01/3/2027</td>
 <td>7</td>
-<td>≥ 5 ngày làm việc</td>
+<td>≥ 5 ngày làm việc (điểm g khoản 3 Điều 26 NĐ 214)</td>
 </tr>
 <tr class="even">
 <td>4</td>
@@ -1194,7 +1421,7 @@ Ví dụ
 <td>02/3/2027</td>
 <td>15/3/2027</td>
 <td>13</td>
-<td>10 ngày làm việc</td>
+<td>Khuyến nghị: tối đa 10 ngày làm việc</td>
 </tr>
 <tr class="odd">
 <td>5</td>
@@ -1218,7 +1445,7 @@ Ví dụ
 <td>22/3/2027</td>
 <td>24/5/2027</td>
 <td>63</td>
-<td>≥ 45 ngày; EPC ≥ 60 ngày</td>
+<td>≥ 35 ngày (tham chiếu NĐ 214; xem 2.2.3); khuyến nghị ≥ 45 ngày, EPC ≥ 60 ngày</td>
 </tr>
 <tr class="even">
 <td>8</td>
@@ -1234,7 +1461,7 @@ Ví dụ
 <td>24/5/2027</td>
 <td>02/8/2027</td>
 <td>70</td>
-<td>Một túi 70; hai túi 60 + 30</td>
+<td>Khuyến nghị: một túi 70; hai túi 60 + 30</td>
 </tr>
 <tr class="even">
 <td>10</td>
@@ -1242,7 +1469,7 @@ Ví dụ
 <td>02/8/2027</td>
 <td>16/8/2027</td>
 <td>14</td>
-<td>14</td>
+<td>Khuyến nghị: 14</td>
 </tr>
 <tr class="odd">
 <td>11</td>
@@ -1250,7 +1477,7 @@ Ví dụ
 <td>16/8/2027</td>
 <td>30/8/2027</td>
 <td>14</td>
-<td>14</td>
+<td>Khuyến nghị: 14</td>
 </tr>
 <tr class="even">
 <td>12</td>
@@ -1258,7 +1485,7 @@ Ví dụ
 <td>30/8/2027</td>
 <td>13/9/2027</td>
 <td>14</td>
-<td>Không đặt trần; nên ≥ 14</td>
+<td>Khuyến nghị: ≥ 14</td>
 </tr>
 <tr class="odd">
 <td>13</td>
@@ -1266,7 +1493,7 @@ Ví dụ
 <td>13/9/2027</td>
 <td>27/9/2027</td>
 <td>14</td>
-<td>14</td>
+<td>Khuyến nghị: 14</td>
 </tr>
 <tr class="even">
 <td></td>
@@ -1286,8 +1513,8 @@ Ví dụ
 </tr>
 </tbody>
 </table></div>
-<p><em>Hiệu lực HSDT</em> 180 ngày, đến hết 20/11/2027; dự phòng 180 − 126 = 54 ngày. <em>Bảo đảm dự thầu</em> 210 ngày, đến hết 20/12/2027 (xem 10.2). <em>Chuẩn bị HSDT</em> 63 ngày, trên mức 45 ngày của Quy chế.</p>
-<p><em>Thực tế về sau:</em> HĐTV phê duyệt kết quả gói này ngày 11/8/2027; ký hợp đồng ngày 06/9/2027 (xem 14.1), sớm 21 ngày so với kế hoạch. Hợp đồng có hiệu lực ngày 15/9/2027. Số liệu móng đến trước 14/11/2027, còn 19 ngày trước hạn phát hành sửa đổi HSMT XL-02.</p>
+<p><em>Hiệu lực HSDT</em> 180 ngày, đến hết 20/11/2027; dự phòng 180 − 126 = 54 ngày. <em>Bảo đảm dự thầu</em> 210 ngày, đến hết 20/12/2027, theo HSMT TB-01 (xem 10.2). <em>Chuẩn bị HSDT</em> 63 ngày, trên mức khuyến nghị 45 ngày.</p>
+<p><em>Thực tế về sau:</em> TGĐ phê duyệt kết quả gói này ngày 11/8/2027 (theo cách đọc điểm b khoản 2 Điều 5 và Điều 42 Quy chế). Hợp đồng ký ngày 06/9/2027 (xem 14.1), sớm 21 ngày so với kế hoạch. Hợp đồng có hiệu lực ngày 15/9/2027. Số liệu tải trọng bánh xe, ray cẩu đến trước 14/11/2027, còn 19 ngày trước hạn phát hành sửa đổi HSMT XL-02.</p>
 <p><strong>Hai gói còn lại (tóm tắt)</strong></p>
 <div class="cuon"><table class="the-bang">
 <colgroup>
@@ -1361,14 +1588,14 @@ Ví dụ
 </thead>
 <tbody>
 <tr class="odd">
-<td>Giao đợt 1 TB-01 so với móng XL-02</td>
-<td>Giao 15/6/2028; XL-02 khởi công 03/4/2028, mặt bằng Khu B 02/6, Khu C 01/8/2028; bản vẽ móng thiết bị 03/7/2028</td>
-<td>Đợt 1 chắc chắn về trước khi có móng: vào kho tạm; chi phí kho, bảo hiểm dự trù trong phần 1.550 tỷ đồng ngoài ba gói</td>
+<td>Giao đợt 1 TB-01 so với dầm ray cẩu XL-02</td>
+<td>Giao 15/6/2028; XL-02 khởi công 03/4/2028, mặt bằng Khu B 02/6, Khu C 01/8/2028; bản vẽ dầm ray cẩu, móng 03/7/2028</td>
+<td>Đợt 1 chắc chắn về trước khi có ray cẩu: vào bãi tạm; chi phí bãi, bảo hiểm dự trù trong phần 1.550 tỷ đồng ngoài ba gói</td>
 </tr>
 <tr class="even">
-<td>Thiết bị nằm kho</td>
-<td>Hoàn thành lắp đặt cơ khí dự kiến quý IV/2029</td>
-<td>Khuyến nghị: HSMT TB-01 cho quyền dời ngày giao trong một khung, có đơn giá lưu kho, điều khoản bảo quản (xem 17.2); bảo hành tính theo mốc chạy thử (<a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a>)</td>
+<td>Thiết bị nằm bãi chờ</td>
+<td>Hoàn thành lắp đặt ray cẩu, đấu nối điện dự kiến quý IV/2029</td>
+<td>Khuyến nghị: HSMT TB-01 cho quyền dời ngày giao trong một khung, có đơn giá lưu bãi, điều khoản bảo quản (xem 17.2); bảo hành tính theo mốc chạy thử (<a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a>)</td>
 </tr>
 <tr class="odd">
 <td>Tiếp cận công trường EPC-03</td>
@@ -1376,9 +1603,9 @@ Ví dụ
 <td>Dữ liệu hợp đồng (Contract Data) của EPC-03 ghi ngày giao công trường; TCT Alpha tự làm đường tạm</td>
 </tr>
 <tr class="even">
-<td>Hơi, điện chạy thử TB-01</td>
-<td>EPC-03 cấp hơi từ 01/4/2030; chạy thử có tải 28/6/2030; EPC-03 bàn giao 01/9/2030</td>
-<td>Hơi theo ER, nồi hơi tạm dự phòng; điện lấy từ lưới khu công nghiệp</td>
+<td>Điện lắp dựng, chạy thử TB-01</td>
+<td>Chạy thử có tải TB-01 28/6/2030; EPC-03 cấp điện từ 01/4/2030; EPC-03 bàn giao 01/9/2030</td>
+<td>Lắp dựng, chạy thử không tải: lưới điện khu bến cảng. Chạy thử có tải: điện EPC-03 theo thỏa thuận sử dụng tạm bằng văn bản (rủi ro bị coi là đã nhận một phần công trình)</td>
 </tr>
 </tbody>
 </table></div>
@@ -1388,8 +1615,8 @@ Ví dụ
 Cảnh báo
 </div>
 <p><strong>Cảnh báo: mốc 01/3/2027 nằm giữa lịch của cả ba gói</strong></p>
-<p>KHLCNT duyệt ngày 02/02/2027, trước mốc. Cả ba gói phát hành hồ sơ sau mốc. Gói như vậy áp dụng văn bản nào là vấn đề chưa có kết luận. Các cách hiểu (kể cả Điều 39 Quy chế TCT Alpha (giả định) về chuyển tiếp), rủi ro, việc cần xin ý kiến Bộ Tài chính: xem 2.10.7, Vấn đề 1.</p>
-<p><strong>Phương án an toàn tạm thời.</strong> Từ 01/3/2027 đến trước 17/3/2027 (TGĐ duyệt HSMT TB-01), Ban Pháp chế rà KHLCNT ba gói. Nội dung trái luật mới hoặc Quy chế sửa đổi thì Phòng Mua sắm trình HĐTV điều chỉnh; kết quả rà lưu vào hồ sơ gói.</p>
+<p>TGĐ duyệt KHLCNT ngày 02/02/2027 theo Quy chế TCT Alpha (hiệu lực 01/01/2026; Điều 51 không áp cho ba gói). Cả ba gói phát hành hồ sơ sau 01/3/2027. Khoản 6 Điều 49 Quy chế tự áp dụng văn bản mới thay văn bản được dẫn chiếu. Các chỗ dẫn <em>pháp luật về đấu thầu</em> vì vậy chuyển sang luật mới, khi nhiều mức chưa có nghị định. Vấn đề chưa có kết luận: xem 2.10.7, Vấn đề 1; PL7 phần B.</p>
+<p><strong>Phương án an toàn tạm thời.</strong> Từ 01/3/2027 đến trước 17/3/2027 (TGĐ duyệt HSMT TB-01), Phòng Pháp chế rà KHLCNT ba gói theo luật mới. Nội dung trái luật mới thì Đơn vị mua sắm trình TGĐ điều chỉnh; kết quả rà lưu vào hồ sơ gói.</p>
 </div>
 <div class="hop tinhhuong" id="TH-22">
 <div class="hop-nhan">
@@ -1400,17 +1627,17 @@ Tình huống · TH-22
 <p><strong>Phân tích.</strong></p>
 <ul>
 <li>Điểm a khoản 2 Điều 28 NĐ 214 (tham chiếu) đặt tối thiểu 35 ngày với đấu thầu quốc tế. Gói thuộc Nghị định 374/2026/NĐ-CP (đấu thầu theo các Hiệp định CPTPP, EVFTA, UKVFTA) có mức riêng (xem 2.3.2, 8.3).</li>
-<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 21 Quy chế TCT Alpha (giả định) đặt tối thiểu 60 ngày cho gói EPC; 40 ngày trái Quy chế.</li>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Quy chế TCT Alpha không quy định thời gian chuẩn bị HSDT. Mức 90 ngày là nội dung KHLCNT, lịch ngược do TGĐ duyệt; đổi thì TGĐ quyết định. Khoản 3 Điều 26 dẫn chung quy trình của pháp luật về đấu thầu. Mức 35 ngày có ràng buộc ba gói qua câu này hay không là vấn đề chưa có kết luận (xem 2.2.3, PL7 phần B). Phương án an toàn: không đặt dưới 35 ngày. 40 ngày đạt mức tham chiếu này nhưng dưới mức khuyến nghị 60 ngày.</li>
 <li>Thực tế: nhà thầu EPC cần thiết kế sơ bộ, chốt thầu phụ, xin bảo lãnh. Theo Báo Đấu thầu (06/02/2026), gói EPC mở rộng Lọc dầu Dung Quất phải gia hạn đóng thầu hai lần (VV-6, xem 8.6).</li>
 </ul>
 <p><strong>Cách xử lý từng bước.</strong></p>
 <ol type="1">
-<li>Phòng Mua sắm trả lời bằng văn bản: 40 ngày dưới mức 60 ngày của Quy chế.</li>
-<li>Phòng Mua sắm tính lại lịch. Phương án A: 90 − 21 = 69 ngày, bù đủ phần chậm. Phương án B: 60 ngày (mức sàn; dư 9 ngày so với phương án A), rủi ro nhà thầu xin gia hạn cao hơn. Đầu ra: hai phương án ghi vào <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.4</a>.</li>
-<li>Phòng Mua sắm cùng Ban QLDA tìm thêm thời gian ở khâu khác: thẩm định HSMT song song từng chương; lập sẵn tổ chuyên gia. Chỉ khi chậm quá 30 ngày mới cần lùi ngày ký mục tiêu.</li>
-<li>Phòng Mua sắm trình TGĐ quyết định, kèm hai phương án và rủi ro.</li>
+<li>Ban QLDA (Đơn vị mua sắm) ghi rủi ro của 40 ngày: nhà thầu xin gia hạn, ít HSDT.</li>
+<li>Ban QLDA tính lại lịch. Phương án A: 90 − 21 = 69 ngày, bù đủ phần chậm. Phương án B: 60 ngày (mức khuyến nghị; dư 9 ngày so với phương án A), rủi ro nhà thầu xin gia hạn cao hơn. Đầu ra: hai phương án ghi vào <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.4</a>.</li>
+<li>Ban QLDA tìm thêm thời gian ở khâu khác: thẩm định HSMT song song từng chương; lập sẵn tổ chuyên gia. Chỉ khi chậm quá 30 ngày mới cần lùi ngày ký mục tiêu.</li>
+<li>Ban QLDA trình TGĐ quyết định, kèm hai phương án và rủi ro.</li>
 </ol>
-<p><strong>Căn cứ.</strong> Điểm a khoản 2 Điều 28 NĐ 214 (tham chiếu); Điều 21 Quy chế TCT Alpha (giả định). Mức 60–90 ngày cho EPC là khuyến nghị thực hành.</p>
+<p><strong>Căn cứ.</strong> Điểm a khoản 2 Điều 28 NĐ 214 (tham chiếu); điểm b khoản 2 Điều 5 Quy chế TCT Alpha (TGĐ duyệt KHLCNT). Mức 60–90 ngày cho EPC là khuyến nghị thực hành.</p>
 </div>
 <div class="hop saisot" id="SS-04">
 <div class="hop-nhan">
@@ -1422,7 +1649,7 @@ Sai sót thường gặp · SS-04
 </ul>
 </div>
 <h2 id="s4-6">4.6. Nội dung, trình, thẩm định, phê duyệt Kế hoạch tổng thể và KHLCNT<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
-<p><strong>Việc cần làm.</strong> Khâu 1 cho ra hai văn bản. <em>Kế hoạch tổng thể</em> là văn bản chiến lược cho cả dự án; Điều 22 Quy chế TCT Alpha (giả định) yêu cầu lập khi dự án có gói từ 1.000 tỷ đồng (xem 4.1). <em>KHLCNT</em> lập cho toàn bộ dự án. Với từng gói, KHLCNT nêu các nội dung tại Điều 39 Luật Đấu thầu. Trong đó có tên gói (khoản 1), giá gói thầu (khoản 2), nguồn vốn (khoản 3), hình thức, phương thức (khoản 4). Còn có thời gian bắt đầu tổ chức (khoản 5), loại hợp đồng (điểm a khoản 6), thời gian thực hiện (khoản 7). KHLCNT là <strong>điểm kiểm soát thứ nhất</strong> của lãnh đạo (SS-01).</p>
+<p><strong>Việc cần làm.</strong> Tiền đề: Dự án có trong kế hoạch đầu tư, mua sắm năm do Chủ tịch TCT duyệt (khoản 1 Điều 4 Quy chế TCT Alpha). Khâu 1 cho ra hai văn bản. <em>Kế hoạch tổng thể</em> là văn bản chiến lược cho cả dự án (xem 4.1). <em>KHLCNT</em> lập cho dự án, hoặc cho một số gói làm trước (điểm a khoản 1 Điều 18). Với từng gói, KHLCNT nêu các nội dung tại khoản 4 Điều 18 Quy chế (mô hình Điều 39 Luật Đấu thầu). Gồm: tên, giá gói thầu, nguồn vốn, hình thức, phương thức, thời gian bắt đầu, loại hợp đồng, thời gian thực hiện, tùy chọn mua thêm. KHLCNT là <strong>điểm kiểm soát thứ nhất</strong> của lãnh đạo (SS-01).</p>
 <p><strong>Căn cứ.</strong></p>
 <div class="cuon"><table class="the-bang">
 <colgroup>
@@ -1476,19 +1703,20 @@ Sai sót thường gặp · SS-04
 <tr class="even">
 <td>Công khai Quy chế mua sắm của DNNN</td>
 <td>Luật Đấu thầu không có nghĩa vụ này (xem 2.5.4).</td>
-<td>Theo thông tin đang được công bố, DNNN có văn bản về mua sắm phải công khai trên HTMĐTQG; chưa thể kết luận cho đến khi có toàn văn chính thức.</td>
+<td>Theo thông tin đang được công bố (điểm d khoản 1 Điều 3 luật mới), DNNN phải công khai văn bản về mua sắm, đấu thầu trên HTMĐTQG; chưa thể kết luận cho đến khi có toàn văn chính thức.</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 22 Quy chế TCT Alpha (giả định) tham chiếu Điều 36–40 Luật Đấu thầu, Điều 16, 17 NĐ 214, và quy định riêng:</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Quy chế TCT Alpha:</p>
 <ol type="1">
-<li>Tổ thẩm định (Điều 14) thẩm định KHLCNT trước khi trình.</li>
-<li>Tờ trình kèm <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a> (Điều 6), <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>, thẻ gói thầu, sổ rủi ro, lịch ngược (<a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>).</li>
-<li>Không có KHLCNT được duyệt thì không phát hành HSMT, HSMST.</li>
-<li>Đổi giá gói thầu, phạm vi, hình thức, phương thức, loại hợp đồng thì trình điều chỉnh KHLCNT.</li>
+<li>Gói thuộc dự án phải có dự án được duyệt (khoản 1 Điều 16); KHLCNT lập sau, hoặc đồng thời với, quá trình lập dự án (điểm c khoản 1 Điều 18).</li>
+<li>KHLCNT áp dụng cho mọi gói, trừ mua sắm nhỏ lẻ, sửa chữa không quá 300 triệu đồng, đàm phán trực tiếp không cần ký hợp đồng (khoản 3 Điều 18).</li>
+<li>TGĐ phê duyệt KHLCNT mọi gói (điểm b khoản 2 Điều 5); không có tầng theo giá gói thầu.</li>
+<li>Trước khi trình, Phòng Kế hoạch Đầu tư, Phòng Tài chính – Kế toán, Phòng Pháp chế kiểm tra hồ sơ, thẩm định nội dung tài chính, pháp lý (Điều 43).</li>
+<li>Đăng KHLCNT trên trang thông tin điện tử của TCT chậm nhất 5 ngày làm việc kể từ ngày phê duyệt (khoản 1, 2 Điều 28).</li>
 </ol>
-<p>Theo Điều 11 và <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> (xem 3.2), TGĐ trình, HĐTV phê duyệt kế hoạch tổng thể và KHLCNT dự án có gói từ 1.000 tỷ đồng. Điều 9 quy định kênh công khai.</p>
-<p>Công khai Quy chế trên HTMĐTQG từ 01/3/2027 là vấn đề chưa có kết luận; các cách hiểu, rủi ro, việc cần xin ý kiến: xem 2.10.7, Vấn đề 3. <strong>Phương án an toàn tạm thời.</strong> Phòng Mua sắm đăng Quy chế sửa đổi lên HTMĐTQG ngày 01/3/2027, lưu bằng chứng. Ban Pháp chế kiểm tra; TGĐ phê duyệt (Điều 9, 41 Quy chế TCT Alpha (giả định); xem 2.5.4).</p>
+<p>Quy chế TCT Alpha không quy định thẩm định KHLCNT, hồ sơ kèm tờ trình, cấm phát hành hồ sơ trước KHLCNT, trường hợp phải điều chỉnh KHLCNT. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Gói quốc tế lớn nên có tổ thẩm định độc lập (đề xuất bổ sung khoản 1 Điều 48, PL7 phần B). Tờ trình kèm <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a>, <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>, thẻ gói thầu, sổ rủi ro, lịch ngược (<a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>). Chưa có KHLCNT được duyệt thì không phát hành HSMT, HSMST. Đổi giá, phạm vi, hình thức, phương thức, loại hợp đồng thì trình điều chỉnh KHLCNT.</p>
+<p><strong>Công khai Quy chế trên HTMĐTQG từ 01/3/2027.</strong> Theo thông tin đang được công bố về luật mới, đây là nghĩa vụ áp dụng trực tiếp với DNNN (xem 2.5.4). Quy chế chưa có điều này (đề xuất Điều 28a, PL7 phần B). <strong>Phương án an toàn tạm thời.</strong> Phòng Kế hoạch Đầu tư đăng Quy chế lên HTMĐTQG từ ngày 01/3/2027, lưu bằng chứng; Phòng Pháp chế kiểm tra trước.</p>
 <p><strong>Người chịu trách nhiệm.</strong></p>
 <div class="cuon"><table class="the-bang">
 <colgroup>
@@ -1507,57 +1735,58 @@ Sai sót thường gặp · SS-04
 </thead>
 <tbody>
 <tr class="odd">
-<td><a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a> (nguồn vốn, khung áp dụng)</td>
-<td>Phòng Mua sắm</td>
-<td>Ban Pháp chế (ký)</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a> (nguồn vốn, loại gói, khung áp dụng)</td>
+<td>Đơn vị mua sắm</td>
+<td>Phòng Pháp chế (ký)</td>
 <td>–</td>
 </tr>
 <tr class="even">
 <td>Kế hoạch tổng thể (<a class="bm" href="https://drive.google.com/file/d/1d74tK8y4ANjkdwj_9XvZkh_k9DtcqEWy/view" target="_blank">BM-02</a>)</td>
-<td>Phòng Mua sắm, Ban QLDA (hoặc tư vấn)</td>
-<td>Tổ thẩm định</td>
-<td>HĐTV (TGĐ ký trình)</td>
+<td>Ban QLDA (hoặc tư vấn)</td>
+<td>Phòng Kế hoạch Đầu tư; Phòng Tài chính – Kế toán</td>
+<td>TGĐ (khuyến nghị; Quy chế không quy định)</td>
 </tr>
 <tr class="odd">
 <td>KHLCNT, tờ trình (<a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>)</td>
-<td>Phòng Mua sắm</td>
-<td>Ban QLDA; Phòng Tài chính – Kế toán; tổ thẩm định (có Ban Pháp chế)</td>
-<td>HĐTV (TGĐ ký trình)</td>
+<td>Phòng Kỹ thuật – Công nghệ chủ trì tờ trình (khoản 1 Điều 44); Đơn vị mua sắm lập bảng KHLCNT</td>
+<td>Phòng Kế hoạch Đầu tư; Phòng Tài chính – Kế toán; Phòng Pháp chế (Điều 43)</td>
+<td>TGĐ (điểm b khoản 2 Điều 5)</td>
 </tr>
 </tbody>
 </table></div>
 <p><strong>Trình tự.</strong></p>
-<p><strong>Bước 1. Kiểm tra điều kiện:</strong> quyết định đầu tư (hoặc văn bản cho phép làm trước); gói có NSNN không (<a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a>; TH-02, xem 2.3); có thuộc Nghị định 374/2026/NĐ-CP không (xem 2.3.2).</p>
-<p><strong>Bước 2. Lập kế hoạch tổng thể</strong> (nếu Quy chế yêu cầu) theo <a class="bm" href="https://drive.google.com/file/d/1d74tK8y4ANjkdwj_9XvZkh_k9DtcqEWy/view" target="_blank">BM-02</a> (xem 4.1); duyệt sau báo cáo nghiên cứu khả thi.</p>
-<p><strong>Bước 3. Lập bảng KHLCNT.</strong> Mỗi gói một dòng, đủ nội dung của Điều 39 nêu ở Việc cần làm. Thêm cột Quy chế yêu cầu: phương pháp đánh giá, ưu đãi, kênh tổ chức, chấp thuận của bên cho vay (Bảng 3 dưới). Quy chế giữ nguyên tắc lập cho <strong>toàn bộ</strong> dự án (khoản 1 Điều 37, tham chiếu). Phần việc TCT tự làm có dòng riêng (mục III.2 của tờ trình).</p>
-<p><strong>Bước 4. Viết tờ trình</strong> theo <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.1</a>. Phần quan trọng nhất là <strong>lý do</strong> (mục IV, lấy từ <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a> và chiến lược mua sắm).</p>
-<p><strong>Bước 5. Thẩm định.</strong> Tổ thẩm định dùng <a class="bm" href="https://drive.google.com/file/d/1AqVj8ByxtQ8KI-UYIC_iqvKrtoK4lmjn/view" target="_blank">BM-03</a> Phần B (dòng B2, B5, B7–B11, B13). Ba điểm hay sai. Một: tổng giá các phần vượt tổng mức đầu tư (điểm đ khoản 1 Điều 40). Hai: giá gói không khớp hồ sơ lập giá (<a class="bm" href="https://drive.google.com/file/d/1nJVhWWquClHWVugFlxgdGs453cRZVsCY/view" target="_blank">BM-06</a>, xem Chương 5). Ba: loại hợp đồng không khớp dự phòng (xem 4.4). Đầu ra: báo cáo thẩm định.</p>
-<p><strong>Bước 6. Trình và phê duyệt.</strong> TGĐ trình HĐTV kèm báo cáo thẩm định. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Ý kiến khác nhau nên được ghi lại trong tờ trình hoặc biên bản họp.</p>
-<p><strong>Bước 7. Công khai và phổ biến</strong> theo kênh Điều 9 Quy chế TCT Alpha (giả định) (xem 2.5.4, 8.2). Gửi quyết định cho Ban QLDA, Phòng Tài chính – Kế toán, Ban Pháp chế. Mở hồ sơ gói thầu; chạy lại <a class="bm" href="https://drive.google.com/file/d/1AqVj8ByxtQ8KI-UYIC_iqvKrtoK4lmjn/view" target="_blank">BM-03</a> Phần B.</p>
-<p><strong>Bước 8. Điều chỉnh KHLCNT khi cần.</strong> Phòng Mua sắm lặp lại Bước 4–7 rồi mới phát hành HSMT (Điều 22 Quy chế TCT Alpha (giả định)). Chuẩn tham chiếu khi điều chỉnh giá hoặc nội dung gói thầu là khoản 1 Điều 140 NĐ 214; theo bản đăng tải của Nghị định 349/2026/NĐ-CP, khoản này không bị sửa. HSMT đã phát hành thì sửa đổi tối thiểu 10 ngày trước đóng thầu (Điều 21 Quy chế TCT Alpha (giả định); xem 8.6).</p>
+<p><strong>Bước 0. Kiểm tra kế hoạch năm.</strong> Dự án có trong kế hoạch đầu tư, mua sắm năm do Chủ tịch TCT duyệt chưa? Phát sinh ngoài kế hoạch thì trình Người có thẩm quyền phê duyệt trước (khoản 1 Điều 4 Quy chế).</p>
+<p><strong>Bước 1. Kiểm tra điều kiện:</strong> quyết định đầu tư (hoặc quyết định giao nhiệm vụ chuẩn bị dự án); gói có NSNN không (<a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a>; TH-02, xem 2.3). Gói có thuộc Nghị định 374/2026/NĐ-CP không (xem 2.3.2)? Gói thuộc dự án hay công tác mua sắm (xem 4.3)?</p>
+<p><strong>Bước 2. Lập kế hoạch tổng thể</strong> (nếu lập) theo <a class="bm" href="https://drive.google.com/file/d/1d74tK8y4ANjkdwj_9XvZkh_k9DtcqEWy/view" target="_blank">BM-02</a> (xem 4.1); duyệt sau BCNCKT.</p>
+<p><strong>Bước 3. Lập bảng KHLCNT.</strong> Mỗi gói một dòng, đủ nội dung của khoản 4 Điều 18 Quy chế. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Thêm cột phương pháp đánh giá, ưu đãi, kênh tổ chức, chấp thuận của bên cho vay (Bảng 3 dưới). Phần việc TCT tự làm có dòng riêng (mục III.2 của tờ trình).</p>
+<p><strong>Bước 4. Viết tờ trình</strong> theo <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.1</a>. Phần quan trọng nhất là <strong>lý do</strong> (mục IV, lấy từ <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>, bảng rà Điều 19–25 và chiến lược mua sắm).</p>
+<p><strong>Bước 5. Kiểm tra trước khi trình.</strong> Ba phòng chức năng kiểm tra theo Điều 43, dùng <a class="bm" href="https://drive.google.com/file/d/1AqVj8ByxtQ8KI-UYIC_iqvKrtoK4lmjn/view" target="_blank">BM-03</a> Phần B (dòng B2, B5, B7–B11, B13). Ba điểm hay sai. Một: tổng giá các phần vượt tổng mức đầu tư (mô hình điểm đ khoản 1 Điều 40 Luật). Hai: giá gói không khớp hồ sơ lập giá (<a class="bm" href="https://drive.google.com/file/d/1nJVhWWquClHWVugFlxgdGs453cRZVsCY/view" target="_blank">BM-06</a>, xem Chương 5). Ba: loại hợp đồng không khớp dự phòng (xem 4.4). Đầu ra: ý kiến bằng văn bản của ba phòng.</p>
+<p><strong>Bước 6. Trình và phê duyệt.</strong> Phòng Kỹ thuật – Công nghệ trình TGĐ kèm ý kiến các phòng. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Ý kiến khác nhau nên được ghi lại trong tờ trình. Quyết định nên gửi Chủ tịch TCT để biết, vì Dự án do Chủ tịch TCT quyết định đầu tư.</p>
+<p><strong>Bước 7. Công khai và phổ biến</strong> theo Điều 28 Quy chế (xem 2.5.4, 8.2). Gửi quyết định cho Ban QLDA và ba phòng chức năng. Mở hồ sơ gói thầu; chạy lại <a class="bm" href="https://drive.google.com/file/d/1AqVj8ByxtQ8KI-UYIC_iqvKrtoK4lmjn/view" target="_blank">BM-03</a> Phần B.</p>
+<p><strong>Bước 8. Điều chỉnh KHLCNT khi cần.</strong> Lặp lại Bước 4–7 rồi mới phát hành HSMT. Chuẩn tham chiếu: khoản 1 Điều 140 NĐ 214 (theo bản đăng tải của Nghị định 349/2026/NĐ-CP, khoản này không bị sửa). HSMT đã phát hành thì sửa đổi tối thiểu 10 ngày trước đóng thầu (mô hình điểm b khoản 2 Điều 28 NĐ 214; xem 8.6).</p>
 <div class="hop mau">
 <div class="hop-nhan">
 Mẫu
 </div>
 <p><strong>Mẫu văn bản – Khung tờ trình phê duyệt KHLCNT (mẫu đầy đủ ở PL1, <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.1</a>)</strong></p>
-<p><strong>I. Căn cứ.</strong> Quy chế; quyết định đầu tư; kế hoạch tổng thể (nếu có); báo cáo thẩm định.</p>
+<p><strong>I. Căn cứ.</strong> Quy chế; kế hoạch đầu tư, mua sắm năm; quyết định đầu tư; kế hoạch tổng thể (nếu có); ý kiến các phòng.</p>
 <p><strong>II. Tóm tắt dự án:</strong> quy mô, tổng mức đầu tư, cơ cấu vốn, tiến độ tổng.</p>
 <p><strong>III. Phần công việc.</strong> (1) Đã thực hiện. (2) Không áp dụng hình thức lựa chọn nhà thầu. (3) Thuộc KHLCNT, gồm Bảng 1, 2, 3. (4) Chưa đủ điều kiện lập KHLCNT. (5) Tổng giá trị so với tổng mức đầu tư.</p>
-<p><strong>IV. Giải trình:</strong> chia gói (<a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>), quốc tế, hình thức, phương thức, sơ tuyển, loại hợp đồng, lịch ngược (<a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.4</a>); IV.1 lý do đấu thầu quốc tế, mỗi gói một đoạn.</p>
+<p><strong>IV. Giải trình:</strong> loại gói; bảng rà Điều 19–25; chia gói (<a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>), quốc tế, hình thức, phương thức, sơ tuyển, loại hợp đồng, lịch ngược (<a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.4</a>). IV.1 lý do đấu thầu quốc tế, mỗi gói một đoạn.</p>
 <p><strong>V. Khung áp dụng</strong> (<a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a>). <strong>VI. Rủi ro chính</strong> (Mức 1 trong <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.5</a>).</p>
-<p><strong>VII. Kiến nghị.</strong> Hồ sơ kèm theo: <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a>, <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>, <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.3</a>, <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.4</a>, <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.5</a>, <a class="bm" href="https://drive.google.com/file/d/1nJVhWWquClHWVugFlxgdGs453cRZVsCY/view" target="_blank">BM-06</a>, báo cáo thẩm định, bảng sáu câu hỏi (gói EPC). Nơi nhận: HĐTV; lưu Phòng Mua sắm. TGĐ ký trình ngay dưới mục này.</p>
+<p><strong>VII. Kiến nghị.</strong> Hồ sơ kèm theo: <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a>, <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>, <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.3</a>, <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.4</a>, <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.5</a>, <a class="bm" href="https://drive.google.com/file/d/1nJVhWWquClHWVugFlxgdGs453cRZVsCY/view" target="_blank">BM-06</a>, ý kiến các phòng, bảng sáu câu hỏi (gói EPC). Nơi nhận: TGĐ; lưu phòng Nghiệp vụ, Đơn vị mua sắm. Trưởng phòng Kỹ thuật – Công nghệ ký trình ngay dưới mục này.</p>
 </div>
-<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a> (xem 2.3.5), <a class="bm" href="https://drive.google.com/file/d/1d74tK8y4ANjkdwj_9XvZkh_k9DtcqEWy/view" target="_blank">BM-02</a> đến <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> (xem 3.2); dự thảo có phiên bản, báo cáo thẩm định, quyết định, bằng chứng công khai.</p>
-<p><strong>Thời hạn.</strong> Kế hoạch tổng thể duyệt sau báo cáo nghiên cứu khả thi (khoản 2 Điều 36 Luật, tham chiếu), đăng tải theo kênh Điều 9 Quy chế TCT Alpha (giả định). KHLCNT duyệt trước khi phát hành HSMT, HSMST (Điều 22). <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Phòng Mua sắm nên đăng Quy chế sửa đổi lên HTMĐTQG ngay ngày 01/3/2027 (xem 2.5.4).</p>
-<p><strong>Điểm kiểm soát.</strong> Không phát hành HSMT, HSMST khi dòng B12 của <a class="bm" href="https://drive.google.com/file/d/1AqVj8ByxtQ8KI-UYIC_iqvKrtoK4lmjn/view" target="_blank">BM-03</a> chưa đạt. Khoản 1 Điều 88 Luật Đấu thầu (tham chiếu) giao người có thẩm quyền, chủ đầu tư quyết định xử lý tình huống chưa được quy định rõ trong KHLCNT. Mỗi chỗ mơ hồ sẽ thành một tờ trình xử lý tình huống (<a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>).</p>
-<p><strong>Rủi ro.</strong> Với TCT: KHLCNT sơ sài thì điều chỉnh nhiều lần, chậm phát hành, dễ bị kiến nghị. <strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Điểm e khoản 1 Điều 222 BLHS 2015 nêu hành vi “Tổ chức lựa chọn nhà thầu khi nguồn vốn cho gói thầu chưa được xác định dẫn đến nợ đọng vốn của nhà thầu;”. Mốc thời gian, gói theo Quy chế: xem đoạn Điều 222 ở 4.2; ngưỡng: 22.5. Người ký phê duyệt sai, gây hậu quả nghiêm trọng còn có thể bị xem xét theo Điều 360 BLHS 2015 (thiếu trách nhiệm gây hậu quả nghiêm trọng; xem 22.5).</p>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a> (xem 2.3.5), <a class="bm" href="https://drive.google.com/file/d/1d74tK8y4ANjkdwj_9XvZkh_k9DtcqEWy/view" target="_blank">BM-02</a> đến <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> (xem 3.2); dự thảo có phiên bản, ý kiến các phòng, quyết định, bằng chứng công khai. Bản gốc lưu ở phòng chủ trì (khoản 2 Điều 4 Quy chế).</p>
+<p><strong>Thời hạn.</strong> Kế hoạch tổng thể duyệt sau BCNCKT (khoản 2 Điều 36 Luật, tham chiếu). Đăng KHLCNT chậm nhất 5 ngày làm việc kể từ ngày phê duyệt (khoản 2 Điều 28 Quy chế). Quy chế lên HTMĐTQG: từ 01/3/2027.</p>
+<p><strong>Điểm kiểm soát.</strong> Không phát hành HSMT, HSMST khi dòng B12 của <a class="bm" href="https://drive.google.com/file/d/1AqVj8ByxtQ8KI-UYIC_iqvKrtoK4lmjn/view" target="_blank">BM-03</a> chưa đạt. Khoản 1 Điều 29 Quy chế cho TCT hoặc đơn vị mua sắm vận dụng xử lý tình huống theo pháp luật về đấu thầu khi KHLCNT chưa quy định rõ. Mỗi chỗ mơ hồ sẽ thành một tờ trình xử lý tình huống (<a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>).</p>
+<p><strong>Rủi ro.</strong> Với TCT: KHLCNT sơ sài thì điều chỉnh nhiều lần, chậm phát hành, dễ bị kiến nghị. TGĐ một mình duyệt mọi bước của gói 2.900 tỷ đồng (bảng rà soát: Vàng; PL7 phần B). <strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Điểm e khoản 1 Điều 222 BLHS 2015 nêu hành vi “Tổ chức lựa chọn nhà thầu khi nguồn vốn cho gói thầu chưa được xác định dẫn đến nợ đọng vốn của nhà thầu;”. Mốc thời gian, gói theo Quy chế: xem đoạn Điều 222 ở 4.2; ngưỡng: 22.5. Người ký phê duyệt sai, gây hậu quả nghiêm trọng còn có thể bị xem xét theo Điều 360 BLHS 2015 (thiếu trách nhiệm gây hậu quả nghiêm trọng; xem 22.5).</p>
 <p><strong>Đầu ra.</strong> Quyết định phê duyệt KHLCNT kèm thẻ từng gói (<a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.2</a>, <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.3</a>); bằng chứng công khai; <a class="bm" href="https://drive.google.com/file/d/1AqVj8ByxtQ8KI-UYIC_iqvKrtoK4lmjn/view" target="_blank">BM-03</a> Phần B chạy lại.</p>
 <div class="hop vidu">
 <div class="hop-nhan">
 Ví dụ
 </div>
-<p><strong>Ví dụ TCT Alpha – KHLCNT ba gói của Dự án Nhà máy Alpha (rút gọn)</strong></p>
-<p>Quyết định đầu tư ngày 08/01/2027 (xem 1.3.1). Kế hoạch tổng thể duyệt ngày 15/01/2027. KHLCNT: Phòng Mua sắm gửi tổ thẩm định ngày 18/01/2027; TGĐ trình ngày 22/01/2027; HĐTV duyệt ngày 02/02/2027. Ba gói không thuộc Nghị định 374/2026/NĐ-CP (giả định của ví dụ; TCT thật phải tra danh mục, xem 2.3.2). Duyệt theo Quy chế đang có hiệu lực ngày 02/02/2027; sau 01/3/2027 rà theo Điều 39 Quy chế TCT Alpha (giả định) (xem Cảnh báo ở 4.5).</p>
+<p><strong>Ví dụ TCT Alpha – KHLCNT ba gói của Dự án Cảng Alpha giai đoạn 2 (rút gọn)</strong></p>
+<p>Chủ tịch TCT quyết định đầu tư ngày 08/01/2027, sau khi báo cáo Bộ chủ quản (9.200 tỷ đồng lớn hơn 5.000 tỷ đồng; điểm b khoản 1 Điều 5 Quy chế; xem 1.3.1). Kế hoạch tổng thể duyệt ngày 15/01/2027. Ngày 18/01/2027, Ban QLDA gửi ba phòng chức năng kiểm tra tờ trình KHLCNT. Phòng Kỹ thuật – Công nghệ trình TGĐ ngày 22/01/2027; TGĐ duyệt ngày 02/02/2027. Ba gói không thuộc Nghị định 374/2026/NĐ-CP (giả định của ví dụ; TCT thật phải tra danh mục, xem 2.3.2). Duyệt theo Quy chế có hiệu lực từ 01/01/2026; sau 01/3/2027 rà theo luật mới (xem Cảnh báo ở 4.5).</p>
 <p><em>Bảng 1. Gói, giá, nguồn vốn, hình thức, phương thức (cả ba gói đấu thầu quốc tế)</em></p>
 <div class="cuon"><table class="the-bang" style="width:100%;">
 <colgroup>
@@ -1581,27 +1810,27 @@ Ví dụ
 <tbody>
 <tr class="odd">
 <td>1</td>
-<td>TB-01: Cung cấp thiết bị dây chuyền sản xuất chính</td>
+<td>TB-01: Cung cấp thiết bị bốc xếp container chính</td>
 <td>2.650</td>
 <td>Vốn chủ sở hữu và vốn vay thương mại; không NSNN</td>
-<td>Đấu thầu rộng rãi</td>
+<td>Đấu thầu rộng rãi (khoản 2 Điều 26 Quy chế)</td>
 <td>Một giai đoạn một túi hồ sơ</td>
 </tr>
 <tr class="even">
 <td>2</td>
-<td>XL-02: Xây lắp nhà xưởng, hạ tầng kỹ thuật và lắp đặt thiết bị dây chuyền chính</td>
+<td>XL-02: Xây lắp cầu cảng, bãi container, hạ tầng kỹ thuật và lắp đặt ray cẩu, đấu nối thiết bị TB-01</td>
 <td>2.100</td>
 <td>Như dòng 1</td>
-<td>Đấu thầu rộng rãi</td>
+<td>Đấu thầu rộng rãi (khoản 2 Điều 26)</td>
 <td>Một giai đoạn một túi hồ sơ</td>
 </tr>
 <tr class="odd">
 <td>3</td>
-<td>EPC-03: Thiết kế, cung cấp thiết bị và xây lắp nhà máy năng lượng tự dùng (chìa khóa trao tay)</td>
+<td>EPC-03: Thiết kế, cung cấp thiết bị và xây lắp nhà máy năng lượng tự dùng của cảng (chìa khóa trao tay)</td>
 <td>2.900</td>
 <td>Như dòng 1</td>
-<td>Đấu thầu rộng rãi, có sơ tuyển</td>
-<td>Một giai đoạn hai túi hồ sơ</td>
+<td>Đấu thầu rộng rãi (khoản 2 Điều 26), có sơ tuyển</td>
+<td>Một giai đoạn hai túi hồ sơ (điểm đ khoản 4 Điều 18)</td>
 </tr>
 <tr class="even">
 <td></td>
@@ -1626,7 +1855,7 @@ Ví dụ
 <tr class="header">
 <th>STT</th>
 <th>Gói</th>
-<th>Thời gian bắt đầu tổ chức lựa chọn nhà thầu</th>
+<th>Thời gian bắt đầu lựa chọn nhà thầu</th>
 <th>Loại hợp đồng</th>
 <th>Thời gian thực hiện gói thầu</th>
 </tr>
@@ -1655,7 +1884,7 @@ Ví dụ
 </tr>
 </tbody>
 </table></div>
-<p><em>Bảng 3. Nội dung Quy chế yêu cầu thêm</em></p>
+<p><em>Bảng 3. Nội dung TCT Alpha ghi thêm vào KHLCNT (khuyến nghị thực hành; Quy chế không yêu cầu)</em></p>
 <div class="cuon"><table class="the-bang" style="width:100%;">
 <colgroup>
 <col style="width: 16%"/>
@@ -1681,7 +1910,7 @@ Ví dụ
 <td>TB-01</td>
 <td>Giá đánh giá (xem 6.9)</td>
 <td>Có: hàng hóa xuất xứ Việt Nam (xem 6.8)</td>
-<td>Không qua mạng; thông báo theo Điều 9 Quy chế TCT Alpha (giả định); HSDT bản giấy (xem 9.1)</td>
+<td>Không qua mạng; đăng tải theo Điều 28 Quy chế; HSDT bản giấy (xem 9.1)</td>
 <td>Theo danh mục điều kiện của hợp đồng tín dụng (4.1)</td>
 </tr>
 <tr class="even">
@@ -1702,8 +1931,8 @@ Ví dụ
 </tr>
 </tbody>
 </table></div>
-<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Ưu đãi ở Bảng 3 là lựa chọn của Điều 20 Quy chế TCT Alpha (giả định). Đây không phải chính sách bắt buộc cho mọi TCT. Cách tính, hệ quả giá, thứ hạng: xem 6.8, 12.5.</p>
-<p><em>Kiểm tra số học.</em> Phần còn lại 9.200 − 7.650 = 1.550 tỷ đồng (đất, tư vấn, quản lý dự án, gói nhỏ, dự phòng, chi phí tài chính). Tờ trình thể hiện cả phần này để chứng minh tổng không vượt tổng mức đầu tư.</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Quy chế TCT Alpha không quy định ưu đãi. Ưu đãi ở Bảng 3 là lựa chọn của KHLCNT do TGĐ duyệt, theo mô hình Điều 10 Luật Đấu thầu, Điều 6, 7 NĐ 214 (đề xuất Điều 27a khoản 5, PL7 phần B). Cách tính, thứ hạng: xem 6.8, 12.5.</p>
+<p><em>Kiểm tra số học.</em> Phần còn lại 9.200 − 7.650 = 1.550 tỷ đồng (đất, tư vấn, quản lý dự án, gói nhỏ, nạo vét, dự phòng, chi phí tài chính). Tờ trình thể hiện cả phần này để chứng minh tổng không vượt tổng mức đầu tư.</p>
 </div>
 <div class="hop saisot" id="SS-01">
 <div class="hop-nhan">
@@ -1719,18 +1948,18 @@ Sai sót thường gặp · SS-01
 Tình huống
 </div>
 <p><strong>Tình huống thực hành – Phát hành hồ sơ trước, duyệt KHLCNT sau?</strong></p>
-<p><strong>Câu hỏi.</strong> Giả sử (khác ví dụ xuyên suốt) lịch EPC-03 bị dồn sớm; HĐTV họp duyệt KHLCNT ngày 02/02/2027. Ban QLDA đề nghị phát hành HSMST từ cuối tháng 01/2027, <em>duyệt sau cũng được</em>. Có nên không?</p>
+<p><strong>Câu hỏi.</strong> Giả sử (khác ví dụ xuyên suốt) lịch EPC-03 bị dồn sớm; TGĐ dự kiến duyệt KHLCNT ngày 02/02/2027. Ban QLDA đề nghị phát hành HSMST từ cuối tháng 01/2027, <em>duyệt sau cũng được</em>. Có nên không?</p>
 <p><strong>Phân tích.</strong></p>
 <ul>
 <li>Khoản 5 Điều 39 Luật Đấu thầu (tham chiếu) tính thời gian bắt đầu tổ chức lựa chọn nhà thầu từ khi phát hành hồ sơ.</li>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Khoản 1 Điều 17 Quy chế TCT Alpha đặt bước lập, trình, phê duyệt KHLCNT trước bước tổ chức lựa chọn nhà thầu. Quy chế không có câu cấm phát hành trước.</li>
 <li><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Theo cách hiểu của tác giả, phát hành là bước thực hiện KHLCNT, nên chỉ phát hành khi KHLCNT đã duyệt.</li>
-<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 22 Quy chế TCT Alpha (giả định) không cho phát hành hồ sơ khi chưa có KHLCNT được duyệt.</li>
 </ul>
-<p><strong>Cách xử lý từng bước.</strong> (1) Phòng Mua sắm trả lời Ban QLDA bằng văn bản: không phát hành trước ngày KHLCNT được duyệt. (2) Phòng Mua sắm dùng thời gian chờ để thẩm định trước HSMST. (3) Nếu thật sự gấp, TGĐ đề nghị HĐTV họp sớm hơn.</p>
-<p><strong>Căn cứ.</strong> Khoản 5 Điều 39 Luật Đấu thầu (tham chiếu); Điều 22 Quy chế TCT Alpha (giả định).</p>
+<p><strong>Cách xử lý từng bước.</strong> (1) Phòng Pháp chế trả lời Ban QLDA bằng văn bản: không phát hành trước ngày KHLCNT được duyệt. (2) Ban QLDA dùng thời gian chờ để rà trước HSMST. (3) Nếu thật sự gấp, Phòng Kỹ thuật – Công nghệ trình TGĐ duyệt KHLCNT sớm hơn.</p>
+<p><strong>Căn cứ.</strong> Điều 17 Quy chế TCT Alpha; khoản 5 Điều 39 Luật Đấu thầu (tham chiếu).</p>
 </div>
 <h2 id="s4-7">4.7. Chỉ định thầu và lựa chọn nhà thầu trong trường hợp đặc biệt<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
-<p><strong>Việc cần làm.</strong> Sàng lọc mọi đề xuất chỉ định thầu, tức chỉ mời một nhà thầu. Đề xuất thường từ ba hướng: <em>chỉ hãng này làm được</em>, <em>gấp lắm</em>, <em>giao cho đơn vị trong tập đoàn cho tiện</em>. Hướng thứ ba có trong các vụ án đã xét xử (VV-2, VV-3). Cán bộ mua sắm không quyết định có chỉ định hay không. Việc của bạn là <strong>đối chiếu danh mục Quy chế, gom hồ sơ chứng minh, nêu rủi ro bằng văn bản</strong>.</p>
+<p><strong>Việc cần làm.</strong> Sàng lọc mọi đề xuất giao gói cho một nhà thầu mà không cạnh tranh. Quy chế TCT Alpha có ba hình thức như vậy: mua sắm trực tiếp (Điều 20), chỉ định thầu rút gọn (Điều 21), đàm phán trực tiếp (Điều 24). Đề xuất thường từ ba hướng: <em>chỉ hãng này làm được</em>, <em>gấp lắm</em>, <em>giao cho đơn vị trong tập đoàn cho tiện</em>. Hướng thứ ba có trong các vụ án đã xét xử (VV-2, VV-3). Việc của bạn là <strong>đối chiếu điều kiện của Quy chế, gom hồ sơ chứng minh, nêu rủi ro bằng văn bản</strong>.</p>
 <p><strong>Căn cứ.</strong></p>
 <div class="cuon"><table class="the-bang">
 <colgroup>
@@ -1762,30 +1991,26 @@ Tình huống
 <td>Như dòng trên.</td>
 </tr>
 <tr class="even">
-<td>Các điểm khác của khoản 1 Điều 23</td>
-<td>Có yêu cầu đặc thù (điểm d), gói trong hạn mức chỉ định thầu (điểm e) và trường hợp khác; đọc nguyên văn trước khi viện dẫn.</td>
-<td>Như dòng trên.</td>
+<td>Mua sắm trực tiếp</td>
+<td>Khoản 2 Điều 25: chỉ áp dụng một lần; khối lượng từng hạng mục nhỏ hơn 130%; không quá 12 tháng từ khi ký hợp đồng trước.</td>
+<td>Chờ toàn văn Luật Đấu thầu (sửa đổi).</td>
 </tr>
 <tr class="odd">
-<td>Trường hợp đặc biệt</td>
-<td>Khoản 1 Điều 29: gói có điều kiện đặc thù về quy trình, thủ tục, tiêu chí lựa chọn nhà thầu.</td>
-<td>Theo thông tin đang được công bố, chưa thấy thay đổi; kiểm tra lại khi có toàn văn chính thức.</td>
-</tr>
-<tr class="even">
 <td>Đàm phán cạnh tranh</td>
 <td>Không có.</td>
 <td>Theo thông tin đang được công bố, luật mới bổ sung hình thức này; chưa thể kết luận cho đến khi có toàn văn chính thức.</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 16 Quy chế TCT Alpha (giả định) không tham chiếu khoản 1 Điều 23 Luật mà quy định danh mục đóng. Chỉ định thầu chỉ khi:</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Ba hình thức không cạnh tranh của Quy chế TCT Alpha:</p>
 <ol type="1">
-<li>cấp bách, khẩn cấp do sự cố, thiên tai đe dọa an toàn sản xuất;</li>
-<li>chỉ một nhà sản xuất cung cấp được, có chứng minh;</li>
-<li>mua bổ sung để tương thích công nghệ, tổng giá trị không quá 5% giá hợp đồng gốc;</li>
-<li>gói có giá gói thầu không quá 2 tỷ đồng (hạn mức của Quy chế).</li>
+<li><strong>Chỉ định thầu rút gọn (Điều 21)</strong>, chỉ cho gói thuộc dự án. Bảy trường hợp ở khoản 2. Khẩn cấp vì nhiệm vụ chính trị (a); khắc phục thiên tai, sự cố (b); khu vực quân sự, bí mật nhà nước (c). Nạo vét duy tu, sửa đường giao thông trong cảng (d); công trình khoa học, công nghệ (đ). Gói không quá 2 tỷ đồng, tư vấn 800 triệu đồng (e). Đã đấu thầu rộng rãi ít nhất hai lần không chọn được nhà thầu (g).</li>
+<li><strong>Đàm phán trực tiếp (Điều 24)</strong>: gói hàng hóa, phi tư vấn, tư vấn; 29 điểm, chỉ điểm ad có trần giá trị. Điểm u: hàng chuyên dùng phải nhập ngoại. Điểm v, ac: dịch vụ, phương tiện <em>do các công ty trong hệ thống</em> cung cấp. Điểm ae: <em>điều kiện đặc thù, riêng biệt</em> do Người có thẩm quyền quyết định.</li>
+<li><strong>Mua sắm trực tiếp (Điều 20)</strong>: hàng hóa, phi tư vấn tương tự hợp đồng trước; khối lượng không quá 200%; đơn giá không vượt; không quá 18 tháng.</li>
 </ol>
-<p>Chỉ định thầu gói từ 1.000 tỷ đồng do HĐTV quyết định, có báo cáo thị trường, ý kiến Ban Pháp chế, tổ thẩm định (Điều 11, 16, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>). Điều 38: chỉ đạo phải bằng văn bản; chỉ đạo miệng được xác nhận bằng văn bản trong ngày.</p>
+<p>Khoản 2 Điều 29: đấu thầu rộng rãi hai lần chưa chọn được nhà thầu thì Người có thẩm quyền (với Dự án là Chủ tịch TCT) quyết định hình thức khác. Các hình thức còn lại nằm trong KHLCNT nên TGĐ duyệt (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 1). Quy chế TCT Alpha không đòi chỉ đạo bằng văn bản, không đòi ý kiến Phòng Pháp chế trước khi áp dụng.</p>
+<p>Bảng rà soát xếp Điều 20, Điều 24 mức Đỏ, Điều 21 mức Vàng (PL7 phần B). Điều 24 rộng hơn nhiều so với danh mục đóng ở khoản 1 Điều 23 Luật; điểm v, ac đi ngược bảo đảm cạnh tranh (khoản 1, 2, 4 Điều 6 Luật). Điều 20 lệch Luật về phạm vi, tỷ lệ (200% so với <em>nhỏ hơn 130%</em>), thời gian (18 so với 12 tháng), số lần.</p>
+<p><strong class="nhan nhan-kn">Khuyến nghị thực hành</strong> đến khi Quy chế được sửa. Không dùng điểm u, ae Điều 24 cho gói có từ hai nhà cung cấp trở lên. Không dùng điểm v, ac để giao việc cho công ty con chưa độc lập về pháp lý, tài chính (xem 3.4). Mua sắm trực tiếp chỉ trong giới hạn của Luật. Mọi đề xuất có ý kiến Phòng Pháp chế và phương án đấu thầu so sánh.</p>
 <p><strong>Người chịu trách nhiệm.</strong></p>
 <div class="cuon"><table class="the-bang">
 <colgroup>
@@ -1804,22 +2029,22 @@ Tình huống
 </thead>
 <tbody>
 <tr class="odd">
-<td>Đề xuất chỉ định thầu, nêu lý do</td>
+<td>Đề xuất, nêu lý do</td>
 <td>Đơn vị có nhu cầu (Ban QLDA, Phòng Kỹ thuật – Công nghệ)</td>
 <td>–</td>
 <td>–</td>
 </tr>
 <tr class="even">
-<td>Đối chiếu danh mục; báo cáo thị trường; đánh giá năng lực nhà thầu dự kiến</td>
-<td>Phòng Mua sắm; tổ chuyên gia</td>
-<td>Ban Pháp chế; tổ thẩm định</td>
-<td>Theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> (gói từ 1.000 tỷ đồng: HĐTV)</td>
+<td>Đối chiếu điều kiện; báo cáo thị trường; đánh giá năng lực nhà thầu dự kiến</td>
+<td>Đơn vị mua sắm; tổ chuyên gia</td>
+<td>Phòng Pháp chế</td>
+<td>TGĐ cùng KHLCNT; điểm ae Điều 24: Người có thẩm quyền; sau hai lần đấu thầu rộng rãi thất bại: Chủ tịch TCT</td>
 </tr>
 </tbody>
 </table></div>
 <p><strong>Trình tự.</strong></p>
 <p><strong>Bước 1. Nhận đề xuất bằng văn bản.</strong> Chỉ đạo miệng thì đề nghị chỉ đạo bằng văn bản, hoặc gửi văn bản báo cáo lại nội dung, ngày giờ (xem 22.7).</p>
-<p><strong>Bước 2. Đối chiếu danh mục của Quy chế.</strong> Lý do phải khớp một trường hợp của Điều 16. Lý do <em>cần đẩy nhanh tiến độ</em> chung chung không khớp, dù điểm i khoản 1 Điều 23 Luật có nêu, vì Quy chế không tham chiếu điểm này.</p>
+<p><strong>Bước 2. Đối chiếu điều kiện của Quy chế.</strong> Lý do phải khớp một điểm của Điều 20, 21 hoặc 24, và gói phải đúng loại việc của điều đó (xem bảng ở 4.3). <em>Cần đẩy nhanh tiến độ</em> chung chung không khớp điểm nào của Điều 21.</p>
 <p><strong>Bước 3. Gom hồ sơ chứng minh.</strong></p>
 <div class="cuon"><table class="the-bang">
 <colgroup>
@@ -1836,36 +2061,36 @@ Tình huống
 </thead>
 <tbody>
 <tr class="odd">
-<td>Chỉ một nhà sản xuất cung cấp được</td>
+<td>Chỉ một nhà sản xuất (điểm a, u Điều 24)</td>
 <td>Báo cáo khảo sát thị trường; văn bản của các hãng khác; tài liệu độc quyền</td>
 <td>Yêu cầu kỹ thuật có bị viết hẹp không?</td>
 </tr>
 <tr class="even">
-<td>Tương thích với thiết bị đã có</td>
-<td>Danh mục thiết bị hiện có; ý kiến kỹ thuật; giá trị so với hợp đồng gốc</td>
-<td>Có vượt 5% của Quy chế không?</td>
+<td>Tương thích với thiết bị đã có (Điều 20)</td>
+<td>Hợp đồng trước; ý kiến kỹ thuật; khối lượng, đơn giá, ngày ký hợp đồng gốc</td>
+<td>Có đúng <em>tính chất tương tự</em> không?</td>
 </tr>
 <tr class="odd">
-<td>Cấp bách, khẩn cấp</td>
+<td>Cấp bách, khẩn cấp (điểm b Điều 21)</td>
 <td>Biên bản sự cố; thiệt hại nếu chậm; thời gian đấu thầu</td>
 <td><em>Cấp bách</em> có do mình chậm lập kế hoạch không?</td>
 </tr>
 <tr class="even">
-<td>Giao cho đơn vị trong tập đoàn</td>
-<td>Không phải lý do chỉ định. Công ty con dự thầu cạnh tranh (Điều 7 Quy chế TCT Alpha (giả định); xem 3.4, TH-04), như Công ty TNHH MTV Xây lắp Alpha ở XL-02</td>
+<td>Giao cho đơn vị trong tập đoàn (điểm v, ac Điều 24)</td>
+<td>Không nên coi là lý do giao thẳng. Công ty con dự thầu cạnh tranh (xem 3.4, TH-04), như Công ty TNHH MTV Xây lắp Alpha ở XL-02</td>
 <td>–</td>
 </tr>
 </tbody>
 </table></div>
 <p><strong>Bước 4. Đánh giá năng lực thực chất</strong> của nhà thầu dự kiến: hợp đồng tương tự, nhân sự, tài chính (VV-3).</p>
-<p><strong>Bước 5. Thẩm định độc lập và trình.</strong> Ban Pháp chế, tổ thẩm định cho ý kiến bằng văn bản; tờ trình nêu cả phương án đấu thầu thay thế.</p>
-<p><strong>Bước 6. Được duyệt thì vẫn giữ kiểm soát.</strong> <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Phát hành hồ sơ yêu cầu; đánh giá hồ sơ đề xuất, thương thảo; kiểm tra giá đề nghị không vượt giá gói thầu. Chỉ chuyển tạm ứng sau khi nhận bảo lãnh tạm ứng hợp lệ (bài học VV-2).</p>
-<p><strong>Bước 7. Lưu vết</strong> đề xuất, ý kiến từng đơn vị (kể cả phản đối) và quyết định (Điều 38 Quy chế TCT Alpha (giả định)).</p>
-<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>, <a class="bm" href="https://drive.google.com/file/d/1UXETRtKE2evHSJMnggANtcL7PpKRWkXq/view" target="_blank">BM-07</a>, <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> (chỉ định phát sinh sau KHLCNT; Điều 31 Quy chế TCT Alpha (giả định)); đề xuất, báo cáo thị trường, ý kiến các đơn vị, quyết định.</p>
-<p><strong>Thời hạn.</strong> Không có quy định riêng. Khi cấp bách, Điều 16 Quy chế TCT Alpha (giả định) cho trình HĐTV theo thủ tục rút gọn, vẫn có ý kiến Ban Pháp chế.</p>
-<p><strong>Điểm kiểm soát.</strong> Viết yêu cầu theo chức năng trước khi tin vào <em>duy nhất</em>; nhiều khi <em>chỉ một hãng</em> là do yêu cầu kỹ thuật chép từ catalô hãng đó (xem 7.1, 7.2). <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Hạng mục có thể mua thêm thì đưa vào HSMT dưới dạng quyền chọn (option), chào giá từ đầu, có trần khối lượng (xem 15.4).</p>
-<p><strong>Rủi ro.</strong> Với TCT: giá cao hơn thị trường, nhà thầu không đủ năng lực, khó giải trình (xem 2.2). Với cá nhân: ba vụ án dưới cho thấy người ký và người tham mưu có thể bị truy cứu trách nhiệm hình sự (xem 22.5). Theo thông tin đang được công bố (Báo Đấu thầu, 21/11/2026 và 25/11/2026; tham khảo), đàm phán cạnh tranh của luật mới không phải chỉ định thầu. Ở hình thức này, chủ đầu tư mời từ hai nhà thầu trở lên. Chỉ định thầu áp dụng với gói có yêu cầu cấp bách, khẩn cấp; Chính phủ quy định trường hợp, hạn mức chỉ định thầu. Chưa thể kết luận cho đến khi có toàn văn chính thức.</p>
-<p><strong>Đầu ra.</strong> Báo cáo sàng lọc đề xuất chỉ định thầu có ý kiến Ban Pháp chế, phương án đấu thầu so sánh; quyết định theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>.</p>
+<p><strong>Bước 5. Kiểm tra độc lập và trình.</strong> Phòng Pháp chế cho ý kiến bằng văn bản; tờ trình nêu cả phương án đấu thầu thay thế.</p>
+<p><strong>Bước 6. Được duyệt thì vẫn giữ kiểm soát.</strong> <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Phát hành hồ sơ yêu cầu; đánh giá, thương thảo; kiểm tra giá không vượt giá gói thầu. Chỉ chuyển tạm ứng sau khi nhận bảo lãnh tạm ứng hợp lệ (bài học VV-2).</p>
+<p><strong>Bước 7. Lưu vết</strong> đề xuất, ý kiến từng đơn vị (kể cả phản đối) và quyết định.</p>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>, <a class="bm" href="https://drive.google.com/file/d/1UXETRtKE2evHSJMnggANtcL7PpKRWkXq/view" target="_blank">BM-07</a>, <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> (đề xuất phát sinh sau KHLCNT; Điều 29 Quy chế); đề xuất, báo cáo thị trường, ý kiến các đơn vị, quyết định.</p>
+<p><strong>Thời hạn.</strong> Quy chế TCT Alpha không quy định. Công trình khẩn cấp được làm song song các bước (khoản 2 Điều 7 Quy chế).</p>
+<p><strong>Điểm kiểm soát.</strong> Viết yêu cầu theo chức năng trước khi tin vào <em>duy nhất</em> (xem 7.1, 7.2). <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Hạng mục có thể mua thêm thì đưa vào KHLCNT dưới dạng tùy chọn mua thêm (điểm h khoản 4 Điều 18 Quy chế), có trần khối lượng (xem 15.4).</p>
+<p><strong>Rủi ro.</strong> Với TCT: giá cao hơn thị trường, nhà thầu yếu, khó giải trình (xem 2.2). Đúng chữ của Điều 20, 24 chưa chắc đã an toàn. Cơ quan giám sát chú ý gói quan trọng, trọng điểm áp dụng chỉ định thầu (khoản 3 Điều 132 NĐ 214 bản gốc, tham chiếu). Điều 132 đã được sửa đổi bởi NĐ 349/2026. Với cá nhân: ba vụ án dưới cho thấy người ký và người tham mưu có thể bị truy cứu trách nhiệm hình sự (xem 22.5). Theo thông tin đang được công bố (Báo Đấu thầu, 21/11/2026 và 25/11/2026; tham khảo), đàm phán cạnh tranh của luật mới mời từ hai nhà thầu trở lên. Chỉ định thầu áp dụng với gói cấp bách, khẩn cấp. Chưa thể kết luận cho đến khi có toàn văn chính thức.</p>
+<p><strong>Đầu ra.</strong> Báo cáo sàng lọc có ý kiến Phòng Pháp chế, phương án đấu thầu so sánh; quyết định theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>.</p>
 <div class="hop vuviec" id="VV-2">
 <div class="hop-nhan">
 Vụ việc · VV-2
@@ -1903,23 +2128,24 @@ Vụ việc · VV-15
 <div class="hop-nhan">
 Tình huống
 </div>
-<p><strong>Tình huống thực hành – Mua thêm hệ thống điều khiển từ nhà thầu TB-01 vì tương thích?</strong></p>
-<p><strong>Câu hỏi.</strong> Tháng 11/2027 có một đề xuất chỉ định thầu. Phòng Kỹ thuật – Công nghệ muốn Liên danh Beta – Gamma cung cấp thêm hệ thống điều khiển trung tâm, ước 180 tỷ đồng, vì <em>tương thích với dây chuyền</em>. Có nên không?</p>
+<p><strong>Tình huống thực hành – Mua thêm hệ thống điều khiển trung tâm từ nhà thầu TB-01 vì tương thích?</strong></p>
+<p><strong>Câu hỏi.</strong> Tháng 11/2027 có một đề xuất giao thẳng. Phòng Kỹ thuật – Công nghệ muốn Liên danh Beta – Gamma cung cấp thêm hệ thống điều khiển trung tâm cho bến, ước 180 tỷ đồng, vì <em>tương thích với cẩu STS, e-RTG</em>. Đề xuất viện dẫn điểm u khoản 2 Điều 24 hoặc Điều 20 Quy chế. Có nên không?</p>
 <p><strong>Phân tích.</strong></p>
 <ul>
-<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 16 Quy chế TCT Alpha (giả định) cho mua bổ sung vì tương thích khi tổng giá trị không quá 5% giá hợp đồng gốc.</li>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 20 Quy chế TCT Alpha cho mua sắm trực tiếp khi gói tương tự hợp đồng đã ký. Khối lượng không quá 200%, trong 18 tháng. Điều 21 không áp dụng được: 180 tỷ đồng vượt hạn mức 2 tỷ đồng ở điểm e, không thuộc điểm a–đ, g. Chữ của điểm u khoản 2 Điều 24 có thể bị viện dẫn cho hệ thống nhập khẩu.</li>
 <li>Cần xác định: thay đổi trong phạm vi hợp đồng TB-01 (xem 15.4) hay gói mới? Nhà thầu thường lập luận <em>thay đổi</em> (variation) để không phải đấu thầu.</li>
-<li>Khảo sát: 3 trong 4 hãng đáp ứng giao thức của dây chuyền; đấu thầu vẫn kịp chạy thử.</li>
+<li>Khảo sát: 3 trong 4 hãng đáp ứng giao thức của cẩu TB-01; đấu thầu vẫn kịp chạy thử. Thị trường có từ hai nhà cung cấp trở lên.</li>
+<li><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Không dùng điểm u khoản 2 Điều 24 khi thị trường có cạnh tranh (bảng rà soát: Đỏ; PL7 phần B).</li>
 </ul>
 <p><strong>Cách xử lý từng bước.</strong></p>
 <ol type="1">
-<li>Phòng Mua sắm kiểm tra hạng mục có trong yêu cầu kỹ thuật TB-01 không. Kết quả: không; TB-01 chỉ gồm điều khiển tự động của dây chuyền.</li>
-<li>Phòng Mua sắm kiểm tra chồng lấn với EPC-03. Kết quả: hệ trung tâm nối cả ba gói, nằm ngoài các hợp đồng đã có, nên là gói mới.</li>
-<li>Phòng Mua sắm đối chiếu giới hạn. Giá hợp đồng TB-01 quy đổi theo tỷ giá ngày 26/4/2027 là 2.306,4 tỷ đồng; 5% × 2.306,4 = 115,32 tỷ đồng. Con số 180 tỷ đồng vượt giới hạn.</li>
+<li>Ban QLDA (Đơn vị mua sắm) kiểm tra hạng mục có trong yêu cầu kỹ thuật TB-01 không. Kết quả: không; TB-01 chỉ gồm hệ thống điều khiển, giám sát từ xa của chính các cẩu.</li>
+<li>Ban QLDA kiểm tra chồng lấn với EPC-03. Kết quả: hệ trung tâm nối cả ba gói, nằm ngoài các hợp đồng đã có, nên là gói mới.</li>
+<li>Ban QLDA đối chiếu Điều 20. Hệ trung tâm khác tính chất với cẩu STS, e-RTG của hợp đồng TB-01 (giá hợp đồng quy đổi theo tỷ giá ngày 26/4/2027 là 2.306,4 tỷ đồng). Điều kiện <em>nội dung, tính chất tương tự</em> không đạt, nên không xét tiếp tỷ lệ 200%.</li>
 <li>Phòng Kỹ thuật – Công nghệ viết yêu cầu theo chức năng, kèm yêu cầu tương thích giao thức TB-01.</li>
-<li>Phòng Mua sắm trình phương án đấu thầu, nêu vì sao không chỉ định.</li>
+<li>Ban QLDA trình TGĐ phương án đấu thầu rộng rãi (khoản 2 Điều 26), nêu vì sao không dùng Điều 20, Điều 24; Phòng Pháp chế cho ý kiến bằng văn bản.</li>
 </ol>
-<p><strong>Căn cứ.</strong> Điều 16 Quy chế TCT Alpha (giả định).</p>
+<p><strong>Căn cứ.</strong> Điều 20, 21, 24, khoản 2 Điều 26 Quy chế TCT Alpha; khoản 1 Điều 23, khoản 2 Điều 25 Luật Đấu thầu (tham chiếu).</p>
 </div>
 <div class="hop saisot">
 <div class="hop-nhan">
@@ -1927,30 +2153,33 @@ Sai sót thường gặp
 </div>
 <p><strong>Sai sót thường gặp</strong></p>
 <ul>
-<li><strong>Lý do chỉ định chung chung.</strong> Tờ trình ghi <em>cần đẩy nhanh tiến độ</em> mà không chứng minh vì sao đấu thầu không kịp. Cách phòng: Bước 2, 3, 5.</li>
+<li><strong>Lý do chỉ định chung chung; viện dẫn chữ của Quy chế thay cho chứng minh.</strong> Tờ trình ghi <em>cần đẩy nhanh tiến độ</em>, hoặc chỉ chép nguyên điểm u khoản 2 Điều 24. Tờ trình không chứng minh vì sao đấu thầu không kịp, vì sao thị trường không có cạnh tranh. Cách phòng: Bước 2, 3, 5.</li>
 </ul>
 </div>
 <h2 id="c04-m1">Không được nhầm<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
 <ul>
-<li><strong>Không phải</strong> Luật Đấu thầu ràng buộc mọi bước của gói TCT Alpha, <strong>mà là</strong> gói theo Quy chế. Luật ràng buộc trực tiếp ở bốn yêu cầu của điểm d khoản 7 Điều 3; phần Quy chế chọn áp dụng (Phụ lục 1) ràng buộc như quy định nội bộ.</li>
-<li><strong>Không phải</strong> điều của Quy chế TCT Alpha là quy định pháp luật, <strong>mà là</strong> quy định nội bộ giả định. Mức 45/60 ngày, trần từng bước, danh mục chỉ định thầu là lựa chọn của Quy chế.</li>
-<li><strong>Không phải</strong> điểm a khoản 5 Điều 70 Luật Đấu thầu là trần giá hợp đồng, <strong>mà là</strong> điều kiện để không phải ký văn bản sửa đổi. Trần giá là quy định riêng của Điều 34 Quy chế TCT Alpha (giả định).</li>
-<li><strong>Không phải</strong> luật mới đã có nội dung chắc chắn, <strong>mà là</strong> luật đã được thông qua ngày 21/11/2026. Nội dung điều khoản chỉ theo thông tin đang được công bố.</li>
-<li><strong>Không phải</strong> EPC-03 cấp cả điện và hơi chạy thử TB-01, <strong>mà là</strong> EPC-03 chỉ cấp hơi từ 01/4/2030. Điện chạy thử lấy từ lưới khu công nghiệp.</li>
-<li><strong>Không phải</strong> <em>cần đẩy nhanh tiến độ</em> là đủ lý do chỉ định thầu, <strong>mà là</strong> lý do phải khớp danh mục đóng của Điều 16 Quy chế TCT Alpha (giả định). Lý do đó cần hồ sơ chứng minh.</li>
+<li><strong>Không phải</strong> Luật Đấu thầu ràng buộc mọi bước của gói TCT Alpha, <strong>mà là</strong> gói theo Quy chế. Luật ràng buộc trực tiếp ở bốn yêu cầu của điểm d khoản 7 Điều 3. Chỗ Quy chế dẫn <em>pháp luật về đấu thầu</em>, luật áp dụng qua Quy chế; chỗ khác là chuẩn tham chiếu.</li>
+<li><strong>Không phải</strong> mức 45/60 ngày, trần từng bước, thẩm định KHLCNT là quy định của Quy chế TCT Alpha, <strong>mà là</strong> khuyến nghị thực hành.</li>
+<li><strong>Không phải</strong> gói thiết bị là <em>công tác mua sắm</em>, <strong>mà là</strong> TB-01 thuộc dự án đầu tư xây dựng. Xếp nhầm thì Điều 23 Quy chế kéo gói 2.650 tỷ đồng sang chào giá cạnh tranh thông thường.</li>
+<li><strong>Không phải</strong> khớp chữ điểm u khoản 2 Điều 24 là đủ để đàm phán trực tiếp TB-01, <strong>mà là</strong> TCT Alpha không dùng điểm này khi thị trường có cạnh tranh. Lý do ghi trong tờ trình KHLCNT.</li>
+<li><strong>Không phải</strong> điểm a khoản 5 Điều 70 Luật Đấu thầu là trần giá hợp đồng, <strong>mà là</strong> điều kiện để không phải ký văn bản sửa đổi. Với TCT Alpha, phần vượt dự toán gói: TGĐ báo cáo Chủ tịch TCT chấp thuận trước (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 9, vận dụng điểm d khoản 2 Điều 13 Quy chế; xem mẫu B5-5).</li>
+<li><strong>Không phải</strong> Chủ tịch TCT duyệt KHLCNT ba gói, <strong>mà là</strong> TGĐ (điểm b khoản 2 Điều 5 Quy chế). Chủ tịch TCT quyết định đầu tư, và quyết định hình thức khác khi đấu thầu rộng rãi hai lần thất bại (khoản 2 Điều 29).</li>
+<li><strong>Không phải</strong> EPC-03 cấp điện cho mọi bước chạy thử TB-01, <strong>mà là</strong> chỉ cấp điện chạy thử có tải từ 01/4/2030 theo thỏa thuận sử dụng tạm. Lắp dựng, chạy thử không tải lấy điện lưới khu bến cảng.</li>
 <li><strong>Không phải</strong> 27/9/2027 là ngày ký thực tế của hợp đồng TB-01, <strong>mà là</strong> ngày ký mục tiêu theo kế hoạch. Ngày ký thực tế là 06/9/2027.</li>
 </ul>
 <h2 id="c04-m2">Việc phải làm ngay<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
 <ol type="1">
-<li><strong>Phòng Mua sắm</strong> – lập <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a> từng gói, xin Ban Pháp chế ký – trước khi lập KHLCNT – <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a>.</li>
+<li><strong>Phòng Kỹ thuật – Công nghệ</strong> – xác nhận Dự án có trong kế hoạch đầu tư, mua sắm năm do Chủ tịch TCT duyệt – trước khi lập KHLCNT – <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a> (mục I).</li>
+<li><strong>Đơn vị mua sắm</strong> – lập <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a> từng gói, ghi loại gói (dự án hay công tác mua sắm), xin Phòng Pháp chế ký – trước khi lập KHLCNT – <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a>.</li>
 <li><strong>Ban QLDA</strong> – xác nhận ngày hợp đồng cần có hiệu lực, ngày ký mục tiêu từng gói – trước khi lập lịch ngược – <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.4</a>.</li>
-<li><strong>Phòng Mua sắm</strong> – gửi thư tham vấn cùng nội dung, cùng hạn cho mọi hãng; tra danh sách cấm – khi lập chiến lược – <a class="bm" href="https://drive.google.com/file/d/1UXETRtKE2evHSJMnggANtcL7PpKRWkXq/view" target="_blank">BM-07</a>, <a class="bm" href="https://drive.google.com/file/d/1d74tK8y4ANjkdwj_9XvZkh_k9DtcqEWy/view" target="_blank">BM-02</a>.</li>
-<li><strong>Phòng Mua sắm, Ban QLDA</strong> – chấm 2–3 phương án chia gói, chạy <em>đèn đỏ</em>, ghi ngày mọi giao diện – trước khi trình KHLCNT – <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>.</li>
-<li><strong>Phòng Mua sắm</strong> – kiểm tra trần điều chỉnh giá, khoảng trống dưới giá gói thầu – trước khi duyệt HSMT – <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a> Phần E.</li>
+<li><strong>Đơn vị mua sắm</strong> – gửi thư tham vấn cùng nội dung, cùng hạn cho mọi hãng; tra danh sách cấm – khi lập chiến lược – <a class="bm" href="https://drive.google.com/file/d/1UXETRtKE2evHSJMnggANtcL7PpKRWkXq/view" target="_blank">BM-07</a>, <a class="bm" href="https://drive.google.com/file/d/1d74tK8y4ANjkdwj_9XvZkh_k9DtcqEWy/view" target="_blank">BM-02</a>.</li>
+<li><strong>Đơn vị mua sắm, Ban QLDA</strong> – chấm 2–3 phương án chia gói, chạy <em>đèn đỏ</em>, ghi ngày mọi giao diện – trước khi trình KHLCNT – <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>.</li>
+<li><strong>Đơn vị mua sắm</strong> – rà Điều 19–25 Quy chế cho từng gói, ghi lý do không dùng điểm u khoản 2 Điều 24 với TB-01 – trước khi trình KHLCNT – <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a> (mục IV).</li>
+<li><strong>Đơn vị mua sắm</strong> – kiểm tra trần điều chỉnh giá, khoảng trống dưới giá gói thầu – trước khi duyệt HSMT – <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a> Phần E.</li>
 <li><strong>Phòng Tài chính – Kế toán</strong> – lấy danh mục điều kiện mua sắm của hợp đồng tín dụng – trước khi trình KHLCNT – <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>.</li>
-<li><strong>Tổ thẩm định</strong> – thẩm định KHLCNT theo <a class="bm" href="https://drive.google.com/file/d/1AqVj8ByxtQ8KI-UYIC_iqvKrtoK4lmjn/view" target="_blank">BM-03</a> Phần B – trước khi TGĐ trình HĐTV – <a class="bm" href="https://drive.google.com/file/d/1AqVj8ByxtQ8KI-UYIC_iqvKrtoK4lmjn/view" target="_blank">BM-03</a>, <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>.</li>
-<li><strong>Ban Pháp chế</strong> – rà KHLCNT ba gói theo Quy chế sửa đổi – từ 01/3/2027, xong trước 17/3/2027 – <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a> (KHLCNT), kèm <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a>.</li>
-<li><strong>Phòng Mua sắm</strong> (Ban Pháp chế kiểm tra) – đăng Quy chế sửa đổi lên HTMĐTQG, lưu bằng chứng – ngày 01/3/2027 – không có biểu mẫu riêng (xem 2.5.4).</li>
+<li><strong>Phòng Kế hoạch Đầu tư, Phòng Tài chính – Kế toán, Phòng Pháp chế</strong> – kiểm tra tờ trình KHLCNT theo <a class="bm" href="https://drive.google.com/file/d/1AqVj8ByxtQ8KI-UYIC_iqvKrtoK4lmjn/view" target="_blank">BM-03</a> Phần B – trước khi trình TGĐ – <a class="bm" href="https://drive.google.com/file/d/1AqVj8ByxtQ8KI-UYIC_iqvKrtoK4lmjn/view" target="_blank">BM-03</a>, <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>.</li>
+<li><strong>Phòng Pháp chế</strong> – rà KHLCNT ba gói theo luật mới – từ 01/3/2027, xong trước 17/3/2027 – <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a> (KHLCNT), kèm <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a>.</li>
+<li><strong>Phòng Kế hoạch Đầu tư</strong> (Phòng Pháp chế kiểm tra) – đăng Quy chế lên HTMĐTQG, lưu bằng chứng – từ ngày 01/3/2027 – không có biểu mẫu riêng (xem 2.5.4).</li>
 <li><strong>Phòng Tài chính – Kế toán</strong> – mở sổ theo dõi hiệu lực HSDT, bảo đảm dự thầu – ngày phát hành HSMT – <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>.</li>
 </ol>
 <h2 id="c04-m3">Checklist chương<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
@@ -1977,19 +2206,19 @@ Checklist
 <tbody>
 <tr class="odd">
 <td>B1</td>
-<td>Dự án đã có quyết định đầu tư (hoặc văn bản cho phép làm trước)</td>
+<td>Dự án có trong kế hoạch đầu tư, mua sắm năm do Chủ tịch TCT duyệt; đã có quyết định đầu tư (hoặc văn bản cho phép làm trước)</td>
 <td>☐</td>
 <td>………</td>
 </tr>
 <tr class="even">
 <td>B2</td>
-<td><a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a> đã xác định nguồn vốn, khung áp dụng từng gói (kể cả NĐ 374/2026)</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a> đã xác định nguồn vốn, loại gói (dự án hay công tác mua sắm), khung áp dụng từng gói (kể cả NĐ 374/2026)</td>
 <td>☐</td>
 <td>………</td>
 </tr>
 <tr class="odd">
 <td>B3</td>
-<td>Kế hoạch tổng thể (nếu Quy chế yêu cầu) đã được phê duyệt sau báo cáo nghiên cứu khả thi</td>
+<td>Kế hoạch tổng thể (nếu lập) đã được phê duyệt sau BCNCKT</td>
 <td>☐</td>
 <td>………</td>
 </tr>
@@ -2013,7 +2242,7 @@ Checklist
 </tr>
 <tr class="odd">
 <td>B7</td>
-<td>KHLCNT ghi lý do đấu thầu quốc tế, hình thức, phương thức, sơ tuyển bằng dữ liệu</td>
+<td>KHLCNT ghi lý do đấu thầu quốc tế, hình thức (bảng rà Điều 19–25), phương thức, sơ tuyển bằng dữ liệu</td>
 <td>☐</td>
 <td>………</td>
 </tr>
@@ -2025,7 +2254,7 @@ Checklist
 </tr>
 <tr class="odd">
 <td>B9</td>
-<td>Thời gian chuẩn bị HSDT và hiệu lực HSDT đạt mức tối thiểu, mức Quy chế (dự phòng ít nhất 30 ngày)</td>
+<td>Thời gian chuẩn bị HSDT và hiệu lực HSDT không dưới mức tham chiếu, đạt mức khuyến nghị (dự phòng ít nhất 30 ngày)</td>
 <td>☐</td>
 <td>………</td>
 </tr>
@@ -2043,19 +2272,19 @@ Checklist
 </tr>
 <tr class="even">
 <td>B12</td>
-<td>KHLCNT đã được thẩm định, phê duyệt đúng thẩm quyền trước khi phát hành hồ sơ</td>
+<td>KHLCNT đã được các phòng kiểm tra, TGĐ phê duyệt trước khi phát hành hồ sơ</td>
 <td>☐</td>
 <td>………</td>
 </tr>
 <tr class="odd">
 <td>B13</td>
-<td>Đề xuất chỉ định thầu (nếu có) có đủ hồ sơ chứng minh, ý kiến Ban Pháp chế</td>
+<td>Đề xuất chỉ định thầu, đàm phán trực tiếp, mua sắm trực tiếp (nếu có) có đủ hồ sơ chứng minh, ý kiến Phòng Pháp chế</td>
 <td>☐</td>
 <td>………</td>
 </tr>
 <tr class="even">
 <td>B14</td>
-<td>Quy chế đã rà các điều dẫn chiếu Luật 22/2023 cho mốc 01/3/2027</td>
+<td>Đã rà các chỗ Quy chế dẫn <em>pháp luật về đấu thầu</em> cho mốc 01/3/2027 (khoản 6 Điều 49)</td>
 <td>☐</td>
 <td>………</td>
 </tr>
@@ -2070,33 +2299,33 @@ Checklist
 </div>
 <h2 id="c04-m4">Dành cho lãnh đạo<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
 <ol type="1">
-<li><strong>Quyết định cần đưa ra:</strong> duyệt kế hoạch tổng thể, KHLCNT ba gói; chấp nhận PA1 và loại hợp đồng từng gói.</li>
-<li><strong>Rủi ro lớn nhất:</strong> mốc 01/3/2027 giữa lịch cả ba gói, luật mới chưa có toàn văn. Chỉ đạo rà KHLCNT trước 17/3/2027 và đăng Quy chế.</li>
-<li><strong>Khoảng trống mỏng:</strong> XL-02 còn 60 tỷ đồng, EPC-03 còn 50 tỷ đồng dưới giá gói thầu. Cân nhắc duyệt trước hạn mức thay đổi.</li>
-<li><strong>Chỉ định thầu:</strong> chỉ duyệt khi khớp danh mục Điều 16 Quy chế TCT Alpha (giả định), có báo cáo thị trường, ý kiến Ban Pháp chế, phương án đấu thầu so sánh.</li>
-<li><strong>Câu hỏi nên đặt:</strong> mỗi gói có mấy nhà thầu thật sự đủ sức? Gói nào sát một ngưỡng, vì sao? Hiệu lực HSDT còn dự phòng bao nhiêu ngày?</li>
-<li><strong>Dấu hiệu bất thường:</strong> không có phương án so sánh; lý do <em>theo chỉ đạo</em>; giá gói sát ngưỡng thẩm quyền.</li>
+<li><strong>Quyết định cần đưa ra:</strong> TGĐ duyệt KHLCNT ba gói (và kế hoạch tổng thể, theo khuyến nghị); chấp nhận PA1 và loại hợp đồng từng gói. Chủ tịch TCT đã quyết định đầu tư sau khi báo cáo Bộ chủ quản.</li>
+<li><strong>Rủi ro lớn nhất:</strong> Điều 23, 24 Quy chế có thể kéo gói lớn ra khỏi đấu thầu rộng rãi; mốc 01/3/2027 giữa lịch cả ba gói, luật mới chưa có toàn văn. Chỉ đạo rà KHLCNT trước 17/3/2027 và đăng Quy chế.</li>
+<li><strong>Khoảng trống mỏng:</strong> XL-02 còn 60 tỷ đồng, EPC-03 còn 50 tỷ đồng dưới giá gói thầu. Phần vượt dự toán gói cần Chủ tịch TCT chấp thuận trước; cân nhắc chấp thuận trước một hạn mức thay đổi.</li>
+<li><strong>Hình thức không cạnh tranh:</strong> chỉ duyệt khi khớp Điều 20, 21 hoặc 24 Quy chế, có báo cáo thị trường, ý kiến Phòng Pháp chế, phương án đấu thầu so sánh. Không dùng điểm u, ae Điều 24 cho gói có cạnh tranh.</li>
+<li><strong>Câu hỏi nên đặt:</strong> mỗi gói có mấy nhà thầu thật sự đủ sức? Gói nào sát một hạn mức của Quy chế, vì sao? Gói xếp là <em>dự án</em> hay <em>công tác mua sắm</em>? Hiệu lực HSDT còn dự phòng bao nhiêu ngày?</li>
+<li><strong>Dấu hiệu bất thường:</strong> không có phương án so sánh; lý do <em>theo chỉ đạo</em>; giá gói sát hạn mức; tờ trình chỉ chép nguyên một điểm của Điều 24.</li>
 </ol>
 <h2 id="c04-m5">Tóm tắt 10 dòng<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
 <ol type="1">
-<li>TCT dùng vốn DNNN không NSNN tự quyết việc lựa chọn nhà thầu; điều Luật, NĐ 214 được Quy chế chọn áp dụng ràng buộc như quy định nội bộ, còn lại là tham chiếu.</li>
-<li>Chiến lược mua sắm trả lời: mua gì, ai bán, rủi ro gì, chia thế nào, chọn cách nào, khi nào.</li>
+<li>TCT dùng vốn DNNN không NSNN tự quyết việc lựa chọn nhà thầu theo Quy chế đầu tư, mua sắm. Chỗ Quy chế dẫn <em>pháp luật về đấu thầu</em>, luật áp dụng qua Quy chế; chỗ khác là chuẩn tham chiếu.</li>
+<li>Chiến lược mua sắm trả lời: mua gì, ai bán, rủi ro gì, chia thế nào, chọn cách nào, khi nào; Dự án phải có trong kế hoạch năm do Chủ tịch TCT duyệt.</li>
 <li>Chia gói là quyết định ai quản lý rủi ro giao diện; chấm ít nhất hai phương án bằng <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>, mọi giao diện có ngày.</li>
-<li>Chia nhỏ để chỉ định thầu, chia để hạn chế nhà thầu là hành vi bị cấm; điều chỉnh giá trị cho vừa ngưỡng là dấu hiệu sai phạm.</li>
-<li>Trong nước hay quốc tế, hình thức, phương thức, sơ tuyển là bốn quyết định riêng, mỗi quyết định có lý do bằng dữ liệu.</li>
+<li>Chia nhỏ để chỉ định thầu, chia để hạn chế nhà thầu là hành vi bị cấm theo chuẩn tham chiếu; điều chỉnh giá trị cho vừa hạn mức là dấu hiệu sai phạm.</li>
+<li>Xếp loại gói (dự án hay công tác mua sắm), rà Điều 19–25, rồi mới chọn hình thức; ba gói đấu thầu rộng rãi theo khoản 2 Điều 26 Quy chế.</li>
 <li>Loại hợp đồng quyết định ai chịu rủi ro khối lượng và giá; điều chỉnh giá đủ năm yếu tố, trần kiểm tra với giá gói thầu.</li>
-<li>Lịch ngược đi từ ngày hợp đồng cần có hiệu lực; hiệu lực HSDT bằng thời gian từ đóng thầu đến ký cộng ít nhất 30 ngày.</li>
-<li>KHLCNT lập cho toàn bộ dự án, được thẩm định và phê duyệt đúng thẩm quyền trước khi phát hành hồ sơ.</li>
-<li>Chỉ định thầu chỉ khi khớp danh mục đóng của Quy chế (giả định), có hồ sơ chứng minh; ý kiến phản đối được lưu vết.</li>
+<li>Lịch ngược đi từ ngày hợp đồng cần có hiệu lực; Quy chế không có mốc thời gian, lịch ba gói là nội dung KHLCNT, HSMT do TGĐ duyệt.</li>
+<li>KHLCNT theo khoản 4 Điều 18 Quy chế, được các phòng kiểm tra và TGĐ phê duyệt trước khi phát hành hồ sơ; đăng tải trong 5 ngày làm việc.</li>
+<li>Điều 20, 24 Quy chế rộng hơn chuẩn tham chiếu (bảng rà soát: Đỏ); chỉ dùng khi có hồ sơ chứng minh, ý kiến phản đối được lưu vết.</li>
 <li>Luật Đấu thầu (sửa đổi), theo thông tin đang được công bố có hiệu lực từ 01/3/2027: rà KHLCNT, đăng Quy chế, theo dõi toàn văn.</li>
 </ol>
 <h2 id="c04-m6">Tự kiểm tra<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
 <ol type="1">
 <li>XL-02 có thiết kế, BoQ, thời gian 24 tháng. Vì sao TCT Alpha chọn đơn giá điều chỉnh? HSMT phải có nội dung gì đi kèm?</li>
 <li>Giả sử TB-01 đóng thầu lùi từ 24/5/2027 sang 07/6/2027; từ đóng thầu đến ký vẫn 126 ngày; hiệu lực HSDT 180 ngày. Ngày ký, ngày hết hiệu lực HSDT và bảo đảm dự thầu mới là ngày nào?</li>
-<li>Ban QLDA đề nghị chỉ định Công ty TNHH MTV Xây lắp Alpha làm XL-02 <em>cho tiện phối hợp</em>. Bạn trả lời thế nào?</li>
+<li>Ban QLDA đề nghị giao thẳng XL-02 cho Công ty TNHH MTV Xây lắp Alpha <em>cho tiện phối hợp</em>. Bạn trả lời thế nào?</li>
 <li>Giả sử giá trúng thầu EPC-03 là 2.860 tỷ đồng, trần điều chỉnh 3%. Giá sau điều chỉnh tối đa có vượt giá gói thầu không?</li>
-<li>Điểm a khoản 5 Điều 70 Luật Đấu thầu có phải là trần giá hợp đồng sau điều chỉnh không?</li>
+<li>Một cán bộ nói: <em>TB-01 là hàng chuyên dùng phải nhập khẩu, điểm u khoản 2 Điều 24 Quy chế cho đàm phán trực tiếp</em>. Bạn trả lời thế nào?</li>
 </ol>
 <div class="hop dapan">
 <div class="hop-nhan">
@@ -2104,16 +2333,16 @@ Checklist
 </div>
 <p><strong>Đáp án gợi ý</strong></p>
 <ol type="1">
-<li>Khối lượng móng, cọc, đào đắp chỉ ước được, thời gian dài (4.4, Bước 1–3). HSMT quy định phương pháp tính trượt giá và chi phí dự phòng trượt giá (điểm a khoản 3 Điều 64, tham chiếu); nên nêu đủ năm yếu tố.</li>
+<li>Khối lượng cọc, đào đắp, nền bãi chỉ ước được, thời gian dài (4.4, Bước 1–3). Hợp đồng quy định phương pháp tính trượt giá và chi phí dự phòng trượt giá (điểm g khoản 4 Điều 18 Quy chế; điểm a khoản 3 Điều 64 Luật, tham chiếu). Nên nêu đủ năm yếu tố.</li>
 <li>Ký 11/10/2027; HSDT hết hiệu lực 04/12/2027; bảo đảm dự thầu đến hết 03/01/2028 (khớp TH-31 ở 10.2).</li>
-<li>Không chỉ định: lý do này không thuộc danh mục Điều 16 Quy chế TCT Alpha (giả định). Công ty con dự thầu cạnh tranh nếu đáp ứng Điều 7 (xem 3.4, TH-04; VV-2, VV-3).</li>
-<li>Có: 2.860 + 3% × 2.860 = 2.945,8 tỷ đồng &gt; 2.900 tỷ đồng. Phải hạ trần hoặc nêu trước cách xử lý phần vượt (Điều 34 Quy chế TCT Alpha (giả định)).</li>
-<li>Không. Đó là điều kiện để không phải ký văn bản sửa đổi hợp đồng. Trần giá là quy định riêng của Điều 34 Quy chế TCT Alpha (giả định).</li>
+<li>Không giao thẳng. Điều 21 Quy chế không có trường hợp này (gói 2.100 tỷ đồng vượt hạn mức 2 tỷ đồng); khoản 1 Điều 24 không gồm gói xây lắp. Công ty con dự thầu cạnh tranh (xem 3.4, TH-04; VV-2, VV-3).</li>
+<li>Có: 2.860 + 3% × 2.860 = 2.945,8 tỷ đồng &gt; 2.900 tỷ đồng. Phần vượt dự toán gói: TGĐ báo cáo Chủ tịch TCT chấp thuận trước (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 9, vận dụng điểm d khoản 2 Điều 13 Quy chế; xem mẫu B5-5). Nên hạ trần hoặc nêu trước cách xử lý phần vượt.</li>
+<li>Chữ điểm u khớp, nhưng thị trường có 6 hãng từ 5 nước. TCT Alpha không dùng điểm u; đấu thầu rộng rãi theo khoản 2 Điều 26 để bảo đảm cạnh tranh, hiệu quả (điểm d khoản 7 Điều 3 Luật). Bảng rà soát xếp Điều 24 mức Đỏ (xem 4.3; PL7 phần B).</li>
 </ol>
 </div>
 
 </main>
-<footer class="chan"><p>Hãng luật Capital - www.luatcapital.com - 0918762086 · info@luatcapital.com</p><p>Tác giả: ThS. LS Lê Văn Lên · v1.0 · Cập nhật văn bản đến ngày 28/11/2026</p></footer>
+<footer class="chan"><p>Hãng luật Capital - www.luatcapital.com - 0918762086 · info@luatcapital.com</p><p>Tác giả: ThS. LS Lê Văn Lên · v1.1 · Cập nhật văn bản đến ngày 28/11/2026</p></footer>
 </div>
 <nav class="duoi khong-doc" aria-label="Các mục của trang"><a href="#muc-luc">Mục lục</a><a href="#">Đầu trang</a></nav>
 <script>
@@ -2121,9 +2350,10 @@ Checklist
 "use strict";
 /* ---------- chuẩn hóa chữ để đọc to (doc_tu_nhien.js) ---------- */
 var DTN=(function(){
-var BANG={"VT": {"ADB": "Ngân hàng Phát triển châu Á", "ALB": "HSDT có giá thấp bất thường", "APG": "Bảo lãnh tạm ứng", "B/L": "Vận đơn", "BCTC": "Báo cáo tài chính", "BDL": "Bảng dữ liệu đấu thầu", "BĐDT": "Bảo đảm dự thầu", "BLDS": "Bộ luật Dân sự", "BLHS": "Bộ luật Hình sự", "BLTTDS": "Bộ luật Tố tụng dân sự", "BoQ": "Bảng tiên lượng mời thầu", "BTC": "Bộ Tài chính", "C/O": "Giấy chứng nhận xuất xứ", "CDNT": "Chỉ dẫn nhà thầu", "CIF": "Tiền hàng, bảo hiểm và cước", "CIP": "Cước phí và bảo hiểm trả tới", "COA": "Giấy chứng nhận phân tích", "CP": "cổ phần", "CPTPP": "Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương", "CQ": "Giấy chứng nhận chất lượng", "DAAB": "Ban xử lý và phòng tránh tranh chấp", "DAP": "Giao tại nơi đến", "DDP": "Giao hàng đã nộp thuế", "DNNN": "Doanh nghiệp nhà nước", "DNP": "Thời hạn thông báo sai sót", "DOA": "Bảng phân quyền phê duyệt", "DPU": "Giao tại nơi đến đã dỡ xuống", "EBRD": "Ngân hàng Tái thiết và Phát triển châu Âu", "EC": "Thiết kế và xây lắp", "ĐDCSH": "Đại diện chủ sở hữu", "ĐKC": "Điều kiện chung của hợp đồng", "ĐKCT": "Điều kiện cụ thể của hợp đồng", "EOT": "Gia hạn thời gian hoàn thành", "EP": "Thiết kế và cung cấp hàng hóa", "EPC": "Thiết kế – cung cấp thiết bị – xây lắp", "ER": "Yêu cầu của Chủ đầu tư", "EU": "Liên minh châu Âu", "EVFTA": "Hiệp định Thương mại tự do Việt Nam – Liên minh châu Âu", "FAT": "Thử nghiệm tại xưởng", "FCA": "Giao cho người chuyên chở", "FCPA": "Luật Chống tham nhũng ở nước ngoài của Hoa Kỳ", "FCT": "Thuế nhà thầu nước ngoài", "FEED": "Thiết kế kỹ thuật tổng thể", "FOB": "Giao lên tàu", "FTA": "Hiệp định thương mại tự do", "GP": "nguyên tắc vàng", "GTGT": "Giá trị gia tăng", "HĐQT": "Hội đồng quản trị", "HĐTV": "Hội đồng thành viên", "HSDST": "Hồ sơ dự sơ tuyển", "HSDT": "Hồ sơ dự thầu", "HSMST": "Hồ sơ mời sơ tuyển", "HSMT": "Hồ sơ mời thầu", "HTMĐTQG": "Hệ thống mạng đấu thầu quốc gia", "IDB": "Ngân hàng Phát triển Liên Mỹ", "IPF": "Khoản vay tài trợ dự án đầu tư", "ITP": "Kế hoạch kiểm tra và thử nghiệm", "KHLCNT": "Kế hoạch lựa chọn nhà thầu", "KTNN": "Kiểm toán nhà nước", "L/C": "Thư tín dụng", "LCNT": "Lựa chọn nhà thầu", "LOA": "Thư chấp thuận HSDT", "LTM": "Luật Thương mại", "MAB": "HSDT có lợi nhất", "MAF": "Giấy ủy quyền bán hàng của nhà sản xuất", "MTV": "Một thành viên", "NĐ": "Nghị định", "NHNN": "Ngân hàng Nhà nước", "NOD": "Thông báo không đồng ý", "NOITA": "Thông báo ý định trao hợp đồng", "NSNN": "Ngân sách nhà nước", "O&M": "Vận hành và bảo trì", "ODA": "Hỗ trợ phát triển chính thức", "OECD": "Tổ chức Hợp tác và Phát triển Kinh tế", "OFAC": "Văn phòng Kiểm soát tài sản nước ngoài", "PC": "Cung cấp hàng hóa và xây lắp", "PCTN": "Phòng, chống tham nhũng", "PPP": "Đối tác công tư", "QCVN": "Quy chuẩn kỹ thuật quốc gia", "QĐ": "Quyết định", "QLDA": "quản lý dự án", "RACI": "Ma trận phân vai", "RFB": "Mời thầu", "RFQ": "Yêu cầu chào giá", "SBD": "Mẫu hồ sơ mời thầu", "SDN": "Danh sách công dân bị chỉ định đặc biệt", "TAND": "Tòa án nhân dân", "TBMT": "Thông báo mời thầu", "TCT": "Tổng công ty", "TGĐ": "Tổng giám đốc", "TMCP": "Thương mại cổ phần", "TNDN": "Thu nhập doanh nghiệp", "TNHH": "Trách nhiệm hữu hạn", "TT": "Thông tư", "TTTM": "Trọng tài thương mại", "UK": "Vương quốc Anh", "UKVFTA": "Hiệp định Thương mại tự do Việt Nam – Vương quốc Anh", "UN": "Liên hợp quốc", "VBHN": "Văn bản hợp nhất", "VfM": "Giá trị đồng tiền", "WB": "Ngân hàng Thế giới", "WTO": "Tổ chức Thương mại Thế giới", "KC": "đã kiểm chứng trên nguồn chính thức", "CTV": "chưa có toàn văn chính thức", "VPQH": "Văn phòng Quốc hội", "BQLDA": "Ban quản lý dự án", "BLDA": "Ban quản lý dự án", "LQ": "luật", "TTg": "Thủ tướng Chính phủ", "BKHCN": "Bộ Khoa học và Công nghệ", "BKHĐT": "Bộ Kế hoạch và Đầu tư", "BNV": "Bộ Nội vụ", "BNG": "Bộ Ngoại giao", "UBND": "Ủy ban nhân dân", "CTN": "Chủ tịch nước", "STT": "số thứ tự", "LS": "Luật sư", "TP": "Thành phố", "HCM": "Hồ Chí Minh", "USD": "đô la Mỹ", "EUR": "ơ rô", "VND": "đồng", "JPY": "yên Nhật", "MW": "mê ga oát", "MWh": "mê ga oát giờ", "kWh": "ki lô oát giờ", "kW": "ki lô oát", "GJ": "gi ga jun", "kJ": "ki lô jun", "FAQ": "câu hỏi", "VCCI": "Phòng Thương mại và Công nghiệp Việt Nam", "SGGP": "Sài Gòn Giải Phóng", "NĐ-CP": "Nghị định Chính phủ", "V/v": "về việc", "PL": "Phụ lục", "NQ": "Nghị quyết", "BCT": "Bộ Công Thương", "BXD": "Bộ Xây dựng", "BTP": "Bộ Tư pháp", "VBQPPL": "văn bản quy phạm pháp luật"}, "EN": {"BDS": "Bid Data Sheet", "ITB": "Instructions to Bidders", "GCC": "General Conditions", "PCC": "Particular Conditions"}, "GIU": ["FIDIC", "ICC", "SIAC", "ISO", "SWIFT", "UCP", "URDG", "ISP98", "CISG", "UNCITRAL"]};
+var BANG={"VT": {"ADB": "Ngân hàng Phát triển châu Á", "ALB": "HSDT có giá thấp bất thường", "APG": "Bảo lãnh tạm ứng", "B/L": "Vận đơn", "BCTC": "Báo cáo tài chính", "BDL": "Bảng dữ liệu đấu thầu", "BĐDT": "Bảo đảm dự thầu", "BLDS": "Bộ luật Dân sự", "BLHS": "Bộ luật Hình sự", "BLTTDS": "Bộ luật Tố tụng dân sự", "BoQ": "Bảng tiên lượng mời thầu", "BTC": "Bộ Tài chính", "C/O": "Giấy chứng nhận xuất xứ", "CDNT": "Chỉ dẫn nhà thầu", "CIF": "Tiền hàng, bảo hiểm và cước", "CIP": "Cước phí và bảo hiểm trả tới", "COA": "Giấy chứng nhận phân tích", "CP": "cổ phần", "CPTPP": "Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương", "CQ": "Giấy chứng nhận chất lượng", "DAAB": "Ban xử lý và phòng tránh tranh chấp", "DAP": "Giao tại nơi đến", "DDP": "Giao hàng đã nộp thuế", "DNNN": "Doanh nghiệp nhà nước", "DNP": "Thời hạn thông báo sai sót", "DOA": "Bảng phân quyền phê duyệt", "DPU": "Giao tại nơi đến đã dỡ xuống", "EBRD": "Ngân hàng Tái thiết và Phát triển châu Âu", "EC": "Thiết kế và xây lắp", "ĐDCSH": "Đại diện chủ sở hữu", "ĐKC": "Điều kiện chung của hợp đồng", "ĐKCT": "Điều kiện cụ thể của hợp đồng", "EOT": "Gia hạn thời gian hoàn thành", "EP": "Thiết kế và cung cấp hàng hóa", "EPC": "Thiết kế – cung cấp thiết bị – xây lắp", "ER": "Yêu cầu của Chủ đầu tư", "EU": "Liên minh châu Âu", "EVFTA": "Hiệp định Thương mại tự do Việt Nam – Liên minh châu Âu", "FAT": "Thử nghiệm tại xưởng", "FCA": "Giao cho người chuyên chở", "FCPA": "Luật Chống tham nhũng ở nước ngoài của Hoa Kỳ", "FCT": "Thuế nhà thầu nước ngoài", "FEED": "Thiết kế kỹ thuật tổng thể", "FOB": "Giao lên tàu", "FTA": "Hiệp định thương mại tự do", "GP": "nguyên tắc vàng", "GTGT": "Giá trị gia tăng", "HĐQT": "Hội đồng quản trị", "HĐTV": "Hội đồng thành viên", "HSDST": "Hồ sơ dự sơ tuyển", "HSDT": "Hồ sơ dự thầu", "HSMST": "Hồ sơ mời sơ tuyển", "HSMT": "Hồ sơ mời thầu", "HTMĐTQG": "Hệ thống mạng đấu thầu quốc gia", "IDB": "Ngân hàng Phát triển Liên Mỹ", "IPF": "Khoản vay tài trợ dự án đầu tư", "ITP": "Kế hoạch kiểm tra và thử nghiệm", "KHLCNT": "Kế hoạch lựa chọn nhà thầu", "KTNN": "Kiểm toán nhà nước", "L/C": "Thư tín dụng", "LCNT": "Lựa chọn nhà thầu", "LOA": "Thư chấp thuận HSDT", "LTM": "Luật Thương mại", "MAB": "HSDT có lợi nhất", "MAF": "Giấy ủy quyền bán hàng của nhà sản xuất", "MTV": "Một thành viên", "NĐ": "Nghị định", "NHNN": "Ngân hàng Nhà nước", "NOD": "Thông báo không đồng ý", "NOITA": "Thông báo ý định trao hợp đồng", "NSNN": "Ngân sách nhà nước", "O&M": "Vận hành và bảo trì", "ODA": "Hỗ trợ phát triển chính thức", "OECD": "Tổ chức Hợp tác và Phát triển Kinh tế", "OFAC": "Văn phòng Kiểm soát tài sản nước ngoài", "PC": "Cung cấp hàng hóa và xây lắp", "PCTN": "Phòng, chống tham nhũng", "PPP": "Đối tác công tư", "QCVN": "Quy chuẩn kỹ thuật quốc gia", "QĐ": "Quyết định", "QLDA": "quản lý dự án", "RACI": "Ma trận phân vai", "RFB": "Mời thầu", "RFQ": "Yêu cầu chào giá", "SBD": "Mẫu hồ sơ mời thầu", "SDN": "Danh sách công dân bị chỉ định đặc biệt", "TAND": "Tòa án nhân dân", "TBMT": "Thông báo mời thầu", "TCT": "Tổng công ty", "TGĐ": "Tổng giám đốc", "TMCP": "Thương mại cổ phần", "TNDN": "Thu nhập doanh nghiệp", "TNHH": "Trách nhiệm hữu hạn", "TT": "Thông tư", "TTTM": "Trọng tài thương mại", "UK": "Vương quốc Anh", "UKVFTA": "Hiệp định Thương mại tự do Việt Nam – Vương quốc Anh", "UN": "Liên hợp quốc", "VBHN": "Văn bản hợp nhất", "VfM": "Giá trị đồng tiền", "WB": "Ngân hàng Thế giới", "WTO": "Tổ chức Thương mại Thế giới", "KC": "đã kiểm chứng trên nguồn chính thức", "CTV": "chưa có toàn văn chính thức", "VPQH": "Văn phòng Quốc hội", "BQLDA": "Ban quản lý dự án", "BLDA": "Ban quản lý dự án", "LQ": "luật", "TTg": "Thủ tướng Chính phủ", "BKHCN": "Bộ Khoa học và Công nghệ", "BKHĐT": "Bộ Kế hoạch và Đầu tư", "BNV": "Bộ Nội vụ", "BNG": "Bộ Ngoại giao", "UBND": "Ủy ban nhân dân", "CTN": "Chủ tịch nước", "STT": "số thứ tự", "LS": "Luật sư", "TP": "Thành phố", "HCM": "Hồ Chí Minh", "USD": "đô la Mỹ", "EUR": "ơ rô", "VND": "đồng", "JPY": "yên Nhật", "MW": "mê ga oát", "MWh": "mê ga oát giờ", "kWh": "ki lô oát giờ", "kW": "ki lô oát", "GJ": "gi ga jun", "kJ": "ki lô jun", "FAQ": "câu hỏi", "VCCI": "Phòng Thương mại và Công nghiệp Việt Nam", "SGGP": "Sài Gòn Giải Phóng", "NĐ-CP": "Nghị định Chính phủ", "V/v": "về việc", "PL": "Phụ lục", "NQ": "Nghị quyết", "BCT": "Bộ Công Thương", "BXD": "Bộ Xây dựng", "BTP": "Bộ Tư pháp", "VBQPPL": "văn bản quy phạm pháp luật", "QC": "Quy chế", "TCVN": "Tiêu chuẩn quốc gia", "PCCC": "phòng cháy chữa cháy", "KHL": "kết luận", "BM": "biểu mẫu", "VV": "vụ việc", "TH": "tình huống", "SS": "sai sót"}, "EN": {"BDS": "Bid Data Sheet", "ITB": "Instructions to Bidders", "GCC": "General Conditions", "PCC": "Particular Conditions"}, "GIU": ["FIDIC", "ICC", "SIAC", "ISO", "SWIFT", "UCP", "URDG", "ISP98", "CISG", "UNCITRAL"]};
 var VT=BANG.VT,EN=BANG.EN,GIU=BANG.GIU,PA={"a": "ơ", "abnormally": "áp no mơ li", "accept": "ác xép", "acceptance": "ác xép tần", "access": "ác xét", "accordance": "ơ co đần", "accordingly": "ơ co đinh li", "accountable": "ơ cao tơ bồ", "acknowledge": "ác no lịt", "act": "ác", "action": "ác sần", "added": "át địt", "addenda": "ơ đen đa", "addendum": "ơ đen đâm", "adjudication": "ơ giu đi kê sần", "adjustable": "ơ giát tơ bồ", "adjustment": "ơ giát mần", "administered": "át min nít tợt", "administrative": "át min nít tra típ", "adb": "ây đi bi", "advance": "át van", "advanced": "át van", "advantageous": "át van tê giợt", "advised": "át vai", "after": "áp tơ", "agent": "ây giần", "agree": "ơ gri", "agreement": "ơ gri mần", "alfa": "an pha", "all": "on", "alternative": "on tơ na típ", "amendments": "ơ men mần", "amicable": "a mi cơ bồ", "analysis": "ơ na li xít", "and": "en", "android": "an đờ roi", "annex": "a néc", "anti-bribery": "an ti bờ rai bơ ri", "any": "e ni", "apostille": "a pốt tin", "appraisal": "ơ prây giồ", "april": "ây pờ rồ", "arbitral": "a bi trồ", "arbitration": "a bi trê sần", "arbitrators": "a bi trê tơ", "are": "a", "arithmetical": "e rít me ti cồ", "as-built": "ét biu", "aside": "ơ xai", "at": "ét", "auction": "óc sần", "audit": "o đít", "authority": "o tho ri ti", "authorization": "o thơ rai dê sần", "avoidance": "ơ voi đần", "award": "ơ uốt", "bac": "bắc", "bank": "banh", "bar": "ba", "base": "bết", "baseline": "bết lai", "basis": "bây xít", "battery": "bát tơ ri", "be": "bi", "before": "bi pho", "behalf": "bi háp", "beijing": "bây ging", "being": "bi inh", "beneficial": "be nơ phi sồ", "beneficiary": "be nơ phi si ơ ri", "between": "bi tuyn", "beyond": "bi giông", "bid": "bít", "bid-securing": "bít xi kiu rinh", "bidder": "bít đơ", "bidders": "bít đơ", "bidding": "bít đinh", "bids": "bít", "bill": "biu", "board": "bo", "book": "búc", "borrowers": "bo râu ơ", "bribery": "bờ rai bơ ri", "buildings": "biu đinh", "business": "bít nít", "but": "bát", "by": "bai", "calibration": "ca li bờ rê sần", "cap": "cáp", "capital": "ca pi tồ", "captive": "cáp típ", "cargo": "ca gô", "carriage": "ca rít", "carrier": "ca ri ơ", "case": "kết", "certificate": "xơ ti phi kịt", "change": "chên", "china": "chai na", "chinhphu": "chính phủ", "chrome": "cờ rôm", "city": "xi ti", "claim": "cờ lem", "clarification": "cờ la ri phi kê sần", "clarify": "cờ la ri phai", "class": "cờ lát", "clause": "cờ lo", "clauses": "cờ lo", "clyde": "cờ lai", "collusion": "cơ lu giần", "com": "com", "commencement": "cơ men mần", "committee": "cơ mít ti", "company": "com pa ni", "competitive": "com pét ti típ", "complaint": "com plên", "completion": "com pli sần", "complied": "com plai", "compliance": "com plai ần", "concurrent": "con cơ rần", "conditions": "cơn đi sần", "conducted": "con đắc tịt", "confirmation": "con phơ mê sần", "conflict": "con phờ líc", "consider": "con xi đơ", "considered": "con xi đợt", "consist": "con xít", "consortium": "con xo si âm", "construction": "con trắc sần", "construed": "con xờ trút", "consular": "con xiu lơ", "consultants": "con xăn tần", "consulted": "con xăn tịt", "contemporary": "con tem pơ re ri", "contingency": "con tin giần xi", "contract": "con trác", "contractor": "con trác tơ", "contracts": "con trác", "convenience": "con vi ni ần", "convention": "con ven sần", "corporation": "co pơ rê sần", "correct": "cơ réc", "correction": "cơ réc sần", "corrupt": "cơ rắp", "cost": "cót", "council": "cao xồ", "country": "căn tri", "credit": "cờ re đít", "crimea": "cờ rai mi a", "criteria": "cờ rai tia ri a", "critical": "cờ ri ti cồ", "cross-debarment": "cờ rốt đi ba mần", "daab": "đi ây ây bi", "damages": "đa mít", "dap": "đi ây pi", "dau": "đẩu", "data": "đây ta", "datafiles": "đây ta phai", "date": "đết", "day": "đây", "days": "đây", "deadline": "đét lai", "debarment": "đi ba mần", "debriefing": "đi bờ ri phinh", "december": "đi xem bơ", "decisions": "đi xi giần", "declaration": "đe cờ la rê sần", "defects": "đi phéc", "delay": "đi lây", "delegation": "đe li ghê sần", "delivered": "đi li vợt", "demand": "đi man", "design": "đi dai", "design-build": "đi dai biu", "designated": "đe dích nây tịt", "detailed": "đi têu", "determination": "đi tơ mi nê sần", "determine": "đi tơ min", "development": "đi ve lốp mần", "deviation": "đi vi ê sần", "deviations": "đi vi ê sần", "difficulties": "đíp phi cồ ti", "diligence": "đi li giần", "directive": "đai réc típ", "director": "đai réc tơ", "disciplinary": "đít xi pli nơ ri", "disclosure": "đít cờ lâu giơ", "discount": "đít cao", "discrepancy": "đít cờ rép pần xi", "dispute": "đít piu", "dissatisfaction": "đít xát tít phắc sần", "document": "đốc kiu mần", "documents": "đốc kiu mần", "domestic": "đơ mét tích", "drawing": "đờ ro inh", "drive": "đờ rai", "drives": "đờ rai", "dtinews": "đi ti ai niu", "due": "điu", "duplex": "điu pléc", "duty": "điu ti", "each": "ích", "edge": "ét", "edition": "ơ đi sần", "efficiency": "i phi sần xi", "e-gp": "i gi pi", "electronic": "i léc trô ních", "eligibility": "e li gi bi li ti", "elliott": "e li ợt", "email": "i meo", "employer": "em ploi ơ", "enforcement": "en pho mần", "engineer": "en gi nia", "engineering": "en gi nia rinh", "english": "inh lít", "entity": "en ti ti", "environment": "en vai rần mần", "eot": "i âu ti", "e-procurement": "i pờ rô kiu mần", "equipment": "i quíp mần", "errors": "e rơ", "escrow": "ét cờ râu", "estimate": "ét ti mết", "ethanol": "e tha non", "evaluated": "i va liu ê tịt", "evaluation": "i va liu ê sần", "event": "i ven", "examined": "ích xa min", "exceptional": "ếch xép sơ nồ", "excel": "ích xeo", "exclusive": "ích cờ lu xíp", "eximbank": "ếch xim banh", "expert": "ếch pớt", "expression": "ích pờ rét sần", "extend": "ích ten", "extended": "ích ten đít", "extension": "ích ten sần", "factory": "phéc tơ ri", "fenwick": "phen uých", "file": "phai", "final": "phai nồ", "finally": "phai nơ li", "financial": "phai nan sồ", "firms": "phơm", "first": "phớt", "fit": "phít", "flags": "phờ lác", "flycam": "phờ lai cam", "for": "pho", "force": "pho", "foreign": "pho rần", "form": "phom", "forms": "phom", "four-eyes": "pho ai", "framework": "phờ rem uớc", "frankfurt": "phờ ranh phớt", "fraud": "phờ rốt", "free": "phờ ri", "freight": "phờ rây", "frequency": "phờ ri quần xi", "from": "phờ rom", "front-end": "phờ rân en", "front-loaded": "phờ rân lâu đít", "fully": "phu li", "funds": "phăn", "gearbox": "gia bóc", "general": "gien nơ rồ", "ghella": "ghen la", "gives": "ghíp", "golden": "gâu đần", "golf": "gôn", "google": "gu gồ", "gov": "gáp", "governed": "ga vơn", "governing": "ga vơ ninh", "gross-up": "gờ rốt ắp", "group": "gờ rúp", "guarantee": "ga ran ti", "guaranteed": "ga ran tịt", "guarantees": "ga ran ti", "have": "hép", "heat": "hít", "heavy-lift": "he vi líp", "hold": "hâu", "if": "íp", "impact": "im pác", "in": "in", "including": "in cờ lu đinh", "incoterms": "in câu tơm", "individuals": "in đi vi giu ồ", "industrial": "in đát tri ồ", "ineligible": "in e li gi bồ", "informed": "in phom", "infrastructure": "in phờ ra trắc chơ", "inspection": "in péc sần", "installation": "in tơ lê sần", "institute": "in xti tút", "institution": "in xti tiu sần", "instructions": "in trắc sần", "insurance": "in su rần", "intention": "in ten sần", "interest": "in tơ rét", "interface": "in tơ phết", "international": "in tơ ne sơ nồ", "invitation": "in vi tê sần", "investment": "in vét mần", "ipad": "ai pét", "iphone": "ai phôn", "is": "ít", "issued": "i siu", "it": "ít", "item": "ai tầm", "its": "ít", "japan": "gia pan", "joint": "giôn", "key": "ki", "kick-off": "kích óp", "language": "leng guých", "lading": "lây đinh", "late": "lết", "laval": "la van", "law": "lo", "laws": "lo", "lead": "lít", "least": "lít", "legalization": "li gơ lai dê sần", "letter": "lét tơ", "level": "le vồ", "liability": "lai ơ bi li ti", "life-cycle": "lai phờ xai cồ", "likelihood": "lai cơ li hút", "limited": "li mi tịt", "limits": "li mít", "line": "lai", "list": "lít", "listing": "lít tinh", "logistics": "lô gít tích", "low": "lâu", "lowest": "lâu ít", "luatcapital": "luật ca pi tồ", "lump-sum": "lâm xâm", "machines": "mơ sin", "made": "mết", "main": "mên", "majeure": "ma giơ", "management": "ma nít mần", "manuals": "ma niu ồ", "manufacturer": "ma niu phéc chơ rơ", "material": "mơ tia ri ồ", "matrix": "mê trích", "measurement": "me giơ mần", "meeting": "mi tinh", "member": "mem bơ", "method": "me thợt", "mobifone": "mô bi phôn", "modification": "mo đi phi kê sần", "module": "mô điu", "money": "ma ni", "most": "mốt", "mutual": "miu chu ồ", "national": "ne sơ nồ", "nationals": "ne sơ nồ", "negotiation": "ni gâu si ê sần", "new": "niu", "news": "niu", "newstech": "niu téc", "no": "nâu", "no-objection": "nâu ốp giéc sần", "nominated": "no mi nê tịt", "not": "nót", "notice": "nâu tít", "notices": "nâu tít", "notification": "nâu ti phi kê sần", "number": "năm bơ", "obligation": "ốp bli ghê sần", "obstruction": "ốp trắc sần", "obtained": "ốp tên", "of": "ốp", "on": "on", "one": "oăn", "one-envelope": "oăn en vơ lốp", "open": "âu pần", "opening": "âu pần ninh", "option": "óp sần", "optional": "óp sơ nồ", "or": "o", "org": "o rơ", "origin": "o ri gin", "original": "ơ ri gi nồ", "out-of-gauge": "ao ốp ghết", "output": "ao pút", "overall": "âu vơ ron", "owner": "âu nơ", "ownership": "âu nơ síp", "pacific": "pa xi phích", "package": "pác kịt", "paid": "pết", "panel": "pa nồ", "part": "pát", "particular": "pơ tíc kiu lơ", "parties": "pa tì", "parts": "pát", "party": "pa ti", "path": "pát", "pay": "pây", "payment": "pây mần", "penalty": "pen nồ ti", "performance": "pơ pho mần", "performance-based": "pơ pho mần bết", "period": "pia ri ợt", "personnel": "pơ xơ nen", "petrochemical": "pét trâu ke mi cồ", "physical": "phi di cồ", "place": "pờ lây", "plan": "pờ lan", "plant": "pờ lan", "please": "pờ li", "policy": "po li xi", "polyester": "po li ét tơ", "post": "pốt", "power": "pao ơ", "practices": "pờ rác tít", "pre-bid": "pờ ri bít", "pre-shipment": "pờ ri síp mần", "preference": "pờ rép phơ rần", "prequalification": "pờ ri qua li phi kê sần", "prevail": "pờ ri vêu", "price": "pờ rai", "principle": "pờ rin xi pồ", "principles": "pờ rin xi pồ", "prior": "pờ rai ơ", "procurement": "pờ rô kiu mần", "procuring": "pờ rô kiu rinh", "production": "pờ rô đắc sần", "programme": "pờ râu gram", "project": "pờ rô giéc", "projects": "pờ rô giéc", "proposal": "pờ rơ pâu dồ", "provisional": "pờ rô vi giơ nồ", "public": "páp blíc", "publication": "páp bli kê sần", "purpose": "pơ pợt", "qualification": "qua li phi kê sần", "quality": "quo li ti", "quantities": "quan ti tì", "question": "quét sần", "quotations": "quâu tê sần", "railway": "rêu uây", "rate": "rết", "rated": "rê tịt", "receipt": "ri xít", "recognition": "re cốc ni sần", "records": "re cọt", "red": "rét", "refer": "ri phơ", "register": "re gít tơ", "regulations": "rê giu lê sần", "rejection": "ri giéc sần", "relieve": "ri líp", "remain": "ri mên", "representative": "rép pri den ta típ", "reprinted": "ri pờ rin tịt", "republic": "ri páp blíc", "request": "ri quét", "requested": "ri quét tịt", "requirements": "ri quai mần", "reservation": "re dơ vê sần", "reservations": "re dơ vê sần", "response": "rét pon", "responsibility": "rét pon xi bi li ti", "responsible": "rét pon xi bồ", "responsive": "rét pon xíp", "retention": "ri ten sần", "reverse": "ri vớt", "review": "ri viu", "revision": "ri vi giần", "right": "rai", "risk": "rít", "routine": "ru tin", "rules": "ru", "sanctions": "xanh sần", "sao": "sao", "scan": "xờ can", "schedule": "xờ ke điu", "schedules": "xờ ke điu", "search": "xớt", "seat": "xít", "second": "xe cần", "section": "xéc sần", "security": "xi kiu ri ti", "selection": "xơ léc sần", "serial": "xia ri ồ", "setting": "xét tinh", "settled": "xét tồ", "settlement": "xét tồ mần", "seventh": "xe vần", "shall": "seo", "sheet": "sít", "shortlist": "sót lít", "should": "sút", "signature": "xích na chơ", "silver": "xiu vơ", "similar": "xi mi lơ", "singapore": "xinh ga po", "single-stage": "xinh gồ xì tết", "site": "xai", "sixth": "xích", "socialist": "xâu sơ lít", "sole": "xâu", "source": "xo", "spare": "xì pe", "specially": "xì pe sơ li", "specialist": "xì pe sơ lít", "specific": "xì pơ xi phích", "specification": "xì pe xi phi kê sần", "specifications": "xì pe xi phi kê sần", "specified": "xì pe xi phai", "specifies": "xì pe xi phai", "standard": "xì tan đợt", "standby": "xì tan bai", "standstill": "xì tan xì tiu", "statement": "xì tết mần", "stock": "xì tốc", "strategy": "xì tra tơ gi", "sub-clauses": "xấp cờ lo", "subcontractor": "xấp con trác tơ", "subject": "xấp giéc", "submission": "xấp mi sần", "submit": "xấp mít", "submitted": "xấp mít tịt", "substance": "xấp xtần", "substantially": "xấp tan sơ li", "substitution": "xấp xti tiu sần", "sum": "xâm", "supply": "xơ plai", "supporting": "xơ po tinh", "swift": "xuýt", "system": "xít tầm", "table": "tê bồ", "taking-over": "tây kinh âu vơ", "tax": "tách", "team": "tim", "technical": "téc ni cồ", "technologies": "téc nô lô gi", "technology": "téc nô lô gi", "tender": "ten đơ", "termination": "tơ mi nê sần", "test": "tét", "tests": "tét", "that": "đát", "the": "đờ", "thedocs": "đờ đốc", "their": "đe", "this": "đít", "three": "thờ ri", "time": "tai", "times": "tai", "to": "tu", "tolerance": "to lơ rần", "trading": "tờ rây đinh", "trail": "tờ rêu", "translation": "tran lê sần", "transportation": "tran pót tê sần", "treasury": "tre giơ ri", "tribunal": "trai biu nồ", "turnkey": "tơn ki", "two": "tu", "two-envelope": "tu en vơ lốp", "two-stage": "tu xì tết", "type": "tai", "unbalanced": "ăn ba lần", "under": "ăn đơ", "unforeseeable": "ăn pho xi ơ bồ", "uniform": "iu ni phom", "unit": "iu nít", "unloaded": "ăn lâu đít", "until": "ăn tin", "use": "iu", "uzbekistan": "u dơ bê ki tan", "valid": "va lít", "validity": "va li đi ti", "value": "va liu", "variable": "ve ri ơ bồ", "variation": "ve ri ê sần", "vendor": "ven đơ", "venture": "ven chơ", "version": "vơ sần", "versions": "vơ sần", "viet": "việt", "vietnam": "việt nam", "vietnamese": "việt na mi", "vietnamnet": "việt nam nét", "vietnamplus": "việt nam plát", "visit": "vi dít", "vnexpress": "vi en ếch pờ rét", "vneid": "vi en i ai đi", "warranty": "uo rần ti", "water": "uo tơ", "we": "uy", "who": "hu", "will": "uyn", "windows": "uyn đâu", "with": "uýt", "withdrawal": "uýt đờ ro ồ", "within": "uýt đin", "witness": "uýt nét", "word": "uơt", "working": "uơ kinh", "works": "uớc", "world": "uơn", "worldbank": "uơn banh", "yellow": "ye lâu", "york": "doóc", "boq": "bi âu kiu", "cisg": "xi ai ét gi", "coi": "xi âu ai", "epc": "i pi xi", "fidic": "phi đích", "icc": "ai xi xi", "iccwbo": "ai xi xi đắp liu bi âu", "ifc": "ai ép xi", "ipf": "ai pi ép", "iso": "i xô", "isp": "ai ét pi", "oecd": "âu i xi đi", "ofac": "âu phác", "pdf": "pi đi ép", "pvtex": "pi vi téc", "sgca": "ét gi xi ây", "siac": "xi ai ây xi", "ucp": "iu xi pi", "uk": "iu kây", "un": "iu en", "uncitral": "an xi trồ", "urdg": "iu a đi gi", "www": "vê kép vê kép vê kép", "vn": "vê en"};
 var CHU='A-Za-zÀ-ỹĐđ';
+var DA_GD=false;
 function esc(s){return s.replace(/[.*+?^${}()|[\]\\\/&-]/g,'\\$&');}
 /* mã trong số hiệu văn bản */
 var MA={'NĐ':'Nghị định','CP':'Chính phủ','TT':'Thông tư','QĐ':'Quyết định','NQ':'Nghị quyết','TTg':'Thủ tướng Chính phủ',
@@ -2131,6 +2361,8 @@ var MA={'NĐ':'Nghị định','CP':'Chính phủ','TT':'Thông tư','QĐ':'Quy�
  'BNV':'Bộ Nội vụ','BNG':'Bộ Ngoại giao','BCT':'Bộ Công Thương','BXD':'Bộ Xây dựng','BTP':'Bộ Tư pháp',
  'VBHN':'Văn bản hợp nhất','VPQH':'Văn phòng Quốc hội','LQ':'luật','UBND':'Ủy ban nhân dân','CTN':'Chủ tịch nước',
  'L':'Lệnh','HĐTP':'Hội đồng Thẩm phán','TANDTC':'Tòa án nhân dân tối cao','UBTVQH':'Ủy ban Thường vụ Quốc hội'};
+var CHU_CAI={A:'a',B:'bê',C:'xê',D:'đê',E:'e',F:'ép',G:'giê',H:'hát',I:'i',J:'gi',K:'ca',L:'lờ',M:'em',N:'en',O:'ô',P:'pê',Q:'qui',R:'rờ',S:'ét',T:'tê',U:'u',V:'vê',W:'vê kép',X:'ích',Y:'i',Z:'dét'};
+function danhVan(k){return k.split('').map(function(c){return CHU_CAI[c]||c;}).join(' ');}
 function bo0(s){return String(+s);}
 function docMa(ma){return ma.split('-').map(function(p){var m=p.match(/^(QH|UBTVQH)(\d+)$/);if(m)return (m[1]==='QH'?'Quốc hội':'Ủy ban Thường vụ Quốc hội')+' khóa '+m[2];return MA[p]||p;}).join(' ');}
 /* từ điển viết tắt: bung lồng nhau một lần */
@@ -2139,6 +2371,7 @@ var RE_VT=new RegExp('(^|[^'+CHU+'0-9])('+KHOA.map(esc).join('|')+')(?=$|[^'+CHU
 function bungVT(s){return s.replace(RE_VT,function(_,a,k){return a+VT[k];});}
 KHOA.forEach(function(k){VT[k]=bungVT(VT[k]);});
 var KHOA_EN=Object.keys(EN).concat(GIU).sort(function(a,b){return b.length-a.length;});
+var GIU_SET={};GIU.concat(Object.keys(EN)).forEach(function(k){GIU_SET[k]=1;});
 var RE_EN=new RegExp('(^|[^'+CHU+'0-9])('+KHOA_EN.map(esc).join('|')+')(?=$|[^'+CHU+'0-9])','g');
 /* La Mã */
 var LM={I:1,II:2,III:3,IV:4,V:5,VI:6,VII:7,VIII:8,IX:9,X:10,XI:11,XII:12};
@@ -2174,6 +2407,8 @@ function danhDauAnh(t){var w=t.split(/(\s+)/);var ra=[],i=0;
 function chuanHoaViet(t){
  /* ký hiệu */
  t=t.replace(/[®™©]/g,'').replace(/±/g,' cộng trừ ').replace(/≥/g,' lớn hơn hoặc bằng ').replace(/≤/g,' nhỏ hơn hoặc bằng ').replace(/·/g,', ').replace(/§/g,' mục ');
+ /* số hiệu tiêu chuẩn: QCVN 01:2021/BXD, ISO 9001:2015 */
+ t=t.replace(/\b(\d{1,5}):(\d{4})\/([A-ZĐ][A-ZĐa-z]*)/g,function(_,a,b,c){return bo0(a)+' năm '+b+' '+(VT[c]||c);}).replace(/\b(\d{1,5}):(\d{4})\b/g,function(_,a,b){return a+' năm '+b;});
  /* số hiệu văn bản: 178/2021/NĐ-CP, 22/2023/QH15, 01/VBHN-VPQH */
  t=t.replace(/\b(\d{1,4})\/(\d{4})\/([A-ZĐ][A-Za-zĐđ0-9]*(?:-[A-ZĐ][A-Za-zĐđ0-9]*)*)/g,function(_,s,n,m){return bo0(s)+', '+n+', '+docMa(m);});
  t=t.replace(/\b(\d{1,4})\/((?:VBHN|NĐ|QĐ|TT|NQ|L)-[A-Za-zĐđ0-9-]+)/g,function(_,s,m){return bo0(s)+', '+docMa(m);});
@@ -2196,7 +2431,7 @@ function chuanHoaViet(t){
  t=t.replace(/\bQT[-.\s]?\s?(\d+)/g,function(_,n){return 'Vụ quốc tế '+bo0(n);});
  t=t.replace(/\bFAQ[-.]([A-Z])[-.](\d+)/g,function(_,k,n){return 'Câu hỏi '+k+' '+bo0(n);});
  t=t.replace(/\bPL[.\s]?(\d)\b/g,'Phụ lục $1').replace(/\bGP(\d)\b/g,'nguyên tắc vàng $1').replace(/\bCh\.?\s?0?(\d+)\b/g,'Chương $1');
- t=t.replace(/\b(Chương|Mục|Phần|Phụ lục|quý|Quý)\s+(I{1,3}|IV|V|VI{1,3}|IX|X|XI{0,2})\b/g,function(_,a,r){return a+' '+(LM[r]||r);});
+ t=t.replace(/\b(Chương|chương|Mục|mục|Phần|phần|Phụ lục|phụ lục|quý|Quý)\s+(I{1,3}|IV|V|VI{1,3}|IX|X|XI{0,2})\b/g,function(_,a,r){return a+' '+(LM[r]||r);});
  t=t.replace(/\bThS\.\s?/g,'Thạc sĩ ').replace(/\bTS\.\s?/g,'Tiến sĩ ').replace(/\bPGS\.\s?/g,'Phó Giáo sư ');
  t=t.replace(/\bv(\d+)\.(\d+)\b/g,'phiên bản $1 chấm $2');
  /* chữ viết tắt có ký tự đặc biệt trước khi xử lý gạch chéo */
@@ -2207,13 +2442,22 @@ function chuanHoaViet(t){
   var ds=tr.split(/\s*,\s*/);return ds.every(function(x){return x&&truoc.indexOf(x)>=0;})?'':m0;});
  /* gạch chéo giữa chữ */
  t=t.replace(new RegExp('(['+CHU+'0-9])\\/(?=['+CHU+'])','g'),'$1 hoặc ');
+ /* mã gói thầu: TB-01, EPC-03, XL-02 -> đánh vần chữ + số */
+ t=t.replace(/\b(TB|EPC|XL|HH|TV|PC|EP|EC|PK|CP)-(\d+)\b/g,function(_,a,n){return danhVan(a)+' '+bo0(n);});
+ t=t.replace(/([Kk]hóa)\s+QH(\d+)\b/g,'$1 $2').replace(/\bQH(\d+)\b/g,'Quốc hội khóa $1');
  /* viết tắt */
  t=bungVT(t);
+ /* chữ viết tắt lạ còn lại (PVN, PDF, GMT…): đọc từng chữ cái kiểu Việt */
+ t=t.replace(/(^|[^A-Za-z0-9\/\-À-ỹ])([A-Z]{2,4})(?=$|[^A-Za-z0-9\/\-À-ỹ])/g,function(m0,a,k){if(LM[k]||GIU_SET[k]||/^(I{1,3}|IV|VI{0,3}|IX|XI{0,3})$/.test(k))return m0;return a+danhVan(k);});
  /* số mục 1.2.3 (không đụng số có dấu chấm hàng nghìn) */
  t=t.replace(/\b\d+(?:\.\d{1,2})+\b(?!\.\d)/g,function(m){return m.split('.').join(' chấm ');});
  /* gạch nối */
  t=t.replace(/(\d)\s*[–—]\s*(\d)/g,'$1 đến $2').replace(/\s[–—]\s/g,', ').replace(/[–—]/g,', ');
  t=t.replace(/\b([A-ZĐ]{1,6})-(\d)/g,'$1 $2');
+ /* "Quy" (Quy định, Quy chế): một số giọng đọc thành "Qờ"; viết theo lối cũ "qui", đọc giống hệt */
+ t=t.replace(/(^|[^A-Za-zÀ-ỹĐđ])([Qq])uy(?![A-Za-zÀ-ỹĐđ])/g,function(_,a){return a+'qui';});
+ /* "(giả định)": chỉ đọc lần đầu trong một lượt nghe */
+ t=t.replace(/\s*\(\s*giả định\s*\)/g,function(m){if(DA_GD)return '';DA_GD=true;return ' (giả định)';});
  t=t.replace(/\s+([,.;:])/g,'$1').replace(/([,.;:])(\s*,)+/g,'$1').replace(/^\s*,\s*/,'').replace(/\s{2,}/g,' ');
  return t;}
 /* tên giả định trong sách: đọc theo phiên âm tiếng Việt */
@@ -2239,7 +2483,7 @@ function tuPA(w){var l=w.toLowerCase().replace(/['’]s$/,'');if(PA[l])return PA
  if(/s$/.test(l)&&PA[l.slice(0,-1)])return PA[l.slice(0,-1)];return w;}
 function phienAm(t){t=t.replace(/([A-Za-z0-9])\.(?=[A-Za-z])/g,'$1 chấm ').replace(/&/g,' en ').replace(/\//g,' ');
  return t.replace(/[A-Za-z][A-Za-z'’-]*[A-Za-z]|[A-Za-z]/g,tuPA).replace(/\s{2,}/g,' ');}
-return {tach:tach,chuanHoaViet:chuanHoaViet,phienAm:phienAm};
+return {moi:function(){DA_GD=false;},tach:tach,chuanHoaViet:chuanHoaViet,phienAm:phienAm};
 })();
 
 var D=document,W=window,MOBI=D.documentElement.getAttribute('data-che-do')==='mobile';try{if(W.top!==W.self)D.documentElement.classList.add('trong-khung');}catch(e){D.documentElement.classList.add('trong-khung');}
@@ -2261,13 +2505,13 @@ function cat(t){var ra=[];var cau=t.replace(/([.!?;:])\s+/g,'$1\u0003').split('\
  cau.forEach(function(c){if((bo+' '+c).length<=200){bo+=(bo?' ':'')+c;}else{day(bo);bo=c;}});day(bo);return ra;}
 function khoi(goc,hienThoi){var ds=$$(SEL,goc);if(goc.matches&&goc.matches(SEL))ds.unshift(goc);
  return ds.filter(function(el){if(el.closest('.khong-doc'))return false;if(el.tagName!=='TR'&&el.parentElement&&el.parentElement.closest('tr'))return false;if(hienThoi&&!hien(el))return false;return true;});}
-function hangDoi(ds){var q=[];ds.forEach(function(el){var t=sach(chuRieng(el));if(!/[0-9A-Za-zÀ-ỹ]/.test(t))return;var ph;try{ph=DTN.tach(t);}catch(e){ph=[{t:t,en:false}];}
+function hangDoi(ds){var q=[];try{DTN.moi();}catch(e){}ds.forEach(function(el){var t=sach(chuRieng(el));if(!/[0-9A-Za-zÀ-ỹ]/.test(t))return;var ph;try{ph=DTN.tach(t);}catch(e){ph=[{t:t,en:false}];}
  var da=laDaNgu();ph.forEach(function(p){var t=p.t;if(p.en&&!da){try{t=DTN.phienAm(t);}catch(e){}}cat(t).forEach(function(c){if(/[0-9A-Za-zÀ-ỹ]/.test(c))q.push({t:c,el:el});});});});return q;}
 function laDaNgu(){return !!(S.giong&&/Multilingual|Đa ngôn ngữ/i.test(S.giong.name||''));}
 /* ---------- giọng ---------- */
 function chonGiong(){if(!SS)return;try{var vs=SS.getVoices()||[];var vi=vs.filter(function(v){return /^vi([-_]|$)/i.test(v.lang||'');});
  vi.sort(function(a,b){function d(v){var n=v.name||'';return (/HoaiMy|NamMinh/i.test(n)?0:/Google/i.test(n)?1:/Natural|Online/i.test(n)?2:3);}return d(a)-d(b);});
- var da=vs.filter(function(v){return /Multilingual/i.test(v.name||'');});var ds=vi.concat(da);var luu='';try{luu=W.localStorage.getItem('dtqt-giong')||'';}catch(e){}
+ var ds=vi;var luu='';try{luu=W.localStorage.getItem('dtqt-giong')||'';}catch(e){}
  S.giong=ds.filter(function(v){return v.name===luu;})[0]||vi[0]||null;S.dsGiong=ds;veChonGiong();var en=vs.filter(function(v){return /^en([-_]|$)/i.test(v.lang||'');});
  en.sort(function(a,b){function d(v){var n=v.name||'',l=v.lang||'';return (/Google/i.test(n)?0:/Natural|Online|Samantha|Daniel|Karen/i.test(n)?1:2)+(/en[-_]US/i.test(l)?0:/en[-_]GB/i.test(l)?0.5:1);}return d(a)-d(b);});S.giongEn=en[0]||null;var tt=$('.tts-tt');if(tt)tt.textContent=S.giong?('Giọng: '+S.giong.name):'';var c=$('#tts-canh');if(c&&vs.length)c.hidden=!!S.giong;}catch(e){}}
 function tenNgan(v){return (v.name||'').replace(/\s*[-–(].*$/,'').replace(/^Microsoft\s+/,'')+(/Multilingual/i.test(v.name||'')?' (đa ngôn ngữ)':'');}
@@ -2275,7 +2519,7 @@ function veChonGiong(){var sel=$('#tts-giong');if(!sel||!S.dsGiong)return;sel.in
 function danhDau(el){if(S.el&&S.el!==el)S.el.classList.remove('dang-doc');S.el=el;if(!el)return;el.classList.add('dang-doc');
  try{var r=el.getBoundingClientRect();var tren=thanhTren();var duoi=MOBI?80:10;if(r.top<tren||r.bottom>W.innerHeight-duoi)cuonToi(el);}catch(e){}}
 function noi(){if(!S.dang||S.tam||!SS)return;if(S.i>=S.q.length){dung();return;}var m=S.q[S.i];danhDau(m.el);
- var tok=++S.tok;try{var u=new SpeechSynthesisUtterance(m.t);u.lang=(S.giong&&S.giong.lang)||'vi-VN';if(S.giong)u.voice=S.giong;u.rate=S.toc;
+ var tok=++S.tok;try{var u=new SpeechSynthesisUtterance(m.t);u.lang='vi-VN';if(S.giong)u.voice=S.giong;u.rate=S.toc;
  u.onend=function(){if(tok!==S.tok)return;S.i++;noi();};
  u.onerror=function(ev){if(tok!==S.tok)return;if(ev&&(ev.error==='interrupted'||ev.error==='canceled'))return;S.i++;setTimeout(noi,50);};
  SS.speak(u);}catch(e){S.i++;setTimeout(noi,50);}}

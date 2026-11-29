@@ -229,6 +229,30 @@ table.the-bang td[data-nhan]::before{color:var(--vang-dam)}
 html.trong-khung body{padding-bottom:16px}html.trong-khung .duoi{display:none}
 
 .doc.doc-chu{min-height:40px;width:auto;height:auto;font-size:.9rem;padding:.25em .9em}
+/* Công cụ chọn hình thức */
+.cc-form fieldset{border:1px solid var(--ke);border-radius:10px;padding:.6em .9em .8em;margin:0 0 .9em;background:#fff}
+.cc-form legend{font-weight:bold;color:var(--nau);padding:0 .3em}
+.cc-form label{display:block;margin:.45em 0}
+.cc-form select,.cc-form input[type=text],.cc-form input[type=date]{display:block;width:100%;max-width:560px;min-height:40px;margin-top:.2em;font:inherit;padding:.3em .5em;border:1px solid #b9b0a7;border-radius:6px;background:#fff}
+.cc-form .cc-r,.cc-form .cc-ck{display:flex;gap:.5em;align-items:flex-start;text-align:left}
+.cc-form .cc-ck input,.cc-form .cc-r input{margin-top:.3em;min-width:18px;min-height:18px}
+.cc-form .cc-ck small{display:block;color:var(--xam)}
+.cc-form .cc-con{margin-left:1.6em}
+.cc-vd .nut{margin:0 .3em .4em 0;font-size:.88rem;min-height:34px;padding:.2em .7em}
+.cc-tom{border:2px solid var(--nau);border-radius:12px;padding:.8em 1em;background:#fbf8f2;margin:.4em 0 1em}
+.cc-nhan{font-size:.85rem;text-transform:uppercase;letter-spacing:.04em;color:var(--xam);margin:0 0 .4em;text-align:left}
+.cc-dong{display:flex;gap:.8em;margin:.25em 0;text-align:left}.cc-dong span{min-width:6.5em;color:var(--xam)}
+.cc-ly{font-style:italic}
+.cc-bang{display:grid;gap:.5em}
+.cc-ht{border:1px solid var(--ke);border-left:5px solid #9aa39d;border-radius:8px;padding:.45em .7em;background:#fff}
+.cc-ht p{margin:.15em 0}
+.cc-ht.cc-ok{border-left-color:#2f7d4f}.cc-ht.cc-xem{border-left-color:#c99a45}.cc-ht.cc-khong{border-left-color:#b5463a;opacity:.8}
+.cc-ht.cc-chon{box-shadow:0 0 0 2px #c99a45 inset;background:#fffaf0}
+.cc-tt{font-size:.82rem;color:var(--xam)}
+.cc-cc{font-size:.9rem;color:#3d3a36}
+.cc-nguon{font-size:.8rem;color:var(--xam)}
+.cc-luu{background:#f3f1ee;border-radius:6px;padding:.4em .6em}
+.cc-canh{background:#fbe8e4;border-left:4px solid #b5463a;border-radius:6px;padding:.4em .6em}
 /* Căn đều chữ (justify) cho toàn bộ thân văn */
 p,li,dd,blockquote,td,.phu,.the p,.hs-muc p{text-align:justify;text-justify:inter-word;-webkit-hyphens:none;hyphens:none;word-spacing:normal}
 .chan,.chan p,.bia,.bia p,.sodo,.sodo p,.bao-cho,.bao-cho p,.luong .mui,th,td.giua{text-align:center}
