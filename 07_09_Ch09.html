@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 9. Đóng thầu, mở thầu – Sổ tay công tác đấu thầu mua sắm quốc tế</title>
 <style>
-:root{--nau:#7a2e1f;--nau2:#5c2216;--nau-nhat:#f6ece8;--xam:#5f5f5f;--ke:#d3cbc3;--nen:#faf7f4;--chu:#1b1b1b}
+:root{--nau:#1b3f32;--nau2:#122e24;--nau-nhat:#e9f0eb;--xam:#5e6660;--ke:#e2dccf;--nen:#f8f5ee;--chu:#1f2a24;--vang:#c99a45;--vang-dam:#94681f;--vang-nhat:#f5e9d2;--kem:#f4f2ec;--serif:"Noto Serif",Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box}
-html{font-family:"Times New Roman",Times,"Liberation Serif","Noto Serif",serif;font-size:17px;line-height:1.55;color:var(--chu);background:#fff;-webkit-text-size-adjust:100%}
+html{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--chu);background:var(--kem);-webkit-text-size-adjust:100%}
 body{margin:0}
 .khung{max-width:980px;margin:0 auto;padding:0 18px 32px}
 a{color:var(--nau);text-underline-offset:2px}a:visited{color:var(--nau2)}
@@ -33,7 +33,7 @@ ul,ol{margin:0 0 .7em;padding-left:1.4em}li{margin:0 0 .3em}
 .tts button{min-height:38px;padding:.2em .7em;border:1px solid var(--nau);background:#fff;color:var(--nau);border-radius:6px;cursor:pointer}
 .tts button:hover{background:var(--nau-nhat)}
 .tts .tts-toc{display:flex;align-items:center;gap:6px;font-size:.92rem;color:var(--xam)}
-.tts input[type=range]{accent-color:#7a2e1f;width:110px}
+.tts input[type=range]{accent-color:#c99a45;width:110px}
 .tts .tts-tt{font-size:.85rem;color:var(--xam)}
 .tts-canh{background:#fbefd9;border:1px solid #d9b77a;border-radius:6px;padding:8px 12px;font-size:.92rem;margin:8px 0}
 .dang-doc{background:#fbe8c8 !important;box-shadow:0 0 0 3px #fbe8c8;border-radius:2px}
@@ -108,8 +108,8 @@ button.chip-tab:hover{background:var(--nau-nhat)}
 .muc-luc{border:1px solid var(--ke);border-radius:8px;padding:.2em 1em .5em;background:var(--nen);margin:.6em 0 1em}
 .bao-cho{background:#f3f1ee;border:1px dashed #a9a097;border-radius:8px;padding:1em;text-align:center;color:#444}
 .ld-svg{width:100%;max-width:780px;height:auto;display:block;margin:0 auto}
-.ld-svg .nut-ld{cursor:pointer}.ld-svg .nut-ld:hover rect,.ld-svg .nut-ld:hover polygon,.ld-svg .nut-ld:focus rect,.ld-svg .nut-ld:focus polygon{fill:#f3ddd4}
-.ld-svg text{font-family:"Times New Roman",Times,"Liberation Serif",serif}
+.ld-svg .nut-ld{cursor:pointer}.ld-svg .nut-ld:hover rect,.ld-svg .nut-ld:hover polygon,.ld-svg .nut-ld:focus rect,.ld-svg .nut-ld:focus polygon{fill:#f5e9d2}
+.ld-svg text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 .vu{scroll-margin-top:70px}
 .pdf-khung{width:100%;height:640px;border:1px solid var(--ke);border-radius:6px;background:#f3f1ee}
 .hang-nut{display:flex;flex-wrap:wrap;gap:8px;margin:.4em 0 .8em}
@@ -118,6 +118,51 @@ button.chip-tab:hover{background:var(--nau-nhat)}
 .tabs button[aria-selected=true]{background:var(--nau);color:#fff;border-color:var(--nau)}
 .th>summary{padding:.6em .9em}
 .th .hoi-th{font-weight:bold}
+
+/* ---- giao diện xanh – vàng – kem (theo mẫu sổ tay DNNVV) ---- */
+h1,h2,h3,.khau>summary,.dau .ten-sach+h1,.muc-luc>summary{font-family:var(--serif)}
+h1{color:var(--nau);font-weight:700}h2{color:var(--nau);font-weight:700;padding-bottom:.25em;border-bottom:1px solid var(--ke)}
+h3{color:#24352d}h4{color:#33443b}
+.khung{background:transparent}
+.dau{border-bottom:3px solid var(--vang)}
+.dau .ten-sach{color:var(--vang-dam);font-weight:700;letter-spacing:.12em;font-size:.78rem}
+.nut{border-color:var(--ke);color:var(--nau);border-radius:999px;font-weight:600;background:#fff}
+.nut:hover{background:var(--nau-nhat);border-color:var(--nau)}
+.nut.dam{background:var(--vang);border-color:var(--vang);color:#2a1f0c}.nut.dam:hover{background:#b8873a}.nut.dam:visited{color:#2a1f0c}
+.doc{border-color:var(--ke)}.doc:hover{background:var(--vang-nhat);border-color:var(--vang)}
+.tts{background:#fff;border-bottom:1px solid var(--ke)}
+.tts button{border-color:var(--nau);color:var(--nau);border-radius:999px;font-weight:600}
+.tts button:hover{background:var(--nau-nhat)}
+.dang-doc{background:var(--vang-nhat) !important;box-shadow:0 0 0 3px var(--vang-nhat)}
+.chan{border-top:2px solid var(--vang);color:#3a443e}
+th{background:#f3ecdf;color:#2a2f2b}th,td{border-color:#d9d1c2}
+table{background:#fff}
+.hop{background:#fff;border:1px solid var(--ke);border-left:4px solid var(--nau);border-radius:10px}
+.hop>.hop-nhan{color:var(--vang-dam);letter-spacing:.12em}
+.mochuong{background:#fff;border-left-color:var(--vang)}.lanhdao{background:#fbf8f2}
+.canhbao,.saisot{border-left-color:#a4552e}
+.the,.faq,.khau,.muc-luc,.bo-loc,.faq-khau{border:1px solid var(--ke);border-radius:12px;background:#fff;box-shadow:0 1px 2px rgba(27,63,50,.05)}
+.the,.khau{border-top:3px solid var(--nau)}
+.the:nth-of-type(6n+2),.khau:nth-of-type(6n+2){border-top-color:var(--vang)}
+.the:nth-of-type(6n+3),.khau:nth-of-type(6n+3){border-top-color:#2f6b66}
+.the:nth-of-type(6n+4),.khau:nth-of-type(6n+4){border-top-color:#a4552e}
+.the:nth-of-type(6n+5),.khau:nth-of-type(6n+5){border-top-color:#6b7a2f}
+.the:nth-of-type(6n+6),.khau:nth-of-type(6n+6){border-top-color:#7a4a6b}
+.faq{border-left:3px solid var(--vang)}
+.faq[open]>summary,.khau[open]>summary{background:#fbf8f2;border-radius:12px 12px 0 0}
+.faq-hoi{color:#1f2a24}
+.bo-loc{background:#fff}
+.bo-loc input,.bo-loc select{border-color:#d9d1c2;border-radius:10px}
+.chip-tab{border:1px solid var(--ke);border-top:3px solid var(--nau);border-radius:12px;color:var(--nau);background:#fff}
+button.chip-tab:hover{background:#fbf8f2}
+.tieu{color:var(--nau)}
+.muc-luc{background:#fff}
+.bia{background:#fff;border-radius:12px}
+.tabs{border-bottom:2px solid var(--vang)}
+.tabs button{border-radius:999px}
+.tabs button[aria-selected=true]{background:var(--nau);border-color:var(--nau)}
+.cc li{border-left-color:var(--vang)}
+a{color:#1d5a45}
 
 html{font-size:18px;line-height:1.6}
 body{padding-top:64px;padding-bottom:76px}
@@ -157,6 +202,15 @@ table.the-bang colgroup{display:none}
 .luong .nhanh{font-size:.88rem;margin:.25em 0 .4em 1.2em;color:#4a3b33}
 .pdf-khung{display:none}
 .tabs{display:none}
+
+.duoi{background:var(--nau);border-top:0}
+.duoi a,.duoi button{background:var(--nau);color:#fff;border-right:1px solid rgba(255,255,255,.15)}
+.luong .o{border:1px solid var(--ke);border-left:4px solid var(--nau);border-radius:12px}
+.luong .o b{color:var(--nau)}
+.luong .o.qd{border-left-color:var(--vang);background:#fbf8f2}
+table.the-bang tr{border-color:var(--ke);border-radius:12px}
+table.the-bang td[data-nhan]::before{color:var(--vang-dam)}
+html.trong-khung body{padding-bottom:16px}html.trong-khung .duoi{display:none}
 </style>
 </head>
 <body>
@@ -1266,7 +1320,7 @@ function tach(t){
 return {tach:tach,chuanHoaViet:chuanHoaViet};
 })();
 
-var D=document,W=window,MOBI=D.documentElement.getAttribute('data-che-do')==='mobile';
+var D=document,W=window,MOBI=D.documentElement.getAttribute('data-che-do')==='mobile';try{if(W.top!==W.self)D.documentElement.classList.add('trong-khung');}catch(e){D.documentElement.classList.add('trong-khung');}
 var SS=null;try{SS=W.speechSynthesis||null;}catch(e){SS=null;}
 var SEL='h1,h2,h3,h4,h5,h6,p,li,tr,summary,dt,dd,.hop-nhan,.doc-don,caption,blockquote,figcaption';
 var S={q:[],i:0,dang:false,tam:false,toc:1,giong:null,tok:0,el:null};

@@ -1,8 +1,15 @@
-<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tình huống</title><style>*{box-sizing:border-box}body{margin:0;font-family:"Times New Roman",serif;background:#fffdf9;color:#222}
-.bar{position:sticky;top:0;background:#fffdf9;border-bottom:2px solid #7a2e1f;padding:8px;display:flex;gap:6px;overflow-x:auto;z-index:2}
-.bar button{flex:0 0 auto;min-height:44px;padding:8px 12px;font:inherit;font-size:16px;border:1px solid #7a2e1f;border-radius:8px;background:#fff;color:#7a2e1f}
-.bar button.on{background:#7a2e1f;color:#fff}
-iframe{display:block;width:100%;height:calc(100vh - 64px);border:0}
-h1{font-size:20px;color:#7a2e1f;margin:10px 12px}</style></head><body>
-<div class="bar"><button data-u="05a_tinh_huong_khau_0-6.html" class=on>Khâu 0–6</button><button data-u="05b_tinh_huong_khau_7-11.html">Khâu 7–11</button></div><iframe id="f" src="05a_tinh_huong_khau_0-6.html" title="Tình huống"></iframe>
-<script>document.querySelectorAll('.bar button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.bar button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('f').src=b.dataset.u;});</script></body></html>
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tình huống</title><style>
+:root{--xanh:#1b3f32;--xanh2:#122e24;--vang:#c99a45;--vang-dam:#94681f;--vang-nhat:#f5e9d2;--kem:#f4f2ec;--ke:#e2dccf;--chu:#1f2a24;
+--serif:"Noto Serif",Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}html,body{height:100%}
+body{margin:0;font-family:var(--sans);background:var(--kem);color:var(--chu);display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:hidden}
+iframe{display:block;width:100%;flex:1 1 auto;min-height:0;border:0;background:var(--kem)}
+button{font:inherit;cursor:pointer}
+
+.bar{background:var(--kem);border-bottom:1px solid var(--ke);padding:8px 10px;display:flex;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;flex:0 0 auto;scrollbar-width:thin}
+.bar button{flex:0 0 auto;min-height:40px;padding:0 14px;font-size:14px;font-weight:600;border:1px solid var(--ke);border-radius:999px;background:#fff;color:var(--xanh);white-space:nowrap}
+.bar button:hover{background:var(--vang-nhat)}
+.bar button.on{background:var(--xanh);border-color:var(--xanh);color:#fff}
+</style></head><body><nav class="bar" aria-label="Tình huống"><button type="button" data-u="05a_tinh_huong_khau_0-6.html" class="on" aria-current="page">Khâu 0–6</button><button type="button" data-u="05b_tinh_huong_khau_7-11.html">Khâu 7–11</button></nav><iframe id="f" src="05a_tinh_huong_khau_0-6.html" title="Tình huống"></iframe><script>(function(){var bs=document.querySelectorAll('[data-u]'),f=document.getElementById('f');
+bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.classList.remove('on');x.removeAttribute('aria-current');});
+b.classList.add('on');b.setAttribute('aria-current','page');f.src=b.getAttribute('data-u');try{b.scrollIntoView({inline:'center',block:'nearest'});}catch(e){}});});})();</script></body></html>
