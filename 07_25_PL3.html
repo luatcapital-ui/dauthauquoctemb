@@ -164,6 +164,11 @@ button.chip-tab:hover{background:#fbf8f2}
 .cc li{border-left-color:var(--vang)}
 a{color:#1d5a45}
 
+.doc.doc-chu{width:auto;min-width:0;height:auto;min-height:34px;border-radius:999px;padding:.2em .85em;font-size:.85rem;font-weight:600;color:var(--nau);border:1px solid var(--nau);background:#fff;margin:.25em 0 .25em .5em;white-space:nowrap;line-height:1.2}
+.doc.doc-chu:hover{background:var(--nau-nhat)}
+.doc.doc-chu.dang-nghe{background:var(--nau);color:#fff;border-color:var(--nau)}
+.goi-nghe{flex-basis:100%;margin:0;font-size:.88rem;color:var(--nau);background:var(--vang-nhat);border-radius:8px;padding:.35em .7em}
+
 html{font-size:18px;line-height:1.6}
 body{padding-top:64px;padding-bottom:76px}
 .khung{padding:0 12px 24px;max-width:640px}
@@ -211,6 +216,8 @@ table.the-bang colgroup{display:none}
 table.the-bang tr{border-color:var(--ke);border-radius:12px}
 table.the-bang td[data-nhan]::before{color:var(--vang-dam)}
 html.trong-khung body{padding-bottom:16px}html.trong-khung .duoi{display:none}
+
+.doc.doc-chu{min-height:40px;width:auto;height:auto;font-size:.9rem;padding:.25em .9em}
 </style>
 </head>
 <body>
@@ -1336,10 +1343,15 @@ function noi(){if(!S.dang||S.tam||!SS)return;if(S.i>=S.q.length){dung();return;}
 function batDau(q){dung();if(!SS){var c=$('#tts-canh');if(c)c.hidden=false;return;}if(!q.length)return;S.q=q;S.i=0;S.dang=true;S.tam=false;try{SS.cancel();}catch(e){}setTimeout(noi,60);}
 function tamDung(){if(!S.dang)return;S.tam=true;S.tok++;try{SS.cancel();}catch(e){}}
 function tiep(){if(S.dang&&S.tam){S.tam=false;noi();}}
-function dung(){S.dang=false;S.tam=false;S.tok++;try{if(SS)SS.cancel();}catch(e){}danhDau(null);if(S.el)S.el.classList.remove('dang-doc');}
+function danhNut(nut){if(!S.dang)return;S.nut=nut;nut.classList.add('dang-nghe');nut.textContent='⏹ Dừng';nut.setAttribute('aria-pressed','true');}
+function boNut(){var n=S.nut;if(!n)return;S.nut=null;n.classList.remove('dang-nghe');n.textContent=n.getAttribute('data-nhan')||'🔊';n.setAttribute('aria-pressed','false');}
+function dung(){S.dang=false;S.tam=false;S.tok++;try{if(SS)SS.cancel();}catch(e){}danhDau(null);if(S.el)S.el.classList.remove('dang-doc');boNut();}
 function gocTrang(){var t=$('section.tab:not([hidden])');return t||$('main')||D.body;}
 function docTrang(tuViTri){var ds=khoi(gocTrang(),true);if(tuViTri){var tren=thanhTren();var k=0;for(var i=0;i<ds.length;i++){if(ds[i].getBoundingClientRect().bottom>tren){k=i;break;}}ds=ds.slice(k);}batDau(hangDoi(ds));}
-function docMuc(nut){var h=nut.closest('h1,h2,h3,h4,h5,h6');var dich=nut.getAttribute('data-doc');var goc;
+function docMuc(nut){if(S.dang&&S.nut===nut){dung();return;}
+ var muc=nut.classList.contains('doc-chu')?nut.closest('details.faq,details.th,details.vu,details.khau,article.the'):null;
+ if(muc){muc.open=true;moRa(muc);setTimeout(function(){batDau(hangDoi(khoi(muc,true)));danhNut(nut);},30);return;}
+ var h=nut.closest('h1,h2,h3,h4,h5,h6');var dich=nut.getAttribute('data-doc');var goc;
  if(dich){goc=D.getElementById(dich);}else if(!h){goc=nut.closest('details,article,section,.the,li')||nut.parentElement;}
  if(h&&!dich){var cap=+h.tagName[1];var tat=khoi(gocTrang(),false);var i=tat.indexOf(h);var ra=[h];for(var j=i+1;j<tat.length;j++){var x=tat[j];if(/^H[1-6]$/.test(x.tagName)&&+x.tagName[1]<=cap)break;if(hien(x))ra.push(x);}batDau(hangDoi(ra));return;}
  if(!goc)return;if(goc.tagName==='DETAILS')goc.open=true;moRa(goc);setTimeout(function(){batDau(hangDoi(khoi(goc,true)));},30);}
