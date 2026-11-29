@@ -9,7 +9,8 @@
 *{box-sizing:border-box}
 html{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--chu);background:var(--kem);-webkit-text-size-adjust:100%}
 body{margin:0}
-.khung{max-width:980px;margin:0 auto;padding:0 18px 32px}
+td.stt{text-align:center;font-weight:700;width:3em}.stt-mb{display:none}.dem{background:#fff;border-left:4px solid var(--vang,#c99a45);padding:.45em .8em}
+.khung{max-width:none;margin:0 auto;padding:0 clamp(18px,2.5vw,40px) 32px}
 a{color:var(--nau);text-underline-offset:2px}a:visited{color:var(--nau2)}
 :focus-visible{outline:3px solid #b5651d;outline-offset:2px}
 button,input,select{font:inherit;color:inherit}
@@ -107,7 +108,7 @@ button.chip-tab:hover{background:var(--nau-nhat)}
 .muc-luc>summary{font-weight:bold;color:var(--nau);padding:.4em 0}
 .muc-luc{border:1px solid var(--ke);border-radius:8px;padding:.2em 1em .5em;background:var(--nen);margin:.6em 0 1em}
 .bao-cho{background:#f3f1ee;border:1px dashed #a9a097;border-radius:8px;padding:1em;text-align:center;color:#444}
-.ld-svg{width:100%;max-width:780px;height:auto;display:block;margin:0 auto}
+.ld-svg{width:100%;max-width:1100px;height:auto;display:block;margin:0 auto}
 .ld-svg .nut-ld{cursor:pointer}.ld-svg .nut-ld:hover rect,.ld-svg .nut-ld:hover polygon,.ld-svg .nut-ld:focus rect,.ld-svg .nut-ld:focus polygon{fill:#f5e9d2}
 .ld-svg text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 .vu{scroll-margin-top:70px}
@@ -205,14 +206,14 @@ Khối mở chương
 <strong>Dùng khi nào:</strong> Khâu 1 (lập sổ rủi ro); trước mỗi tờ trình, mỗi mốc phê duyệt (Khâu 1–10); Khâu 11 Kiểm tra, kiểm toán.<br/>
 <strong>Đầu ra cần đạt:</strong> sổ rủi ro <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.5</a>; bảng tự kiểm cho mỗi tờ trình; danh mục <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>; tờ trình ghi kết quả rà dấu hiệu.<br/>
 <strong>Biểu mẫu liên quan:</strong> <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a> (<a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.5</a>), <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>; biểu mẫu ở dòng <em>Cách phòng</em> từng sai sót (PL1).<br/>
-<strong>Khung pháp lý tại thời điểm ví dụ:</strong> Đang có hiệu lực: Quy chế đầu tư, mua sắm của TCT Alpha (dự thảo v02), quy định nội bộ, không phải quy định pháp luật. Trong ví dụ, Quy chế có hiệu lực từ 01/01/2026. Bộ luật Hình sự (BLHS) 2015 cho hành vi đến hết 28/02/2027. · Chỉ tham chiếu: Luật Đấu thầu số 22/2023/QH15 (Văn bản hợp nhất số 74/VBHN-VPQH ngày 25/3/2026; đến hết 28/02/2027), Nghị định 214/2025/NĐ-CP; chỗ Quy chế dẫn chung <em>pháp luật về đấu thầu</em>: xem 2.2.3. · Dự kiến thay đổi (chưa có toàn văn chính thức): Luật Đấu thầu (sửa đổi), thông qua 21/11/2026; BLHS (sửa đổi), thông qua 20/11/2026. Theo thông tin đang được công bố, cả hai có hiệu lực từ 01/3/2027 (xem 2.10).</p>
+<strong>Khung pháp lý tại thời điểm ví dụ:</strong> Đang có hiệu lực: Quy chế đầu tư, mua sắm của TCT Alpha, quy định nội bộ, không phải quy định pháp luật. Trong ví dụ, Quy chế có hiệu lực từ 01/01/2026. Bộ luật Hình sự (BLHS) 2015 cho hành vi đến hết 28/02/2027. · Chỉ tham chiếu: Luật Đấu thầu số 22/2023/QH15 (Văn bản hợp nhất số 74/VBHN-VPQH ngày 25/3/2026; đến hết 28/02/2027), Nghị định 214/2025/NĐ-CP; chỗ Quy chế dẫn chung <em>pháp luật về đấu thầu</em>: xem 2.2.3. · Dự kiến thay đổi (chưa có toàn văn chính thức): Luật Đấu thầu (sửa đổi), thông qua 21/11/2026; BLHS (sửa đổi), thông qua 20/11/2026. Theo thông tin đang được công bố, cả hai có hiệu lực từ 01/3/2027 (xem 2.10).</p>
 </div>
 <p><strong>Văn bản dùng trong chương.</strong></p>
 <ul>
 <li>Luật Đấu thầu số 22/2023/QH15 (VBHN 74; gọi là Luật Đấu thầu).</li>
 <li>Nghị định 214/2025/NĐ-CP, được sửa đổi, bổ sung bởi Nghị định 165/2026/NĐ-CP, Nghị định 170/2026/NĐ-CP và Nghị định 349/2026/NĐ-CP (Văn bản hợp nhất số 36/2026/VBHN-NĐ-BTC ngày 23/9/2026); gọi là NĐ 214, NĐ 349. Theo bản đăng tải của NĐ 349 (cần soát Công báo số 517), NĐ 349 sửa một số khoản của Điều 132, Điều 140; khoản dẫn trong chương được nêu ở từng chỗ.</li>
 <li>Bộ luật Hình sự số 100/2015/QH13 (Văn bản hợp nhất số 135/VBHN-VPQH ngày 05/9/2025; gọi là BLHS 2015): xem Chương 22, mốc thời gian ở 2.10.6.</li>
-<li>Quy chế đầu tư, mua sắm của Công ty trách nhiệm hữu hạn một thành viên Tổng công ty Alpha (TCT Alpha), dự thảo v02; gọi là Quy chế TCT Alpha. Quy chế gồm 10 chương, 51 điều, do Chủ tịch TCT ban hành. Trong ví dụ, Quy chế có hiệu lực từ 01/01/2026. Nhãn <strong class="nhan nhan-nb">Quy định nội bộ giả định</strong> dùng cho quy định trong Quy chế đầu tư, mua sắm của TCT Alpha (dự thảo v02) dùng làm ví dụ.</li>
+<li>Quy chế đầu tư, mua sắm của Công ty trách nhiệm hữu hạn một thành viên Tổng công ty Alpha (TCT Alpha), gọi là Quy chế TCT Alpha. Quy chế gồm 10 chương, 51 điều, do Chủ tịch TCT ban hành. Trong ví dụ, Quy chế có hiệu lực từ 01/01/2026. Nhãn <strong class="nhan nhan-nb">Quy định nội bộ giả định</strong> dùng cho quy định trong Quy chế đầu tư, mua sắm của TCT Alpha dùng làm ví dụ.</li>
 </ul>
 <p>Viết tắt khác: Tổng công ty (TCT), doanh nghiệp nhà nước (DNNN), ngân sách nhà nước (NSNN), kế hoạch lựa chọn nhà thầu (KHLCNT). Hồ sơ: hồ sơ mời thầu (HSMT), hồ sơ mời sơ tuyển (HSMST), hồ sơ dự thầu (HSDT). Chủ thể: Chủ tịch TCT Alpha (Chủ tịch TCT), Tổng giám đốc (TGĐ), Ban Quản lý dự án Cảng Alpha giai đoạn 2 (Ban QLDA). Cơ quan, hệ thống: Kiểm toán nhà nước (KTNN), Hệ thống mạng đấu thầu quốc gia (HTMĐTQG). Đơn vị mua sắm của TB-01, EPC-03 là Ban QLDA (khoản 14 Điều 3 Quy chế); của XL-02 là Phòng Kế hoạch Đầu tư (khoản 1 Điều 43).</p>
 <div class="hop luuy">
