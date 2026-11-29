@@ -288,6 +288,7 @@ p,li,dd,blockquote,td,.phu,.the p,.hs-muc p{text-align:justify;text-justify:inte
 </fieldset>
 <fieldset><legend>3. Thị trường và nhà thầu</legend>
 <label>Khả năng trong nước<select name="tn" id="cc-tn"></select></label>
+<div data-loai="hh"><label class="cc-ck"><input type="checkbox" name="nk_ban"> <span>Hàng hóa đã được nhập khẩu và chào bán tại Việt Nam</span></label></div>
 <label>Số nhà thầu có thể đáp ứng<select name="snt"><option value="nhieu">Nhiều nhà thầu</option><option value="mot_so">Chỉ một số nhà thầu (yêu cầu đặc thù về kỹ thuật)</option><option value="duy_nhat">Duy nhất một nhà thầu, nhà sản xuất</option></select></label>
 <label>Yêu cầu kỹ thuật<select name="kt"><option value="ro">Đã xác định đầy đủ, chính xác</option><option value="chua_ro">Chưa xác định được chính xác, đầy đủ</option><option value="chua_ro_cn">Chưa xác định chính xác; kỹ thuật, công nghệ mới, phức tạp, đặc thù</option></select></label>
 <label class="cc-ck"><input type="checkbox" name="chua_gia"> <span>Chưa xác định được giá gói thầu</span></label>
@@ -327,7 +328,7 @@ p,li,dd,blockquote,td,.phu,.the p,.hs-muc p{text-align:justify;text-justify:inte
 </form></section><section id="cc-ket"><h2>Kết quả</h2><div id="cc-kq" aria-live="polite"><p class="phu">Nhập thông tin rồi bấm <b>Xem hình thức, phương thức</b>, hoặc chọn một ví dụ.</p></div></section><script>/* Công cụ chọn hình thức, phương thức lựa chọn nhà thầu – Sổ tay đấu thầu quốc tế (Hãng Luật Capital)
    Hai bộ quy tắc: CU = Luật Đấu thầu 22/2023/QH15 (VBHN 74/VBHN-VPQH) + NĐ 214/2025 (sửa bởi NĐ 349/2026), đến hết 28/02/2027;
    MOI = Luật Đấu thầu (sửa đổi) – văn bản trình Quốc hội thông qua ngày 21/11/2026, hiệu lực 01/3/2027 (chưa có toàn văn chính thức).
-   Lớp QC = Quy chế lựa chọn nhà thầu TCT Alpha (giả định, PL7 Điều 16–18) cho gói không dùng NSNN. */
+   Lớp QC = Quy chế đầu tư, mua sắm của TCT Alpha (dự thảo v02; Điều 1, 5, 18–29) cho gói không dùng NSNN. */
 (function(){
 var D=document,W=window;
 function $(s,r){return (r||D).querySelector(s);}
@@ -357,7 +358,7 @@ function doc(){
   qt_tt:g('qt_tt'),hc_tt:g('hc_tt'),cap_bach:g('cap_bach'),su_co:g('su_co'),bi_mat:g('bi_mat'),dtc:g('dtc'),dac_thu:g('dac_thu'),nganh:g('nganh'),
   chien_luoc:g('chien_luoc'),thong_dung:g('thong_dung'),xl_dg:g('xl_dg'),mua_lai:g('mua_lai'),ml12:g('ml12'),ml130:g('ml130'),mldg:g('mldg'),
   hang_ct:g('hang_ct'),tu_th:g('tu_th'),cong_dong:g('cong_dong'),y_te:g('y_te'),cnc:g('cnc'),phan_mem:g('phan_mem'),cong_ich:g('cong_ich'),
-  da_moi:g('da_moi'),dac_biet:g('dac_biet'),sc_nho:g('sc_nho'),qc18:g('qc18'),qc200:g('qc200'),nao_vet:g('nao_vet'),rr2:g('rr2'),dptt:g('dptt'),bm_kd:g('bm_kd'),kt_truoc:g('kt_truoc'),bo_sung:g('bo_sung'),bs_tl:parseFloat(String(g('bs_tl')).replace(',','.')),muon_qt:g('muon_qt')};
+  da_moi:g('da_moi'),dac_biet:g('dac_biet'),sc_nho:g('sc_nho'),qc18:g('qc18'),qc200:g('qc200'),nao_vet:g('nao_vet'),rr2:g('rr2'),dptt:g('dptt'),bm_kd:g('bm_kd'),kt_truoc:g('kt_truoc'),nk_ban:g('nk_ban'),muon_qt:g('muon_qt')};
 }
 function kyApDung(x){
  if(x.ky==='cu'||x.ky==='moi')return {k:x.ky,ly:'Anh chọn trực tiếp.'};
@@ -368,13 +369,16 @@ function kyApDung(x){
 
 /* ---------- đấu thầu trong nước hay quốc tế ---------- */
 function quocTe(x,k){
- var D_=k==='cu'?'Điều 11 khoản 1':'Điều 9 khoản 3', ly=[], tr=[];
+ var D_=k==='cu'?'khoản 1 Điều 11':'khoản 3 Điều 9', ly=[], tr=[];
  if(x.qt_tt)ly.push(['a','Nhà tài trợ vốn yêu cầu tổ chức đấu thầu quốc tế.']);
  if((x.loai==='tv'||x.loai==='ptv'||x.loai==='xl'||x.loai==='hon')&&(x.tn==='khong'||x.tn==='khong_ai'))
    ly.push(['b',x.tn==='khong_ai'?'Gói đã sơ tuyển, mời quan tâm hoặc đấu thầu rộng rãi trong nước trước đó nhưng không có nhà thầu tham gia.':'Nhà thầu trong nước không có khả năng đáp ứng yêu cầu thực hiện gói thầu.']);
  if(x.loai==='tv'&&x.tn==='can_nn')ly.push(['c','Gói tư vấn: chủ đầu tư xét thấy cần nhà thầu nước ngoài tham gia để nâng cao chất lượng.']);
  if(x.loai==='hh'&&x.tn==='khong')ly.push(['d','Hàng hóa trong nước không sản xuất được, hoặc sản xuất được nhưng không đáp ứng ít nhất một yêu cầu về kỹ thuật, chất lượng, giá.']);
- if(x.loai==='hh'&&x.tn==='nk_san')tr.push('Hàng hóa '+(k==='cu'?'thông dụng ':'')+'đã được nhập khẩu và chào bán tại Việt Nam thì không tổ chức đấu thầu quốc tế (điểm d '+D_+').');
+ if(x.loai==='hh'&&x.nk_ban){
+  if(k==='moi'||x.thong_dung){tr.push('Hàng hóa '+(k==='cu'?'thông dụng ':'')+'đã được nhập khẩu và chào bán tại Việt Nam thì không tổ chức đấu thầu quốc tế (điểm d '+D_+').');ly=ly.filter(function(a){return a[0]!=='d';});}
+  else tr.push('Luật hiện hành chỉ loại trừ hàng hóa thông dụng đã nhập khẩu và chào bán tại Việt Nam (câu cuối điểm d khoản 1 Điều 11). Hàng hóa không thông dụng vẫn xét theo điểm d.');
+ }
  return {qt:ly.length>0,ly:ly.map(function(a){return 'Điểm '+a[0]+' '+D_+': '+a[1];}),tr:tr,D:D_};
 }
 
@@ -389,7 +393,7 @@ function hanMucCDT(x){
 function hinhThucCu(x,q){
  var R=[];function add(id,ten,tt,cc,gc,nguon){R.push({id:id,ten:ten,tt:tt,cc:cc,gc:gc||'',nguon:nguon||TIN.vbhn});}
  add('rr','Đấu thầu rộng rãi','ok','Điều 21','Không hạn chế số nhà thầu. Hình thức mặc định.');
- if(x.snt==='mot_so'||x.hc_tt)add('hc','Đấu thầu hạn chế','ok',x.hc_tt&&x.snt!=='mot_so'?'Khoản 2 Điều 22':'Khoản 1 Điều 22','Gói có yêu cầu đặc thù về kỹ thuật mà chỉ một số nhà thầu đáp ứng'+(x.hc_tt?', hoặc nhà tài trợ yêu cầu':'')+'. Phải lập danh sách ngắn tối thiểu 03 nhà thầu (khoản 2 Điều 25 NĐ 214).');
+ if(x.snt==='mot_so'||x.hc_tt)add('hc','Đấu thầu hạn chế','ok',x.hc_tt&&x.snt!=='mot_so'?'Khoản 2 Điều 22':'Khoản 1 Điều 22','Gói có yêu cầu đặc thù về kỹ thuật mà chỉ một số nhà thầu đáp ứng'+(x.hc_tt?', hoặc nhà tài trợ yêu cầu':'')+'. Phải lập danh sách ngắn tối thiểu 03 nhà thầu (điểm a khoản 2 Điều 25 NĐ 214).');
  else add('hc','Đấu thầu hạn chế','khong','Khoản 1 Điều 22','Chỉ dùng khi gói có yêu cầu đặc thù về kỹ thuật mà chỉ một số nhà thầu đáp ứng, hoặc nhà tài trợ yêu cầu.');
  var cd=[],hm=hanMucCDT(x);
  if(x.cap_bach)cd.push('điểm a (yêu cầu cấp bách, khẩn cấp)');
@@ -397,12 +401,14 @@ function hinhThucCu(x,q){
  if(x.dtc)cd.push('điểm c (dự án đầu tư công đặc biệt, khẩn cấp)');
  if(x.dac_thu)cd.push('điểm d (yêu cầu, điều kiện đặc thù về chuyên môn, nghiệp vụ, kỹ thuật)');
  if(x.snt==='duy_nhat')cd.push('điểm đ (duy nhất một nhà thầu, nhà sản xuất cung cấp trên thị trường)');
- if(x.gia!=null&&x.gia<=hm.m)cd.push('điểm e (hạn mức của Chính phủ: '+hm.ten+' không quá '+so(hm.m)+' tỷ đồng, khoản 4 Điều 78 NĐ 214 sửa bởi NĐ 349; mức cũ '+so(hm.cu)+' tỷ đồng)');
+ var trongHM=x.gia!=null&&x.gia<=hm.m,khoangMoi=trongHM&&x.gia>hm.cu;
+ if(trongHM)cd.push('điểm e (hạn mức của Chính phủ: '+hm.ten+' không quá '+so(hm.m)+' tỷ đồng, khoản 4 Điều 78 NĐ 214 sửa bởi NĐ 349; mức cũ '+so(hm.cu)+' tỷ đồng)');
  if(x.nganh)cd.push('điểm g (pháp luật quản lý ngành, lĩnh vực cho phép)');
  if(x.chien_luoc)cd.push('điểm h (lĩnh vực chiến lược, nhiệm vụ khoa học, công nghệ)');
- if(x.da_moi)cd.push('điểm e1 khoản 2 Điều 78 NĐ 214 do NĐ 349 bổ sung (đã mời thầu nhưng không có hồ sơ, hoặc không hồ sơ nào đáp ứng)');
- if(cd.length)add('cdt','Chỉ định thầu','ok','Khoản 1 Điều 23: '+cd.join('; '),'Chỉ mời một nhà thầu. Thường theo quy trình rút gọn (khoản 2 Điều 80 NĐ 214).'+(x.gia!=null&&x.gia<=hm.m?' Không được chia nhỏ gói để chỉ định thầu (điểm l khoản 6 Điều 16).':''),cd.some(function(s){return s.indexOf('NĐ 349')>=0;})?TIN.vbhn+'; '+TIN.nd349:TIN.vbhn);
- else add('cdt','Chỉ định thầu','khong','Khoản 1 Điều 23','Không thấy trường hợp nào ở điểm a–h; điểm i do Chính phủ quy định chi tiết, cần tra Điều 78 NĐ 214.');
+ var cdND=x.da_moi?'; điểm e1 khoản 2 Điều 78 NĐ 214 (bổ sung bởi NĐ 349 – theo tóm tắt, chưa đối chiếu Công báo): đã mời thầu nhưng không có hồ sơ, hoặc không hồ sơ, nhà thầu nào đáp ứng':'';
+ var chiKM=khoangMoi&&cd.length===1&&!cdND;
+ if(cd.length||cdND)add('cdt','Chỉ định thầu',chiKM||(!cd.length&&cdND)?'xem':'ok',(cd.length?'Khoản 1 Điều 23: '+cd.join('; '):'Điều 23')+cdND,'Chỉ mời một nhà thầu. Thường theo quy trình rút gọn (khoản 2 Điều 80 NĐ 214).'+(trongHM?' Không được chia nhỏ gói để chỉ định thầu (điểm l khoản 6 Điều 16).':'')+(chiKM?' Giá nằm giữa mức cũ và mức mới của NĐ 349: soát Công báo trước khi trình.':''),(trongHM||cdND)?TIN.vbhn+'; '+TIN.nd349:TIN.vbhn);
+ else add('cdt','Chỉ định thầu','khong','Khoản 1 Điều 23','Không thấy trường hợp nào ở điểm a–h. Điểm i (“Gói thầu cần đẩy nhanh tiến độ, bảo đảm chất lượng, hiệu quả”) chỉ dùng theo các trường hợp cụ thể tại Điều 78 NĐ 214; Chính phủ quy định chi tiết Điều 23 (khoản 2).');
  var ch=null;
  if(x.loai==='ptv'&&x.thong_dung)ch='điểm a (phi tư vấn thông dụng, đơn giản)';
  else if(x.loai==='hh'&&x.thong_dung)ch='điểm b (hàng hóa thông dụng, sẵn có trên thị trường)';
@@ -411,12 +417,13 @@ function hinhThucCu(x,q){
  if(ch&&(x.gia==null||x.gia<=10))add('chct','Chào hàng cạnh tranh','ok','Khoản 1 Điều 24 '+ch+'; Điều 81 NĐ 214 (giá gói thầu không quá 10 tỷ đồng)','Chủ đầu tư có thể chọn đấu thầu rộng rãi thay thế.',TIN.vbhn+'; '+TIN.nd214);
  else add('chct','Chào hàng cạnh tranh','khong','Khoản 1 Điều 24; Điều 81 NĐ 214',ch?'Giá gói thầu vượt 10 tỷ đồng.':'Chỉ cho gói phi tư vấn, hàng hóa thông dụng; xây lắp đơn giản; hỗn hợp có phần xây lắp đơn giản, trong hạn mức 10 tỷ đồng.',TIN.vbhn+'; '+TIN.nd214);
  if(x.loai==='hh'&&x.mua_lai){var du=x.ml12&&x.ml130&&x.mldg;add('mstt','Mua sắm trực tiếp',du?'ok':'xem','Điều 25',du?'Mua lại hàng hóa tương tự từ nhà thầu đã trúng đấu thầu rộng rãi, hạn chế; trong 12 tháng; khối lượng nhỏ hơn 130%; đơn giá không vượt. Chỉ dùng một lần.':'Phải đủ: hợp đồng trước trong vòng 12 tháng; khối lượng từng hạng mục nhỏ hơn 130%; đơn giá không vượt hợp đồng trước.');}
- if(x.tu_th)add('tth','Tự thực hiện','ok','Khoản 1 Điều 26','TCT có chức năng phù hợp, đủ năng lực, có phương án huy động. Đơn vị thực hiện không chuyển giao từ 10% hoặc trên 50 tỷ đồng giá trị công việc (khoản 3).');
+ if(x.tu_th)add('tth','Tự thực hiện','ok','Khoản 1 Điều 26','TCT có chức năng phù hợp, đủ năng lực, có phương án huy động. Đơn vị thực hiện không được chuyển nhượng khối lượng công việc từ 10% trở lên, hoặc dưới 10% nhưng trên 50 tỷ đồng (khoản 3).');
  if(x.cong_dong)add('cdg','Tham gia thực hiện của cộng đồng',x.gia!=null&&x.gia<=5?'ok':'khong','Điều 27','Gói thuộc chương trình mục tiêu quốc gia, chương trình đầu tư công Nhà nước và Nhân dân cùng làm; giá không quá 05 tỷ đồng.');
- if(x.y_te)add('dpg','Đàm phán giá','xem','Điều 28','Chỉ cho thuốc, thiết bị y tế thuộc danh mục do Bộ trưởng Bộ Y tế ban hành.');
+ if(x.y_te)add('dpg','Đàm phán giá','xem','Điều 28','Khoản 1 Điều 28: biệt dược gốc, sinh phẩm tham chiếu; thuốc, thiết bị y tế, vật tư xét nghiệm chỉ có 01 hoặc 02 hãng sản xuất. Bộ trưởng Bộ Y tế quyết định áp dụng (khoản 2).');
  if(x.cong_ich||x.chien_luoc||x.nganh)add('dh','Đặt hàng','xem','Khoản 1 Điều 29a','Sản phẩm, dịch vụ công ích; lĩnh vực chiến lược; kết quả nhiệm vụ khoa học, công nghệ đặc biệt; hoặc theo pháp luật ngành. Kiểm tra đúng danh mục.');
  if(x.dac_biet)add('db','Lựa chọn nhà thầu trong trường hợp đặc biệt','xem','Điều 29','Chỉ khi áp dụng các hình thức từ Điều 21 đến Điều 29a không đáp ứng yêu cầu. Chính phủ quy định chi tiết.');
  if(x.gia!=null&&x.gia<=0.1)add('tq','Mua sắm giá trị nhỏ – thủ trưởng tự quyết','xem','Khoản 4 Điều 80 NĐ 214 (NĐ 349 nâng mức từ 50 triệu lên 100 triệu đồng)','Nội dung mua sắm không quá 100 triệu đồng: thủ trưởng đơn vị tự quyết định, tự chịu trách nhiệm; vẫn bảo đảm hóa đơn, chứng từ.',TIN.nd214+'; '+TIN.nd349);
+  if((x.loai==='hh'||x.loai==='ptv')&&x.gia!=null&&x.gia<=(x.thuoc==='du_toan'?0.5:1))add('mstt2','Mua sắm trực tuyến','xem','Khoản 1 Điều 103 NĐ 214','Mua trực tiếp trên Hệ thống mạng đấu thầu quốc gia từ nhà thầu đã trúng gói mua sắm tập trung; giá không quá '+(x.thuoc==='du_toan'?'500 triệu':'01 tỷ')+' đồng.',TIN.nd214);
  if((x.loai==='hh'||x.loai==='ptv')&&x.thong_dung){var rg=x.thuoc==='du_toan'?2:5;add('cgtt','Chào giá trực tuyến (quy trình qua mạng)','xem','Điều 99 NĐ 214','Quy trình thông thường cho hàng hóa, phi tư vấn thông dụng; quy trình rút gọn khi giá không quá '+rg+' tỷ đồng (khoản 3).',TIN.nd214);}
  return R;
 }
@@ -430,7 +437,7 @@ function hinhThucMoi(x,q){
  if(x.kt!=='ro'||x.chua_gia)add('dpct','Đàm phán cạnh tranh','ok','Khoản 3 Điều 19','Tại thời điểm tổ chức chưa xác định đầy đủ, chính xác phạm vi công việc, yêu cầu kỹ thuật hoặc giải pháp công nghệ, hoặc giá gói thầu. Mời từ hai nhà thầu trở lên. Có thể dùng phương pháp đánh giá dựa trên kỹ thuật (điểm d khoản 1 Điều 29).');
  var cg=[];
  if((x.loai==='hh'||x.loai==='ptv')&&x.hang_ct&&x.snt!=='duy_nhat')cg.push('điểm b (phải mua của hãng cụ thể để tương thích công nghệ, bản quyền; có nhiều nhà thầu cung cấp)');
- if((x.loai==='hh'||x.loai==='ptv'||x.loai==='xl')&&x.thong_dung)cg.push('điểm a (trong hạn mức do Chính phủ quy định – chưa có nghị định)');
+ if(x.loai==='hh'||x.loai==='ptv'||x.loai==='xl')cg.push('điểm a (gói hàng hóa, phi tư vấn, xây lắp trong hạn mức do Chính phủ quy định – chưa có nghị định)');
  if(cg.length)add('cgtt','Chào giá trực tuyến',cg[0].indexOf('điểm b')===0?'ok':'xem','Khoản 4 Điều 19 '+cg.join('; '),'Nhiều vòng chào giá trên Hệ thống mạng đấu thầu quốc gia; giá thấp nhất ở vòng cuối được chọn. Chào hàng cạnh tranh không còn là hình thức riêng.');
  if(x.cong_dong)add('cdg','Tham gia thực hiện của cộng đồng',x.gia!=null&&x.gia<=5?'ok':'khong','Khoản 5 Điều 19','Gói có giá không quá 05 tỷ đồng thuộc chương trình mục tiêu quốc gia, chương trình đầu tư công Nhà nước và Nhân dân cùng làm.');
  var cd=[];
@@ -439,10 +446,11 @@ function hinhThucMoi(x,q){
  if(x.dac_thu)cd.push('điểm d (yêu cầu đặc thù về chuyên môn, kỹ thuật, bản quyền, bảo hành, tương thích)');
  if(x.snt==='duy_nhat')cd.push('điểm đ (duy nhất một nhà thầu, nhà sản xuất)');
  if(x.chien_luoc)cd.push('điểm g (lĩnh vực chiến lược, nhiệm vụ khoa học, công nghệ đặc biệt, chuyển đổi số)');
- if(x.mua_lai)cd.push('điểm h (mua lại từ nhà thầu đã trúng đấu thầu rộng rãi, hạn chế gói tương tự, đã ký hợp đồng)');
+ if(x.mua_lai&&x.loai==='hh')cd.push('điểm h (hàng hóa mua lại từ nhà thầu đã trúng đấu thầu rộng rãi, hạn chế và đã ký hợp đồng gói tương tự)');
  if(x.nganh)cd.push('điểm k (trường hợp khác theo luật, nghị định)');
  var hmGhi=x.gia!=null&&x.gia<=hanMucCDT(x).m;
- if(cd.length)add('cdt','Chỉ định thầu','ok','Khoản 6 Điều 19: '+cd.join('; '),'Chỉ mời một nhà thầu. Chính phủ quy định chi tiết trường hợp và quy trình.');
+ var chiH=cd.length===1&&cd[0].indexOf('điểm h')===0;
+ if(cd.length)add('cdt','Chỉ định thầu',chiH?'xem':'ok','Khoản 6 Điều 19: '+cd.join('; '),'Chỉ mời một nhà thầu. Chính phủ quy định chi tiết trường hợp và quy trình.'+(chiH?' Điều kiện thời hạn, khối lượng của điểm h chờ nghị định; tham chiếu tạm Điều 25 Luật 22/2023 (12 tháng, dưới 130%, một lần).':''));
  else add('cdt','Chỉ định thầu',hmGhi?'xem':'khong','Khoản 6 Điều 19 điểm e',hmGhi?'Hạn mức chỉ định thầu do Chính phủ quy định; nghị định thay NĐ 214 chưa ban hành. Mức hiện hành ('+so(hanMucCDT(x).m)+' tỷ đồng) chỉ để tham khảo.':'Không thấy tiêu chí nào ở điểm a–k.');
  if(x.cong_ich||x.chien_luoc||x.nganh)add('dh','Đặt hàng','xem','Khoản 7 Điều 19','Sản phẩm, dịch vụ công ích; lĩnh vực chiến lược, hạ tầng trọng yếu; kết quả khoa học, công nghệ; nhiệm vụ phát triển kinh tế – xã hội; hoặc theo luật ngành.');
  if(x.tu_th)add('tth','Tự thực hiện','ok','Khoản 8 Điều 19','Chức năng phù hợp, đủ năng lực, có phương án huy động nhân sự, thiết bị.');
@@ -468,9 +476,9 @@ function phuongThuc(x,k,q,ht){
   if(ht==='rr'&&x.cnc)opt.push(cu?'khoản 1a Điều 31 (công nghệ, sản phẩm thuộc danh mục ưu tiên, khuyến khích, chiến lược)':'điểm c khoản 2 Điều 22 (công nghệ, sản phẩm thuộc danh mục công nghệ cao, công nghệ chiến lược)');
   if(!cu&&x.phan_mem)opt.push('điểm d khoản 2 Điều 22 (phát triển, nâng cấp phần mềm nội bộ)');
   out.push({ten:cu?'Một giai đoạn một túi hồ sơ':'Một túi hồ sơ',bb:false,cc:cu?'Điểm a khoản 1 Điều 30':'Điểm a khoản 2 Điều 21',gc:'Phương thức mặc định của gói phi tư vấn, hàng hóa, xây lắp, hỗn hợp.'});
-  if(opt.length)out.push({ten:cu?'Một giai đoạn hai túi hồ sơ':'Hai túi hồ sơ',bb:false,cc:opt.join('; '),gc:'Chủ đầu tư được chọn thay cho một túi (điểm a khoản 1 Điều '+(cu?'30':'21')+').'});
+  if(opt.length)out.push({ten:cu?'Một giai đoạn hai túi hồ sơ':'Hai túi hồ sơ',bb:false,cc:opt.join('; '),gc:'Chủ đầu tư được chọn thay cho một túi ('+(cu?'điểm a khoản 1 Điều 30':'điểm a khoản 2 Điều 21')+').'});
   else out.push({ten:cu?'Một giai đoạn hai túi hồ sơ':'Hai túi hồ sơ',bb:false,khong:true,cc:cu?'Điều 31':'Khoản 2 Điều 22',gc:'Gói không thuộc trường hợp nào được dùng hai túi.'});
-  if(!cu&&(x.kt!=='ro'))out.push({ten:'Hai giai đoạn',bb:false,khong:true,cc:'Điều 21, 22',gc:'Luật mới không còn phương thức hai giai đoạn. Gói chưa rõ yêu cầu kỹ thuật: xem hình thức đàm phán cạnh tranh.'});
+  if(!cu&&(x.kt!=='ro'))out.push({ten:'Hai giai đoạn',bb:false,khong:true,cc:'Điều 21, 22',gc:'Theo văn bản trình thông qua, Điều 21–22 chỉ có một túi và hai túi; chưa thấy phương thức hai giai đoạn (soát lại khi có bản công bố). Gói chưa rõ yêu cầu kỹ thuật: xem hình thức đàm phán cạnh tranh.'});
   return out;
  }
  if(cu&&(ht==='chct'||ht==='cdt'||ht==='mstt'))return [{ten:'Một giai đoạn một túi hồ sơ',bb:true,cc:'Điểm '+({chct:'b',cdt:'c',mstt:'d'})[ht]+' khoản 1 Điều 30',gc:''}];
@@ -508,12 +516,12 @@ function quyChe(x,k,q,R,dx){
  var gia=x.gia;
  // Điều 19
  if(ms&&gia!=null&&gia<=0.3)add('nhole','Mua sắm nhỏ lẻ','ok','Khoản 1 Điều 19','Gói thuộc công tác mua sắm, giá không quá 300 triệu đồng. Không phải lập KHLCNT (khoản 3 Điều 18). Theo quy trình, biểu mẫu TCT ban hành.');
- if(x.sc_nho&&gia!=null&&gia<=0.3)add('scnho','Sửa chữa nhỏ công trình','ok','Khoản 2 Điều 19','Bảo dưỡng, sửa chữa cần khắc phục ngay sự cố, hư hỏng công trình; giá không quá 300 triệu đồng. Không phải lập KHLCNT.');
+ if(x.sc_nho&&x.loai==='xl'&&gia!=null&&gia<=0.3)add('scnho','Sửa chữa nhỏ công trình','ok','Khoản 2 Điều 19','Bảo dưỡng, sửa chữa cần khắc phục ngay sự cố, hư hỏng công trình; giá không quá 300 triệu đồng. Không phải lập KHLCNT.');
  // Điều 20
  if((x.loai==='hh'||x.loai==='ptv')&&x.mua_lai){var du=x.qc18&&x.qc200&&x.mldg;add('mstt','Mua sắm trực tiếp',du?'ok':'xem','Điều 20',du?'Nhà thầu đã trúng đấu thầu rộng rãi, hạn chế hoặc chào giá cạnh tranh thông thường; khối lượng không quá 200%; đơn giá không vượt; trong 18 tháng.':'Phải đủ: trong 18 tháng; khối lượng không quá 200% hợp đồng trước; đơn giá không vượt.');}
  // Điều 21
  if(!ms){var cd=[];
-  if(x.cap_bach)cd.push('điểm a, b (khẩn cấp vì nhiệm vụ chính trị; khắc phục thiên tai, sự cố, bất khả kháng)');
+  if(x.cap_bach||x.su_co)cd.push('điểm a, b (khẩn cấp vì nhiệm vụ chính trị; khắc phục thiên tai, sự cố, bất khả kháng)');
   if(x.bi_mat)cd.push('điểm c (khu vực quân sự, bí mật quân sự, bí mật nhà nước)');
   if(x.nao_vet)cd.push('điểm d (nạo vét duy tu khu nước, luồng; sửa đường giao thông trong cảng)');
   if(x.chien_luoc)cd.push('điểm đ (công trình phục vụ khoa học và công nghệ)');
@@ -523,41 +531,52 @@ function quyChe(x,k,q,R,dx){
  // Điều 24
  if(x.loai==='hh'||x.loai==='ptv'||x.loai==='tv'){var dp=[];
   if(x.dptt&&DPTT[x.dptt])dp.push('điểm '+DPTT[x.dptt]);
+  var dpSuCo=(x.cap_bach||x.su_co)&&!x.dptt;if(dpSuCo)dp.push('điểm e hoặc l (xử lý sự cố bảo đảm sản xuất; triển khai ngay tránh nguy hại, khắc phục thiên tai, sự cố) – chọn đúng điểm ở ô “Trường hợp đàm phán trực tiếp”');
   if(x.snt==='duy_nhat'&&x.dptt!=='a')dp.push('điểm a (chỉ có một nhà sản xuất, cung cấp)');
   if(gia!=null&&((x.loai==='tv'&&gia<=0.8)||(x.loai!=='tv'&&gia<=2)))dp.push('điểm ad (hạn mức: '+(x.loai==='tv'?'tư vấn không quá 800 triệu đồng':'hàng hóa, phi tư vấn không quá 2 tỷ đồng')+')');
-  if(dp.length)add('dptt','Đàm phán trực tiếp',x.dptt==='ae'?'xem':'ok','Khoản 2 Điều 24 '+dp.join('; '),'Không nêu phương thức. Theo quy trình, biểu mẫu TCT ban hành.');}
+  if(dp.length)add('dptt','Đàm phán trực tiếp',(x.dptt==='ae'||(dpSuCo&&dp.length===1))?'xem':'ok','Khoản 2 Điều 24 '+dp.join('; '),'Không nêu phương thức. Không phải lập KHLCNT nếu không cần ký hợp đồng mua sắm (khoản 3 Điều 18). Theo quy trình, biểu mẫu TCT ban hành.');}
  // Điều 25
  if(x.snt==='mot_so'||x.hc_tt||x.bm_kd)add('hc','Đấu thầu hạn chế','ok','Khoản 2 Điều 25','Yêu cầu cao về kỹ thuật, đặc thù chỉ một số nhà thầu đáp ứng; nhà tài trợ yêu cầu; hoặc phải hạn chế công bố thông tin để bảo đảm bí mật kinh doanh, sản xuất. Theo pháp luật về đấu thầu, trên Hệ thống mạng đấu thầu quốc gia.');
  // Điều 22, 23
  if(ms&&gia!=null&&gia<=5)add('cgrg','Chào giá cạnh tranh rút gọn','ok','Điều 22','Gói thuộc công tác mua sắm, giá không quá 05 tỷ đồng.');
  if(ms&&(x.loai==='hh'||x.loai==='ptv')&&(gia==null||gia>5))add('cgtt2','Chào giá cạnh tranh thông thường','ok','Điều 23','Hàng hóa, phi tư vấn thuộc công tác mua sắm, giá lớn hơn 05 tỷ đồng (hoặc nhỏ hơn nếu Người có thẩm quyền thấy cần).');
- else if(ms&&(x.loai==='hh'||x.loai==='ptv'))add('cgtt2','Chào giá cạnh tranh thông thường','xem','Khoản 2 Điều 23','Giá không quá 05 tỷ đồng: chỉ khi Người có thẩm quyền thấy cần.');
+ else if(ms&&(x.loai==='hh'||x.loai==='ptv')&&gia<5)add('cgtt2','Chào giá cạnh tranh thông thường','xem','Khoản 2 Điều 23','Giá nhỏ hơn 05 tỷ đồng: chỉ khi Người có thẩm quyền thấy cần. Lưu ý khoảng hở: gói đúng 05 tỷ đồng không thuộc khoản 2 Điều 23 (Quy chế ghi “lớn hơn” và “nhỏ hơn”).');
  // Điều 26
- var conLai=!F.some(function(f){return f.tt==='ok'&&f.id!=='hc';});
- add('rr','Đấu thầu rộng rãi',conLai?'ok':'xem','Điều 26',conLai?'Gói không áp dụng các hình thức từ Điều 19 đến Điều 25. Theo pháp luật về đấu thầu, trên Hệ thống mạng đấu thầu quốc gia.':'Điều 26 chỉ dành cho gói không áp dụng được hình thức từ Điều 19 đến Điều 25; vẫn có thể tổ chức để tăng cạnh tranh nếu Người có thẩm quyền quyết định.');
+ var conLai=!F.some(function(f){return f.tt==='ok';});
+ add('rr','Đấu thầu rộng rãi',conLai?'ok':'xem','Điều 26',conLai?'Gói không áp dụng các hình thức từ Điều 19 đến Điều 25. Theo pháp luật về đấu thầu, trên Hệ thống mạng đấu thầu quốc gia.':'Điều 26 dành cho gói không áp dụng các hình thức từ Điều 19 đến Điều 25. Diễn giải của công cụ: “không áp dụng” được hiểu là không chọn áp dụng, nên vẫn có thể đấu thầu rộng rãi để tăng cạnh tranh; Quy chế không nêu rõ (xem đề xuất sửa Điều 26).');
  // đề xuất
  function okk(id){return F.some(function(f){return f.id===id&&f.tt==='ok';});}
  var thu=[];
  if(x.cap_bach||x.snt==='duy_nhat')thu=['scnho','cdrg','dptt','nhole','mstt','hc','cgrg','cgtt2','rr'];
  else thu=['nhole','scnho','mstt','hc','cgrg','cgtt2','rr','cdrg','dptt'];
  var dxq=null;for(var i=0;i<thu.length;i++)if(okk(thu[i])){dxq={id:thu[i]};break;}
+ if((x.cap_bach||x.su_co)&&!(dxq&&(dxq.id==='cdrg'||dxq.id==='scnho'))&&F.some(function(f){return f.id==='dptt';}))dxq={id:'dptt',cb:true};
  var LY={nhole:'Giá không quá 300 triệu đồng: mua sắm nhỏ lẻ theo quy trình riêng.',scnho:'Sửa chữa nhỏ khắc phục ngay sự cố.',mstt:'Đủ điều kiện mua lại theo Điều 20.',hc:'Chỉ một số nhà thầu đáp ứng hoặc cần bảo mật.',cgrg:'Gói mua sắm không quá 05 tỷ đồng: chào giá cạnh tranh rút gọn vẫn có cạnh tranh, nhanh hơn đấu thầu.',
   cgtt2:'Gói hàng hóa, phi tư vấn thuộc công tác mua sắm trên 05 tỷ đồng: Điều 23 là hình thức Quy chế dành cho gói này.',rr:'Không thuộc hình thức nào từ Điều 19 đến Điều 25.',cdrg:'Thuộc trường hợp chỉ định thầu rút gọn.',dptt:'Thuộc trường hợp đàm phán trực tiếp.'};
- if(dxq)dxq.ly=LY[dxq.id]+((dxq.id!=='cdrg'&&dxq.id!=='dptt')&&(okk('cdrg')||okk('dptt'))?' Quy chế còn cho phép '+(okk('cdrg')?'chỉ định thầu rút gọn':'đàm phán trực tiếp')+'; công cụ ưu tiên hình thức có cạnh tranh.':'');
+ if(dxq&&dxq.cb)dxq.ly='Cấp bách, sự cố: Quy chế cho đàm phán trực tiếp theo điểm e (xử lý sự cố bảo đảm sản xuất) hoặc điểm l (triển khai ngay, khắc phục thiên tai, sự cố) khoản 2 Điều 24. Chọn đúng điểm và lưu hồ sơ sự cố.';
+ else if(dxq)dxq.ly=LY[dxq.id]+((dxq.id!=='cdrg'&&dxq.id!=='dptt')&&(okk('cdrg')||okk('dptt'))?' Quy chế còn cho phép '+(okk('cdrg')?'chỉ định thầu rút gọn':'đàm phán trực tiếp')+'; công cụ ưu tiên hình thức có cạnh tranh.':'');
  // phương thức
  var pt;
  if(!dxq)pt='';
  else if(dxq.id==='cdrg'||dxq.id==='dptt')pt='Không nêu phương thức (điểm đ khoản 4 Điều 18)';
  else if(dxq.id==='nhole'||dxq.id==='scnho')pt='Theo quy trình mua sắm nhỏ lẻ, sửa chữa nhỏ của TCT';
- else if((dxq.id==='rr'||dxq.id==='hc')&&((ms&&x.loai==='tv')||(!ms&&x.kt_truoc)))pt='Một giai đoạn hai túi hồ sơ';
+ else if((dxq.id==='rr'||dxq.id==='hc')&&((ms&&x.loai==='tv')||(!ms&&(x.kt_truoc||x.loai==='tv'))))pt='Một giai đoạn hai túi hồ sơ';
  else pt='Một giai đoạn một túi hồ sơ';
  var ptcc=pt.indexOf('hai túi')>=0?(ms?'Điểm đ khoản 4 Điều 18: gói tư vấn thuộc công tác mua sắm khi đấu thầu rộng rãi, hạn chế.':'Điểm đ khoản 4 Điều 18: gói thuộc dự án đầu tư xây dựng khi đấu thầu rộng rãi, hạn chế có yêu cầu phải đáp ứng kỹ thuật mới xem xét tài chính.'):'Điểm đ khoản 4 Điều 18.';
  if((dxq&&(dxq.id==='rr'||dxq.id==='hc'))&&ms&&x.loai!=='tv'&&x.kt_truoc)canh.push('Quy chế chỉ cho hai túi hồ sơ với gói tư vấn thuộc công tác mua sắm; gói '+TEN_LOAI[x.loai]+' thuộc công tác mua sắm dùng một túi. Muốn dùng hai túi: đưa gói vào dự án đầu tư xây dựng hoặc sửa điểm đ khoản 4 Điều 18.');
+ if(dxq&&!ms&&x.loai==='tv'&&!x.kt_truoc&&(dxq.id==='rr'||dxq.id==='hc'))canh.push('Gói tư vấn thuộc dự án: công cụ áp dụng hai túi vì luật bắt buộc (điểm a khoản 1 Điều 31) và tư vấn luôn chấm kỹ thuật trước giá. Nên sửa điểm đ khoản 4 Điều 18 Quy chế để ghi rõ.');
+ if(dxq&&x.kt!=='ro'&&(dxq.id==='rr'||dxq.id==='hc'))canh.push('Yêu cầu kỹ thuật chưa xác định: Quy chế không có phương thức hai giai đoạn. Đề xuất: hoàn thiện yêu cầu kỹ thuật trước khi phát hành HSMT (tư vấn FEED, tham vấn thị trường), hoặc vận dụng Điều 27 Quy chế dẫn chiếu Điều 32, 33 Luật hiện hành, hoặc hình thức đàm phán cạnh tranh từ 01/3/2027; ghi rõ trong KHLCNT.');
+ if(dxq&&(dxq.id==='cdrg'||dxq.id==='dptt')&&!(x.cap_bach||x.su_co||x.snt==='duy_nhat'))dxq.ly+=' Quy chế không có hình thức chào giá cho gói thuộc dự án đầu tư xây dựng. Muốn có cạnh tranh: trình Người có thẩm quyền tổ chức đấu thầu rộng rãi (Điều 26) hoặc lấy tối thiểu 03 báo giá trước khi chỉ định; ghi lý do trong tờ trình KHLCNT.';
+ if(q.qt)F.forEach(function(f){if(f.id==='rr'||f.id==='hc')f.gc=f.gc.replace(', trên Hệ thống mạng đấu thầu quốc gia','');});
+ if(q.qt&&dxq&&(dxq.id==='rr'||dxq.id==='hc'))canh.push('Gói đấu thầu quốc tế: '+(k==='cu'?'theo khoản 10, điểm a khoản 11 Điều 98 NĐ 214, không tổ chức qua mạng':'nghị định thay NĐ 214 chưa ban hành; hiện NĐ 214 (khoản 10, điểm a khoản 11 Điều 98) không cho đấu thầu quốc tế qua mạng')+'; phát hành HSMT, đăng tải theo Điều 28 Quy chế và pháp luật về đấu thầu. Gói thuộc phạm vi NĐ 374/2026 (FTA) theo nghị định đó.');
  // thẩm quyền
- o.push('Thẩm quyền: Tổng Giám đốc phê duyệt KHLCNT và các văn bản trong quá trình lựa chọn nhà thầu (điểm b khoản 2 Điều 5). Dự án, công tác mua sắm: Tổng Giám đốc quyết định nếu không quá mức dự án nhóm C; Chủ tịch TCT quyết định nếu không quá 5.000 tỷ đồng; trên 5.000 tỷ đồng Chủ tịch quyết định sau khi báo cáo Bộ chủ quản (Điều 5).');
+ o.push('Thẩm quyền (Điều 5): Tổng Giám đốc phê duyệt KHLCNT và các văn bản khác trong quá trình lựa chọn nhà thầu (điểm b khoản 2). Quyết định dự án, công tác mua sắm tính theo mức vốn đầu tư của dự án, không theo giá gói: Tổng Giám đốc nếu không quá mức dự án nhóm C theo pháp luật đầu tư công (điểm a khoản 2); Chủ tịch TCT nếu không quá 5.000 tỷ đồng (điểm a khoản 1); trên 5.000 tỷ đồng, Chủ tịch quyết định sau khi báo cáo Bộ chủ quản xem xét, phê duyệt mục đích, mức vốn, nguồn vốn, thời gian thực hiện (điểm b khoản 1); dự án thuộc diện chấp thuận chủ trương đầu tư thì Chủ tịch quyết định sau khi hoàn thành thủ tục chấp thuận (điểm c khoản 1).');
  if(!(dxq&&(dxq.id==='nhole'||dxq.id==='scnho')))o.push('Lập KHLCNT theo khoản 4 Điều 18; đăng tải KHLCNT, kết quả chậm nhất 05 ngày làm việc kể từ ngày phê duyệt (khoản 2 Điều 28).');
- if(q.qt||x.muon_qt)canh.push('Quy chế không có điều riêng về đấu thầu quốc tế. Khi tổ chức đấu thầu quốc tế, dẫn '+q.D+' Luật làm căn cứ (Điều 25, 26 Quy chế dẫn chiếu pháp luật về đấu thầu); nên bổ sung điều này vào Quy chế.');
+ if(q.qt)canh.push('Quy chế không có điều riêng về đấu thầu quốc tế. Khi tổ chức đấu thầu quốc tế, dẫn '+q.ly.map(function(s){s=s.split(':')[0];return s.charAt(0).toLowerCase()+s.slice(1);}).join('; ')+' Luật làm căn cứ (Điều 25, 26 Quy chế dẫn chiếu pháp luật về đấu thầu); nên bổ sung điều này vào Quy chế.');
+ else if(x.muon_qt)canh.push('Gói không thuộc trường hợp nào của '+q.D+'. Quy chế chưa có điều riêng; nếu TCT vẫn tổ chức đấu thầu quốc tế thì phải có quyết định của Người có thẩm quyền, nêu lý do hiệu quả bằng dữ liệu thị trường, và nên bổ sung căn cứ này vào Quy chế. Rủi ro: bị coi là không có căn cứ khi kiểm toán, thanh tra đối chiếu chuẩn tham chiếu của Luật.');
  if(okk('dptt')&&x.gia!=null&&x.gia>2&&x.dptt&&x.dptt!=='ae')canh.push('Đàm phán trực tiếp cho gói lớn ('+so(x.gia)+' tỷ đồng) theo một trường hợp liệt kê: cần hồ sơ chứng minh và lý do vì sao không chào giá cạnh tranh; rủi ro bị coi là hạn chế cạnh tranh.');
+ if(!ms&&(x.loai==='hh'||x.loai==='ptv')&&x.thong_dung&&gia!=null&&gia<=10&&dxq&&dxq.id==='rr')canh.push('Khoảng hở của Quy chế: gói hàng hóa, phi tư vấn thông dụng thuộc dự án đầu tư xây dựng không có hình thức chào giá, phải đấu thầu rộng rãi; luật (chuẩn tham chiếu) cho chào hàng cạnh tranh đến 10 tỷ đồng.');
+ if(x.loai==='hon'&&gia!=null&&gia<=2)canh.push('Khoảng hở của Quy chế: gói hỗn hợp không có trong hạn mức điểm e khoản 2 Điều 21 và Điều 24.');
  return {o:o,canh:canh,F:F,dx:dxq,pt:pt,ptcc:ptcc};
 }
 
@@ -591,7 +610,7 @@ function ve(){
    +(qc.pt?the({tt:'ok',ten:'Phương thức: '+qc.pt,cc:qc.ptcc,gc:'',nguon:TIN.qc},false,'Theo Quy chế'):'')+'</div></details>');
  }
  var n=x.von==='khong'?2:1;
- h.push('<details class="the"'+(x.von==='khong'?'':' open')+'><summary>'+(n++)+'. Luật áp dụng'+(x.von==='khong'?' (chuẩn tham chiếu)':'')+'</summary><p>'+e(ky.ly)+'</p>'+(k==='moi'?'<p class="cc-luu">Luật mới chưa có toàn văn chính thức. Số điều, khoản lấy theo văn bản trình Quốc hội thông qua ngày 21/11/2026; soát lại khi luật được công bố. Hạn mức, tỷ lệ do Chính phủ quy định (nghị định thay NĐ 214 chưa ban hành).</p>':'')+'</details>');
+ h.push('<details class="the"'+(x.von==='khong'?'':' open')+'><summary>'+(n++)+'. Luật áp dụng'+(x.von==='khong'?' (chuẩn tham chiếu)':'')+'</summary><p>'+e(ky.ly)+'</p>'+(x.von==='nsnn'?'<p class="cc-luu">'+e(qc.o[0])+'</p>':'')+(k==='moi'?'<p class="cc-luu">Luật mới chưa có toàn văn chính thức. Số điều, khoản lấy theo văn bản trình Quốc hội thông qua ngày 21/11/2026; soát lại khi luật được công bố. Hạn mức, tỷ lệ do Chính phủ quy định (nghị định thay NĐ 214 chưa ban hành).</p>':'')+'</details>');
  h.push('<details class="the" open><summary>'+(n++)+'. Trong nước hay quốc tế</summary>'+(q.ly.length?'<ul>'+q.ly.map(function(s){return '<li>'+e(s)+'</li>';}).join('')+'</ul>':'<p>Không thuộc trường hợp nào của '+e(q.D)+': tổ chức đấu thầu trong nước.</p>')
   +q.tr.map(function(s){return '<p class="cc-luu">'+e(s)+'</p>';}).join('')
   +(q.qt?'<p class="cc-luu">'+(k==='cu'?'Nhà thầu nước ngoài phải liên danh với nhà thầu trong nước <b>hoặc</b> sử dụng nhà thầu phụ trong nước, trừ trường hợp Chính phủ quy định khác (điểm i khoản 1 Điều 5).':'Theo văn bản trình thông qua, nhà thầu nước ngoài phải liên danh với nhà thầu trong nước <b>và</b> sử dụng nhà thầu phụ trong nước, trừ trường hợp Chính phủ quy định khác (khoản 2 Điều 9). Soát chữ “và” khi có bản chính thức.')+' Ngôn ngữ: tiếng Anh hoặc tiếng Việt và tiếng Anh.</p>':'')+'</details>');
@@ -607,7 +626,7 @@ function ve(){
   +'<li>Các trường hợp “đặc thù”, “duy nhất một nhà sản xuất”, “cấp bách” phải có hồ sơ chứng minh; khai sai dẫn tới hạn chế cạnh tranh.</li>'
   +'<li>Quy chế dùng ở đây là bản dự thảo v02 của TCT Alpha. Mức tin cậy nguồn luật: '+e(TIN.vbhn)+'; hạn mức NĐ 349 – '+e(TIN.nd349)+'; luật mới – '+e(TIN.moi)+'.</li></ul></details>');
  var kq=$('#cc-kq');kq.innerHTML=h.join('');kq.hidden=false;
- var dong='Hình thức: '+htC+'; phương thức: '+String(ptC).toLowerCase()+'. Căn cứ: '+(tuQuyet?((qc.F.filter(function(f){return f.id===qc.dx.id;})[0]||{}).cc+' Quy chế đầu tư, mua sắm của TCT.'):((R.filter(function(r){return r.id===dx.id;})[0]||{}).cc+(k==='cu'?' Luật Đấu thầu số 22/2023/QH15 (VBHN 74/VBHN-VPQH).':' Luật Đấu thầu (sửa đổi) 2026.')));
+ var ptT=String(ptC);var dong='Hình thức: '+htC+'; phương thức: '+ptT.charAt(0).toLowerCase()+ptT.slice(1)+'. Căn cứ: '+(tuQuyet?((qc.F.filter(function(f){return f.id===qc.dx.id;})[0]||{}).cc+' Quy chế đầu tư, mua sắm của TCT.'):((R.filter(function(r){return r.id===dx.id;})[0]||{}).cc+(k==='cu'?' Luật Đấu thầu số 22/2023/QH15 (VBHN 74/VBHN-VPQH).':' Luật Đấu thầu (sửa đổi) 2026.')));
  var nut=$('#cc-chep');if(nut)nut.onclick=function(){var ok=false;try{if(navigator.clipboard){navigator.clipboard.writeText(dong);ok=true;}}catch(er){}
   if(!ok){try{var t=D.createElement('textarea');t.value=dong;D.body.appendChild(t);t.select();ok=D.execCommand('copy');D.body.removeChild(t);}catch(er){}}
   $('.cc-da-chep').textContent=ok?'Đã chép.':dong;};
@@ -617,9 +636,9 @@ function ve(){
 /* ---------- ẩn/hiện ô theo loại gói ---------- */
 function capNhat(){
  var x=doc();
- $$('[data-loai]').forEach(function(el){var ds=el.getAttribute('data-loai').split(' ');el.hidden=ds.indexOf(x.loai)<0;});
+ $$('[data-loai]').forEach(function(el){var ds=el.getAttribute('data-loai').split(' ');el.hidden=ds.indexOf(x.loai)<0;if(el.hidden){$$('input[type=checkbox]',el).forEach(function(c){c.checked=false;});if(el.tagName==='LABEL'){var se=$('select',el);if(se&&se.name==='dptt')se.value='';}}});
  $$('[data-hien]').forEach(function(el){var n=el.getAttribute('data-hien');el.hidden=!x[n];});
- var tn=$('#cc-tn');if(tn){var cs={hh:[['co','Trong nước sản xuất được và đáp ứng yêu cầu'],['khong','Trong nước không sản xuất được, hoặc không đáp ứng ít nhất một yêu cầu kỹ thuật, chất lượng, giá'],['nk_san','Hàng hóa đã được nhập khẩu và chào bán tại Việt Nam']],
+ var tn=$('#cc-tn');if(tn){var cs={hh:[['co','Trong nước sản xuất được và đáp ứng yêu cầu'],['khong','Trong nước không sản xuất được, hoặc không đáp ứng ít nhất một yêu cầu kỹ thuật, chất lượng, giá'],],
   tv:[['co','Nhà thầu trong nước đáp ứng được'],['khong','Nhà thầu trong nước không có khả năng đáp ứng'],['khong_ai','Đã mời trong nước trước đó nhưng không có nhà thầu tham gia'],['can_nn','Cần nhà thầu nước ngoài để nâng cao chất lượng']]};
   var ds=cs[x.loai]||[['co','Nhà thầu trong nước đáp ứng được'],['khong','Nhà thầu trong nước không có khả năng đáp ứng'],['khong_ai','Đã mời trong nước trước đó nhưng không có nhà thầu tham gia']];
   var cur=tn.value;tn.innerHTML=ds.map(function(o){return '<option value="'+o[0]+'"'+(o[0]===cur?' selected':'')+'>'+e(o[1])+'</option>';}).join('');}
@@ -632,7 +651,7 @@ var VD={
  epc03:{ky:'tu',ngay:'2027-07-01',khl_truoc:true,von:'khong',loai:'hon',hon:'epc',thuoc:'du_an',gia:'2900',tn:'khong',snt:'nhieu',kt:'ro',kt_truoc:true},
  cau:{ky:'cu',ngay:'',von:'khong',loai:'hh',thuoc:'du_an',gia:'900',tn:'khong',snt:'nhieu',kt:'ro',kt_truoc:true},
  vpp:{ky:'cu',ngay:'',von:'khong',loai:'hh',thuoc:'du_toan',gia:'0,08',tn:'co',snt:'nhieu',kt:'ro',thong_dung:true},
- phutung:{ky:'cu',ngay:'',von:'khong',loai:'hh',thuoc:'du_toan',gia:'1,5',tn:'nk_san',snt:'duy_nhat',kt:'ro',dptt:'a'},
+ phutung:{ky:'cu',ngay:'',von:'khong',loai:'hh',thuoc:'du_toan',gia:'1,5',tn:'co',nk_ban:true,snt:'duy_nhat',kt:'ro',dptt:'a'},
  vtbd:{ky:'moi',ngay:'',von:'khong',loai:'hh',thuoc:'du_toan',gia:'12',tn:'co',snt:'nhieu',kt:'ro',thong_dung:true}
 };
 function napVD(id){var v=VD[id],f=$('#cc-form');if(!v)return;f.reset();
