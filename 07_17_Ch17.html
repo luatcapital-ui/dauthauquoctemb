@@ -2207,11 +2207,10 @@ function chuanHoaViet(t){
  t=t.replace(/\bv(\d+)\.(\d+)\b/g,'phiên bản $1 chấm $2');
  /* chữ viết tắt có ký tự đặc biệt trước khi xử lý gạch chéo */
  t=t.replace(/\b(L\/C|C\/O|B\/L|V\/v|O&M)(?![A-Za-z])/g,function(k){return VT[k]||k;});
- /* bỏ ngoặc lặp lại: "Hồ sơ mời thầu (HSMT)" */
- t=t.replace(/\s*\(([A-ZĐ][A-Za-zĐđ0-9&\/]*(?:\s*,\s*[A-ZĐ][A-Za-zĐđ0-9&\/]*)*)\)/g,function(m0,trong,vt,goc){
-  var ds=trong.split(/\s*,\s*/);if(!ds.every(function(k){return VT[k]||EN[k];}))return m0;
-  var truoc=goc.slice(Math.max(0,vt-120),vt).toLowerCase();
-  var lap=ds.every(function(k){return VT[k]&&truoc.indexOf(VT[k].toLowerCase())>=0||EN[k];});return lap?'':m0;});
+ /* bỏ ngoặc lặp lại: "Hồ sơ mời thầu (HSMT)", "Ban Quản lý dự án (Ban QLDA)" – chỉ khi trong ngoặc có chữ viết tắt */
+ t=t.replace(/\s*\(([^()]{1,80})\)/g,function(m0,trong,vt,goc){var lien=goc.slice(Math.max(0,vt-trong.length-2),vt).trim().toLowerCase();if(lien&&lien.slice(-trong.trim().length)===trong.trim().toLowerCase())return '';RE_VT.lastIndex=0;if(!RE_VT.test(trong))return m0;RE_VT.lastIndex=0;
+  var tr=bungVT(trong).trim().toLowerCase();var truoc=bungVT(goc.slice(Math.max(0,vt-160),vt)).toLowerCase();
+  var ds=tr.split(/\s*,\s*/);return ds.every(function(x){return x&&truoc.indexOf(x)>=0;})?'':m0;});
  /* gạch chéo giữa chữ */
  t=t.replace(new RegExp('(['+CHU+'0-9])\\/(?=['+CHU+'])','g'),'$1 hoặc ');
  /* viết tắt */
@@ -2221,8 +2220,6 @@ function chuanHoaViet(t){
  /* gạch nối */
  t=t.replace(/(\d)\s*[–—]\s*(\d)/g,'$1 đến $2').replace(/\s[–—]\s/g,', ').replace(/[–—]/g,', ');
  t=t.replace(/\b([A-ZĐ]{1,6})-(\d)/g,'$1 $2');
- /* bỏ ngoặc lặp lại sau khi bung: "Ban quản lý dự án (Ban quản lý dự án)" */
- t=t.replace(/\s*\(([^()]{2,80})\)/g,function(m0,trong,vt,goc){var tr=trong.trim().toLowerCase();if(!tr)return '';return goc.slice(Math.max(0,vt-160),vt).toLowerCase().indexOf(tr)>=0?'':m0;});
  t=t.replace(/\s+([,.;:])/g,'$1').replace(/([,.;:])(\s*,)+/g,'$1').replace(/^\s*,\s*/,'').replace(/\s{2,}/g,' ');
  return t;}
 /* tên giả định trong sách: đọc theo phiên âm tiếng Việt */
