@@ -1,0 +1,1456 @@
+<!DOCTYPE html>
+<html lang="vi" data-che-do="mobile">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chương 20. Bản đồ rủi ro và 24 sai sót thường gặp – Sổ tay công tác đấu thầu mua sắm quốc tế</title>
+<style>
+:root{--nau:#7a2e1f;--nau2:#5c2216;--nau-nhat:#f6ece8;--xam:#5f5f5f;--ke:#d3cbc3;--nen:#faf7f4;--chu:#1b1b1b}
+*{box-sizing:border-box}
+html{font-family:"Times New Roman",Times,"Liberation Serif","Noto Serif",serif;font-size:17px;line-height:1.55;color:var(--chu);background:#fff;-webkit-text-size-adjust:100%}
+body{margin:0}
+.khung{max-width:980px;margin:0 auto;padding:0 18px 32px}
+a{color:var(--nau);text-underline-offset:2px}a:visited{color:var(--nau2)}
+:focus-visible{outline:3px solid #b5651d;outline-offset:2px}
+button,input,select{font:inherit;color:inherit}
+h1{font-size:1.55rem;line-height:1.25;color:var(--nau);margin:.6em 0 .4em}
+h2{font-size:1.3rem;line-height:1.3;color:var(--nau);margin:1.3em 0 .5em}
+h3{font-size:1.12rem;line-height:1.3;margin:1.1em 0 .4em}
+h4{font-size:1.02rem;font-style:italic;margin:1em 0 .3em}
+h5,h6{font-size:1rem;margin:.8em 0 .3em}
+p{margin:0 0 .65em}
+ul,ol{margin:0 0 .7em;padding-left:1.4em}li{margin:0 0 .3em}
+.dau{border-bottom:3px solid var(--nau);padding:10px 0 6px;margin-bottom:6px}
+.dau .ten-sach{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--xam);margin:0}
+.dau h1{margin:.15em 0 .1em}
+.phu{color:var(--xam);font-size:.92rem}
+.nut{display:inline-flex;align-items:center;justify-content:center;gap:.35em;min-height:40px;padding:.3em .85em;border:1px solid var(--nau);background:#fff;color:var(--nau);border-radius:6px;cursor:pointer;text-decoration:none;line-height:1.2}
+.nut:hover{background:var(--nau-nhat)}.nut:visited{color:var(--nau)}
+.nut.dam{background:var(--nau);color:#fff}.nut.dam:hover{background:var(--nau2)}.nut.dam:visited{color:#fff}
+.doc{border:1px solid var(--ke);background:#fff;border-radius:50%;width:34px;height:34px;min-width:34px;cursor:pointer;font-size:15px;line-height:1;padding:0;vertical-align:middle;margin-left:.35em}
+.doc:hover{background:var(--nau-nhat);border-color:var(--nau)}
+.tts{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--ke);display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:6px 0}
+.tts button{min-height:38px;padding:.2em .7em;border:1px solid var(--nau);background:#fff;color:var(--nau);border-radius:6px;cursor:pointer}
+.tts button:hover{background:var(--nau-nhat)}
+.tts .tts-toc{display:flex;align-items:center;gap:6px;font-size:.92rem;color:var(--xam)}
+.tts input[type=range]{accent-color:#7a2e1f;width:110px}
+.tts .tts-tt{font-size:.85rem;color:var(--xam)}
+.tts-canh{background:#fbefd9;border:1px solid #d9b77a;border-radius:6px;padding:8px 12px;font-size:.92rem;margin:8px 0}
+.dang-doc{background:#fbe8c8 !important;box-shadow:0 0 0 3px #fbe8c8;border-radius:2px}
+.chan{border-top:2px solid var(--nau);margin-top:36px;padding:12px 0 18px;font-size:.9rem;color:#333;text-align:center}
+.chan p{margin:.2em 0}
+.ve-dau{position:fixed;right:14px;bottom:14px;z-index:15}
+.nhan{display:inline-block;font-size:.8rem;font-weight:bold;padding:.05em .5em;border-radius:4px;border:1px solid;line-height:1.5;white-space:nowrap}
+strong.nhan{font-size:.85em}
+.nhan-bb{background:#f6ddd6;color:#6b1f12;border-color:#e2b7ab}
+.nhan-nb{background:#ece7e0;color:#463c33;border-color:#cfc5b9}
+.nhan-kn{background:#e2eedb;color:#2d4c1e;border-color:#bcd3ae}
+.nhan-tl{background:#f0e1ec;color:#5b2749;border-color:#d9bcd0}
+.nhan-cl{background:#fce6cb;color:#6e3a00;border-color:#e9c493}
+.nhan-khac{background:#eee;color:#333;border-color:#ccc}
+.tt{display:inline-block;font-size:.78rem;padding:.05em .45em;border-radius:4px;background:#f3f1ee;color:#444;border:1px dashed #bdb5ac;white-space:nowrap}
+.cuon{overflow-x:auto;margin:.4em 0 1em;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.93rem;line-height:1.4}
+th,td{border:1px solid #b9b0a7;padding:5px 7px;vertical-align:top;text-align:left}
+th{background:#efe8e1}
+td p,th p{margin:0 0 .3em}
+.cuon-goi-y{display:none;font-size:.82rem;color:var(--xam);margin:.2em 0 0}
+.cuon.tran+.cuon-goi-y,.cuon.tran .cuon-goi-y{display:block}
+.hop{border:1px solid #d5cabf;border-left:4px solid var(--nau);background:var(--nen);padding:.6em .9em .2em;margin:.8em 0 1em;border-radius:3px}
+.hop>.hop-nhan{font-size:.78rem;font-weight:bold;letter-spacing:.06em;text-transform:uppercase;color:var(--nau);margin:0 0 .35em}
+.hop table{background:#fff}
+.mochuong{background:#f3ede7;border-left-color:#5c4033}.canhbao{border-left-color:#8b1e1e}
+.saisot{border-left-color:#8b1e1e}.lanhdao{background:#f5f0ea}
+.sodo{text-align:center}.sodo-nhom{border:1px solid #999;background:#fff;padding:.5em;margin:0 auto;max-width:640px}
+.sodo-mui{font-size:1.3rem}
+.ds-chu p,.ds-kiem p{margin:0 0 .35em;padding-left:1em}
+.bia{text-align:center;border:1px solid var(--ke);padding:1em;background:var(--nen)}
+details>summary{cursor:pointer}
+.the{border:1px solid var(--ke);border-radius:8px;padding:.7em 1em;margin:0 0 .9em;background:#fff}
+.the h3{margin-top:.1em}
+.meta{font-size:.9rem;color:var(--xam)}
+.tieu{font-weight:bold;color:var(--nau);margin:.6em 0 .2em}
+.bo-loc{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;background:var(--nen);border:1px solid var(--ke);border-radius:8px;padding:10px 12px;margin:10px 0 14px}
+.bo-loc label{display:flex;flex-direction:column;font-size:.85rem;color:var(--xam);gap:2px;flex:1 1 160px;min-width:140px}
+.bo-loc input,.bo-loc select{width:100%;min-height:40px;border:1px solid #b9b0a7;border-radius:6px;padding:4px 8px;background:#fff;font-size:1rem;max-width:100%}
+.bo-loc .loc-tim-o{flex:2 1 260px}
+.loc-dem{font-size:.9rem;color:var(--xam);flex-basis:100%}
+.an{display:none !important}
+.faq{border:1px solid var(--ke);border-radius:8px;margin:0 0 .6em;background:#fff}
+.faq>summary{padding:.55em .8em;list-style-position:inside}
+.faq[open]>summary{border-bottom:1px solid var(--ke);background:var(--nen);border-radius:8px 8px 0 0}
+.faq-ma{font-size:.78rem;color:var(--xam);margin-right:.3em}
+.faq-hoi{font-weight:bold}
+.the-tag{display:block;font-size:.8rem;color:var(--xam);margin-top:.15em}
+.faq-than{padding:.5em .9em .6em}
+.cc{list-style:none;padding:0}.cc li{border-left:3px solid var(--ke);padding:.15em .6em;margin:.3em 0}
+.cc-vb{font-weight:bold}.cc .nhan,.cc .tt{margin-left:.3em}
+.goi-y{font-size:.85rem;color:var(--xam)}
+.bm-ds a{margin-right:.5em}
+.khau{border:1px solid var(--ke);border-radius:8px;margin:0 0 .9em;background:#fff;scroll-margin-top:70px}
+.khau>summary{padding:.6em .9em;font-size:1.1rem;font-weight:bold;color:var(--nau)}
+.khau[open]>summary{border-bottom:1px solid var(--ke);background:var(--nen)}
+.khau-than{padding:.6em 1em .8em}
+.buoc>li{margin:0 0 .9em;padding-left:.2em}
+.buoc-viec{font-weight:bold;margin-bottom:.2em}
+dl.tt-buoc{display:grid;grid-template-columns:9.5em 1fr;gap:2px 10px;margin:.2em 0 .4em;font-size:.95rem}
+dl.tt-buoc dt{color:var(--xam);font-style:italic}dl.tt-buoc dd{margin:0}
+.sai{font-weight:bold;color:#8b1e1e}.dung{font-weight:bold;color:#2d4c1e}
+.ndn p{margin:0 0 .15em}.ndn{border-left:3px solid var(--ke);padding-left:.6em;margin:0 0 .6em}
+.faq-khau{margin:.6em 0 0;padding:.6em;border:1px dashed var(--ke);border-radius:8px;background:var(--nen)}
+.luoi-tab{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:.6em 0 1em}
+.chip-tab{display:block;border:1px solid var(--nau);border-radius:8px;padding:.6em .8em;background:#fff;color:var(--nau);font-weight:bold;text-align:left}
+.chip-tab small{display:block;font-weight:normal;color:var(--xam);font-size:.85rem}
+button.chip-tab{cursor:pointer;font:inherit;font-weight:bold;width:100%}
+button.chip-tab:hover{background:var(--nau-nhat)}
+.muc-luc ol,.muc-luc ul{padding-left:1.2em}.muc-luc li{margin:.15em 0}
+.muc-luc>summary{font-weight:bold;color:var(--nau);padding:.4em 0}
+.muc-luc{border:1px solid var(--ke);border-radius:8px;padding:.2em 1em .5em;background:var(--nen);margin:.6em 0 1em}
+.bao-cho{background:#f3f1ee;border:1px dashed #a9a097;border-radius:8px;padding:1em;text-align:center;color:#444}
+.ld-svg{width:100%;max-width:780px;height:auto;display:block;margin:0 auto}
+.ld-svg .nut-ld{cursor:pointer}.ld-svg .nut-ld:hover rect,.ld-svg .nut-ld:hover polygon,.ld-svg .nut-ld:focus rect,.ld-svg .nut-ld:focus polygon{fill:#f3ddd4}
+.ld-svg text{font-family:"Times New Roman",Times,"Liberation Serif",serif}
+.vu{scroll-margin-top:70px}
+.pdf-khung{width:100%;height:640px;border:1px solid var(--ke);border-radius:6px;background:#f3f1ee}
+.hang-nut{display:flex;flex-wrap:wrap;gap:8px;margin:.4em 0 .8em}
+.tabs{position:sticky;top:51px;z-index:19;background:#fff;display:flex;flex-wrap:wrap;gap:4px;border-bottom:2px solid var(--nau);padding:6px 0}
+.tabs button{border:1px solid var(--ke);background:#fff;border-radius:6px 6px 0 0;padding:.35em .8em;cursor:pointer;min-height:38px}
+.tabs button[aria-selected=true]{background:var(--nau);color:#fff;border-color:var(--nau)}
+.th>summary{padding:.6em .9em}
+.th .hoi-th{font-weight:bold}
+
+html{font-size:18px;line-height:1.6}
+body{padding-top:64px;padding-bottom:76px}
+.khung{padding:0 12px 24px;max-width:640px}
+h1{font-size:1.35rem}h2{font-size:1.18rem}h3{font-size:1.06rem}
+.nut{min-height:44px;min-width:44px;padding:.35em .9em}
+.doc{width:44px;height:44px;min-width:44px;font-size:18px}
+.tts{position:fixed;top:0;left:0;right:0;padding:8px 10px;gap:6px;flex-wrap:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.tts button{min-height:44px;min-width:48px;font-size:1.05rem;padding:0 .5em}
+.tts .tts-toc{flex:1;min-width:0}
+.tts input[type=range]{width:100%;min-width:60px;height:44px}
+.tts .tts-tt{display:none}
+.duoi{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:2px solid var(--nau);display:flex;box-shadow:0 -1px 4px rgba(0,0,0,.1)}
+.duoi a,.duoi button{flex:1;min-height:56px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:.8rem;line-height:1.15;color:var(--nau);text-decoration:none;border:0;border-right:1px solid var(--ke);background:#fff;padding:2px 3px;cursor:pointer}
+.duoi a:last-child,.duoi button:last-child{border-right:0}
+.ve-dau{display:none}
+.bo-loc{flex-direction:column;align-items:stretch}.bo-loc label{flex:0 0 auto;min-width:0}.bo-loc input,.bo-loc select{width:100%}
+main{overflow-wrap:break-word}.tts .tts-toc span{font-size:.8rem;white-space:nowrap}.bo-loc .loc-tim-o{flex:0 0 auto}
+.bo-loc input,.bo-loc select{min-height:48px}
+dl.tt-buoc{display:block}dl.tt-buoc dt{margin-top:.3em}
+table{font-size:.95rem}
+table.the-bang thead{display:none}
+table.the-bang,table.the-bang tbody,table.the-bang tr,table.the-bang td{display:block;width:100% !important}
+table.the-bang tr{border:1px solid #b9b0a7;border-radius:8px;margin:0 0 .6em;padding:.3em .1em;background:#fff}
+table.the-bang td{border:0;border-bottom:1px dotted #d3cbc3;padding:4px 8px}
+table.the-bang td:last-child{border-bottom:0}
+table.the-bang td[data-nhan]::before{content:attr(data-nhan);display:block;font-size:.78rem;font-weight:bold;color:var(--nau);text-transform:uppercase;letter-spacing:.03em}
+table.the-bang colgroup{display:none}
+.luong{list-style:none;padding:0;margin:.4em 0 1em}
+.luong li{margin:0}
+.luong .o{display:block;width:100%;text-align:left;border:2px solid var(--nau);border-radius:10px;background:#fff;padding:.6em .8em;min-height:48px;cursor:pointer;font:inherit;color:inherit}
+.luong .o b{color:var(--nau)}
+.luong .o small{display:block;color:var(--xam);font-size:.85rem}
+.luong .o.qd{border-style:dashed;background:var(--nau-nhat)}
+.luong .o.xl{border:1px dashed #777;background:#f3f1ee;margin-left:1.2em;width:calc(100% - 1.2em)}
+.luong .mui{text-align:center;color:var(--xam);font-size:.85rem;padding:.15em 0}
+.luong .nhanh{font-size:.88rem;margin:.25em 0 .4em 1.2em;color:#4a3b33}
+.pdf-khung{display:none}
+.tabs{display:none}
+</style>
+</head>
+<body>
+<div id="tts" class="tts khong-doc" role="region" aria-label="Đọc to">
+<button type="button" data-tts="choi" aria-label="Đọc từ chỗ đang xem hoặc đọc tiếp">▶</button>
+<button type="button" data-tts="tam" aria-label="Tạm dừng">⏸</button>
+<button type="button" data-tts="dung" aria-label="Dừng">⏹</button>
+<label class="tts-toc"><span>Tốc độ</span> <input id="tts-toc" type="range" min="0.8" max="1.5" step="0.1" value="1" aria-label="Tốc độ đọc"> <output id="tts-toc-so">1,0</output></label>
+<span class="tts-tt" aria-live="polite"></span>
+</div>
+<div class="khung">
+<header class="dau"><p class="ten-sach">Sổ tay công tác đấu thầu mua sắm quốc tế · Hãng Luật Capital · v1.0</p><h1 id="dau-trang">Chương 20. Bản đồ rủi ro và 24 sai sót thường gặp</h1></header>
+<p id="tts-canh" class="tts-canh khong-doc" hidden>Máy này chưa có giọng đọc tiếng Việt nên nút đọc to chưa dùng được. Hãy mở trang bằng Chrome hoặc Edge. Trên Windows: Cài đặt › Thời gian và ngôn ngữ › Giọng nói › Thêm giọng › Tiếng Việt. Trên Android: Cài đặt › Hệ thống › Ngôn ngữ › Đầu ra chuyển văn bản thành giọng nói › Công cụ của Google › cài dữ liệu giọng nói tiếng Việt. Trên iPhone, iPad: Cài đặt › Trợ năng › Nội dung được đọc › Giọng nói › Tiếng Việt.</p>
+<main>
+<details class="muc-luc khong-doc" id="muc-luc"><summary>Mục lục chương</summary><ul><li><a href="#s20-1">20.1. Ma trận rủi ro theo khâu (khả năng × hậu quả)</a></li><li><a href="#s20-2">20.2. Hai mươi bốn sai sót thường gặp: tra nhanh và mở mục phân tích</a></li><li><a href="#s20-3">20.3. Kiểm toán, thanh tra hay soi gì (KTNN 2022–2023)</a></li><li><a href="#s20-4">20.4. Dấu hiệu cảnh báo sớm (red flags) cho tổ thẩm định và Kiểm soát viên</a></li><li><a href="#c20-m1">Không được nhầm</a></li><li><a href="#c20-m2">Việc phải làm ngay</a></li><li><a href="#c20-m3">Checklist chương</a></li><li><a href="#c20-m4">Dành cho lãnh đạo</a></li><li><a href="#c20-m5">Tóm tắt 10 dòng</a></li><li><a href="#c20-m6">Tự kiểm tra</a></li></ul></details>
+<div class="hop mochuong">
+<div class="hop-nhan">
+Khối mở chương
+</div>
+<p><strong>Mục tiêu:</strong> lập sổ rủi ro theo 12 khâu; tự kiểm 24 sai sót trước mỗi tờ trình; chuẩn bị hồ sơ kiểm toán; nhận biết, báo dấu hiệu cảnh báo sớm.<br/>
+<strong>Ai dùng:</strong> cán bộ phụ trách gói; tổ thẩm định; Ban Pháp chế; Ban Kiểm toán nội bộ; Kiểm soát viên; lãnh đạo.<br/>
+<strong>Dùng khi nào:</strong> Khâu 1 (lập sổ rủi ro); trước mỗi tờ trình, mỗi mốc phê duyệt (Khâu 1–10); Khâu 11 Kiểm tra, kiểm toán.<br/>
+<strong>Đầu ra cần đạt:</strong> sổ rủi ro <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.5</a>; bảng tự kiểm cho mỗi tờ trình; danh mục <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>; tờ trình ghi kết quả rà dấu hiệu.<br/>
+<strong>Biểu mẫu liên quan:</strong> <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a> (<a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.5</a>), <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>; biểu mẫu ở dòng <em>Cách phòng</em> từng sai sót (PL1).<br/>
+<strong>Khung pháp lý tại thời điểm ví dụ:</strong> Đang có hiệu lực: Quy chế lựa chọn nhà thầu của TCT Alpha (quy định nội bộ giả định, không phải quy định pháp luật). Bản sửa đổi: từ 01/3/2027. Bộ luật Hình sự (BLHS) 2015 cho hành vi đến hết 28/02/2027. · Chỉ tham chiếu: Luật Đấu thầu số 22/2023/QH15 (Văn bản hợp nhất số 74/VBHN-VPQH ngày 25/3/2026; đến hết 28/02/2027), Nghị định 214/2025/NĐ-CP, trừ điều Quy chế chọn áp dụng. · Dự kiến thay đổi (chưa có toàn văn chính thức): Luật Đấu thầu (sửa đổi), thông qua 21/11/2026; BLHS (sửa đổi), thông qua 20/11/2026. Theo thông tin đang được công bố, cả hai có hiệu lực từ 01/3/2027 (xem 2.10).</p>
+</div>
+<p><strong>Văn bản dùng trong chương.</strong></p>
+<ul>
+<li>Luật Đấu thầu số 22/2023/QH15 (VBHN 74; gọi là Luật Đấu thầu).</li>
+<li>Nghị định 214/2025/NĐ-CP, được sửa đổi, bổ sung bởi Nghị định 165/2026/NĐ-CP, Nghị định 170/2026/NĐ-CP và Nghị định 349/2026/NĐ-CP (Văn bản hợp nhất số 36/2026/VBHN-NĐ-BTC ngày 23/9/2026); gọi là NĐ 214, NĐ 349. Theo bản đăng tải của NĐ 349 (cần soát Công báo số 517), NĐ 349 sửa một số khoản của Điều 132, Điều 140; khoản dẫn trong chương được nêu ở từng chỗ.</li>
+<li>Bộ luật Hình sự số 100/2015/QH13 (Văn bản hợp nhất số 135/VBHN-VPQH ngày 05/9/2025; gọi là BLHS 2015): xem Chương 22, mốc thời gian ở 2.10.6.</li>
+<li>Quy chế lựa chọn nhà thầu của Tổng công ty Công nghiệp Alpha – Công ty trách nhiệm hữu hạn một thành viên (TCT Alpha); gọi là Quy chế TCT Alpha (giả định).</li>
+</ul>
+<p>Viết tắt khác: Tổng công ty (TCT), doanh nghiệp nhà nước (DNNN), ngân sách nhà nước (NSNN), kế hoạch lựa chọn nhà thầu (KHLCNT). Hồ sơ: hồ sơ mời thầu (HSMT), hồ sơ mời sơ tuyển (HSMST), hồ sơ dự thầu (HSDT). Chủ thể: Hội đồng thành viên (HĐTV), Tổng giám đốc (TGĐ), Ban Quản lý dự án Nhà máy Alpha (Ban QLDA), Kiểm toán nhà nước (KTNN), Hệ thống mạng đấu thầu quốc gia (HTMĐTQG).</p>
+<div class="hop luuy">
+<div class="hop-nhan">
+Lưu ý
+</div>
+<p><strong>Khung áp dụng cho ba gói của TCT Alpha</strong></p>
+<p><strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Đến hết 28/02/2027, TCT Alpha là DNNN, Dự án không dùng vốn NSNN, nên được tự quyết việc lựa chọn nhà thầu (điểm d khoản 7 Điều 3 Luật Đấu thầu). TCT được chọn áp dụng điều, khoản, điểm của Luật (khoản 4 Điều 2) (xem 2.2). Từ 01/3/2027, theo thông tin đang được công bố, luật mới giữ cơ chế tự quyết; chưa thể kết luận cho đến khi có toàn văn chính thức (xem 2.10.3, Khâu 0).</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều Luật Đấu thầu, NĐ 214 dẫn trong chương là chuẩn tham chiếu, trừ điều Quy chế chọn áp dụng (như Điều 16; xem 2.2.3, 3.5). KHLCNT ba gói được duyệt ngày 02/02/2027, theo Quy chế trước sửa đổi. Từ phát hành HSMT TB-01 (22/3/2027), HSMST EPC-03 (05/4/2027), ba gói theo Quy chế sửa đổi (hiệu lực 01/3/2027, Điều 41; chuyển tiếp: Điều 39). Văn bản áp dụng cho từng sự kiện: xem 2.10 – Ma trận áp dụng pháp luật theo thời gian.</p>
+</div>
+<div class="hop thuatngu">
+<div class="hop-nhan">
+Thuật ngữ
+</div>
+<p><strong>Tiếng Anh nghiệp vụ</strong></p>
+<div class="cuon"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>English</th>
+<th>Tiếng Việt dùng trong sách</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Risk Register; Likelihood; Impact</td>
+<td>Sổ rủi ro; khả năng xảy ra; hậu quả</td>
+</tr>
+<tr class="even">
+<td>Red Flags</td>
+<td>Dấu hiệu cảnh báo sớm</td>
+</tr>
+<tr class="odd">
+<td>Collusion</td>
+<td>Thông thầu</td>
+</tr>
+<tr class="even">
+<td>Abnormally Low Bid</td>
+<td>HSDT có giá thấp bất thường</td>
+</tr>
+<tr class="odd">
+<td>Compliance Matrix</td>
+<td>Ma trận tuân thủ kỹ thuật</td>
+</tr>
+<tr class="even">
+<td>Audit Trail</td>
+<td>Lưu vết; vết hồ sơ</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<hr/>
+<h2 id="s20-1">20.1. Ma trận rủi ro theo khâu (khả năng × hậu quả)<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<p><strong>Việc cần làm.</strong> Lập sổ rủi ro (risk register): điều gì có thể làm hỏng gói, nặng nhẹ ra sao, ai chặn bằng cách nào. Sổ lập ở Khâu 1 (4.1, Bước 4), kèm tờ trình KHLCNT. Ma trận ở Bước 1 là sổ <em>mặc định</em> cho gói quốc tế 2.000–3.000 tỷ đồng; hãy chấm lại cho gói của bạn.</p>
+<p><strong>Căn cứ.</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Nội dung</th>
+<th>Đến hết 28/02/2027</th>
+<th>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Quản lý rủi ro trong kế hoạch tổng thể</td>
+<td>Câu dẫn khoản 4 Điều 17 NĐ 214: “Xác định, quản lý rủi ro trong đấu thầu:”. Điểm c: “Xây dựng kế hoạch quản lý và giảm thiểu rủi ro trong công tác đấu thầu của dự án …”</td>
+<td>Không thuộc Luật Đấu thầu. Tình trạng NĐ 214: xem 2.10.7, Vấn đề 2.</td>
+</tr>
+<tr class="even">
+<td>Ba loại trách nhiệm khi vi phạm</td>
+<td>Khoản 1 Điều 87 Luật Đấu thầu: “… bị xử lý kỷ luật, xử phạt vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự”</td>
+<td>Theo thông tin đang được công bố, ba hình thức xử lý được giữ; kiểm tra lại khi có toàn văn chính thức.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Khoản 1 Điều 87 áp dụng cho gói thuộc phạm vi Luật Đấu thầu (xem 2.3), đến hết 28/02/2027. Với gói TCT tự quyết, đây là thước đo cho Điều 38 Quy chế TCT Alpha (giả định).</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 22 Quy chế TCT Alpha (giả định): dự án có gói từ 1.000 tỷ đồng lập kế hoạch tổng thể (mô hình Điều 17 NĐ 214; xem 4.1). Tờ trình KHLCNT kèm thẻ gói thầu, <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>, sổ rủi ro, lịch ngược (<a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>).</p>
+<p><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Văn bản đã dẫn không quy định cách chấm. Thang ba mức (Bước 3) và việc cập nhật ở mỗi mốc là cách làm của sổ tay (<a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.5</a>).</p>
+<p><strong>Người chịu trách nhiệm.</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Người làm</th>
+<th>Người kiểm tra</th>
+<th>Người phê duyệt</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lập sổ rủi ro</td>
+<td>Cán bộ phụ trách gói, Phòng Mua sắm</td>
+<td>Tổ trưởng tổ thẩm định ký kiểm tra; Ban Pháp chế, Phòng Kỹ thuật – Công nghệ cho ý kiến</td>
+<td>HĐTV, cùng quyết định KHLCNT gói từ 1.000 tỷ đồng (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 1)</td>
+</tr>
+<tr class="even">
+<td>Cập nhật ở mỗi mốc</td>
+<td>Cán bộ phụ trách gói; Ban QLDA từ Khâu 9</td>
+<td>Tổ thẩm định</td>
+<td>Người phê duyệt của mốc đó (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>)</td>
+</tr>
+<tr class="odd">
+<td>Rà độc lập</td>
+<td>Ban Kiểm toán nội bộ</td>
+<td>Kiểm soát viên</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Trình tự.</strong></p>
+<p><strong>Bước 1. Lấy ma trận mặc định làm khung.</strong></p>
+<div class="cuon"><table class="the-bang" style="width:100%;">
+<colgroup>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Khâu</th>
+<th>Rủi ro chính</th>
+<th>K × H</th>
+<th>Sai sót</th>
+<th>Kiểm soát</th>
+<th>Xem</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0 Chuẩn bị nội bộ</td>
+<td>Áp sai khung; xung đột lợi ích không khai</td>
+<td>Vừa × Cao</td>
+<td>–</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a>, <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a>, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a></td>
+<td>2.3, 2.5, 3.6</td>
+</tr>
+<tr class="even">
+<td>1 Kế hoạch</td>
+<td>Thiếu KHLCNT; chia gói, chọn hợp đồng sai; tiến độ hụt</td>
+<td>Cao × Cao</td>
+<td>SS-01–04, SS-23</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1AqVj8ByxtQ8KI-UYIC_iqvKrtoK4lmjn/view" target="_blank">BM-03</a>, <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>, <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a></td>
+<td>4.2–4.7</td>
+</tr>
+<tr class="odd">
+<td>2 Giá gói thầu</td>
+<td>Thiếu căn cứ; KHLCNT, HSMT lệch nhau</td>
+<td>Cao × Vừa</td>
+<td>SS-05</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1nJVhWWquClHWVugFlxgdGs453cRZVsCY/view" target="_blank">BM-06</a>, <a class="bm" href="https://drive.google.com/file/d/16q4KYspqljM2Xe9QJLu1LqB2NbuvKcTO/view" target="_blank">BM-10</a></td>
+<td>5.2, 5.6, 5.7</td>
+</tr>
+<tr class="even">
+<td>3 Lập HSMT</td>
+<td>Thiếu nội dung; tiêu chí hạn chế; điều khoản EPC bất lợi</td>
+<td>Cao × Cao</td>
+<td>SS-06–10, SS-22</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1G1Qb4v7kKQ9c3CJnTTDNsOxLRlP7bx2j/view" target="_blank">BM-08</a> đến <a class="bm" href="https://drive.google.com/file/d/1-_M-JlipKAOXFQ29efSAsNpQN8tHyywU/view" target="_blank">BM-11</a></td>
+<td>Chương 6, 7; 19.4</td>
+</tr>
+<tr class="odd">
+<td>3 Lập HSMT (quốc tế)</td>
+<td>Đồng tiền, tỷ giá; luật áp dụng, trọng tài chưa tính chi phí tranh chấp</td>
+<td>Vừa × Cao</td>
+<td>–</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1-_M-JlipKAOXFQ29efSAsNpQN8tHyywU/view" target="_blank">BM-11</a></td>
+<td>6.3, 14.5; Chương 16</td>
+</tr>
+<tr class="even">
+<td>4 Phát hành, làm rõ, sửa đổi HSMT</td>
+<td>Không công khai; gia hạn mà quên bảo đảm dự thầu</td>
+<td>Vừa × Vừa</td>
+<td>SS-11</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1VPvKKZm7_dtmWEvg3iW56mEJ7ExDN0_x/view" target="_blank">BM-12</a>, <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a></td>
+<td>8.2, 8.5, 8.6</td>
+</tr>
+<tr class="odd">
+<td>5 Đóng thầu, mở thầu</td>
+<td>Ghi nhận sai bảo đảm dự thầu; chỉ một nhà thầu</td>
+<td>Thấp × Cao</td>
+<td>SS-15</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1qDB-V6jnL476su-MTzBDwHztQT2a0szp/view" target="_blank">BM-16</a>, <a class="bm" href="https://drive.google.com/file/d/1fzjm5MMiN0shrEJOW3_XSk0ZVgt8b-pp/view" target="_blank">BM-20</a></td>
+<td>9.2–9.4</td>
+</tr>
+<tr class="even">
+<td>6 Đánh giá HSDT</td>
+<td>Chấm <em>đạt</em> sai; bỏ qua HSDT có giá thấp bất thường</td>
+<td>Cao × Cao</td>
+<td>SS-12–16</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1-uQcWemcp4Mp0wEkGpHSxwb8OUiFrzDx/view" target="_blank">BM-15</a>, <a class="bm" href="https://drive.google.com/file/d/1EmLQIhvbS36Bo5wDIR6iCDWYQc5VroY5/view" target="_blank">BM-17</a>, <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19</a></td>
+<td>11.3–11.5, 12.7</td>
+</tr>
+<tr class="odd">
+<td>7 Thương thảo, phê duyệt, kiến nghị</td>
+<td>Thương thảo đổi đơn giá; ký khi đang có kiến nghị</td>
+<td>Vừa × Cao</td>
+<td>SS-17</td>
+<td><a class="bm" href="https://drive.google.com/file/d/175uFPct5eOetFMZkuPYWMjjTSwMyhwvY/view" target="_blank">BM-24</a>, <a class="bm" href="https://drive.google.com/file/d/160U2QxYOUquLeNW9ku13eGNZmjyVFDQf/view" target="_blank">BM-25</a>, <a class="bm" href="https://drive.google.com/file/d/1xhnCqNFJ7-itI-WIFrJJSz4qFbTK9nwk/view" target="_blank">BM-29</a></td>
+<td>13.1–13.5</td>
+</tr>
+<tr class="even">
+<td>8 Hoàn thiện, ký hợp đồng</td>
+<td>Ký trước kết quả; hợp đồng sơ sài; nhà thầu không ký</td>
+<td>Vừa × Cao</td>
+<td>SS-18, SS-19</td>
+<td><a class="bm" href="https://drive.google.com/file/d/16Exk0mvaXRvi_L_BuX0YkLr--SDb-JgD/view" target="_blank">BM-27</a>, <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>, <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a></td>
+<td>14.1, 14.11</td>
+</tr>
+<tr class="odd">
+<td>8 Hoàn thiện, ký hợp đồng (quốc tế)</td>
+<td>Bảo lãnh của ngân hàng nước ngoài không đòi được; thuế nhà thầu nước ngoài tính thiếu</td>
+<td>Vừa × Cao</td>
+<td>–</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1GvWwtdhTdCaafpKp69RTKPGe8lsuPuoJ/view" target="_blank">BM-28</a>, <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a></td>
+<td>10.2, 10.3, 14.9</td>
+</tr>
+<tr class="even">
+<td>9 Quản lý hợp đồng</td>
+<td>Tạm ứng không kiểm soát; tổng thầu dừng thi công</td>
+<td>Cao × Cao</td>
+<td>SS-20, SS-21</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1a78LuXsrPQBpVq5lPbIsaCXe_UiqrfKj/view" target="_blank">BM-34</a> đến <a class="bm" href="https://drive.google.com/file/d/1fFyeAQcgyZ4vOfwlGRRtO2yGkIndjDBW/view" target="_blank">BM-37</a></td>
+<td>10.4, 15.2–15.9</td>
+</tr>
+<tr class="odd">
+<td>9 Quản lý hợp đồng (quốc tế)</td>
+<td>Nhà thầu, nhà sản xuất chính bị trừng phạt; chuyển tiền bị chặn</td>
+<td>Thấp × Cao</td>
+<td>–</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1MukSHvvBsRUnb4yyH4Avuh0rMisc2dpo/view" target="_blank">BM-32</a></td>
+<td>3.8, 14.7</td>
+</tr>
+<tr class="even">
+<td>10 Nghiệm thu, quyết toán, thanh lý</td>
+<td>Nhận bàn giao khi chưa đạt; thiếu hồ sơ</td>
+<td>Vừa × Cao</td>
+<td>SS-22</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a> đến <a class="bm" href="https://drive.google.com/file/d/1TEUXwZDy9_K8DIxIYBmcRbY9Plgr4jBy/view" target="_blank">BM-41</a>, <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a></td>
+<td>15.12, 19.4, 19.7</td>
+</tr>
+<tr class="odd">
+<td>11 Kiểm tra, kiểm toán</td>
+<td>Phát hiện vi phạm sau ký; không giải trình được căn cứ</td>
+<td>Vừa × Cao</td>
+<td>SS-24</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>, <a class="bm" href="https://drive.google.com/file/d/1g3EQ0WPG8dThIra-Js0_Zio0l9bz-SYA/view" target="_blank">BM-42</a>, <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a></td>
+<td>22.8, 15.13, 20.3</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Ngoài phạm vi đấu thầu – cần tư vấn chuyên ngành.</strong> Thuế nhà thầu nước ngoài, chuyển tiền, trừng phạt: cần xác nhận của cơ quan thuế, ngân hàng (14.7, 14.9).</p>
+<p><strong>Bước 2. Thêm rủi ro riêng của gói:</strong> loại gói (Chương 17–19), giao diện (1.3.2), nhà thầu nước ngoài (3.8). Gói EPC, thiết bị đặc chủng: chấm lại rủi ro ít nhà thầu ở Khâu 4–5 (8.1, 9.4).</p>
+<p><strong>Bước 3. Chấm khả năng (K) và hậu quả (H),</strong> mỗi điểm chấm một dòng lý do.</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mức</th>
+<th>Khả năng (K)</th>
+<th>Hậu quả (H)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cao</td>
+<td>Đã xảy ra ở gói tương tự, có trong báo cáo kiểm toán, vụ việc (Chương 21)</td>
+<td>Hủy thầu, không công nhận kết quả, mất tiền không đòi được, yếu tố hình sự</td>
+</tr>
+<tr class="even">
+<td>Vừa</td>
+<td>Xảy ra nếu bỏ qua một bước kiểm tra</td>
+<td>Chậm trên một tháng, phải sửa HSMT, kiến nghị có cơ sở</td>
+</tr>
+<tr class="odd">
+<td>Thấp</td>
+<td>Chỉ xảy ra khi nhiều bước cùng hỏng</td>
+<td>Sửa được ngay trong khâu</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Bước 4. Xếp mức kiểm soát.</strong> <em>Mức 1</em> (K và H đều Cao, hoặc H Cao có yếu tố hình sự): nêu tên ở mục Rủi ro chính của tờ trình <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>. Người phê duyệt hỏi trực tiếp về rủi ro này. <em>Mức 2</em> (một trong hai là Cao): tổ thẩm định hoặc Ban Pháp chế kiểm tra chéo. <em>Mức 3</em> (không có điểm Cao): kiểm bằng checklist của khâu (PL2).</p>
+<p><strong>Bước 5. Gán biện pháp, người theo dõi, mốc kiểm tra.</strong> Biện pháp là một việc làm được: một biểu mẫu, một bước kiểm tra, một người ký; <em>tăng cường kiểm tra</em> chưa phải biện pháp. Viết rủi ro thành câu <em>Vì…, nên…</em> để dễ gán biện pháp.</p>
+<p><strong>Bước 6. Ghi sổ theo <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.5</a></strong> (sáu cột như ví dụ dưới; mẫu đầy đủ ở PL1), đính kèm tờ trình KHLCNT. Cập nhật ở mỗi mốc. Rủi ro đã qua thì ghi ngày đóng, không xóa.</p>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Trích sổ rủi ro gói EPC-03 (kèm tờ trình KHLCNT trình ngày 22/01/2027)</strong></p>
+<div class="cuon"><table class="the-bang" style="width:100%;">
+<colgroup>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mã, khâu</th>
+<th>Rủi ro</th>
+<th>K × H; lý do</th>
+<th>Mức</th>
+<th>Biện pháp; người theo dõi; mốc kiểm tra</th>
+<th>Trạng thái</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R-01, Khâu 9</td>
+<td>Vì TB-01 chạy thử có tải ngày 28/6/2030, trước nghiệm thu bàn giao EPC-03 (01/9/2030), nên dây chuyền cần hơi khi nhà máy chưa bàn giao; hơi chậm thì nhà thầu TB-01 gửi khiếu nại (claim)</td>
+<td>Cao × Cao: xung đột có sẵn trong lịch; chạm hai hợp đồng</td>
+<td>1</td>
+<td>Yêu cầu của Chủ đầu tư (Employer’s Requirements, ER) ghi lượng, áp suất, ngày cấp hơi từ 01/4/2030; nồi hơi tạm dự phòng (4.2); thỏa thuận sử dụng tạm. Ban QLDA; phê duyệt HSMT</td>
+<td>☐ Mở</td>
+</tr>
+<tr class="even">
+<td>R-02, Khâu 3</td>
+<td>Vì công nghệ hẹp, nên tổng thầu chưa từng làm nhà máy điện có thu hồi nhiệt có thể lọt sơ tuyển</td>
+<td>Vừa × Cao: có vụ việc (VV-3)</td>
+<td>2</td>
+<td>Tiêu chí công nghệ ở sơ tuyển; xác minh tham chiếu (19.3). Tổ chuyên gia; danh sách ngắn</td>
+<td>☐ Mở</td>
+</tr>
+<tr class="odd">
+<td>R-03, Khâu 6–8</td>
+<td>Vì đánh giá hai túi dài, nên HSDT (đến hết 26/4/2028), bảo đảm dự thầu (đến hết 26/5/2028) có thể hết hiệu lực trước khi ký</td>
+<td>Vừa × Cao: mất phương án dự phòng</td>
+<td>2</td>
+<td>Lịch ngược (4.5); mốc nhắc <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>; Ban QLDA yêu cầu gia hạn (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> quy tắc 8). Phòng Mua sắm; mở túi tài chính</td>
+<td>☐ Mở</td>
+</tr>
+<tr class="even">
+<td>R-04, Khâu 3</td>
+<td>Vì Quy chế sửa đổi có hiệu lực từ 01/3/2027, nên HSMST (05/4/2027) có thể còn dẫn điều khoản cũ</td>
+<td>Vừa × Cao: sửa HSMST, chậm phát hành</td>
+<td>2</td>
+<td>Rà HSMST theo Quy chế sửa đổi (2.5). Ban Pháp chế; phê duyệt HSMST</td>
+<td>☐ Mở</td>
+</tr>
+</tbody>
+</table></div>
+<p>Điện chạy thử TB-01 lấy từ lưới khu công nghiệp (4.2); EPC-03 chỉ cấp hơi. Dùng hơi trước nghiệm thu bàn giao có rủi ro bị coi là đã nhận một phần công trình (19.7); <strong>khuyến nghị</strong> lập thỏa thuận sử dụng tạm bằng văn bản.</p>
+</div>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.5</a> kèm <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>; lưu mọi phiên bản, có ngày.</p>
+<p><strong>Thời hạn.</strong> <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Cập nhật ở mỗi mốc trình; từ Khâu 9, rà hằng quý.</p>
+<p><strong>Điểm kiểm soát.</strong> Tờ trình KHLCNT thiếu <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.5</a>, hoặc rủi ro Mức 1 không có tên ở mục Rủi ro chính của <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>, thì tổ thẩm định trả lại.</p>
+<p><strong>Rủi ro.</strong> Văn bản đã dẫn không đặt chế tài riêng cho việc thiếu sổ rủi ro; với TCT Alpha, đó là trái Điều 22 Quy chế (giả định). Khi thiệt hại xảy ra, người ký tờ trình khó chứng minh đã cân nhắc rủi ro (22.7). Không chấm <em>Thấp</em> cho rủi ro hình sự vì nghĩ <em>ở đây không ai làm vậy</em>.</p>
+<p><strong>Đầu ra.</strong> <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.5</a> đủ 12 khâu, rủi ro riêng của gói; mỗi dòng có lý do chấm, biện pháp, người theo dõi.</p>
+<hr/>
+<h2 id="s20-2">20.2. Hai mươi bốn sai sót thường gặp: tra nhanh và mở mục phân tích<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<p><strong>Việc cần làm.</strong> Tự kiểm 24 sai sót trước mỗi tờ trình, ghi bằng chứng, sửa xong mới trình.</p>
+<p><strong>Căn cứ.</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Nội dung</th>
+<th>Đến hết 28/02/2027</th>
+<th>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hành vi bị cấm</td>
+<td>Điều 16 Luật Đấu thầu, tên điều: “Các hành vi bị cấm trong hoạt động đấu thầu” (xem 3.5)</td>
+<td>Theo thông tin đang được công bố, quy định về hành vi bị cấm được sửa đổi; chưa thể kết luận cho đến khi có toàn văn chính thức.</td>
+</tr>
+<tr class="even">
+<td>Cấm tham gia hoạt động đấu thầu</td>
+<td>Khoản 2 Điều 87 Luật Đấu thầu: tổ chức, cá nhân thực hiện hành vi bị cấm “… còn bị cấm tham gia hoạt động đấu thầu …” từ 6 tháng đến 5 năm, tùy mức độ vi phạm</td>
+<td>Theo thông tin đang được công bố, khung cấm từ 6 tháng đến 5 năm được giữ, có thêm công khai thông tin vi phạm, đánh giá uy tín; kiểm tra lại khi có toàn văn chính thức.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 8 Quy chế TCT Alpha (giả định) chọn áp dụng Điều 16 Luật Đấu thầu (Phụ lục 1 của Quy chế; xem 2.2.3). Vì vậy Điều 16 ràng buộc ba gói như quy định nội bộ. Từ 01/3/2027, căn cứ trực tiếp là Điều 8 Quy chế sửa đổi; phần chọn áp dụng sau mốc này: xem 2.10.7, Vấn đề 1. Điều 38 lấy Điều 87 Luật Đấu thầu làm tham chiếu cho kỷ luật. Điều 37 quy định kiểm tra nội bộ. Căn cứ từng sai sót: mục ở dòng <em>Xem</em>.</p>
+<p><strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Với gói thuộc phạm vi Luật Đấu thầu, Điều 16 và Điều 87 là quy định bắt buộc đến hết 28/02/2027 (xem 2.3).</p>
+<p><strong>Người chịu trách nhiệm.</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Người làm</th>
+<th>Người kiểm tra</th>
+<th>Người phê duyệt</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tự kiểm sai sót của khâu sắp trình</td>
+<td>Cán bộ phụ trách gói</td>
+<td>Trưởng phòng Mua sắm</td>
+<td>Người phê duyệt tờ trình (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>)</td>
+</tr>
+<tr class="even">
+<td>Kiểm tra chéo trước khi ký báo cáo thẩm định</td>
+<td>Tổ thẩm định</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>Rà sai sót rủi ro pháp lý cao (SS-02, 07, 08, 18, 23, 24)</td>
+<td>Ban Pháp chế</td>
+<td>–</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Trình tự.</strong></p>
+<p><strong>Bước 1.</strong> Xác định khâu sắp trình; tra cột <em>Sai sót</em> của ma trận ở 20.1.</p>
+<p><strong>Bước 2.</strong> Đọc mục ngắn của khâu đó và khâu liền trước trong Bảng tra dưới đây. Lỗi khâu trước hay lộ ở khâu sau: giá gói thầu thiếu căn cứ (SS-05) lộ ra ở Khâu 6, khi giá dự thầu vượt giá gói thầu.</p>
+<p><strong>Bước 3.</strong> Trả lời <em>có</em>, <em>không</em> hoặc <em>không chắc</em> cho từng sai sót, kèm bằng chứng: trang tờ trình, dòng biểu mẫu.</p>
+<p><strong>Bước 4.</strong> Trả lời <em>có</em> hoặc <em>không chắc</em> thì mở mục ở dòng <em>Xem</em>, làm theo trình tự ở đó, sửa xong mới trình. Sai sót đi thành chuỗi: SS-16 dẫn tới SS-19; SS-03 có thể thành SS-21; SS-18 hay đi cùng SS-20. Thấy một, tìm tiếp.</p>
+<p><strong>Bước 5.</strong> Đính kèm bảng tự kiểm một trang theo khuôn năm cột ở ví dụ dưới (sai sót; trả lời; bằng chứng; việc đã sửa; người kiểm chéo). Tổ thẩm định kiểm chéo dòng đã sửa. Lỗi mới thì ghi vào sổ rủi ro (20.1).</p>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Tự kiểm HSMT gói TB-01 trước khi trình thẩm định</strong></p>
+<p>HSMT TB-01 dự kiến phát hành ngày 22/3/2027. Cán bộ phụ trách gói tự kiểm Khâu 2, Khâu 3 và SS-15 (HSMT đặt sẵn yêu cầu bảo đảm dự thầu). Các dòng đáng chú ý:</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Sai sót</th>
+<th>Trả lời</th>
+<th>Bằng chứng</th>
+<th>Việc đã sửa</th>
+<th>Người kiểm chéo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>SS-05</td>
+<td>Không</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1nJVhWWquClHWVugFlxgdGs453cRZVsCY/view" target="_blank">BM-06</a>: báo giá có ngày; tỷ giá Ngân hàng TMCP Zeta ngày 15/01/2027; chứng thư Công ty Thẩm định giá Altair ngày 20/12/2026</td>
+<td>–</td>
+<td>Tổ thẩm định</td>
+</tr>
+<tr class="even">
+<td>SS-07</td>
+<td>Có</td>
+<td>Hai dòng yêu cầu kỹ thuật ghi model bộ điều khiển</td>
+<td>Viết lại theo hiệu năng; dòng còn tham chiếu thì thêm <em>hoặc tương đương</em>, lập <a class="bm" href="https://drive.google.com/file/d/1MkoR4y2kjbX39CfobgxAwIqyXk9DHpQV/view" target="_blank">BM-09</a></td>
+<td>Tổ thẩm định</td>
+</tr>
+<tr class="odd">
+<td>SS-08</td>
+<td>Có</td>
+<td>Đòi giấy ủy quyền bán hàng của nhà sản xuất (MAF) cả cho thiết bị thí nghiệm thông dụng</td>
+<td>Chỉ giữ cho thiết bị công nghệ chính</td>
+<td>Ban Pháp chế</td>
+</tr>
+<tr class="even">
+<td>SS-15</td>
+<td>Không</td>
+<td>Bảo đảm dự thầu 40 tỷ đồng, hiệu lực ghi ngày cụ thể: đến hết 20/12/2027</td>
+<td>–</td>
+<td>Tổ thẩm định</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<p><strong>Bảng tra 24 sai sót</strong></p>
+<p>Đây là bảng tra: dòng <em>Xem</em> trỏ tới mục phân tích đầy đủ. Dòng <em>Ví dụ</em> dẫn báo chí, trả lời của cơ quan quản lý (tham khảo) hoặc vụ việc (Chương 21): thực tiễn, không phải quy phạm.</p>
+<p><strong>Nhóm 1. Kế hoạch lựa chọn nhà thầu (Khâu 1)</strong></p>
+<p><strong>SS-01. Không lập hoặc không phê duyệt KHLCNT trước khi tổ chức lựa chọn</strong></p>
+<ul>
+<li><em>Mô tả.</em> Phát hành HSMT, thuê tư vấn khi KHLCNT chưa được duyệt.</li>
+<li><em>Ví dụ.</em> Tin báo chí về kết quả kiểm toán của KTNN (tham khảo) nêu một số dự án không lập, phê duyệt KHLCNT.</li>
+<li><em>Hậu quả.</em> Kiểm toán có thể kiến nghị kiểm điểm trách nhiệm tập thể, cá nhân.</li>
+<li><em>Cách phòng.</em> Không có KHLCNT được duyệt thì không phát hành HSMT; dòng B12 của <a class="bm" href="https://drive.google.com/file/d/1AqVj8ByxtQ8KI-UYIC_iqvKrtoK4lmjn/view" target="_blank">BM-03</a>.</li>
+<li><em>Xem.</em> 4.6.</li>
+</ul>
+<p><strong>SS-02. Chia nhỏ gói để chỉ định thầu, hoặc gộp gói làm hạn chế nhà thầu</strong></p>
+<ul>
+<li><em>Mô tả.</em> Tách gói xuống dưới ngưỡng chỉ định thầu, ngưỡng thẩm quyền; hoặc gộp quá lớn vào EPC.</li>
+<li><em>Ví dụ.</em> Tin báo chí về kết quả kiểm toán của KTNN (tham khảo) nêu việc chia gói, chia giai đoạn để chỉ định thầu.</li>
+<li><em>Hậu quả.</em> Chia nhỏ để chỉ định thầu là hành vi bị cấm (điểm l khoản 6 Điều 16 Luật Đấu thầu), áp dụng cho TCT qua Điều 8 Quy chế (giả định).</li>
+<li><em>Cách phòng.</em> Lý do chia gói trong <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>; gói sát dưới ngưỡng nên có lý do kỹ thuật.</li>
+<li><em>Xem.</em> 4.2; chỉ định thầu ở 4.7.</li>
+</ul>
+<p><strong>SS-03. Xác định sai loại hợp đồng</strong></p>
+<ul>
+<li><em>Mô tả.</em> Trọn gói cho phần khối lượng chưa xác định; gói dài hạn không có cơ chế điều chỉnh giá.</li>
+<li><em>Ví dụ.</em> Tin báo chí về kết quả kiểm toán của KTNN (tham khảo) nêu hợp đồng trọn gói chưa phù hợp.</li>
+<li><em>Hậu quả.</em> Tranh chấp khối lượng; nhà thầu dừng thi công khi giá đầu vào tăng.</li>
+<li><em>Cách phòng.</em> Tách phần chưa chắc sang đơn giá. Điều 22 Quy chế TCT Alpha (giả định): gói trên 18 tháng mà chọn trọn gói thì tờ trình phân tích rủi ro trượt giá (xem 4.4).</li>
+<li><em>Xem.</em> 4.4.</li>
+</ul>
+<p><strong>SS-04. Lựa chọn nhà thầu chậm so với KHLCNT; đánh giá kéo dài</strong></p>
+<ul>
+<li><em>Mô tả.</em> Các bước vượt mốc đã duyệt; HSDT, bảo đảm dự thầu hết hiệu lực giữa chừng.</li>
+<li><em>Ví dụ.</em> Gói số 03 cầu Giải Phóng 9 (VV-7): đánh giá HSDT 103 ngày, vượt 60 ngày của KHLCNT. Hội đồng tư vấn đề nghị xử phạt bên mời thầu (Báo Đấu thầu, 28/02/2025).</li>
+<li><em>Hậu quả.</em> Phải xin nhà thầu gia hạn, có thể bị từ chối; mất phương án dự phòng.</li>
+<li><em>Cách phòng.</em> Lịch ngược có trần từng bước (<a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>); hiệu lực HSDT đủ cho cả thời gian giải quyết kiến nghị.</li>
+<li><em>Xem.</em> 4.5.</li>
+</ul>
+<p><strong>Nhóm 2. Giá gói thầu (Khâu 2)</strong></p>
+<p><strong>SS-05. Giá gói thầu thiếu căn cứ hoặc không nhất quán giữa KHLCNT và HSMT</strong></p>
+<ul>
+<li><em>Mô tả.</em> Báo giá không có ngày, nguồn tỷ giá; KHLCNT và HSMT tính khác nhau.</li>
+<li><em>Ví dụ.</em> Một câu hỏi của bạn đọc trên Báo Đấu thầu (17/6/2025, tham khảo): KHLCNT duyệt dự phòng 0%, HSMT tính 10%; giá dự thầu vẫn vượt giá gói thầu.</li>
+<li><em>Hậu quả.</em> Phải xử lý tình huống hoặc hủy thầu; giá bị <em>thổi</em> thì thất thoát.</li>
+<li><em>Cách phòng.</em> Mỗi dòng <a class="bm" href="https://drive.google.com/file/d/1nJVhWWquClHWVugFlxgdGs453cRZVsCY/view" target="_blank">BM-06</a> có căn cứ và ngày; rà nhất quán bằng <a class="bm" href="https://drive.google.com/file/d/16q4KYspqljM2Xe9QJLu1LqB2NbuvKcTO/view" target="_blank">BM-10</a>.</li>
+<li><em>Xem.</em> 5.2; dự phòng ở 5.6; hồ sơ giải trình ở 5.7.</li>
+</ul>
+<p><strong>Nhóm 3. HSMT và công khai thông tin (Khâu 3–4)</strong></p>
+<p><strong>SS-06. HSMT thiếu nội dung: tạm ứng, biểu mẫu, yêu cầu năng lực</strong></p>
+<ul>
+<li><em>Mô tả.</em> Không ghi mức, số lần tạm ứng; thiếu biểu mẫu; yêu cầu năng lực chung chung.</li>
+<li><em>Ví dụ.</em> Tin báo chí về kết quả kiểm toán của KTNN (tham khảo) nêu nhiều gói có các thiếu sót này.</li>
+<li><em>Hậu quả.</em> Không có căn cứ đánh giá; kiến nghị; tranh chấp khi thực hiện.</li>
+<li><em>Cách phòng.</em> Dùng khung mẫu chuẩn (6.1); rà bằng <a class="bm" href="https://drive.google.com/file/d/16q4KYspqljM2Xe9QJLu1LqB2NbuvKcTO/view" target="_blank">BM-10</a>.</li>
+<li><em>Xem.</em> 6.11.</li>
+</ul>
+<p><strong>SS-07. Nêu nhãn hiệu, hãng, model mà không kèm <em>hoặc tương đương</em></strong></p>
+<ul>
+<li><em>Mô tả.</em> Ghi đích danh hãng, model, catalô; không có nội hàm tương đương.</li>
+<li><em>Ví dụ.</em> Tin báo chí về kết quả kiểm toán của KTNN (tham khảo) nêu HSMT ghi chủng loại, hãng mà thiếu cụm <em>tương đương</em>.</li>
+<li><em>Hậu quả.</em> Với gói theo Luật Đấu thầu, đây là hành vi bị cấm (điểm i khoản 6 Điều 16). Điều 23 Quy chế TCT Alpha (giả định): HSMT không nêu nhãn hiệu, xuất xứ cụ thể. Buộc nêu để tham khảo thì kèm <em>hoặc tương đương</em> và nội hàm (mô hình điểm a, điểm c khoản 9 Điều 26 NĐ 214). Vi phạm thì HSMT có thể bị kiến nghị, sửa đổi hoặc hủy thầu.</li>
+<li><em>Cách phòng.</em> Thông số theo chức năng, hiệu năng (7.1); buộc tham chiếu thì ghi <em>hoặc tương đương</em> kèm <a class="bm" href="https://drive.google.com/file/d/1MkoR4y2kjbX39CfobgxAwIqyXk9DHpQV/view" target="_blank">BM-09</a>.</li>
+<li><em>Xem.</em> 7.2.</li>
+</ul>
+<p><strong>SS-08. Đưa tiêu chí hạn chế cạnh tranh</strong></p>
+<ul>
+<li><em>Mô tả.</em> Đòi giấy phép bán hàng, giấy ủy quyền cho hàng thông dụng; tiêu chí <em>may đo</em>.</li>
+<li><em>Ví dụ.</em> Mục Trao đổi nghiệp vụ của Báo Đấu thầu (20/3/2025, tham khảo) nêu các gói đòi giấy phép bán hàng cho hàng hóa thông dụng.</li>
+<li><em>Hậu quả.</em> HSMT có thể bị coi là hạn chế sự tham gia của nhà thầu (khoản 3 Điều 44 Luật Đấu thầu, chuẩn tham chiếu).</li>
+<li><em>Cách phòng.</em> Chỉ đòi MAF cho thiết bị đặc chủng, có lý do kỹ thuật.</li>
+<li><em>Xem.</em> 6.7.</li>
+</ul>
+<p><strong>SS-09. Yêu cầu kinh nghiệm, nhân sự, năng lực cao hơn nhu cầu gói thầu</strong></p>
+<ul>
+<li><em>Mô tả.</em> Số năm, số hợp đồng, quy mô cao hơn mức gói cần, không lý do.</li>
+<li><em>Ví dụ.</em> Hỏi đáp chính sách trên báo chí (tham khảo) có nêu tình huống này.</li>
+<li><em>Hậu quả.</em> Tiêu chí bị gạt khi đánh giá; kiến nghị.</li>
+<li><em>Cách phòng.</em> Mỗi tiêu chí có lý do định lượng trong <a class="bm" href="https://drive.google.com/file/d/1G1Qb4v7kKQ9c3CJnTTDNsOxLRlP7bx2j/view" target="_blank">BM-08</a>.</li>
+<li><em>Xem.</em> 6.5.</li>
+</ul>
+<p><strong>SS-10. Đòi hợp pháp hóa lãnh sự tài liệu nước ngoài ngay khi nộp thầu</strong></p>
+<ul>
+<li><em>Mô tả.</em> Loại HSDT vì giấy tờ nước ngoài chưa hợp pháp hóa lãnh sự khi đóng thầu.</li>
+<li><em>Ví dụ.</em> Bài phân tích trên Báo Đấu thầu (30/6/2026, tham khảo): HSMT thiết bị y tế loại nhà thầu vì chứng nhận CE chưa hợp pháp hóa lãnh sự.</li>
+<li><em>Hậu quả.</em> Loại oan; kiến nghị; giảm cạnh tranh.</li>
+<li><em>Cách phòng.</em> Nhận bản chụp kèm cam kết; hợp thức hóa trước khi ký hoặc giao hàng.</li>
+<li><em>Xem.</em> 6.6.</li>
+</ul>
+<p><strong>SS-11. Không đăng tải hoặc không công khai thông tin đấu thầu</strong></p>
+<ul>
+<li><em>Mô tả.</em> Không đăng thông báo mời thầu, sửa đổi, kết quả; mỗi gói đăng một kiểu.</li>
+<li><em>Ví dụ.</em> Tin báo chí về kết quả kiểm toán của KTNN (tham khảo) nêu một số nơi không đăng tải thông tin đấu thầu.</li>
+<li><em>Hậu quả.</em> Làm yếu cơ sở công khai, minh bạch của cơ chế tự quyết; nhà thầu nước ngoài không biết để dự thầu.</li>
+<li><em>Cách phòng.</em> Bảng kênh công khai ở Điều 9 Quy chế TCT Alpha (giả định); <a class="bm" href="https://drive.google.com/file/d/1VPvKKZm7_dtmWEvg3iW56mEJ7ExDN0_x/view" target="_blank">BM-12</a> có cột bằng chứng đăng.</li>
+<li><em>Xem.</em> 8.2; kênh công khai ở 2.5.4; công khai Quy chế từ 01/3/2027 ở 2.10.7, Vấn đề 3.</li>
+</ul>
+<p><strong>Nhóm 4. Đánh giá HSDT (Khâu 5–6)</strong></p>
+<p><strong>SS-12. Chấm <em>đạt</em> hàng hóa không đáp ứng HSMT</strong></p>
+<ul>
+<li><em>Mô tả.</em> Tin cột <em>Complied</em> của nhà thầu; để dòng <em>đạt có điều kiện</em> trôi vào báo cáo.</li>
+<li><em>Ví dụ.</em> VV-8: màn hình không đáp ứng hoàn toàn thông số nhưng tư vấn, thẩm định vẫn kết luận đạt; ngày 13/3/2025 kết quả không được công nhận (Báo Đấu thầu, 23/4/2025).</li>
+<li><em>Hậu quả.</em> Làm lại từ đầu; xử lý trách nhiệm tổ chuyên gia, tư vấn.</li>
+<li><em>Cách phòng.</em> Ma trận tuân thủ kỹ thuật (compliance matrix) <a class="bm" href="https://drive.google.com/file/d/1EmLQIhvbS36Bo5wDIR6iCDWYQc5VroY5/view" target="_blank">BM-17</a> có cột tài liệu chứng minh; thẩm định soát mọi dòng <em>có điều kiện</em>.</li>
+<li><em>Xem.</em> 11.5.</li>
+</ul>
+<p><strong>SS-13. Bóc tách hợp đồng tương tự sai; đánh giá lại vượt phạm vi</strong></p>
+<ul>
+<li><em>Mô tả.</em> Tính hợp đồng tương tự khác HSMT; làm rõ một điểm mà đánh giá lại cả hồ sơ.</li>
+<li><em>Ví dụ.</em> Gói số 03 cầu Giải Phóng 9 (VV-7): kiến nghị của nhà thầu được kết luận là đúng, có cơ sở (Báo Đấu thầu, 28/02/2025).</li>
+<li><em>Hậu quả.</em> Thuê tư vấn độc lập đánh giá lại; bên mời thầu hoàn 60 triệu đồng chi phí giải quyết kiến nghị. Hội đồng tư vấn đề nghị xem xét xử lý tổ chuyên gia.</li>
+<li><em>Cách phòng.</em> HSMT định nghĩa rõ <em>hợp đồng tương tự</em> (6.5); chỉ đánh giá phạm vi được yêu cầu.</li>
+<li><em>Xem.</em> 11.3.</li>
+</ul>
+<p><strong>SS-14. Làm rõ HSDT làm thay đổi bản chất</strong></p>
+<ul>
+<li><em>Mô tả.</em> Dùng văn bản làm rõ để nhà thầu đổi xuất xứ, thông số hoặc giá.</li>
+<li><em>Ví dụ.</em> Bộ Kế hoạch và Đầu tư (nay là Bộ Tài chính) trả lời về đổi xuất xứ sau làm rõ (Báo Đấu thầu, 24/3/2025, tham khảo). Không đổi nội dung cơ bản, không đổi giá. Trả lời theo văn bản lúc đó; chỉ dùng cho nguyên tắc.</li>
+<li><em>Hậu quả.</em> HSDT được đánh giá trên nội dung khác bản đã nộp; kiến nghị.</li>
+<li><em>Cách phòng.</em> <a class="bm" href="https://drive.google.com/file/d/1-uQcWemcp4Mp0wEkGpHSxwb8OUiFrzDx/view" target="_blank">BM-15</a> ghi giới hạn <em>không thay đổi giá, nội dung cơ bản</em>; phần trả lời vượt phạm vi không xem xét.</li>
+<li><em>Xem.</em> 11.4.</li>
+</ul>
+<p><strong>SS-15. Đánh giá sai bảo đảm dự thầu</strong></p>
+<ul>
+<li><em>Mô tả.</em> Chấm <em>đạt</em> thư thiếu giá trị, thời hạn, sai bên thụ hưởng; hoặc loại thư hợp lệ không xác minh.</li>
+<li><em>Ví dụ.</em> Liên danh đổi tỷ lệ, ký lại thỏa thuận sau ngày phát hành bảo lãnh; chủ đầu tư chấm <em>không đạt</em>. Bộ Tài chính (Báo Đấu thầu, 22/10/2026, 13/11/2026; tham khảo): việc đánh giá thuộc tổ chuyên gia, chủ đầu tư.</li>
+<li><em>Hậu quả.</em> Chấm sai thì mất công cụ giữ nhà thầu; loại sai thì bị kiến nghị.</li>
+<li><em>Cách phòng.</em> Đủ 10 điểm của <a class="bm" href="https://drive.google.com/file/d/1qDB-V6jnL476su-MTzBDwHztQT2a0szp/view" target="_blank">BM-16</a> Phần A; xác minh mọi thư của gói quốc tế với ngân hàng phát hành.</li>
+<li><em>Xem.</em> 10.2; ghi nhận tại buổi mở thầu ở 9.3.</li>
+</ul>
+<p><strong>SS-16. Bỏ qua HSDT có giá thấp bất thường, hoặc loại tự động theo ngưỡng %</strong></p>
+<ul>
+<li><em>Mô tả.</em> Không yêu cầu giải trình vì nghĩ <em>giá thấp có lợi</em>; hoặc loại mọi HSDT dưới ngưỡng cứng.</li>
+<li><em>Ví dụ.</em> Tin báo chí (tham khảo) nêu gói xây lắp có nhà thầu giảm giá sâu, trúng thầu rồi đòi điều chỉnh giá hoặc không ký.</li>
+<li><em>Hậu quả.</em> Nhà thầu không ký (SS-19), hoặc ký rồi chậm, đòi tăng giá.</li>
+<li><em>Cách phòng.</em> Yêu cầu giải trình bằng <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19</a> kèm phân tích đơn giá; chấp nhận thì có thể nâng bảo đảm thực hiện, tối đa 20% (Điều 28 Quy chế TCT Alpha, giả định).</li>
+<li><em>Xem.</em> 12.7.</li>
+</ul>
+<p><strong>Nhóm 5. Thương thảo, ký hợp đồng (Khâu 7–8)</strong></p>
+<p><strong>SS-17. Thương thảo nội dung đã chào đúng; đổi đơn giá, nhân sự chủ chốt</strong></p>
+<ul>
+<li><em>Mô tả.</em> Bàn lại điều đã chào đúng HSMT; ép <em>giảm thêm</em>, tức là đổi đơn giá.</li>
+<li><em>Ví dụ.</em> TH-46 (đổi xuất xứ khi thương thảo gói TB-01) và TH-47 (thay giám đốc dự án gói EPC-03) ở 13.1.</li>
+<li><em>Hậu quả.</em> Khoản 3 và điểm c khoản 4 Điều 45 NĐ 214 (chuẩn tham chiếu; Điều 29 Quy chế, giả định) không cho làm các việc này, trừ hai ngoại lệ. Đơn giá được đổi khi gói áp dụng phương pháp dựa trên kỹ thuật. Nhân sự chủ chốt được thay khi đánh giá kéo dài hoặc bất khả kháng, bằng người tương đương trở lên, không đổi giá.</li>
+<li><em>Cách phòng.</em> Danh mục vấn đề có cột <em>Giới hạn</em>, TGĐ duyệt trước; biên bản <a class="bm" href="https://drive.google.com/file/d/175uFPct5eOetFMZkuPYWMjjTSwMyhwvY/view" target="_blank">BM-24</a>.</li>
+<li><em>Xem.</em> 13.1.</li>
+</ul>
+<p><strong>SS-18. Ký hợp đồng khi chưa hoàn thành lựa chọn nhà thầu; hợp đồng sơ sài</strong></p>
+<ul>
+<li><em>Mô tả.</em> Ký, ký nháy, gửi thư trao thầu trước khi kết quả được duyệt; thiếu phụ lục.</li>
+<li><em>Ví dụ.</em> Nhiệt điện Thái Bình 2 (VV-2): tổng thầu EPC được giao khi chưa làm thủ tục lựa chọn nhà thầu. Hợp đồng chỉ 8 trang, thiếu điều kiện, phụ lục (Báo Đấu thầu, 25/12/2017, theo kết luận điều tra).</li>
+<li><em>Hậu quả.</em> Khi tranh chấp, nghĩa vụ tiến độ, chất lượng, phạt thiếu chỗ dựa.</li>
+<li><em>Cách phòng.</em> Chỉ trình ký khi có quyết định phê duyệt kết quả và <a class="bm" href="https://drive.google.com/file/d/16Exk0mvaXRvi_L_BuX0YkLr--SDb-JgD/view" target="_blank">BM-27</a> đủ dòng.</li>
+<li><em>Xem.</em> 14.1.</li>
+</ul>
+<p><strong>SS-19. Nhà thầu trúng thầu từ chối ký hoặc đòi điều chỉnh giá</strong></p>
+<ul>
+<li><em>Mô tả.</em> Nhà thầu viện cớ giá vật tư, tỷ giá tăng; chủ đầu tư thương lượng mãi.</li>
+<li><em>Ví dụ.</em> Tin báo chí ở SS-16 (tham khảo): nhà thầu trúng thầu đòi điều chỉnh giá hoặc không ký hợp đồng.</li>
+<li><em>Hậu quả.</em> Trong lúc thương lượng, HSDT, bảo đảm dự thầu của nhà thầu xếp thứ hai hết hiệu lực.</li>
+<li><em>Cách phòng.</em> HSMT ghi rõ thời hạn ký, hậu quả; giữ bảo đảm dự thầu còn hiệu lực đến khi có bảo đảm thực hiện hợp đồng; không đàm phán tăng giá.</li>
+<li><em>Xem.</em> 14.11.</li>
+</ul>
+<p><strong>Nhóm 6. Tạm ứng, quản lý hợp đồng, hậu kiểm (Khâu 9–11)</strong></p>
+<p><strong>SS-20. Tạm ứng lớn, không kiểm soát mục đích sử dụng</strong></p>
+<ul>
+<li><em>Mô tả.</em> Chuyển tạm ứng trước khi có bảo lãnh hợp lệ; không gắn đơn hàng thật.</li>
+<li><em>Ví dụ.</em> Thái Bình 2 (VV-2): tổng thầu được tạm ứng hơn 6,6 triệu USD và hơn 1.312 tỷ đồng. Hơn 1.115 tỷ đồng bị dùng sai mục đích (Tạp chí Tòa án, bài tổng hợp 10 vụ án lớn năm 2018).</li>
+<li><em>Hậu quả.</em> Tiền rời TCT mà không vào dự án. Khoản 3 Điều 118 NĐ 214 (chuẩn tham chiếu) nghiêm cấm tạm ứng mà không sử dụng hoặc sử dụng không đúng mục đích.</li>
+<li><em>Cách phòng.</em> Điều 34 Quy chế TCT Alpha (giả định): tạm ứng tối đa 10%, chỉ chuyển sau khi xác minh bảo lãnh tạm ứng; hậu kiểm bằng <a class="bm" href="https://drive.google.com/file/d/13__61DDaKEo5wIqpaDpPfcNK-EaW0ZiO/view" target="_blank">BM-36</a>.</li>
+<li><em>Xem.</em> 10.4; dòng tiền ở 15.3.</li>
+</ul>
+<p><strong>SS-21. Chậm xử lý khi tổng thầu EPC nước ngoài dừng thi công; tự phá cơ chế trọn gói</strong></p>
+<ul>
+<li><em>Mô tả.</em> Chủ đầu tư chờ, rồi giao việc cho nhà thầu phụ khác theo đơn giá.</li>
+<li><em>Ví dụ.</em> TISCO giai đoạn 2 (VV-1), theo cáo trạng (Doanh nhân – Báo Pháp luật Việt Nam, 07/02/2021): tháng 8/2008 tổng thầu dừng thi công, đòi tăng 137,3 triệu USD. Năm 2009, nhà thầu phụ trong nước được giao một phần việc theo đơn giá, không thẩm định năng lực.</li>
+<li><em>Hậu quả.</em> Tổng thầu có cớ thoái trách nhiệm trọn gói; thiệt hại hơn 830 tỷ đồng (SGGP, 20/4/2021).</li>
+<li><em>Cách phòng.</em> Chạy kịch bản <a class="bm" href="https://drive.google.com/file/d/1BAJM0cYXxLPnBrCXfeXavZAngVbQxUoY/view" target="_blank">BM-35</a> từ dấu hiệu đầu tiên; thay nhà thầu phụ thì nên đánh giá tác động đến trách nhiệm tổng thầu (15.4).</li>
+<li><em>Xem.</em> 15.9; bài học EPC ở 19.8.</li>
+</ul>
+<p><strong>SS-22. Điều khoản EPC bất lợi; nhận bàn giao khi thông số chưa đạt</strong></p>
+<ul>
+<li><em>Mô tả.</em> Thiếu bảng thông số bảo đảm, mức từ chối, bồi thường do chậm trễ ấn định sẵn.</li>
+<li><em>Ví dụ.</em> Đạm Ninh Bình (VV-4): tổng thầu chậm 420 ngày, chưa thống nhất mức phạt. Chủ đầu tư nhận bàn giao khi thông số chưa đạt (Báo Đấu thầu, 17/01/2017, dẫn kết luận thanh tra của Bộ Công Thương).</li>
+<li><em>Hậu quả.</em> Không đòi được thiệt hại; quyết toán treo nhiều năm.</li>
+<li><em>Cách phòng.</em> HSMT có thông số bảo đảm, mức từ chối, bảng bồi thường, trần (19.4). Điều 34 Quy chế TCT Alpha (giả định): không nhận bàn giao khi thông số dưới mức từ chối. Nhận khi chưa đạt mức bảo đảm thì cần khoản bồi thường đã xác định và quyết định theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 19 (gói từ 1.000 tỷ đồng: HĐTV).</li>
+<li><em>Xem.</em> 19.4; nghiệm thu bàn giao ở 19.7.</li>
+</ul>
+<p><strong>SS-23. Chỉ định hoặc chọn tổng thầu EPC thiếu năng lực, kinh nghiệm</strong></p>
+<ul>
+<li><em>Mô tả.</em> Chọn tổng thầu chưa từng làm công nghệ đó, không đánh giá độc lập.</li>
+<li><em>Ví dụ.</em> Ethanol Phú Thọ (VV-3): liên danh tổng thầu chưa có kinh nghiệm dự án ethanol vẫn được giao; dự án dừng từ tháng 3/2013 (VietnamPlus, 15/3/2021).</li>
+<li><em>Hậu quả.</em> Công trình bỏ dở; vụ việc đã được xét xử (Chương 21).</li>
+<li><em>Cách phòng.</em> <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Dù được chỉ định thầu, vẫn nên đánh giá năng lực độc lập, có xác minh thực tế.</li>
+<li><em>Xem.</em> 19.3.</li>
+</ul>
+<p><strong>SS-24. Phát hiện vi phạm sau khi đã ký hợp đồng</strong></p>
+<ul>
+<li><em>Mô tả.</em> Sai trong lựa chọn lộ ra khi hợp đồng đang thực hiện; không có quy trình xử lý.</li>
+<li><em>Ví dụ.</em> VICEM, gói thầu số 19 (VV-18): sơ thẩm ngày 03/02/2026, cựu TGĐ bị xử cả tội vi phạm quy định về đấu thầu; thiệt hại hơn 381 tỷ đồng (Nhân Dân, 03/02/2026). Phúc thẩm ngày 02/6/2026 (Tòa Phúc thẩm TAND tối cao tại Hà Nội) giảm án cựu TGĐ còn 13 năm (Báo Đầu tư, 02/6/2026).</li>
+<li><em>Hậu quả.</em> Khoản 20, khoản 21 Điều 140 NĐ 214 (chuẩn tham chiếu) quy định xử lý khi phát hiện vi phạm lúc thực hiện hợp đồng. Theo bản đăng tải của NĐ 349, khoản 20, 21 Điều 140 không bị sửa; cần soát Công báo số 517.</li>
+<li><em>Cách phòng.</em> Hậu kiểm trước thanh toán đợt 1 (<a class="bm" href="https://drive.google.com/file/d/13__61DDaKEo5wIqpaDpPfcNK-EaW0ZiO/view" target="_blank">BM-36</a>). Phát hiện thì xác định lỗi do nhà thầu hay do bên mình (22.8, Bước 3), xử lý bằng tờ trình <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>.</li>
+<li><em>Xem.</em> 22.8 (Bước 4); thủ tục hợp đồng ở 15.13.</li>
+</ul>
+<div class="hop saisot">
+<div class="hop-nhan">
+Sai sót thường gặp
+</div>
+<p><strong>Sai sót thường gặp khi dùng danh sách này</strong></p>
+<ul>
+<li><strong>Đánh dấu <em>không có</em> mà không ghi bằng chứng.</strong> Tổ thẩm định không kiểm chéo được. Cách phòng: Bước 3.</li>
+<li><strong>Chỉ đọc mục ngắn, không mở mục phân tích.</strong> Mục ngắn giúp nhận ra lỗi, chưa đủ để sửa. Cách phòng: Bước 4.</li>
+</ul>
+</div>
+<div class="hop tinhhuong">
+<div class="hop-nhan">
+Tình huống
+</div>
+<p><strong>Tình huống thực hành. <em>Ký trước, duyệt sau</em> để kịp tiến độ gói EPC-03</strong></p>
+<p><strong>Câu hỏi.</strong> Tờ trình phê duyệt kết quả gói EPC-03 đang chờ HĐTV họp. Ban QLDA đề nghị ký trước <em>hợp đồng nguyên tắc</em> với Liên danh Theta – Tau (xếp thứ nhất), chuyển trước một phần tạm ứng để kịp đặt hàng tua-bin. Có nên soạn không?</p>
+<p><strong>Phân tích.</strong></p>
+<ul>
+<li>Đề nghị chạm SS-18 (ký trước kết quả), SS-20 (tạm ứng khi chưa có bảo lãnh); gốc rễ là tiến độ hụt (SS-04).</li>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> HĐTV phê duyệt kết quả gói EPC-03 (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>). Điều 30 Quy chế TCT Alpha (giả định) có thời gian chờ sau phê duyệt, kéo dài khi có kiến nghị (13.4). Điều 33 quy định ký hợp đồng; Điều 34 chỉ cho tạm ứng sau khi xác minh bảo lãnh. Chưa có quyết định phê duyệt thì không có căn cứ ký.</li>
+<li>Hiệu lực chưa ép: HSDT còn đến hết 26/4/2028, ngày ký dự kiến 15/02/2028.</li>
+</ul>
+<p><strong>Cách xử lý từng bước.</strong></p>
+<ol type="1">
+<li>Cán bộ phụ trách gói trả lời Ban QLDA bằng văn bản: không soạn hợp đồng nguyên tắc, không gửi thư cam kết trao thầu (14.1).</li>
+<li>Phòng Mua sắm đề xuất TGĐ xin lịch phê duyệt sớm nhất mà Điều lệ, Quy chế cho phép.</li>
+<li>Cán bộ phụ trách gói theo dõi hiệu lực HSDT, bảo đảm dự thầu (đến hết 26/5/2028); ghi rủi ro tiến độ vào sổ rủi ro (4.5, 10.2).</li>
+<li>Ban Pháp chế chuẩn bị sẵn bộ hợp đồng (<a class="bm" href="https://drive.google.com/file/d/16Exk0mvaXRvi_L_BuX0YkLr--SDb-JgD/view" target="_blank">BM-27</a>), mẫu bảo lãnh tạm ứng để ký ngay khi đủ điều kiện (10.4).</li>
+<li><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Ban Pháp chế nên soạn sẵn văn bản khởi động có giới hạn (phạm vi, trần chi phí), chỉ gửi sau quyết định phê duyệt. Gói sau nên ghi cơ chế đặt hàng sớm trong HSMT.</li>
+</ol>
+<p><strong>Căn cứ.</strong> Điều 30, Điều 33, Điều 34 Quy chế TCT Alpha (giả định); <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> (3.2); 13.4, 14.1, 10.4.</p>
+</div>
+<p><strong>Hồ sơ.</strong> Bảng tự kiểm năm cột (Bước 5); biểu mẫu ở dòng <em>Cách phòng</em>.</p>
+<p><strong>Thời hạn.</strong> <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Trước mỗi tờ trình và trước thanh toán đợt 1.</p>
+<p><strong>Điểm kiểm soát.</strong> Tổ thẩm định không ký báo cáo thẩm định khi bảng tự kiểm thiếu bằng chứng, hoặc dòng <em>có</em>, <em>không chắc</em> chưa được sửa.</p>
+<p><strong>Rủi ro.</strong> Dòng <em>Hậu quả</em> của từng sai sót; chế tài chung ở Căn cứ; trách nhiệm cá nhân ở Chương 22.</p>
+<p><strong>Đầu ra.</strong> Bảng tự kiểm có bằng chứng từng dòng; dòng <em>có</em>, <em>không chắc</em> đã sửa, có người kiểm chéo.</p>
+<hr/>
+<h2 id="s20-3">20.3. Kiểm toán, thanh tra hay soi gì (KTNN 2022–2023)<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<p><strong>Việc cần làm.</strong> Chuẩn bị hồ sơ, làm việc với đoàn kiểm toán, thanh tra qua một đầu mối. Đoàn đọc hồ sơ khi việc đã xong, có khi vài năm sau, và hỏi: quyết định có căn cứ, đúng thẩm quyền, có lưu vết không.</p>
+<p><strong>Căn cứ.</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Nội dung</th>
+<th>Đến hết 28/02/2027</th>
+<th>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Kiểm tra hoạt động đấu thầu</td>
+<td>Điều 86 Luật Đấu thầu quy định kiểm tra, giám sát hoạt động đấu thầu (giám sát: 20.4). Không có quy định riêng cho DNNN tự quyết</td>
+<td>Theo thông tin đang được công bố, luật mới có quy định về kiểm tra định kỳ, đột xuất; chưa thể kết luận cho đến khi có toàn văn chính thức.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 10 Quy chế TCT Alpha (giả định) quy định lưu trữ, bảo mật hồ sơ (danh mục <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>). Hồ sơ lưu tối thiểu 10 năm kể từ ngày thanh lý hợp đồng. Điều 37 quy định kiểm tra nội bộ; Điều 86 Luật Đấu thầu là chuẩn tham chiếu. Ban Pháp chế đối chiếu khoản 1 Điều 86 trước khi dẫn chi tiết.</p>
+<p>Bảng chín nhóm ở Bước 6 tổng hợp từ tin báo chí về kết quả kiểm toán của KTNN (tham khảo). Đó là thực tiễn, không phải quy phạm. Văn bản áp dụng cho việc kiểm tra và cho hành vi bị kiểm tra có thể khác nhau: xem 2.10.3, Khâu 11.</p>
+<p><strong>Người chịu trách nhiệm.</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Người làm</th>
+<th>Người kiểm tra</th>
+<th>Người phê duyệt</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Đầu mối làm việc với đoàn</td>
+<td>Theo phân công của TGĐ (thường là Ban Kiểm toán nội bộ, Ban Pháp chế)</td>
+<td>Kiểm soát viên</td>
+<td>TGĐ (phân công)</td>
+</tr>
+<tr class="even">
+<td>Lập danh mục, cung cấp hồ sơ</td>
+<td>Phòng Mua sắm; Ban QLDA; bộ phận lưu trữ</td>
+<td>Đầu mối</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>Giải trình</td>
+<td>Người đã làm, người đã ký</td>
+<td>Ban Pháp chế</td>
+<td>TGĐ (văn bản gửi đoàn)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Trình tự.</strong></p>
+<p><strong>Bước 1. Xác định phạm vi:</strong> gói nào, giai đoạn nào, đoàn yêu cầu gì.</p>
+<p><strong>Bước 2. Lập danh mục hồ sơ</strong> theo <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a> và bảng dưới đây, có số trang.</p>
+<p><strong>Bước 3. Tự rà trước.</strong> Thiếu thì bổ sung, ghi ngày và lý do. <strong>Không sửa, không làm lại tài liệu gốc</strong>: sai sót thủ tục sẽ thành vấn đề trung thực của hồ sơ.</p>
+<p><strong>Bước 4. Giải trình bằng văn bản,</strong> có tài liệu kèm; người giải trình là người đã làm.</p>
+<p><strong>Bước 5. Giao hồ sơ qua một đầu mối,</strong> có sổ giao nhận (<a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43.2</a>).</p>
+<p><strong>Bước 6. Khắc phục.</strong> Lỗi một gói thì sửa ở gói. Lỗi lặp ở nhiều gói thì trình sửa Quy chế, cập nhật ma trận mặc định (20.1).</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Nhóm KTNN đã nêu</th>
+<th>Sai sót</th>
+<th>Hồ sơ nên có sẵn</th>
+<th>Mục</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Không lập, phê duyệt KHLCNT</td>
+<td>SS-01</td>
+<td>Quyết định phê duyệt KHLCNT có ngày trước ngày phát hành HSMT</td>
+<td>4.6</td>
+</tr>
+<tr class="even">
+<td>Chia gói, chia giai đoạn để chỉ định thầu</td>
+<td>SS-02</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a> có lý do chia gói</td>
+<td>4.2</td>
+</tr>
+<tr class="odd">
+<td>Trọn gói chưa phù hợp; hợp đồng thiếu nội dung chủ yếu</td>
+<td>SS-03, SS-18</td>
+<td>Phân tích chọn loại hợp đồng; <a class="bm" href="https://drive.google.com/file/d/16Exk0mvaXRvi_L_BuX0YkLr--SDb-JgD/view" target="_blank">BM-27</a></td>
+<td>4.4, 14.2</td>
+</tr>
+<tr class="even">
+<td>Chậm lựa chọn so với kế hoạch</td>
+<td>SS-04</td>
+<td>Lịch ngược đã duyệt, lịch thực tế, lý do chậm</td>
+<td>4.5</td>
+</tr>
+<tr class="odd">
+<td>Tiên lượng, giá gói thầu thiếu căn cứ</td>
+<td>SS-05</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1nJVhWWquClHWVugFlxgdGs453cRZVsCY/view" target="_blank">BM-06</a> với báo giá có ngày, nguồn tỷ giá</td>
+<td>5.7</td>
+</tr>
+<tr class="even">
+<td>HSMT thiếu tạm ứng, biểu mẫu, yêu cầu năng lực</td>
+<td>SS-06</td>
+<td><a class="bm" href="https://drive.google.com/file/d/16q4KYspqljM2Xe9QJLu1LqB2NbuvKcTO/view" target="_blank">BM-10</a>; báo cáo thẩm định HSMT (<a class="bm" href="https://drive.google.com/file/d/1-_M-JlipKAOXFQ29efSAsNpQN8tHyywU/view" target="_blank">BM-11</a>)</td>
+<td>6.11</td>
+</tr>
+<tr class="odd">
+<td>Nêu chủng loại, hãng thiếu <em>tương đương</em></td>
+<td>SS-07</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1MkoR4y2kjbX39CfobgxAwIqyXk9DHpQV/view" target="_blank">BM-09</a></td>
+<td>7.2</td>
+</tr>
+<tr class="even">
+<td>Tiêu chí hạn chế nhà thầu</td>
+<td>SS-08, SS-09</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1G1Qb4v7kKQ9c3CJnTTDNsOxLRlP7bx2j/view" target="_blank">BM-08</a> có lý do định lượng; lý do đòi MAF</td>
+<td>6.5, 6.7</td>
+</tr>
+<tr class="odd">
+<td>Không đăng tải thông tin đấu thầu</td>
+<td>SS-11</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1VPvKKZm7_dtmWEvg3iW56mEJ7ExDN0_x/view" target="_blank">BM-12</a> có bằng chứng đăng</td>
+<td>8.2</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> TCT tự quyết nên chuẩn bị thêm hồ sơ áp khung, thẩm quyền: <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a>, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>, quyết định ban hành Quy chế (2.2, 3.2).</p>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Ban Kiểm toán nội bộ rà thử hồ sơ gói TB-01</strong></p>
+<p>Tháng 10/2027, sau khi ký hợp đồng TB-01, Ban Kiểm toán nội bộ rà hồ sơ theo bảng chín nhóm. Một báo giá khảo sát nhận qua thư điện tử chỉ còn bản in. Phòng Mua sắm không làm lại báo giá mà xin hãng thư xác nhận ngày gửi, đính kèm, ghi ngày bổ sung và lý do (5.7).</p>
+</div>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a> (15.14); sổ giao nhận <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43.2</a>; văn bản giải trình; kế hoạch khắc phục.</p>
+<p><strong>Thời hạn.</strong> Theo yêu cầu của đoàn; lưu hồ sơ tối thiểu 10 năm kể từ ngày thanh lý (Điều 10 Quy chế, giả định). <strong>Khuyến nghị thực hành:</strong> rà bảng chín nhóm ngay sau ký hợp đồng.</p>
+<p><strong>Điểm kiểm soát.</strong> Mọi tài liệu giao đoàn qua sổ giao nhận; tài liệu bổ sung có ngày, lý do.</p>
+<p><strong>Rủi ro.</strong> Kiểm toán có thể kiến nghị kiểm điểm trách nhiệm tập thể, cá nhân (SS-01). Căn cứ không xuất trình được thì trên thực tế bị coi như không có (Chương 22). Người làm có thể đã chuyển công tác: lý do phải nằm trong tờ trình.</p>
+<p><strong>Đầu ra.</strong> <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a> có số trang; văn bản giải trình do người đã làm ký; kế hoạch khắc phục.</p>
+<hr/>
+<h2 id="s20-4">20.4. Dấu hiệu cảnh báo sớm (red flags) cho tổ thẩm định và Kiểm soát viên<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<p><strong>Việc cần làm.</strong> Rà dấu hiệu cảnh báo sớm (red flags) trước mỗi mốc phê duyệt; có dấu hiệu thì ghi, giữ, báo. Dấu hiệu là điều bất thường hay đi trước sai phạm, <strong>chưa phải bằng chứng</strong>.</p>
+<p><strong>Căn cứ.</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Nội dung</th>
+<th>Đến hết 28/02/2027</th>
+<th>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Giám sát hoạt động đấu thầu</td>
+<td>Điểm a khoản 3 Điều 86 Luật Đấu thầu: “Người có thẩm quyền, cơ quan quản lý nhà nước về đấu thầu thực hiện công tác giám sát hoạt động đấu thầu …”</td>
+<td>Theo thông tin đang được công bố, giám sát thường xuyên thực hiện trên HTMĐTQG (xem 2.7); chưa thể kết luận cho đến khi có toàn văn chính thức.</td>
+</tr>
+<tr class="even">
+<td>Nội dung giám sát</td>
+<td>Điều 132 NĐ 214 (có khoản được NĐ 349 sửa đổi theo bản đăng tải; soát Công báo số 517): nội dung giám sát có nhiều gói chỉ một nhà thầu tham dự, dấu hiệu chuyển nhượng thầu (2.7)</td>
+<td>Không thuộc Luật Đấu thầu. Tình trạng NĐ 214: xem 2.10.7, Vấn đề 2.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 8 Quy chế TCT Alpha (giả định): cam kết liêm chính, báo dấu hiệu trong 1 ngày làm việc (3.5). Điều 37: rà dấu hiệu trước mỗi mốc phê duyệt. Điều 38: chỉ đạo miệng được xác nhận bằng văn bản trong ngày.</p>
+<p><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Với gói TCT tự quyết, nội dung giám sát trên là chuẩn tham chiếu. Bảng ở Bước 1 rút từ vụ việc (Chương 21); dòng không có mã VV là dấu hiệu chung.</p>
+<p><strong>Người chịu trách nhiệm.</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Người làm</th>
+<th>Người nhận báo cáo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ghi nhận, báo dấu hiệu</td>
+<td>Thành viên tổ chuyên gia; cán bộ quản lý hợp đồng</td>
+<td>Tổ trưởng; Ban Pháp chế</td>
+</tr>
+<tr class="even">
+<td>Rà dấu hiệu trước khi ký báo cáo thẩm định</td>
+<td>Tổ thẩm định</td>
+<td>Người phê duyệt</td>
+</tr>
+<tr class="odd">
+<td>Rà dấu hiệu trước mỗi mốc phê duyệt</td>
+<td>Ban Kiểm toán nội bộ; Kiểm soát viên</td>
+<td>TGĐ; HĐTV</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Trình tự.</strong></p>
+<p><strong>Bước 1. Trước mỗi mốc phê duyệt, rà bảng dấu hiệu</strong> của khâu vừa xong.</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Khâu</th>
+<th>Dấu hiệu</th>
+<th>Nguồn</th>
+<th>Kiểm tra gì</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Tổng mức đầu tư, giá gói được điều chỉnh cho vừa ngưỡng thẩm quyền; gói sát dưới ngưỡng chỉ định thầu</td>
+<td>VV-15; SS-02</td>
+<td>So <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>; lý do kỹ thuật bằng văn bản</td>
+</tr>
+<tr class="even">
+<td>1</td>
+<td>Đề xuất giao đơn vị cùng tập đoàn chưa từng làm loại công trình này</td>
+<td>VV-2, VV-3</td>
+<td>Đánh giá năng lực độc lập (19.3)</td>
+</tr>
+<tr class="odd">
+<td>2</td>
+<td>Giá thẩm định cao bất thường so với giá quốc tế</td>
+<td>–</td>
+<td>Nguồn giá thứ ba (5.3)</td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td>Tiêu chí khớp đúng hồ sơ một nhà thầu; dự thảo HSMT lộ trước khi phát hành</td>
+<td>VV-12</td>
+<td>Nhật ký truy cập (3.7, 8.7)</td>
+</tr>
+<tr class="odd">
+<td>4–5</td>
+<td>Nhiều gói chỉ có một nhà thầu tham dự</td>
+<td>Nội dung giám sát (Điều 132 NĐ 214)</td>
+<td>Lý do các nhà thầu không nộp</td>
+</tr>
+<tr class="even">
+<td>5–6</td>
+<td>HSDT cấu trúc giống nhau; cùng địa chỉ IP; nhà thầu thua, thắng có quan hệ sở hữu</td>
+<td>–</td>
+<td>Quan hệ sở hữu (3.4); siêu dữ liệu tệp (người tạo, ngày tạo)</td>
+</tr>
+<tr class="odd">
+<td>6</td>
+<td>Năng lực không đạt vẫn chấm đạt; một nhà thầu trúng nhiều gói lặp lại</td>
+<td>VV-9; VV-16</td>
+<td>Nguồn độc lập; dữ liệu trúng thầu</td>
+</tr>
+<tr class="even">
+<td>8–9</td>
+<td>Chuyển nhượng thầu (3.5); nhà thầu thua làm nhà thầu phụ cho nhà thầu thắng; nhà thầu phụ được giao mà không thẩm định năng lực</td>
+<td>Nội dung giám sát (Điều 132 NĐ 214); VV-1</td>
+<td>Thủ tục thay nhà thầu phụ (15.4)</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>Tổng thầu dừng thi công, đòi tăng giá không có căn cứ hợp đồng</td>
+<td>VV-1</td>
+<td>Hồ sơ giải trình giá (12.7)</td>
+</tr>
+<tr class="even">
+<td>9</td>
+<td>Ép tạm ứng, tạm ứng khi chưa được duyệt; thanh toán vượt tỷ lệ; <em>nhận hàng trước, hợp thức hóa hồ sơ sau</em></td>
+<td>VV-2; VV-9</td>
+<td>Chứng từ từng đợt (<a class="bm" href="https://drive.google.com/file/d/13__61DDaKEo5wIqpaDpPfcNK-EaW0ZiO/view" target="_blank">BM-36</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Bước 2. Có dấu hiệu thì ghi sự việc,</strong> không suy đoán, kết luận; giữ nguyên tài liệu, tin nhắn.</p>
+<p><strong>Bước 3. Báo bằng văn bản trong 1 ngày làm việc</strong> kể từ khi biết (Điều 8 Quy chế, giả định; 3.5, Bước 4). Văn bản ghi ngày giờ, người phát hiện, sự việc, tài liệu kèm; không nhận xét động cơ. Gửi tổ trưởng, Ban Pháp chế; nghi cấp trên trực tiếp thì gửi Ban Kiểm toán nội bộ. <strong>Không</strong> tự điều tra, không gọi nhà thầu <em>hỏi cho rõ</em>.</p>
+<p><strong>Bước 4. Tiếp tục công việc theo HSMT, hợp đồng.</strong> Dấu hiệu không đổi tiêu chí đánh giá hay nghĩa vụ hợp đồng. Người có thẩm quyền quyết định bước xử lý (3.5, Bước 5).</p>
+<p><strong>Bước 5. Ghi kết quả rà vào tờ trình:</strong> <em>đã rà dấu hiệu cảnh báo; có/không; đã báo ngày …</em>.</p>
+<div class="hop tinhhuong">
+<div class="hop-nhan">
+Tình huống
+</div>
+<p><strong>Tình huống thực hành. Nhà thầu phụ <em>được giới thiệu</em> ở gói EPC-03</strong></p>
+<p><strong>Câu hỏi.</strong> Liên danh Theta – Tau (tổng thầu EPC-03) xin thay một nhà thầu phụ đã kê trong HSDT bằng một công ty trong nước. Cùng tuần, Giám đốc Ban QLDA kể có người cấp trên gọi điện giới thiệu đúng công ty này. Cán bộ quản lý hợp đồng làm gì?</p>
+<p><strong>Phân tích.</strong></p>
+<ul>
+<li>Hai dấu hiệu cùng lúc, chưa phải vi phạm. Ở TISCO (VV-1), theo cáo trạng, nhà thầu phụ trong nước được giao việc mà không thẩm định năng lực.</li>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Đề nghị vẫn đi qua thủ tục thay đổi, có đánh giá năng lực và tác động đến trách nhiệm tổng thầu (15.4). TGĐ chấp thuận (Điều 34 Quy chế TCT Alpha (giả định); <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 11).</li>
+</ul>
+<p><strong>Cách xử lý từng bước.</strong></p>
+<ol type="1">
+<li>Cán bộ quản lý hợp đồng ghi lại sự việc: ngày, người kể, nội dung; báo bằng văn bản cho Ban Pháp chế trong 1 ngày làm việc (3.5, Bước 4).</li>
+<li>Ban QLDA yêu cầu tổng thầu nộp hồ sơ năng lực, lý do thay, cam kết giữ nguyên trách nhiệm. Phòng Kỹ thuật – Công nghệ đánh giá theo tiêu chí đã dùng cho nhà thầu phụ cũ (19.3).</li>
+<li>Có chỉ đạo về chọn nhà thầu phụ thì Ban QLDA đề nghị người chỉ đạo xác nhận bằng văn bản trong ngày (Điều 38 Quy chế, giả định; 22.7).</li>
+<li>TGĐ quyết định chấp thuận hay không trên cơ sở hồ sơ thay đổi nhà thầu phụ (<a class="bm" href="https://drive.google.com/file/d/1fFyeAQcgyZ4vOfwlGRRtO2yGkIndjDBW/view" target="_blank">BM-37</a>).</li>
+</ol>
+<p><strong>Căn cứ.</strong> Điều 8, Điều 34, Điều 38 Quy chế TCT Alpha (giả định); <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>; 3.5, 15.4, 19.3, 22.7.</p>
+</div>
+<p><strong>Hồ sơ.</strong> Văn bản báo dấu hiệu; tài liệu, tin nhắn giữ nguyên.</p>
+<p><strong>Thời hạn.</strong> Báo dấu hiệu trong 1 ngày làm việc kể từ khi biết (Điều 8 Quy chế, giả định); rà trước mỗi mốc phê duyệt (Điều 37).</p>
+<p><strong>Điểm kiểm soát.</strong> Tờ trình không có dòng <em>đã rà dấu hiệu cảnh báo</em> thì người phê duyệt trả lại. Mọi chỉ đạo về nhà thầu, nhà thầu phụ cụ thể có văn bản.</p>
+<p><strong>Rủi ro.</strong> Tự điều tra, hỏi nhà thầu làm lộ thông tin, mất chứng cứ. Bỏ qua dấu hiệu thì người ký khó chứng minh đã cẩn trọng (22.7). Cảnh báo không kết luận hành vi cụ thể có tội; chỉ nói <em>dấu hiệu cần đánh giá</em> (2.10.6).</p>
+<p><strong>Đầu ra.</strong> Văn bản báo đúng hạn, đúng người nhận; tờ trình ghi kết quả rà.</p>
+<hr/>
+<h2 id="c20-m1">Không được nhầm<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<ul>
+<li>Không phải <em>sổ rủi ro là thủ tục pháp luật bắt buộc mọi gói</em> mà là yêu cầu của Điều 22 Quy chế TCT Alpha (giả định); thang chấm là khuyến nghị thực hành.</li>
+<li>Không phải <em>dấu hiệu cảnh báo là bằng chứng vi phạm</em> mà là lý do để ghi, giữ, báo; người có thẩm quyền quyết định bước xử lý.</li>
+<li>Không phải <em>ký hợp đồng nguyên tắc trước cho kịp tiến độ</em> mà là ký sau quyết định phê duyệt kết quả và thời gian chờ (Điều 30, 33 Quy chế, giả định).</li>
+<li>Không phải <em>hồ sơ thiếu thì làm lại cho đủ</em> mà là bổ sung có ghi ngày, lý do; giữ nguyên tài liệu gốc.</li>
+<li>Không phải <em>tin báo chí về kiểm toán là quy phạm</em> mà là thực tiễn tham khảo.</li>
+<li>Không phải <em>cột Từ 01/3/2027 là luật đã chắc chắn</em> mà là thông tin đang được công bố; chưa thể kết luận cho đến khi có toàn văn chính thức.</li>
+</ul>
+<h2 id="c20-m2">Việc phải làm ngay<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<ol type="1">
+<li>Cán bộ phụ trách gói – lập, chấm lại sổ rủi ro – cùng tờ trình KHLCNT – <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.5</a>.</li>
+<li>Tổ thẩm định – trả lại tờ trình thiếu sổ rủi ro hoặc thiếu tên rủi ro Mức 1 – khi nhận hồ sơ – <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>.</li>
+<li>Cán bộ phụ trách gói – tự kiểm sai sót, ghi bằng chứng – trước mỗi tờ trình – bảng tự kiểm năm cột.</li>
+<li>Ban Pháp chế – rà riêng SS-02, 07, 08, 18, 23, 24 – trước khi trình HSMT, kết quả, hợp đồng – <a class="bm" href="https://drive.google.com/file/d/16q4KYspqljM2Xe9QJLu1LqB2NbuvKcTO/view" target="_blank">BM-10</a>, <a class="bm" href="https://drive.google.com/file/d/16Exk0mvaXRvi_L_BuX0YkLr--SDb-JgD/view" target="_blank">BM-27</a>.</li>
+<li>Ban Kiểm toán nội bộ – rà hồ sơ theo bảng chín nhóm – ngay sau ký hợp đồng – <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>.</li>
+<li>Ban Kiểm toán nội bộ, Kiểm soát viên – rà bảng dấu hiệu, ghi kết quả vào tờ trình – trước mỗi mốc phê duyệt – <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>.</li>
+<li>Ban Pháp chế – soát Công báo số 517 cho Điều 132, khoản 20, 21 Điều 140 NĐ 214 – trước tờ trình đầu tiên dẫn các điều này – ghi kết quả vào PL5.</li>
+</ol>
+<h2 id="c20-m3">Checklist chương<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<div class="hop checklist">
+<div class="hop-nhan">
+Checklist
+</div>
+<p><strong>Checklist – Rủi ro, sai sót, hậu kiểm của một gói quốc tế</strong></p>
+<div class="ds-kiem">
+<p>☐ Sổ rủi ro <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.5</a> đủ 12 khâu, rủi ro riêng của gói; mỗi dòng có lý do chấm, biện pháp, người theo dõi.</p>
+<p>☐ Rủi ro Mức 1 được nêu tên trong tờ trình KHLCNT.</p>
+<p>☐ Mỗi tờ trình có bảng tự kiểm một trang, có bằng chứng từng dòng.</p>
+<p>☐ Mọi dòng <em>có</em>, <em>không chắc</em> đã xử lý theo mục ở dòng <em>Xem</em>.</p>
+<p>☐ Đã rà bảng chín nhóm (20.3) ngay sau ký hợp đồng; không tài liệu gốc nào bị sửa.</p>
+<p>☐ Bảng dấu hiệu được rà trước mỗi mốc phê duyệt; tờ trình ghi kết quả.</p>
+<p>☐ Dấu hiệu được báo bằng văn bản trong 1 ngày làm việc; không ai tự điều tra.</p>
+<p>☐ Mọi chỉ đạo về nhà thầu, nhà thầu phụ cụ thể có văn bản.</p>
+</div>
+</div>
+<h2 id="c20-m4">Dành cho lãnh đạo<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<div class="hop lanhdao">
+<div class="hop-nhan">
+Dành cho lãnh đạo
+</div>
+<ol type="1">
+<li><strong>Quyết định ở KHLCNT:</strong> chỉ duyệt khi có sổ rủi ro; hỏi rủi ro Mức 1 là gì, ai theo dõi.</li>
+<li><strong>Mọi tờ trình sau đó:</strong> đòi bảng tự kiểm sai sót có bằng chứng và dòng <em>đã rà dấu hiệu cảnh báo</em>.</li>
+<li><strong>Không cho phép</strong> <em>ký trước, duyệt sau</em>, chuyển tạm ứng trước bảo lãnh, chỉ đạo miệng về nhà thầu cụ thể.</li>
+<li><strong>Rủi ro lớn nhất:</strong> sai trong lựa chọn lộ ra sau ký (SS-24), khi tạm ứng đã chi.</li>
+<li><strong>Câu hỏi nên đặt:</strong> HSDT, bảo đảm dự thầu còn hiệu lực đến ngày nào so với ngày dự kiến phê duyệt?</li>
+<li><strong>Dấu hiệu bất thường:</strong> sổ rủi ro toàn <em>Thấp</em>; bảng tự kiểm toàn <em>không có</em>, thiếu bằng chứng.</li>
+</ol>
+</div>
+<h2 id="c20-m5">Tóm tắt 10 dòng<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<ol type="1">
+<li>Theo Điều 22 Quy chế TCT Alpha (giả định), sổ rủi ro đi cùng tờ trình KHLCNT (<a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.5</a>).</li>
+<li>Khuyến nghị chấm khả năng và hậu quả theo ba mức; rủi ro Mức 1 nêu tên trong tờ trình.</li>
+<li>Biện pháp là một việc làm được: một biểu mẫu, một bước kiểm tra, một người ký.</li>
+<li>24 sai sót là danh sách tự kiểm; mỗi sai sót ghi mục phân tích để sửa.</li>
+<li>Tự kiểm khâu sắp trình và khâu liền trước, vì lỗi khâu trước hay lộ ở khâu sau.</li>
+<li>Sai sót đi thành chuỗi: bỏ qua giá thấp bất thường dẫn tới không ký; ký sớm đi cùng tạm ứng sai.</li>
+<li>Kiểm toán hỏi căn cứ, thẩm quyền và vết hồ sơ.</li>
+<li>Hồ sơ thiếu thì bổ sung, ghi ngày và lý do; không sửa tài liệu gốc.</li>
+<li>Dấu hiệu cảnh báo chưa phải bằng chứng: ghi, giữ, báo trong 1 ngày làm việc.</li>
+<li>Luật Đấu thầu (sửa đổi) chưa có toàn văn chính thức; cột Từ 01/3/2027 chỉ là thông tin đang được công bố.</li>
+</ol>
+<h2 id="c20-m6">Tự kiểm tra<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<ol type="1">
+<li>Một rủi ro có khả năng <em>Vừa</em>, hậu quả <em>Cao</em>, không có yếu tố hình sự. Xếp mức kiểm soát nào, ai kiểm tra?</li>
+</ol>
+<div class="hop dapan">
+<div class="hop-nhan">
+Đáp án
+</div>
+<p>Mức 2, vì một trong hai điểm là Cao. Tổ thẩm định hoặc Ban Pháp chế kiểm tra chéo (20.1, Bước 4; <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05.5</a>).</p>
+</div>
+<ol start="2" type="1">
+<li>Đoàn kiểm toán sắp làm việc; một báo giá chỉ còn bản in. Có nên in lại báo giá từ hãng với ngày cũ không?</li>
+</ol>
+<div class="hop dapan">
+<div class="hop-nhan">
+Đáp án
+</div>
+<p>Không. Không làm lại tài liệu gốc; xin hãng thư xác nhận ngày gửi, đính kèm, ghi ngày bổ sung và lý do (20.3, Bước 3; ví dụ TB-01).</p>
+</div>
+<ol start="3" type="1">
+<li>Thành viên tổ chuyên gia thấy hai HSDT có cấu trúc giống hệt nhau. Có nên gọi hai nhà thầu hỏi cho rõ không?</li>
+</ol>
+<div class="hop dapan">
+<div class="hop-nhan">
+Đáp án
+</div>
+<p>Không. Ghi sự việc, giữ nguyên tài liệu, báo bằng văn bản trong 1 ngày làm việc cho tổ trưởng, Ban Pháp chế. Tiếp tục đánh giá theo HSMT (20.4, Bước 2–4; Điều 8 Quy chế, giả định).</p>
+</div>
+
+</main>
+<footer class="chan"><p>Hãng luật Capital - www.luatcapital.com - 0918762086 · info@luatcapital.com</p><p>Tác giả: ThS. LS Lê Văn Lên · v1.0 · Cập nhật văn bản đến ngày 28/11/2026</p></footer>
+</div>
+<nav class="duoi khong-doc" aria-label="Các mục của trang"><a href="#muc-luc">Mục lục</a><a href="#">Đầu trang</a></nav>
+<script>
+(function(){
+"use strict";
+var D=document,W=window,MOBI=D.documentElement.getAttribute('data-che-do')==='mobile';
+var SS=null;try{SS=W.speechSynthesis||null;}catch(e){SS=null;}
+var SEL='h1,h2,h3,h4,h5,h6,p,li,tr,summary,dt,dd,.hop-nhan,.doc-don,caption,blockquote,figcaption';
+var S={q:[],i:0,dang:false,tam:false,toc:1,giong:null,tok:0,el:null};
+function $(s,r){return (r||D).querySelector(s);}
+function $$(s,r){return [].slice.call((r||D).querySelectorAll(s));}
+function hien(el){return !!(el.offsetWidth||el.offsetHeight||el.getClientRects().length);}
+function thanhTren(){var t=$('#tts');var tb=$('.tabs');var h=0;if(t)h+=t.offsetHeight;if(tb&&hien(tb))h+=tb.offsetHeight;return h+8;}
+function cuonToi(el){try{var y=el.getBoundingClientRect().top+(W.pageYOffset||D.documentElement.scrollTop)-thanhTren();W.scrollTo(0,Math.max(0,y));}catch(e){}}
+function moRa(el){var sec=el.closest?el.closest('section.tab'):null;if(sec&&sec.hidden)chonTab(sec.id);for(var p=el;p;p=p.parentElement){if(p.tagName==='DETAILS')p.open=true;}}
+/* ---------- chữ để đọc ---------- */
+function chuRieng(el){var t='';(function di(n){for(var c=n.firstChild;c;c=c.nextSibling){if(c.nodeType===3){t+=c.nodeValue;}else if(c.nodeType===1){var tg=c.tagName;if(tg==='SCRIPT'||tg==='STYLE'||tg==='svg'||tg==='SVG'||tg==='BUTTON'||tg==='INPUT'||tg==='SELECT')continue;if(c.classList&&c.classList.contains('khong-doc'))continue;if(el.tagName!=='TR'&&c.matches&&c.matches(SEL))continue;if(tg==='TD'||tg==='TH'){t+=' ';di(c);t+='. ';continue;}if(tg==='BR'){t+=' ';continue;}di(c);}}})(el);return t;}
+function sach(t){t=t.replace(/[│┃┌┐└┘├┤┬┴┼─━═║╔╗╚╝|•▪►▶◆◇■□☐☒✓✔✗✘#*_~`^<>{}\[\]]/g,' ').replace(/[→⇒]/g,', ').replace(/[←↑↓]/g,' ');
+ t=t.replace(/\b([A-ZĐ]{1,6})-(\d)/g,'$1 $2').replace(/\s*\.\s*(\.\s*)+/g,'. ').replace(/\s+/g,' ').trim();return t;}
+function cat(t){var ra=[];var cau=t.match(/[^.!?;:]+[.!?;:]*\s*/g)||[t];var bo='';
+ function day(s){s=s.trim();if(!s)return;while(s.length>200){var k=s.lastIndexOf(', ',200);if(k<60)k=s.lastIndexOf(' ',200);if(k<60)k=200;ra.push(s.slice(0,k+1).trim());s=s.slice(k+1).trim();}if(s)ra.push(s);}
+ cau.forEach(function(c){if((bo+c).length<=200){bo+=c;}else{day(bo);bo=c;}});day(bo);return ra;}
+function khoi(goc,hienThoi){var ds=$$(SEL,goc);if(goc.matches&&goc.matches(SEL))ds.unshift(goc);
+ return ds.filter(function(el){if(el.closest('.khong-doc'))return false;if(el.tagName!=='TR'&&el.parentElement&&el.parentElement.closest('tr'))return false;if(hienThoi&&!hien(el))return false;return true;});}
+function hangDoi(ds){var q=[];ds.forEach(function(el){var t=sach(chuRieng(el));if(!/[0-9A-Za-zÀ-ỹ]/.test(t))return;cat(t).forEach(function(c){q.push({t:c,el:el});});});return q;}
+/* ---------- giọng ---------- */
+function chonGiong(){if(!SS)return;try{var vs=SS.getVoices()||[];var vi=vs.filter(function(v){return /^vi([-_]|$)/i.test(v.lang||'');});
+ vi.sort(function(a,b){function d(v){var n=v.name||'';return (/HoaiMy|NamMinh/i.test(n)?0:/Google/i.test(n)?1:/Natural|Online/i.test(n)?2:3);}return d(a)-d(b);});
+ S.giong=vi[0]||null;var tt=$('.tts-tt');if(tt)tt.textContent=S.giong?('Giọng: '+S.giong.name):'';var c=$('#tts-canh');if(c&&vs.length)c.hidden=!!S.giong;}catch(e){}}
+function danhDau(el){if(S.el&&S.el!==el)S.el.classList.remove('dang-doc');S.el=el;if(!el)return;el.classList.add('dang-doc');
+ try{var r=el.getBoundingClientRect();var tren=thanhTren();var duoi=MOBI?80:10;if(r.top<tren||r.bottom>W.innerHeight-duoi)cuonToi(el);}catch(e){}}
+function noi(){if(!S.dang||S.tam||!SS)return;if(S.i>=S.q.length){dung();return;}var m=S.q[S.i];danhDau(m.el);
+ var tok=++S.tok;try{var u=new SpeechSynthesisUtterance(m.t);u.lang='vi-VN';if(S.giong)u.voice=S.giong;u.rate=S.toc;
+ u.onend=function(){if(tok!==S.tok)return;S.i++;noi();};
+ u.onerror=function(ev){if(tok!==S.tok)return;if(ev&&(ev.error==='interrupted'||ev.error==='canceled'))return;S.i++;setTimeout(noi,50);};
+ SS.speak(u);}catch(e){S.i++;setTimeout(noi,50);}}
+function batDau(q){dung();if(!SS){var c=$('#tts-canh');if(c)c.hidden=false;return;}if(!q.length)return;S.q=q;S.i=0;S.dang=true;S.tam=false;try{SS.cancel();}catch(e){}setTimeout(noi,60);}
+function tamDung(){if(!S.dang)return;S.tam=true;S.tok++;try{SS.cancel();}catch(e){}}
+function tiep(){if(S.dang&&S.tam){S.tam=false;noi();}}
+function dung(){S.dang=false;S.tam=false;S.tok++;try{if(SS)SS.cancel();}catch(e){}danhDau(null);if(S.el)S.el.classList.remove('dang-doc');}
+function gocTrang(){var t=$('section.tab:not([hidden])');return t||$('main')||D.body;}
+function docTrang(tuViTri){var ds=khoi(gocTrang(),true);if(tuViTri){var tren=thanhTren();var k=0;for(var i=0;i<ds.length;i++){if(ds[i].getBoundingClientRect().bottom>tren){k=i;break;}}ds=ds.slice(k);}batDau(hangDoi(ds));}
+function docMuc(nut){var h=nut.closest('h1,h2,h3,h4,h5,h6');var dich=nut.getAttribute('data-doc');var goc;
+ if(dich){goc=D.getElementById(dich);}else if(!h){goc=nut.closest('details,article,section,.the,li')||nut.parentElement;}
+ if(h&&!dich){var cap=+h.tagName[1];var tat=khoi(gocTrang(),false);var i=tat.indexOf(h);var ra=[h];for(var j=i+1;j<tat.length;j++){var x=tat[j];if(/^H[1-6]$/.test(x.tagName)&&+x.tagName[1]<=cap)break;if(hien(x))ra.push(x);}batDau(hangDoi(ra));return;}
+ if(!goc)return;if(goc.tagName==='DETAILS')goc.open=true;moRa(goc);setTimeout(function(){batDau(hangDoi(khoi(goc,true)));},30);}
+/* ---------- tab (bản gộp) ---------- */
+function chonTab(id){$$('section.tab').forEach(function(s){s.hidden=(s.id!==id);});$$('.tabs button').forEach(function(b){b.setAttribute('aria-selected',b.getAttribute('data-tab')===id?'true':'false');});dung();W.scrollTo(0,0);}
+/* ---------- hỏi đáp theo khâu ---------- */
+function hoiKhau(nut){var k=nut.getAttribute('data-hoi-khau');var hop=D.getElementById('fk-'+k);if(!hop)return;
+ if(!hop.getAttribute('data-da')){var nguon=$$('#faq-kho .faq[data-khau="'+k+'"]');if(!nguon.length)nguon=$$('.ds-faq .faq[data-khau="'+k+'"]');
+  if(!nguon.length){hop.innerHTML='<p>Đang cập nhật.</p>';}nguon.forEach(function(f){var c=f.cloneNode(true);c.removeAttribute('id');c.open=false;$$('[id]',c).forEach(function(x){x.removeAttribute('id');});hop.appendChild(c);});hop.setAttribute('data-da','1');}
+ hop.hidden=!hop.hidden;nut.setAttribute('aria-expanded',hop.hidden?'false':'true');if(!hop.hidden)cuonToi(nut);}
+/* ---------- lọc, tìm ---------- */
+function boDau(s){return (s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();}
+function locKhoi(bl){var pv=D.getElementById(bl.getAttribute('data-pham-vi'))||D;var muc=$$(bl.getAttribute('data-muc'),pv);
+ var o=$('.loc-tim',bl);var tu=o?boDau(o.value).split(/\s+/).filter(Boolean):[];var dk={};
+ $$('select[data-truong]',bl).forEach(function(s){if(s.value)dk[s.getAttribute('data-truong')]=s.value;});var n=0;
+ muc.forEach(function(m){if(!m._i)m._i=boDau(m.textContent);var ok=true;
+  for(var k in dk){var v=(m.getAttribute('data-'+k)||'').split('|');if(v.indexOf(dk[k])<0){ok=false;break;}}
+  if(ok)for(var i=0;i<tu.length;i++){if(m._i.indexOf(tu[i])<0){ok=false;break;}}
+  m.classList.toggle('an',!ok);if(ok)n++;});
+ var dem=$('.loc-dem',bl);if(dem)dem.textContent='Đang hiện '+n+' / '+muc.length+' mục';
+ var r=$('.loc-rong',pv.parentElement||D);if(r)r.hidden=n>0;}
+function chuDe(bl){var s=$('select[data-truong=chude]',bl);if(!s)return;var pv=D.getElementById(bl.getAttribute('data-pham-vi'))||D;var muc=$$(bl.getAttribute('data-muc'),pv);
+ var sk=$('select[data-truong=khau]',bl);var k=sk?sk.value:'';var cu=s.value;var dem={};
+ muc.forEach(function(m){if(k&&(m.getAttribute('data-khau')||'').split('|').indexOf(k)<0)return;var c=m.getAttribute('data-chude');if(c)dem[c]=(dem[c]||0)+1;});
+ var ds=Object.keys(dem).sort(function(a,b){return a.localeCompare(b,'vi');});s.innerHTML='';var o0=D.createElement('option');o0.value='';o0.textContent='Tất cả chủ đề ('+ds.length+')';s.appendChild(o0);
+ ds.forEach(function(c){var o=D.createElement('option');o.value=c;o.textContent=c+' ('+dem[c]+')';if(c===cu)o.selected=true;s.appendChild(o);});}
+/* ---------- bảng: nhãn cột cho thẻ (điện thoại), gợi ý cuộn ---------- */
+function bang(){$$('table.the-bang').forEach(function(t){var th=$$('thead th',t).map(function(x){return x.textContent.trim();});
+ $$('tbody tr',t).forEach(function(tr){$$('td',tr).forEach(function(td,i){if(th[i])td.setAttribute('data-nhan',th[i]);});});});
+ $$('.cuon').forEach(function(c){var tran=c.scrollWidth>c.clientWidth+4;c.classList.toggle('tran',tran);
+  if(tran&&!(c.nextElementSibling&&c.nextElementSibling.classList.contains('cuon-goi-y'))){var p=D.createElement('p');p.className='cuon-goi-y khong-doc';p.textContent='Vuốt hoặc cuộn ngang để xem hết bảng →';c.parentNode.insertBefore(p,c.nextSibling);}});}
+/* ---------- sự kiện ---------- */
+D.addEventListener('click',function(ev){var t=ev.target;if(!t||!t.closest)return;var x;
+ if((x=t.closest('[data-tts]'))){ev.preventDefault();var l=x.getAttribute('data-tts');
+  if(l==='trang')docTrang(false);else if(l==='choi'){if(S.dang&&S.tam)tiep();else if(!S.dang)docTrang(true);}
+  else if(l==='tam')tamDung();else if(l==='tiep')tiep();else if(l==='dung')dung();return;}
+ if((x=t.closest('.doc'))){ev.preventDefault();ev.stopPropagation();docMuc(x);return;}
+ if((x=t.closest('[data-tab]'))){ev.preventDefault();chonTab(x.getAttribute('data-tab'));return;}
+ if((x=t.closest('[data-den-khau]'))){ev.preventDefault();var el=D.getElementById('khau-'+x.getAttribute('data-den-khau'));if(el){moRa(el);el.open=true;cuonToi(el);}return;}
+ if((x=t.closest('[data-hoi-khau]'))){ev.preventDefault();hoiKhau(x);return;}
+ if((x=t.closest('[data-mo-het]'))){ev.preventDefault();var mo=x.getAttribute('data-trang')!=='mo';$$(x.getAttribute('data-mo-het')).forEach(function(d){if(!d.classList.contains('an'))d.open=mo;});x.setAttribute('data-trang',mo?'mo':'dong');x.textContent=mo?'Thu gọn tất cả':'Mở tất cả';return;}
+ if((x=t.closest('[data-mo-muc]'))){ev.preventDefault();var m=D.getElementById(x.getAttribute('data-mo-muc'));if(m){moRa(m);if(m.tagName==='DETAILS')m.open=true;cuonToi(m);}return;}
+ if((x=t.closest('a[href^="#"]'))){var id=decodeURIComponent(x.getAttribute('href').slice(1));if(!id){ev.preventDefault();W.scrollTo(0,0);return;}var el2=D.getElementById(id);if(el2){ev.preventDefault();moRa(el2);cuonToi(el2);}return;}
+},false);
+D.addEventListener('keydown',function(ev){var t=ev.target;if((ev.key==='Enter'||ev.key===' ')&&t&&t.getAttribute&&t.getAttribute('data-den-khau')&&t.tagName!=='BUTTON'){ev.preventDefault();t.dispatchEvent(new MouseEvent('click',{bubbles:true}));}});
+function khoiDong(){
+ var r=$('#tts-toc');if(r){var o=$('#tts-toc-so');r.addEventListener('input',function(){S.toc=parseFloat(r.value)||1;if(o)o.textContent=S.toc.toFixed(1).replace('.',',');});}
+ if(!SS){var c=$('#tts-canh');if(c){c.hidden=false;}$$('[data-tts],.doc').forEach(function(b){b.disabled=true;});}
+ else{chonGiong();try{SS.addEventListener?SS.addEventListener('voiceschanged',chonGiong):(SS.onvoiceschanged=chonGiong);}catch(e){}
+  setTimeout(function(){chonGiong();var c=$('#tts-canh');if(c&&!S.giong)c.hidden=false;},1800);}
+ $$('.bo-loc').forEach(function(bl){chuDe(bl);var h=function(ev){if(ev&&ev.target&&ev.target.getAttribute('data-truong')==='khau')chuDe(bl);locKhoi(bl);};
+  $$('input,select',bl).forEach(function(i){i.addEventListener('input',h);i.addEventListener('change',h);});locKhoi(bl);});
+ bang();W.addEventListener('resize',function(){clearTimeout(W.__b);W.__b=setTimeout(bang,200);});
+ W.addEventListener('pagehide',dung);
+}
+if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',khoiDong);else khoiDong();
+})();
+</script>
+</body>
+</html>

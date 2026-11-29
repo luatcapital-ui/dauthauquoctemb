@@ -1,0 +1,2419 @@
+<!DOCTYPE html>
+<html lang="vi" data-che-do="mobile">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chương 12. Giá đánh giá: sửa lỗi, sai lệch, quy đổi tiền tệ, ưu đãi, giá thấp bất thường, giá vượt – Sổ tay công tác đấu thầu mua sắm quốc tế</title>
+<style>
+:root{--nau:#7a2e1f;--nau2:#5c2216;--nau-nhat:#f6ece8;--xam:#5f5f5f;--ke:#d3cbc3;--nen:#faf7f4;--chu:#1b1b1b}
+*{box-sizing:border-box}
+html{font-family:"Times New Roman",Times,"Liberation Serif","Noto Serif",serif;font-size:17px;line-height:1.55;color:var(--chu);background:#fff;-webkit-text-size-adjust:100%}
+body{margin:0}
+.khung{max-width:980px;margin:0 auto;padding:0 18px 32px}
+a{color:var(--nau);text-underline-offset:2px}a:visited{color:var(--nau2)}
+:focus-visible{outline:3px solid #b5651d;outline-offset:2px}
+button,input,select{font:inherit;color:inherit}
+h1{font-size:1.55rem;line-height:1.25;color:var(--nau);margin:.6em 0 .4em}
+h2{font-size:1.3rem;line-height:1.3;color:var(--nau);margin:1.3em 0 .5em}
+h3{font-size:1.12rem;line-height:1.3;margin:1.1em 0 .4em}
+h4{font-size:1.02rem;font-style:italic;margin:1em 0 .3em}
+h5,h6{font-size:1rem;margin:.8em 0 .3em}
+p{margin:0 0 .65em}
+ul,ol{margin:0 0 .7em;padding-left:1.4em}li{margin:0 0 .3em}
+.dau{border-bottom:3px solid var(--nau);padding:10px 0 6px;margin-bottom:6px}
+.dau .ten-sach{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--xam);margin:0}
+.dau h1{margin:.15em 0 .1em}
+.phu{color:var(--xam);font-size:.92rem}
+.nut{display:inline-flex;align-items:center;justify-content:center;gap:.35em;min-height:40px;padding:.3em .85em;border:1px solid var(--nau);background:#fff;color:var(--nau);border-radius:6px;cursor:pointer;text-decoration:none;line-height:1.2}
+.nut:hover{background:var(--nau-nhat)}.nut:visited{color:var(--nau)}
+.nut.dam{background:var(--nau);color:#fff}.nut.dam:hover{background:var(--nau2)}.nut.dam:visited{color:#fff}
+.doc{border:1px solid var(--ke);background:#fff;border-radius:50%;width:34px;height:34px;min-width:34px;cursor:pointer;font-size:15px;line-height:1;padding:0;vertical-align:middle;margin-left:.35em}
+.doc:hover{background:var(--nau-nhat);border-color:var(--nau)}
+.tts{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--ke);display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:6px 0}
+.tts button{min-height:38px;padding:.2em .7em;border:1px solid var(--nau);background:#fff;color:var(--nau);border-radius:6px;cursor:pointer}
+.tts button:hover{background:var(--nau-nhat)}
+.tts .tts-toc{display:flex;align-items:center;gap:6px;font-size:.92rem;color:var(--xam)}
+.tts input[type=range]{accent-color:#7a2e1f;width:110px}
+.tts .tts-tt{font-size:.85rem;color:var(--xam)}
+.tts-canh{background:#fbefd9;border:1px solid #d9b77a;border-radius:6px;padding:8px 12px;font-size:.92rem;margin:8px 0}
+.dang-doc{background:#fbe8c8 !important;box-shadow:0 0 0 3px #fbe8c8;border-radius:2px}
+.chan{border-top:2px solid var(--nau);margin-top:36px;padding:12px 0 18px;font-size:.9rem;color:#333;text-align:center}
+.chan p{margin:.2em 0}
+.ve-dau{position:fixed;right:14px;bottom:14px;z-index:15}
+.nhan{display:inline-block;font-size:.8rem;font-weight:bold;padding:.05em .5em;border-radius:4px;border:1px solid;line-height:1.5;white-space:nowrap}
+strong.nhan{font-size:.85em}
+.nhan-bb{background:#f6ddd6;color:#6b1f12;border-color:#e2b7ab}
+.nhan-nb{background:#ece7e0;color:#463c33;border-color:#cfc5b9}
+.nhan-kn{background:#e2eedb;color:#2d4c1e;border-color:#bcd3ae}
+.nhan-tl{background:#f0e1ec;color:#5b2749;border-color:#d9bcd0}
+.nhan-cl{background:#fce6cb;color:#6e3a00;border-color:#e9c493}
+.nhan-khac{background:#eee;color:#333;border-color:#ccc}
+.tt{display:inline-block;font-size:.78rem;padding:.05em .45em;border-radius:4px;background:#f3f1ee;color:#444;border:1px dashed #bdb5ac;white-space:nowrap}
+.cuon{overflow-x:auto;margin:.4em 0 1em;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.93rem;line-height:1.4}
+th,td{border:1px solid #b9b0a7;padding:5px 7px;vertical-align:top;text-align:left}
+th{background:#efe8e1}
+td p,th p{margin:0 0 .3em}
+.cuon-goi-y{display:none;font-size:.82rem;color:var(--xam);margin:.2em 0 0}
+.cuon.tran+.cuon-goi-y,.cuon.tran .cuon-goi-y{display:block}
+.hop{border:1px solid #d5cabf;border-left:4px solid var(--nau);background:var(--nen);padding:.6em .9em .2em;margin:.8em 0 1em;border-radius:3px}
+.hop>.hop-nhan{font-size:.78rem;font-weight:bold;letter-spacing:.06em;text-transform:uppercase;color:var(--nau);margin:0 0 .35em}
+.hop table{background:#fff}
+.mochuong{background:#f3ede7;border-left-color:#5c4033}.canhbao{border-left-color:#8b1e1e}
+.saisot{border-left-color:#8b1e1e}.lanhdao{background:#f5f0ea}
+.sodo{text-align:center}.sodo-nhom{border:1px solid #999;background:#fff;padding:.5em;margin:0 auto;max-width:640px}
+.sodo-mui{font-size:1.3rem}
+.ds-chu p,.ds-kiem p{margin:0 0 .35em;padding-left:1em}
+.bia{text-align:center;border:1px solid var(--ke);padding:1em;background:var(--nen)}
+details>summary{cursor:pointer}
+.the{border:1px solid var(--ke);border-radius:8px;padding:.7em 1em;margin:0 0 .9em;background:#fff}
+.the h3{margin-top:.1em}
+.meta{font-size:.9rem;color:var(--xam)}
+.tieu{font-weight:bold;color:var(--nau);margin:.6em 0 .2em}
+.bo-loc{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;background:var(--nen);border:1px solid var(--ke);border-radius:8px;padding:10px 12px;margin:10px 0 14px}
+.bo-loc label{display:flex;flex-direction:column;font-size:.85rem;color:var(--xam);gap:2px;flex:1 1 160px;min-width:140px}
+.bo-loc input,.bo-loc select{width:100%;min-height:40px;border:1px solid #b9b0a7;border-radius:6px;padding:4px 8px;background:#fff;font-size:1rem;max-width:100%}
+.bo-loc .loc-tim-o{flex:2 1 260px}
+.loc-dem{font-size:.9rem;color:var(--xam);flex-basis:100%}
+.an{display:none !important}
+.faq{border:1px solid var(--ke);border-radius:8px;margin:0 0 .6em;background:#fff}
+.faq>summary{padding:.55em .8em;list-style-position:inside}
+.faq[open]>summary{border-bottom:1px solid var(--ke);background:var(--nen);border-radius:8px 8px 0 0}
+.faq-ma{font-size:.78rem;color:var(--xam);margin-right:.3em}
+.faq-hoi{font-weight:bold}
+.the-tag{display:block;font-size:.8rem;color:var(--xam);margin-top:.15em}
+.faq-than{padding:.5em .9em .6em}
+.cc{list-style:none;padding:0}.cc li{border-left:3px solid var(--ke);padding:.15em .6em;margin:.3em 0}
+.cc-vb{font-weight:bold}.cc .nhan,.cc .tt{margin-left:.3em}
+.goi-y{font-size:.85rem;color:var(--xam)}
+.bm-ds a{margin-right:.5em}
+.khau{border:1px solid var(--ke);border-radius:8px;margin:0 0 .9em;background:#fff;scroll-margin-top:70px}
+.khau>summary{padding:.6em .9em;font-size:1.1rem;font-weight:bold;color:var(--nau)}
+.khau[open]>summary{border-bottom:1px solid var(--ke);background:var(--nen)}
+.khau-than{padding:.6em 1em .8em}
+.buoc>li{margin:0 0 .9em;padding-left:.2em}
+.buoc-viec{font-weight:bold;margin-bottom:.2em}
+dl.tt-buoc{display:grid;grid-template-columns:9.5em 1fr;gap:2px 10px;margin:.2em 0 .4em;font-size:.95rem}
+dl.tt-buoc dt{color:var(--xam);font-style:italic}dl.tt-buoc dd{margin:0}
+.sai{font-weight:bold;color:#8b1e1e}.dung{font-weight:bold;color:#2d4c1e}
+.ndn p{margin:0 0 .15em}.ndn{border-left:3px solid var(--ke);padding-left:.6em;margin:0 0 .6em}
+.faq-khau{margin:.6em 0 0;padding:.6em;border:1px dashed var(--ke);border-radius:8px;background:var(--nen)}
+.luoi-tab{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:.6em 0 1em}
+.chip-tab{display:block;border:1px solid var(--nau);border-radius:8px;padding:.6em .8em;background:#fff;color:var(--nau);font-weight:bold;text-align:left}
+.chip-tab small{display:block;font-weight:normal;color:var(--xam);font-size:.85rem}
+button.chip-tab{cursor:pointer;font:inherit;font-weight:bold;width:100%}
+button.chip-tab:hover{background:var(--nau-nhat)}
+.muc-luc ol,.muc-luc ul{padding-left:1.2em}.muc-luc li{margin:.15em 0}
+.muc-luc>summary{font-weight:bold;color:var(--nau);padding:.4em 0}
+.muc-luc{border:1px solid var(--ke);border-radius:8px;padding:.2em 1em .5em;background:var(--nen);margin:.6em 0 1em}
+.bao-cho{background:#f3f1ee;border:1px dashed #a9a097;border-radius:8px;padding:1em;text-align:center;color:#444}
+.ld-svg{width:100%;max-width:780px;height:auto;display:block;margin:0 auto}
+.ld-svg .nut-ld{cursor:pointer}.ld-svg .nut-ld:hover rect,.ld-svg .nut-ld:hover polygon,.ld-svg .nut-ld:focus rect,.ld-svg .nut-ld:focus polygon{fill:#f3ddd4}
+.ld-svg text{font-family:"Times New Roman",Times,"Liberation Serif",serif}
+.vu{scroll-margin-top:70px}
+.pdf-khung{width:100%;height:640px;border:1px solid var(--ke);border-radius:6px;background:#f3f1ee}
+.hang-nut{display:flex;flex-wrap:wrap;gap:8px;margin:.4em 0 .8em}
+.tabs{position:sticky;top:51px;z-index:19;background:#fff;display:flex;flex-wrap:wrap;gap:4px;border-bottom:2px solid var(--nau);padding:6px 0}
+.tabs button{border:1px solid var(--ke);background:#fff;border-radius:6px 6px 0 0;padding:.35em .8em;cursor:pointer;min-height:38px}
+.tabs button[aria-selected=true]{background:var(--nau);color:#fff;border-color:var(--nau)}
+.th>summary{padding:.6em .9em}
+.th .hoi-th{font-weight:bold}
+
+html{font-size:18px;line-height:1.6}
+body{padding-top:64px;padding-bottom:76px}
+.khung{padding:0 12px 24px;max-width:640px}
+h1{font-size:1.35rem}h2{font-size:1.18rem}h3{font-size:1.06rem}
+.nut{min-height:44px;min-width:44px;padding:.35em .9em}
+.doc{width:44px;height:44px;min-width:44px;font-size:18px}
+.tts{position:fixed;top:0;left:0;right:0;padding:8px 10px;gap:6px;flex-wrap:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.tts button{min-height:44px;min-width:48px;font-size:1.05rem;padding:0 .5em}
+.tts .tts-toc{flex:1;min-width:0}
+.tts input[type=range]{width:100%;min-width:60px;height:44px}
+.tts .tts-tt{display:none}
+.duoi{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:2px solid var(--nau);display:flex;box-shadow:0 -1px 4px rgba(0,0,0,.1)}
+.duoi a,.duoi button{flex:1;min-height:56px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:.8rem;line-height:1.15;color:var(--nau);text-decoration:none;border:0;border-right:1px solid var(--ke);background:#fff;padding:2px 3px;cursor:pointer}
+.duoi a:last-child,.duoi button:last-child{border-right:0}
+.ve-dau{display:none}
+.bo-loc{flex-direction:column;align-items:stretch}.bo-loc label{flex:0 0 auto;min-width:0}.bo-loc input,.bo-loc select{width:100%}
+main{overflow-wrap:break-word}.tts .tts-toc span{font-size:.8rem;white-space:nowrap}.bo-loc .loc-tim-o{flex:0 0 auto}
+.bo-loc input,.bo-loc select{min-height:48px}
+dl.tt-buoc{display:block}dl.tt-buoc dt{margin-top:.3em}
+table{font-size:.95rem}
+table.the-bang thead{display:none}
+table.the-bang,table.the-bang tbody,table.the-bang tr,table.the-bang td{display:block;width:100% !important}
+table.the-bang tr{border:1px solid #b9b0a7;border-radius:8px;margin:0 0 .6em;padding:.3em .1em;background:#fff}
+table.the-bang td{border:0;border-bottom:1px dotted #d3cbc3;padding:4px 8px}
+table.the-bang td:last-child{border-bottom:0}
+table.the-bang td[data-nhan]::before{content:attr(data-nhan);display:block;font-size:.78rem;font-weight:bold;color:var(--nau);text-transform:uppercase;letter-spacing:.03em}
+table.the-bang colgroup{display:none}
+.luong{list-style:none;padding:0;margin:.4em 0 1em}
+.luong li{margin:0}
+.luong .o{display:block;width:100%;text-align:left;border:2px solid var(--nau);border-radius:10px;background:#fff;padding:.6em .8em;min-height:48px;cursor:pointer;font:inherit;color:inherit}
+.luong .o b{color:var(--nau)}
+.luong .o small{display:block;color:var(--xam);font-size:.85rem}
+.luong .o.qd{border-style:dashed;background:var(--nau-nhat)}
+.luong .o.xl{border:1px dashed #777;background:#f3f1ee;margin-left:1.2em;width:calc(100% - 1.2em)}
+.luong .mui{text-align:center;color:var(--xam);font-size:.85rem;padding:.15em 0}
+.luong .nhanh{font-size:.88rem;margin:.25em 0 .4em 1.2em;color:#4a3b33}
+.pdf-khung{display:none}
+.tabs{display:none}
+</style>
+</head>
+<body>
+<div id="tts" class="tts khong-doc" role="region" aria-label="Đọc to">
+<button type="button" data-tts="choi" aria-label="Đọc từ chỗ đang xem hoặc đọc tiếp">▶</button>
+<button type="button" data-tts="tam" aria-label="Tạm dừng">⏸</button>
+<button type="button" data-tts="dung" aria-label="Dừng">⏹</button>
+<label class="tts-toc"><span>Tốc độ</span> <input id="tts-toc" type="range" min="0.8" max="1.5" step="0.1" value="1" aria-label="Tốc độ đọc"> <output id="tts-toc-so">1,0</output></label>
+<span class="tts-tt" aria-live="polite"></span>
+</div>
+<div class="khung">
+<header class="dau"><p class="ten-sach">Sổ tay công tác đấu thầu mua sắm quốc tế · Hãng Luật Capital · v1.0</p><h1 id="dau-trang">Chương 12. Giá đánh giá: sửa lỗi, sai lệch, quy đổi tiền tệ, ưu đãi, giá thấp bất thường, giá vượt</h1></header>
+<p id="tts-canh" class="tts-canh khong-doc" hidden>Máy này chưa có giọng đọc tiếng Việt nên nút đọc to chưa dùng được. Hãy mở trang bằng Chrome hoặc Edge. Trên Windows: Cài đặt › Thời gian và ngôn ngữ › Giọng nói › Thêm giọng › Tiếng Việt. Trên Android: Cài đặt › Hệ thống › Ngôn ngữ › Đầu ra chuyển văn bản thành giọng nói › Công cụ của Google › cài dữ liệu giọng nói tiếng Việt. Trên iPhone, iPad: Cài đặt › Trợ năng › Nội dung được đọc › Giọng nói › Tiếng Việt.</p>
+<main>
+<details class="muc-luc khong-doc" id="muc-luc"><summary>Mục lục chương</summary><ul><li><a href="#s12-1">12.1. Trình tự xác định giá đánh giá</a></li><li><a href="#s12-2">12.2. Sửa lỗi, hiệu chỉnh sai lệch; nhà thầu không đồng ý</a></li><li><a href="#s12-3">12.3. Thư giảm giá</a></li><li><a href="#s12-4">12.4. Quy đổi tiền tệ: ví dụ ba đồng tiền ở gói TB-01</a></li><li><a href="#s12-5">12.5. Ưu đãi (Điều 6, 7 NĐ 214): ví dụ tính 7,5% cho liên danh</a></li><li><a href="#s12-6">12.6. Chi phí vòng đời</a></li><li><a href="#s12-7">12.7. Giá thấp bất thường: dấu hiệu, văn bản yêu cầu giải trình, phân tích đơn giá, quyết định</a></li><li><a href="#s12-8">12.8. Giá vượt giá gói thầu: các phương án (khoản 7, 8 Điều 140 NĐ 214)</a></li><li><a href="#s12-9">12.9. Chỉ một nhà thầu đạt kỹ thuật</a></li><li><a href="#s12-10">12.10. Tờ trình xử lý tình huống (BM-30)</a></li><li><a href="#c12-m1">Không được nhầm</a></li><li><a href="#c12-m2">Việc phải làm ngay</a></li><li><a href="#c12-m3">Checklist chương</a></li><li><a href="#c12-m4">Dành cho lãnh đạo</a></li><li><a href="#c12-m5">Tóm tắt 10 dòng</a></li><li><a href="#c12-m6">Tự kiểm tra</a></li></ul></details>
+<div class="hop mochuong">
+<div class="hop-nhan">
+Khối mở chương
+</div>
+<p><strong>Mục tiêu:</strong> Tính đúng giá đánh giá; xử lý hồ sơ dự thầu (HSDT) có giá thấp bất thường, giá vượt giá gói thầu, tình huống ở phần tài chính.<br/>
+<strong>Ai dùng:</strong> Phòng Mua sắm, tổ chuyên gia (thành viên tài chính – giá), tổ thẩm định, Ban Pháp chế; lãnh đạo.<br/>
+<strong>Dùng khi nào:</strong> Khâu 6 – Đánh giá HSDT, phần tài chính (EPC-03: 26/11/2027 – 17/12/2027). Khâu 3, khi đặt quy tắc vào hồ sơ mời thầu (HSMT).<br/>
+<strong>Đầu ra cần đạt:</strong> <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a> đã ký; văn bản của nhà thầu về sửa lỗi; <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19</a>, kết luận về giải trình; <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> cho mọi tình huống; thứ hạng, giá đề nghị trúng thầu vào <a class="bm" href="https://drive.google.com/file/d/1mXIk1nJ2ZcBihppo3qrs-RoSzDFrbdDL/view" target="_blank">BM-23</a>.<br/>
+<strong>Biểu mẫu liên quan:</strong> <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a>, <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19</a>, <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> (mẫu đầy đủ ở PL1); <a class="bm" href="https://drive.google.com/file/d/1-uQcWemcp4Mp0wEkGpHSxwb8OUiFrzDx/view" target="_blank">BM-15</a>, <a class="bm" href="https://drive.google.com/file/d/1fzjm5MMiN0shrEJOW3_XSk0ZVgt8b-pp/view" target="_blank">BM-20</a>, <a class="bm" href="https://drive.google.com/file/d/1mXIk1nJ2ZcBihppo3qrs-RoSzDFrbdDL/view" target="_blank">BM-23</a>, <a class="bm" href="https://drive.google.com/file/d/175uFPct5eOetFMZkuPYWMjjTSwMyhwvY/view" target="_blank">BM-24</a>, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>.<br/>
+<strong>Khung pháp lý tại thời điểm ví dụ:</strong> Đang có hiệu lực: HSMT đã phát hành. Quy chế lựa chọn nhà thầu của TCT Alpha (quy định nội bộ giả định, không phải quy định pháp luật), bản sửa đổi hiệu lực 01/3/2027. · Chỉ tham chiếu: Luật Đấu thầu số 22/2023/QH15 (VBHN số 74/VBHN-VPQH), hiệu lực đến hết 28/02/2027. Nghị định 214/2025/NĐ-CP (được sửa đổi, bổ sung bởi NĐ 165/2026, NĐ 170/2026 và NĐ 349/2026; VBHN 36/2026/VBHN-NĐ-BTC), gọi tắt là NĐ 214. · Dự kiến thay đổi (chưa có toàn văn chính thức): Luật Đấu thầu (sửa đổi), thông qua ngày 21/11/2026, theo thông tin đang được công bố có hiệu lực từ 01/3/2027 (xem 2.10).</p>
+</div>
+<p><strong>Ví dụ và cách đọc căn cứ.</strong> Ví dụ xuyên suốt là Tổng công ty Công nghiệp Alpha – Công ty trách nhiệm hữu hạn một thành viên (TCT Alpha, giả định). TCT Alpha không dùng ngân sách nhà nước (NSNN), nên tự quyết việc lựa chọn nhà thầu (điểm d khoản 7 Điều 3, khoản 4 Điều 2 Luật Đấu thầu; xem 2.2). Căn cứ này dùng đến hết 28/02/2027; từ 01/3/2027, theo thông tin đang được công bố, cơ chế tự quyết được giữ (xem 2.10.3, Khâu 0). KHLCNT ba gói được duyệt ngày 02/02/2027; ba gói phát hành HSMT sau 01/3/2027. Theo Điều 39 Quy chế TCT Alpha (giả định), cả ba gói theo Quy chế sửa đổi và HSMT. Phần Căn cứ mỗi mục đọc như sau:</p>
+<ul>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều của Quy chế TCT Alpha (giả định) là căn cứ trực tiếp; Quy chế <em>tham chiếu</em> Luật, NĐ. Phụ lục 1 của Quy chế (điều <em>chọn áp dụng</em>, xem 2.2.3) không có điều nào được dẫn trong chương.</li>
+<li><strong>Chuẩn tham chiếu:</strong> điều Luật Đấu thầu, NĐ 214 đã kiểm chứng. Đến hết 28/02/2027, đây là <strong class="nhan nhan-bb">Quy định bắt buộc</strong> với gói thuộc phạm vi Luật Đấu thầu (xem 2.3); với ba gói của TCT Alpha, chỉ là mô hình của Quy chế. Theo bản đăng tải của NĐ 349 (nguồn thứ cấp; cần soát Công báo số 517), các điều, khoản NĐ 214 dẫn trong chương không bị sửa, trừ khoản 33a và khoản 34 Điều 140. Tình trạng NĐ 214 từ 01/3/2027 chưa xác định.</li>
+<li><strong>Từ 01/3/2027:</strong> chỉ ghi thông tin đang được công bố về luật mới; kiểm tra lại khi có toàn văn chính thức.</li>
+</ul>
+<p>Viết tắt: VBHN (văn bản hợp nhất); WB (Ngân hàng Thế giới); ADB (Ngân hàng Phát triển châu Á); KHLCNT (kế hoạch lựa chọn nhà thầu); HĐTV (Hội đồng thành viên); TGĐ (Tổng giám đốc). Ban QLDA (Ban Quản lý dự án Nhà máy Alpha) là bên mời thầu. CDNT: Chỉ dẫn nhà thầu. EC: gói thiết kế và xây lắp; EPC: gói thiết kế – cung cấp thiết bị – xây lắp. <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> là bảng phân quyền phê duyệt, Phụ lục 2 của Quy chế TCT Alpha (giả định), xem 3.2. Quy định của WB, ADB là thông lệ quốc tế, chỉ để tham khảo.</p>
+<div class="hop thuatngu">
+<div class="hop-nhan">
+Thuật ngữ
+</div>
+<p><strong>Tiếng Anh nghiệp vụ</strong></p>
+<div class="cuon"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>English</th>
+<th>Tiếng Việt dùng trong sách</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Correction of Arithmetical Errors; Adjustment for Deviations</td>
+<td>Sửa lỗi (số học); hiệu chỉnh sai lệch</td>
+</tr>
+<tr class="even">
+<td>Discount Letter</td>
+<td>Thư giảm giá</td>
+</tr>
+<tr class="odd">
+<td>Evaluated Bid Price</td>
+<td>Giá đánh giá</td>
+</tr>
+<tr class="even">
+<td>Domestic Preference</td>
+<td>Ưu đãi trong nước</td>
+</tr>
+<tr class="odd">
+<td>Life-Cycle Cost</td>
+<td>Chi phí vòng đời</td>
+</tr>
+<tr class="even">
+<td>Abnormally Low Bid</td>
+<td>HSDT có giá thấp bất thường</td>
+</tr>
+<tr class="odd">
+<td>Unbalanced Bid; Front-loaded Bid</td>
+<td>HSDT mất cân đối; HSDT dồn giá vào hạng mục đầu</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Gói EPC-03: dữ liệu đầu vào cho phần đánh giá tài chính (giả định)</strong></p>
+<div class="cuon"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Thông số</th>
+<th>Giá trị</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Phạm vi, hợp đồng</td>
+<td>Thẻ gói ở 1.3.2; FIDIC Silver 2017 (tái bản có sửa đổi 2022); trọn gói, không điều chỉnh giá</td>
+</tr>
+<tr class="even">
+<td>Giá gói thầu</td>
+<td>2.900 tỷ đồng (KHLCNT do HĐTV duyệt 02/02/2027); có dự toán được duyệt</td>
+</tr>
+<tr class="odd">
+<td>Hình thức, phương thức</td>
+<td>Đấu thầu rộng rãi quốc tế có sơ tuyển; một giai đoạn hai túi hồ sơ</td>
+</tr>
+<tr class="even">
+<td>Phương pháp đánh giá</td>
+<td>Giá đánh giá; hai yếu tố vòng đời (xem 12.6); ưu đãi 7,5%</td>
+</tr>
+<tr class="odd">
+<td>Đồng tiền</td>
+<td>Dự thầu VND, USD; quy đổi về VND</td>
+</tr>
+<tr class="even">
+<td>Phát hành HSMT; đóng thầu</td>
+<td>01/7/2027; 10 giờ 00 thứ Tư, 29/9/2027 (90 ngày)</td>
+</tr>
+<tr class="odd">
+<td>Ngày tỷ giá; tỷ giá</td>
+<td>01/9/2027 (ngày thứ 28 trước đóng thầu); 1 USD = 26.500 đồng (bán chuyển khoản cuối ngày, Ngân hàng thương mại cổ phần Zeta, số giả định)</td>
+</tr>
+<tr class="even">
+<td>Hiệu lực HSDT</td>
+<td>210 ngày, đến hết ngày 26/4/2028</td>
+</tr>
+<tr class="odd">
+<td>Mở túi tài chính</td>
+<td>10 giờ 00 thứ Sáu, 26/11/2027. Công ty Xi không đáp ứng kỹ thuật, túi tài chính không mở (xem 9.5)</td>
+</tr>
+<tr class="even">
+<td>Bốn nhà thầu đạt kỹ thuật (đều chào USD, VND)</td>
+<td>Liên danh Theta – Tau (Theta, Nhật Bản, đứng đầu; Công ty CP Tau, Việt Nam); Tập đoàn Omicron (nước ngoài); Công ty Rho (Trung Quốc; có thư giảm giá); Liên danh Phi – Chi (hai thành viên nước ngoài)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<h2 id="s12-1">12.1. Trình tự xác định giá đánh giá<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<p><strong>Việc cần làm.</strong> Đưa mọi HSDT đạt kỹ thuật về cùng một mặt bằng giá rồi xếp hạng. Giá trong đơn chưa so được: nhà thầu có thể cộng nhầm, bỏ sót hạng mục, chào nhiều đồng tiền, có thư giảm giá, chào thiết bị tốn nhiên liệu. Bốn con số:</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Con số</th>
+<th>Là gì</th>
+<th>Dùng để</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>(1) Giá dự thầu</td>
+<td>Giá ghi trong đơn dự thầu</td>
+<td>Tính tỷ lệ sai lệch thiếu (xem 12.3)</td>
+</tr>
+<tr class="even">
+<td>(2) Giá sau sửa lỗi, hiệu chỉnh sai lệch, trừ giảm giá</td>
+<td>(1) sau sửa lỗi, cộng chào thiếu, trừ chào thừa, trừ giảm giá; quy đổi VND</td>
+<td>So với giá gói thầu (12.8); tính ưu đãi (12.5); ngưỡng 80% (12.7)</td>
+</tr>
+<tr class="odd">
+<td>(3) Giá đánh giá</td>
+<td>(2) cộng ưu đãi và yếu tố vòng đời</td>
+<td>Chỉ để xếp hạng</td>
+</tr>
+<tr class="even">
+<td>(4) Giá đề nghị trúng thầu</td>
+<td>(2) của nhà thầu thứ nhất; phần chào thiếu tính lại theo đơn giá thấp nhất (12.2); bỏ phần hiệu chỉnh hạng mục giá thấp bất thường (12.7)</td>
+<td>Tờ trình kết quả; ngưỡng 50% (12.7); cơ sở giá hợp đồng (Chương 13)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Căn cứ.</strong></p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 27 Quy chế TCT Alpha (giả định) quy định bảy bước. Thứ tự: sửa lỗi, hiệu chỉnh sai lệch, trừ giảm giá, quy đổi, ưu đãi, vòng đời, xếp hạng. Nhà thầu xếp thứ nhất phải có sai lệch thiếu không quá 10% giá dự thầu. Giá đề nghị trúng thầu không vượt giá gói thầu được duyệt. Điều 27 áp dụng cả cho gói hai túi như EPC-03. Điều này tham chiếu Điều 58, 61 Luật Đấu thầu và Điều 31, 32 NĐ 214 (hai điều thuộc quy trình một giai đoạn một túi).</p>
+<div class="cuon"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Chuẩn tham chiếu</th>
+<th>Đến hết 28/02/2027</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Phương pháp, xếp hạng</td>
+<td>Khoản 1 (giá thấp nhất), khoản 2 (giá đánh giá) Điều 58 Luật Đấu thầu. Điểm d khoản 2: “d) Nhà thầu có giá đánh giá thấp nhất được xếp hạng thứ nhất.”</td>
+</tr>
+<tr class="even">
+<td>Ưu đãi trước xếp hạng; thư giảm giá</td>
+<td>Điểm b khoản 4 Điều 32 NĐ 214 thêm bước “và xác định ưu đãi (nếu có)”; “Thư giảm giá không được công khai trong biên bản mở thầu sẽ không được xem xét, đánh giá.”</td>
+</tr>
+<tr class="odd">
+<td>Điều kiện trúng thầu</td>
+<td>Điểm d, e khoản 1 Điều 61 Luật Đấu thầu: “d) Có giá trị phần sai lệch thiếu không quá 10% giá dự thầu;” và “e) Có giá đề nghị trúng thầu không vượt giá gói thầu được phê duyệt.”</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức):</strong> luật mới vẫn nêu bốn phương pháp đánh giá. Đó là giá thấp nhất, giá đánh giá, kết hợp giữa kỹ thuật và giá, dựa trên kỹ thuật. Về điều kiện trúng thầu và thư giảm giá: chưa có thông tin công bố về nội dung này.</p>
+<p><strong>Người chịu trách nhiệm.</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Làm</th>
+<th>Kiểm tra, cho ý kiến</th>
+<th>Quyết định</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Dựng, tính <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a></td>
+<td>Tổ chuyên gia: hai người nhập độc lập, một người so</td>
+<td>Tổ trưởng tổ chuyên gia; tổ thẩm định</td>
+<td>Người phê duyệt kết quả theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> (EPC-03: HĐTV)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Trình tự.</strong></p>
+<p><strong>Bước 1. Dựng <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a> trước khi mở túi tài chính.</strong> Nhập sẵn tỷ giá, hệ số vòng đời, giá gói thầu; khóa công thức.</p>
+<p><strong>Bước 2. Nhập giá đúng như đơn,</strong> từng đồng tiền, ghi số trang HSDT.</p>
+<p><strong>Bước 3. Tính theo các dòng <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a>.</strong> Dòng 1–6 tính trong từng đồng tiền; chỉ dòng 7 mới gộp về VND.</p>
+<p><strong>Bước 4. Kiểm tra nhà thầu xếp thứ nhất:</strong> sai lệch thiếu không quá 10%; con số (2) không vượt giá gói thầu (12.8); dấu hiệu giá thấp bất thường đã xử lý (12.7). Rồi tính con số (4).</p>
+<div class="hop mau" id="BM-18">
+<div class="hop-nhan">
+Mẫu · <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a>
+</div>
+<p><strong>Mẫu văn bản – Khung <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18.1</a>, Bảng xác định giá đánh giá (mẫu đầy đủ ở PL1, <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a>)</strong></p>
+<p>Đầu bảng: gói thầu; ngày quy đổi, tỷ giá theo HSMT; giá gói thầu trong KHLCNT; hệ số vòng đời. Mỗi nhà thầu một cột, ghi đủ các đồng tiền đã chào.</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>STT</th>
+<th>Dòng</th>
+<th>Cách tính (mục)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Giá dự thầu theo đơn, từng đồng tiền</td>
+<td>Theo đơn, ghi trang HSDT (12.1)</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Sửa lỗi, từng đồng tiền</td>
+<td>12.2</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Hiệu chỉnh sai lệch: chào thiếu (+), chào thừa (−)</td>
+<td>12.2</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Tỷ lệ sai lệch thiếu (%)</td>
+<td>Dòng 3 phần chào thiếu / dòng 1 quy đổi (12.3)</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Giá trị giảm giá, từng đồng tiền</td>
+<td>12.3</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Giá sau sửa lỗi, hiệu chỉnh, trừ giảm giá, từng đồng tiền</td>
+<td>1 + 2 + 3 − 5</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Dòng 6 quy đổi về VND (con số (2))</td>
+<td>Tỷ giá ngày quy đổi của HSMT (12.4)</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>Ưu đãi</td>
+<td>7,5% × dòng 7 của nhà thầu không được ưu đãi (12.5)</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>Yếu tố vòng đời</td>
+<td>Hệ số HSMT; chỉ cộng, không trừ (12.6)</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>Giá đánh giá (con số (3))</td>
+<td>7 + 8 + 9 (12.6)</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>Xếp hạng</td>
+<td>Thấp nhất xếp thứ nhất (12.6)</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>Dòng 7 so với giá gói thầu</td>
+<td>Vượt / không vượt; chênh (12.8)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Hai bản nhập liệu đã đối chiếu: ☐ khớp ☐ lệch dòng …… đã xử lý. Nhà thầu xếp thứ nhất: ☐ sai lệch thiếu không quá 10% · ☐ con số (2) không vượt giá gói thầu · ☐ dấu hiệu giá thấp bất thường đã xử lý. Thứ hạng khi bỏ ưu đãi: ☐ không đổi ☐ đổi.</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Người lập</th>
+<th>Người kiểm tra</th>
+<th>Người phê duyệt</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hai người nhập, tổ chuyên gia (ký, ghi rõ họ tên)</td>
+<td>Tổ trưởng tổ chuyên gia; tổ thẩm định (ký, ghi rõ họ tên)</td>
+<td>Người phê duyệt kết quả theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> (ký, ghi rõ họ tên)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a> (Excel khóa công thức, bản in có chữ ký); hai bản nhập liệu, biên bản đối chiếu; <a class="bm" href="https://drive.google.com/file/d/1mXIk1nJ2ZcBihppo3qrs-RoSzDFrbdDL/view" target="_blank">BM-23</a> (báo cáo đánh giá HSDT, xem 11.6).</p>
+<p><strong>Thời hạn.</strong> Lịch Khâu 6, phần tài chính, gói EPC-03:</p>
+<div class="cuon"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Ngày</th>
+<th>Việc (mục)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>26/11/2027 (thứ Sáu)</td>
+<td>Mở túi tài chính 10 giờ 00 (12.3)</td>
+</tr>
+<tr class="even">
+<td>30/11/2027 (thứ Ba)</td>
+<td>Gửi thông báo sửa lỗi từng nhà thầu (12.2); gửi <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19</a> (12.7)</td>
+</tr>
+<tr class="odd">
+<td>03/12/2027 (thứ Sáu)</td>
+<td>Hạn chấp thuận kết quả sửa lỗi, 17 giờ 00</td>
+</tr>
+<tr class="even">
+<td>06/12 – 08/12/2027</td>
+<td>Thư nhắc; hạn cuối (nếu cần)</td>
+</tr>
+<tr class="odd">
+<td>10/12/2027 (thứ Sáu)</td>
+<td>Hạn nộp giải trình, 17 giờ 00</td>
+</tr>
+<tr class="even">
+<td>13/12 – 15/12/2027</td>
+<td>Đánh giá giải trình; chốt xếp hạng; kiểm tra mất cân đối (12.7)</td>
+</tr>
+<tr class="odd">
+<td>17/12/2027 (thứ Sáu)</td>
+<td>Nộp báo cáo đánh giá, <a class="bm" href="https://drive.google.com/file/d/1mXIk1nJ2ZcBihppo3qrs-RoSzDFrbdDL/view" target="_blank">BM-23</a> (xem 13.3)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Đánh giá phải xong trước khi HSDT hết hiệu lực (EPC-03: hết ngày 26/4/2028).</p>
+<p><strong>Điểm kiểm soát.</strong></p>
+<div class="ds-kiem">
+<p>☐ <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a> dựng, khóa trước giờ mở túi tài chính; hai bản nhập liệu khớp.</p>
+<p>☐ Không làm tròn giữa chừng; kết quả trung gian giữ 2 chữ số thập phân.</p>
+<p>☐ Con số đem so với giá gói thầu là con số (2), không phải giá đánh giá.</p>
+</div>
+<p><strong>Rủi ro.</strong> Sai thứ tự hoặc nhập sai một con số có thể đảo hạng, dẫn đến kiến nghị, đánh giá lại. Người ký <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a> có thể bị xem xét trách nhiệm theo Quy chế và hợp đồng lao động; các loại trách nhiệm khác xem Chương 22.</p>
+<p><strong>Đầu ra.</strong> <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a> có chữ ký; thứ hạng; con số (4) của nhà thầu xếp thứ nhất theo từng đồng tiền.</p>
+<h2 id="s12-2">12.2. Sửa lỗi, hiệu chỉnh sai lệch; nhà thầu không đồng ý<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<p><strong>Việc cần làm.</strong> <em>Sửa lỗi</em> là chữa sai sót số học trong cách tính giá; phạm vi chào không đổi. <em>Hiệu chỉnh sai lệch</em> là cộng phần chào thiếu, trừ phần chào thừa so với HSMT; phần chào thiếu chỉ hiệu chỉnh để so sánh, xếp hạng. Nhà thầu chấp thuận kết quả bằng văn bản. Không đồng ý thì HSDT bị loại, trừ khi chính việc sửa lỗi, hiệu chỉnh của chủ đầu tư không phù hợp hoặc không chính xác.</p>
+<p><strong>Căn cứ.</strong></p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 27 Quy chế TCT Alpha (giả định) quy định sửa lỗi, hiệu chỉnh sai lệch, thông báo, hệ quả khi nhà thầu không đồng ý. Điều này tham chiếu khoản 1, 2, 4, 5 Điều 31 NĐ 214. Quy định riêng cho gói trọn gói (TB-01, EPC-03):</p>
+<ul>
+<li>Hạng mục có trong Bảng giá HSMT mà HSDT không liệt kê hoặc không ghi giá là chào thiếu.</li>
+<li>Không hiệu chỉnh khối lượng thiết kế của nhà thầu EPC.</li>
+<li>Đếm 3 ngày làm việc từ ngày làm việc liền sau ngày nhà thầu nhận thông báo.</li>
+<li>Hết hạn không có văn bản trả lời: bên mời thầu nhắc một lần bằng thư điện tử đã đăng ký và điện thoại có ghi nhận, hạn cuối 2 ngày làm việc. Vẫn không trả lời thì coi như không chấp thuận.</li>
+</ul>
+<div class="cuon"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Chuẩn tham chiếu</th>
+<th>Đến hết 28/02/2027 (Điều 31 NĐ 214)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sửa lỗi: đơn giá</td>
+<td>Điểm a khoản 1: đơn giá là cơ sở khi đơn giá và thành tiền không khớp, với các loại hợp đồng được liệt kê (không có hợp đồng trọn gói).</td>
+</tr>
+<tr class="even">
+<td>Sửa lỗi: tổng cộng; số và chữ</td>
+<td>Điểm b: giá trị hạng mục là cơ sở khi cộng tổng sai. Điểm c: giá ghi bằng chữ là cơ sở, trừ khi chữ không có nghĩa hoặc có lỗi số học.</td>
+</tr>
+<tr class="odd">
+<td>Sửa lỗi: ô trống; đơn vị</td>
+<td>Điểm d: ô bỏ trống. Điểm đ: nhầm đơn vị tính.</td>
+</tr>
+<tr class="even">
+<td>Hiệu chỉnh chào thiếu</td>
+<td>Điểm c khoản 2: theo đơn giá cao nhất trong các HSDT khác đạt kỹ thuật, rồi dự toán, rồi đơn giá hình thành giá gói thầu.</td>
+</tr>
+<tr class="odd">
+<td>Gói xây lắp trọn gói</td>
+<td>Điểm a khoản 2: không hiệu chỉnh, trừ phần ngoài phạm vi HSMT coi là chào thừa.</td>
+</tr>
+<tr class="even">
+<td>Đơn giá cho giá đề nghị trúng thầu</td>
+<td>Khoản 4: nhà thầu chào thiếu xếp thứ nhất thì phần thiếu lấy đơn giá thấp nhất, theo cùng thứ tự nguồn.</td>
+</tr>
+<tr class="odd">
+<td>Thông báo; không đồng ý</td>
+<td>Khoản 5: nhà thầu có 3 ngày làm việc kể từ ngày nhận thông báo để chấp thuận; câu cuối trích dưới bảng.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Câu cuối khoản 5 Điều 31 NĐ 214: “Trường hợp nhà thầu không đồng ý với kết quả sửa lỗi, hiệu chỉnh sai lệch, áp đơn giá theo thông báo của chủ đầu tư thì hồ sơ dự thầu của nhà thầu đó bị loại, trừ trường hợp việc sửa lỗi, hiệu chỉnh sai lệch, áp đơn giá của chủ đầu tư không phù hợp, chính xác.”</p>
+<p><strong>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức):</strong> chưa có thông tin công bố về nội dung này.</p>
+<p><strong>Người chịu trách nhiệm.</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Làm</th>
+<th>Kiểm tra, cho ý kiến</th>
+<th>Quyết định</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sửa lỗi, hiệu chỉnh; thông báo</td>
+<td>Tổ chuyên gia tính; bên mời thầu ký, gửi</td>
+<td>Tổ trưởng; Ban Pháp chế khi có tranh cãi</td>
+<td>– (vào <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a>)</td>
+</tr>
+<tr class="even">
+<td>Loại HSDT vì nhà thầu không chấp thuận</td>
+<td>Tổ chuyên gia đề xuất</td>
+<td>Ban Pháp chế (văn bản); tổ thẩm định</td>
+<td>Người phê duyệt kết quả (EPC-03: HĐTV)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Trình tự.</strong></p>
+<p><strong>Bước 1. Kiểm tra HSMT đã có quy tắc sửa lỗi cho hợp đồng trọn gói chưa</strong> (TB-01, EPC-03), vì danh mục ở điểm a khoản 1 Điều 31 không có hợp đồng trọn gói. Chưa có thì lập <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> (12.10). XL-02 (hợp đồng theo đơn giá điều chỉnh) dùng quy tắc đơn giá là cơ sở.</p>
+<p><strong>Bước 2. Rà lỗi trong từng đồng tiền:</strong> tổng cộng; đơn giá nhân khối lượng; số và chữ; ô bỏ trống; đơn vị tính.</p>
+<p><strong>Bước 3. Đối chiếu phạm vi</strong> Bảng giá HSMT với HSDT, dòng theo dòng. Thành viên kỹ thuật xác nhận, vì nhà thầu có thể gộp hạng mục.</p>
+<p><strong>Bước 4. Hiệu chỉnh phần thiếu theo đơn giá cao nhất;</strong> tính tỷ lệ sai lệch thiếu trên giá ghi trong đơn. <em>Dự toán gói thầu</em> là bảng chi phí chi tiết đã duyệt, làm cơ sở cho giá gói thầu (Chương 5).</p>
+<p><strong>Bước 5. Gửi thông báo riêng cho từng nhà thầu</strong> (<a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18.2</a>) qua thư điện tử đã đăng ký; lấy xác nhận đã nhận trong ngày gửi. Ghi nguồn đơn giá, giờ hết hạn theo giờ Việt Nam. Xử lý trả lời theo TH-36.</p>
+<div class="hop mau">
+<div class="hop-nhan">
+Mẫu
+</div>
+<p><strong>Mẫu văn bản – Khung <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18.2</a>, thông báo kết quả sửa lỗi, hiệu chỉnh sai lệch (mẫu đầy đủ, song ngữ ở PL1, <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a>)</strong></p>
+<p>Kính gửi: nhà thầu (liên danh: thành viên đứng đầu, đồng gửi các thành viên). Gói thầu: …… Số, ngày: ……</p>
+<ol type="1">
+<li>Căn cứ: HSMT, Mục …… CDNT; Điều 27 Quy chế lựa chọn nhà thầu của Tổng công ty.</li>
+<li>Kết quả sửa lỗi, hiệu chỉnh sai lệch, giảm giá theo từng đồng tiền ở bảng kèm theo (hạng mục, số tiền, nguồn đơn giá). Phần hiệu chỉnh sai lệch chỉ dùng để so sánh, xếp hạng.</li>
+<li>Đề nghị xác nhận bằng văn bản chấp thuận hoặc không chấp thuận trước …… giờ …… (giờ Việt Nam) ngày ……</li>
+<li>Hết hạn không trả lời: bên mời thầu nhắc một lần, hạn cuối 2 ngày làm việc; vẫn không trả lời thì coi như không chấp thuận và HSDT bị loại.</li>
+</ol>
+<p>Bảng kèm theo: STT; hạng mục, trang HSDT; đồng tiền; sửa lỗi; hiệu chỉnh; nguồn đơn giá.</p>
+<p><strong>Đại diện Bên mời thầu</strong> / <em>For and on behalf of the Procuring Entity</em> (ký, ghi rõ họ tên, chức vụ, đóng dấu). Nơi nhận: nhà thầu; tổ chuyên gia; lưu hồ sơ gói thầu.</p>
+</div>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Gói EPC-03: sửa lỗi và hiệu chỉnh sai lệch</strong></p>
+<p>HSMT EPC-03 (CDNT, giả định) đã ghi quy tắc sửa lỗi cho hợp đồng trọn gói. Quy tắc theo mô hình điểm b, c, d, đ khoản 1 Điều 31 NĐ 214, không dùng điểm a. Vì vậy không phải lập <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>.</p>
+<p><em>Liên danh Theta – Tau: lỗi cộng tổng phần VND.</em> Bảng tổng hợp giá ghi phần VND là 980 tỷ đồng. Bảy bảng giá chi tiết phần VND (tỷ đồng):</p>
+<ol type="1">
+<li>Thiết kế, quản lý dự án tại Việt Nam: 85.</li>
+<li>Móng, nhà điều khiển, công trình phụ: 310.</li>
+<li>Lắp đặt cơ khí: 240.</li>
+<li>Lắp đặt điện, điều khiển: 165.</li>
+<li>Đường ống, hệ thống phụ trợ: 120.</li>
+<li>Chạy thử, đào tạo: 34.</li>
+<li>Trạm xử lý nước cấp lò hơi: 41.</li>
+</ol>
+<p>Cộng: <strong>995 tỷ đồng</strong>. Theo quy tắc của HSMT, giá trị các hạng mục là cơ sở: phần VND sau sửa lỗi là 995 tỷ đồng (tăng 15 tỷ đồng). Phần USD (70 triệu USD) không có lỗi.</p>
+<p><em>Tập đoàn Omicron: chào thiếu một hạng mục.</em> Thuyết minh kỹ thuật có mô tả hệ thống xử lý nước cấp lò hơi (đạt kỹ thuật, xem 11.5). Bảng giá không có dòng <em>Trạm xử lý nước cấp lò hơi</em>. Ba HSDT khác chào hạng mục này: Theta – Tau 41; Rho 46; Phi – Chi 44 tỷ đồng.</p>
+<ul>
+<li>Hiệu chỉnh để so sánh: lấy đơn giá cao nhất, cộng 46 tỷ đồng vào phần VND.</li>
+<li>Giá ghi trong đơn quy đổi: 64 triệu USD × 26.500 = 1.696 tỷ đồng; cộng 1.073 tỷ đồng phần VND, được 2.769 tỷ đồng.</li>
+<li>Tỷ lệ sai lệch thiếu: 46 / 2.769 = 1,66%, dưới 10%.</li>
+<li>Nếu Omicron đứng đầu, giá đề nghị trúng thầu của hạng mục này lấy đơn giá thấp nhất: 41 tỷ đồng.</li>
+</ul>
+<p><em>Công ty Rho: số và chữ không khớp.</em> Đơn dự thầu ghi phần VND bằng số <em>520.000.000.000</em> nhưng bằng chữ <em>năm trăm hai mươi lăm tỷ đồng</em>. Các bảng giá chi tiết cộng được 525 tỷ đồng, nên giá ghi bằng chữ không có lỗi số học. Phần VND là 525 tỷ đồng. Phần USD (86 triệu USD) không có lỗi.</p>
+<p><em>Liên danh Phi – Chi:</em> không có lỗi, không có sai lệch. Kết quả của cả bốn nhà thầu ở bảng quy đổi 12.4.</p>
+</div>
+<div class="hop tinhhuong" id="TH-36">
+<div class="hop-nhan">
+Tình huống · TH-36
+</div>
+<p><strong>Tình huống TH-36. Hiệu chỉnh sai lệch, nhà thầu không đồng ý</strong></p>
+<p><strong>Câu hỏi.</strong> Omicron trả lời thông báo: <em>Chúng tôi không đồng ý. Trạm xử lý nước đã nằm trong Bảng giá số 5. Đề nghị bỏ phần hiệu chỉnh 46 tỷ đồng.</em> Có loại HSDT của Omicron ngay không?</p>
+<p><strong>Phân tích.</strong></p>
+<ul>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 27 Quy chế TCT Alpha (giả định): không đồng ý thì HSDT bị loại, trừ khi hiệu chỉnh không phù hợp hoặc không chính xác. Hạng mục có trong Bảng giá HSMT mà HSDT không ghi giá là chào thiếu. Chuẩn tham chiếu: khoản 5 Điều 31 NĐ 214.</li>
+<li>Câu hỏi thật là: hiệu chỉnh đúng hay sai? Bảng giá có dòng giá cho thiết bị của trạm (bể, bơm, màng lọc) thì hạng mục chỉ bị gộp dòng.</li>
+<li>Không có dấu vết nào thì lời giải thích là thông tin mới. Làm rõ đề xuất tài chính không được làm thay đổi nội dung cơ bản của HSDT, giá dự thầu (chuẩn tham chiếu khoản 3 Điều 30 NĐ 214; xem 11.4).</li>
+</ul>
+<p><strong>Cách xử lý từng bước.</strong></p>
+<ol type="1">
+<li>Thành viên kỹ thuật đọc lại các bảng giá của Omicron; ghi vào biên bản có hay không có dòng giá của trạm, ở trang nào.</li>
+<li>Có: tổ chuyên gia hủy phần hiệu chỉnh, lập lại <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a>, gửi thông báo sửa đổi.</li>
+<li>Không có: Ban Pháp chế cho ý kiến bằng văn bản rằng hiệu chỉnh phù hợp và chính xác.</li>
+<li>Bên mời thầu trả lời Omicron, nêu căn cứ; đề nghị xác nhận lần cuối trong hạn mới 3 ngày làm việc.</li>
+<li>Omicron vẫn không đồng ý: tổ chuyên gia đề xuất loại HSDT, kèm toàn bộ văn bản qua lại.</li>
+<li>Gói sau: bên mời thầu ghi vào HSMT <em>mỗi hạng mục trong Bảng giá có một dòng riêng</em>.</li>
+</ol>
+<p><strong>Căn cứ.</strong> Điều 27 Quy chế TCT Alpha (giả định); tham chiếu khoản 2, 5 Điều 31, khoản 3 Điều 30 NĐ 214. <strong>Khuyến nghị thực hành:</strong> bước 4 (hạn mới), bước 6.</p>
+</div>
+<div class="hop saisot">
+<div class="hop-nhan">
+Sai sót thường gặp
+</div>
+<p><strong>Sai sót thường gặp khi sửa lỗi, hiệu chỉnh</strong></p>
+<ul>
+<li><strong>Sửa lỗi hợp đồng trọn gói khi HSMT chưa có quy tắc.</strong> Cách phòng: Bước 1; lập <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>.</li>
+<li><strong>Hiệu chỉnh phần thiết kế của nhà thầu EPC</strong> (số bơm, chiều dài cáp). Cách phòng: Bước 3; Điều 27 Quy chế TCT Alpha (giả định).</li>
+<li><strong>Gửi một thông báo chung, hoặc xếp hạng khi nhà thầu chưa trả lời.</strong> Lộ giá của nhà thầu khác; nhà thầu có cớ kiến nghị. Cách phòng: Bước 5; khung <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18.2</a>, mục 4.</li>
+</ul>
+</div>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a> (dòng 2–4; <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18.2</a>); <a class="bm" href="https://drive.google.com/file/d/1-uQcWemcp4Mp0wEkGpHSxwb8OUiFrzDx/view" target="_blank">BM-15</a> (văn bản làm rõ HSDT, xem 11.4); bảng đối chiếu phạm vi; bản in thư điện tử xác nhận đã nhận; văn bản trả lời.</p>
+<p><strong>Thời hạn.</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mốc</th>
+<th>Thời hạn</th>
+<th>Nguồn</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nhà thầu trả lời</td>
+<td>3 ngày làm việc từ ngày làm việc liền sau ngày nhận (EPC-03: nhận 30/11, hạn 17 giờ 00 ngày 03/12/2027)</td>
+<td>Điều 27 Quy chế TCT Alpha (giả định); tham chiếu khoản 5 Điều 31 NĐ 214</td>
+</tr>
+<tr class="even">
+<td>Hạn cuối sau thư nhắc; chỉ xếp hạng sau mốc này</td>
+<td>2 ngày làm việc từ ngày làm việc liền sau ngày gửi thư nhắc (EPC-03: nhắc 06/12, hạn 17 giờ 00 ngày 08/12/2027)</td>
+<td>Điều 27 Quy chế TCT Alpha (giả định)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Điểm kiểm soát.</strong></p>
+<div class="ds-kiem">
+<p>☐ HSMT trọn gói có quy tắc sửa lỗi (hoặc đã có <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>); bảng đối chiếu phạm vi có xác nhận.</p>
+<p>☐ Phần thiếu hiệu chỉnh theo đơn giá cao nhất, ghi nguồn; tỷ lệ sai lệch thiếu tính trên giá trong đơn.</p>
+<p>☐ Thông báo gửi riêng từng nhà thầu, có xác nhận đã nhận; chỉ xếp hạng sau hạn trả lời hoặc hạn cuối.</p>
+</div>
+<p><strong>Rủi ro.</strong> Loại HSDT khi chính TCT hiệu chỉnh sai là căn cứ kiến nghị mạnh. Bỏ hiệu chỉnh vì lời giải thích mới là tạo lợi thế cho một nhà thầu.</p>
+<p><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong></p>
+<ul>
+<li>Hợp đồng trọn gói EPC: hạng mục đã cam kết trong đề xuất kỹ thuật mà không ghi giá thì xử lý thế nào? Cộng vào giá đề nghị trúng thầu như Điều 27 Quy chế TCT Alpha (giả định), hay coi như đã gồm trong giá trọn gói? HSMT nên ghi trước, ở Khâu 3.</li>
+<li>Ngoại lệ với Điều kiện hợp đồng (trần trách nhiệm, bồi thường do chậm trễ, luật áp dụng, trọng tài) không phải hạng mục chào thiếu. Xử lý ở 11.4, 11.5: đề nghị rút qua văn bản làm rõ, giá không đổi.</li>
+</ul>
+<p><strong>Đầu ra.</strong> Văn bản chấp thuận của từng nhà thầu, hoặc đề xuất loại có ý kiến Ban Pháp chế; <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a> dòng 2–4 đã chốt.</p>
+<h2 id="s12-3">12.3. Thư giảm giá<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<p><strong>Việc cần làm.</strong> Thư giảm giá là cam kết giảm một phần giá đã chào, nộp cùng HSDT. Thư chỉ được xét khi đã công khai trong biên bản mở thầu (EPC-03: biên bản mở túi tài chính). Sửa lỗi, hiệu chỉnh làm trên giá chưa trừ giảm giá. HSMT nói trước cách áp dụng khi có nhiều đồng tiền.</p>
+<p><strong>Căn cứ.</strong></p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 27 Quy chế TCT Alpha (giả định): sửa lỗi trước, giảm giá sau; chỉ xét thư có trong biên bản mở thầu. Tham chiếu: khoản 3 Điều 31, điểm b khoản 4 Điều 32 NĐ 214. Quy định riêng về thư giảm giá:</p>
+<ul>
+<li>Quy tắc a: giảm theo tỷ lệ, hoặc theo số tiền có ghi đồng tiền.</li>
+<li>Quy tắc b: tỷ lệ áp dụng đều cho từng đồng tiền, trừ khi thư ghi hạng mục.</li>
+<li>Quy tắc c: tỷ lệ và số tiền không khớp thì lấy tỷ lệ.</li>
+<li>Quy tắc d: giá trị giảm giá nêu trong thông báo kết quả sửa lỗi.</li>
+</ul>
+<p>Chuẩn tham chiếu đến hết 28/02/2027, khoản 3 Điều 31 NĐ 214: “3. Trường hợp nhà thầu có thư giảm giá, việc sửa lỗi và hiệu chỉnh sai lệch được thực hiện trên cơ sở giá dự thầu chưa trừ đi giá trị giảm giá. Tỷ lệ phần trăm (%) của sai lệch thiếu được xác định trên cơ sở so với giá dự thầu ghi trong đơn dự thầu.”</p>
+<p><strong>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức):</strong> chưa có thông tin công bố về nội dung này.</p>
+<p><strong>Người chịu trách nhiệm.</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Làm</th>
+<th>Kiểm tra, cho ý kiến</th>
+<th>Quyết định</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ghi thư vào biên bản; tính giảm giá</td>
+<td>Bên mời thầu ghi biên bản (<a class="bm" href="https://drive.google.com/file/d/1fzjm5MMiN0shrEJOW3_XSk0ZVgt8b-pp/view" target="_blank">BM-20</a>); thành viên tài chính tổ chuyên gia tính</td>
+<td>Tổ trưởng; tổ thẩm định</td>
+<td>– (vào <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a>, dòng 5)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Trình tự.</strong></p>
+<p><strong>Bước 1. Đọc to và ghi đủ khi mở túi tài chính:</strong> tỷ lệ hoặc số tiền, đồng tiền, phạm vi; thư nộp riêng ghi kèm thời điểm nộp.</p>
+<p><strong>Bước 2. Sửa lỗi, hiệu chỉnh trước</strong> (12.2), rồi tính giảm giá trong từng đồng tiền. Con số nhà thầu tự tính không khớp thì áp dụng quy tắc c và nêu trong thông báo (TH-37).</p>
+<p><strong>Bước 3. Tính tỷ lệ sai lệch thiếu trên giá ghi trong đơn,</strong> không trên giá sau giảm.</p>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Gói EPC-03: thư giảm giá của Công ty Rho</strong></p>
+<p>Biên bản mở túi tài chính ngày 26/11/2027 ghi: <em>Công ty Rho có thư giảm giá 3%, áp dụng cho toàn bộ giá dự thầu</em>. Thư còn ghi giá sau giảm: <em>83.420.000 USD và 504.400.000.000 VND</em>.</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Bước</th>
+<th>Phần USD</th>
+<th>Phần VND</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Giá dự thầu theo đơn</td>
+<td>86 triệu USD</td>
+<td>520 tỷ đồng (số); 525 tỷ đồng (chữ)</td>
+</tr>
+<tr class="even">
+<td>Sau sửa lỗi (12.2: lấy giá ghi bằng chữ)</td>
+<td>86 triệu USD</td>
+<td>525 tỷ đồng</td>
+</tr>
+<tr class="odd">
+<td>Giảm giá 3%</td>
+<td>86 × 3% = 2,58 triệu USD</td>
+<td>525 × 3% = 15,75 tỷ đồng</td>
+</tr>
+<tr class="even">
+<td>Sau giảm giá</td>
+<td><strong>83,42 triệu USD</strong></td>
+<td><strong>509,25 tỷ đồng</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Phần USD khớp con số Rho tự ghi. Phần VND không khớp: Rho tính 3% trên 520 tỷ đồng (ra 504,4), tức trên con số có lỗi.</p>
+</div>
+<div class="hop tinhhuong" id="TH-37">
+<div class="hop-nhan">
+Tình huống · TH-37
+</div>
+<p><strong>Tình huống TH-37. Thư giảm giá ghi con số sau giảm khác phép tính</strong></p>
+<p><strong>Câu hỏi.</strong> Rho ghi giá sau giảm phần VND là 504,4 tỷ đồng; tổ chuyên gia tính ra 509,25 tỷ đồng. Một thành viên đề nghị dùng 504,4 tỷ đồng <em>vì có lợi cho Tổng công ty</em>. Có được không?</p>
+<p><strong>Phân tích.</strong></p>
+<ul>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 27 Quy chế TCT Alpha (giả định): sửa lỗi trước, giảm giá sau; tỷ lệ và số tiền không khớp thì lấy tỷ lệ. Dùng 504,4 tỷ đồng là áp dụng quy tắc HSMT không có, dễ bị kiến nghị.</li>
+<li>Bộ Kế hoạch và Đầu tư (nay là Bộ Tài chính) trả lời trên Báo Đầu tư ngày 04/10/2017 (tham khảo): đánh giá căn cứ HSMT, HSDT và tài liệu làm rõ. Bộ không kết luận thư giảm giá cụ thể có hợp lệ không. Văn bản dẫn trong câu trả lời (khoản 1 Điều 15 Nghị định 63/2014/NĐ-CP) đã hết hiệu lực.</li>
+<li>Nếu dùng 504,4 tỷ đồng, giá đánh giá của Rho chỉ cao hơn nhà thầu đứng đầu khoảng 0,16 tỷ đồng (12.6). Không nên chọn quy tắc theo kết quả.</li>
+</ul>
+<p><strong>Cách xử lý từng bước.</strong></p>
+<ol type="1">
+<li>Tổ chuyên gia tính giá trị giảm giá theo quy tắc c: 15,75 tỷ đồng và 2,58 triệu USD.</li>
+<li>Bên mời thầu nêu trong thông báo gửi Rho: giá sau sửa lỗi, tỷ lệ, giá trị giảm giá, giá sau giảm từng đồng tiền.</li>
+<li>Rho chấp thuận trong 3 ngày làm việc thì đưa vào <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a>; không chấp thuận phần sửa lỗi thì xử lý như TH-36.</li>
+<li>Báo cáo đánh giá ghi con số Rho tự ghi, con số tổ chuyên gia tính, lý do chọn.</li>
+<li>Gói sau: bên mời thầu ghi vào HSMT <em>giá sau giảm do nhà thầu tự ghi chỉ để tham khảo</em>.</li>
+</ol>
+<p><strong>Căn cứ.</strong> Điều 27 Quy chế TCT Alpha (giả định); tham chiếu khoản 3, 5 Điều 31 NĐ 214; trả lời của Bộ Kế hoạch và Đầu tư năm 2017 (tham khảo). <strong>Khuyến nghị thực hành:</strong> bước 5.</p>
+</div>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a> (dòng 5); <a class="bm" href="https://drive.google.com/file/d/1fzjm5MMiN0shrEJOW3_XSk0ZVgt8b-pp/view" target="_blank">BM-20</a> (biên bản đóng thầu, mở thầu, dùng cả cho mở túi tài chính, xem 9.2); bản gốc thư giảm giá.</p>
+<p><strong>Thời hạn.</strong> Không có mốc riêng; theo lịch ở 12.1.</p>
+<p><strong>Điểm kiểm soát.</strong></p>
+<div class="ds-kiem">
+<p>☐ Thư có trong biên bản mở túi tài chính, ghi đủ tỷ lệ hoặc số tiền, đồng tiền, phạm vi.</p>
+<p>☐ Giảm giá tính sau sửa lỗi, trong từng đồng tiền; con số nêu trong thông báo.</p>
+</div>
+<p><strong>Rủi ro.</strong> Xét thư giảm giá không có trong biên bản mở thầu là trái Điều 27 Quy chế TCT Alpha (giả định). Đó cũng là dấu hiệu cần đánh giá về dàn xếp (xem 3.5, Chương 22).</p>
+<p><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Thư giảm giá có điều kiện (ví dụ <em>giảm 2% nếu được tạm ứng 20%</em>) làm đổi điều khoản thanh toán. HSMT nên ghi: <em>thư giảm giá kèm điều kiện không được xem xét</em>.</p>
+<p><strong>Đầu ra.</strong> <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a> dòng 5 theo từng đồng tiền; thông báo nêu giá trị giảm giá.</p>
+<h2 id="s12-4">12.4. Quy đổi tiền tệ: ví dụ ba đồng tiền ở gói TB-01<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<p><strong>Việc cần làm.</strong> HSMT đã ghi đồng tiền, nguồn tỷ giá, ngày áp dụng (xem 6.3). Ở Khâu 6, tổ chuyên gia làm đúng những gì HSMT đã ghi: không đổi ngày vì tỷ giá biến động, không dùng tỷ giá trung bình. Quy đổi làm sau sửa lỗi, hiệu chỉnh, giảm giá. Số đồng tiền được chào, việc nhà thầu xin thêm JPY: xem TH-13 ở 6.3.</p>
+<p><strong>Căn cứ.</strong></p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 19 Quy chế TCT Alpha (giả định) quy định đồng tiền, quy đổi; tham chiếu khoản 2 Điều 13 Luật Đấu thầu. Quy định riêng:</p>
+<ul>
+<li>Tỷ giá bán chuyển khoản cuối ngày của ngân hàng giao dịch chính.</li>
+<li>Ngày thứ 28 trước thời điểm đóng thầu, ghi thành ngày cụ thể; giữ nguyên khi gia hạn đóng thầu, trừ khi sửa đổi HSMT ghi khác.</li>
+<li>Chi phí trong nước chào bằng ngoại tệ thì khi đánh giá quy đổi như mọi phần ngoại tệ.</li>
+</ul>
+<div class="cuon"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Chuẩn tham chiếu</th>
+<th>Đến hết 28/02/2027 (khoản 2 Điều 13 Luật Đấu thầu)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Số đồng tiền</td>
+<td>Điểm a: không quá 3 loại tiền tệ. Điểm b: khi đánh giá, quy đổi về 1 loại.</td>
+</tr>
+<tr class="even">
+<td>Chi phí trong nước</td>
+<td>Điểm c: chào bằng VND; luật không nêu hệ quả khi nhà thầu chào bằng ngoại tệ.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Điểm b khoản 2 Điều 13 (tiếp): “trường hợp trong số các đồng tiền đó có Đồng Việt Nam thì phải quy đổi về Đồng Việt Nam. Hồ sơ mời thầu phải quy định về đồng tiền quy đổi, thời điểm và căn cứ xác định tỷ giá quy đổi;”</p>
+<p><strong>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức):</strong> luật mới giao Chính phủ quy định đồng tiền dự thầu, đồng tiền thanh toán. Chính phủ cũng quy định nguyên tắc quy đổi đối với đấu thầu quốc tế. Chưa thể kết luận cho đến khi có toàn văn chính thức.</p>
+<p><strong>Người chịu trách nhiệm.</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Làm</th>
+<th>Kiểm tra, cho ý kiến</th>
+<th>Quyết định</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cung cấp tỷ giá; quy đổi</td>
+<td>Phòng Tài chính – Kế toán cung cấp bản công bố tỷ giá đã lưu; tổ chuyên gia quy đổi (hai người nhập)</td>
+<td>Tổ trưởng; tổ thẩm định</td>
+<td>– (vào <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a>, dòng 7)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Trình tự.</strong></p>
+<p><strong>Bước 1. Lấy bản công bố tỷ giá đã lưu</strong> đúng ngày áp dụng (xem 6.3). Chưa lưu thì xin ngân hàng xác nhận bằng văn bản.</p>
+<p><strong>Bước 2. Kiểm tra đồng tiền.</strong> Chỉ nhận đồng tiền HSMT cho phép.</p>
+<p><strong>Bước 3. Quy đổi, giữ cơ cấu đồng tiền.</strong> Giá đề nghị trúng thầu và giá hợp đồng ghi theo từng đồng tiền. Riêng phần chi phí trong nước chào bằng ngoại tệ được chuyển sang VND trong hợp đồng, theo tỷ giá ngày quy đổi của HSMT (Điều 19 Quy chế TCT Alpha (giả định)). Việc chuyển đổi nêu trong thông báo kết quả sửa lỗi để nhà thầu chấp thuận. HSMT không quy định thì lập <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> (12.10).</p>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Gói TB-01: ba đồng tiền và giá đánh giá</strong></p>
+<p>Tỷ giá ngày 26/4/2027: 1 USD = 26.400 đồng, 1 EUR = 30.800 đồng (giả định, xem 6.3). Công ty Lambda (nhà thầu tích hợp) có HSDT không hợp lệ vì bảo đảm dự thầu (xem 10.2). Hai HSDT còn lại: Công ty Kappa (nhà sản xuất nước ngoài); Liên danh Beta – Gamma (Beta, nhà sản xuất châu Âu, đứng đầu; Công ty CP Gamma, Việt Nam).</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Dòng <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a> (tỷ đồng)</th>
+<th>Công ty Kappa</th>
+<th>Liên danh Beta – Gamma</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Phần ngoại tệ quy đổi</td>
+<td>62 triệu USD × 26.400 = 1.636,8</td>
+<td>58 triệu EUR × 30.800 = 1.786,4</td>
+</tr>
+<tr class="even">
+<td>Phần VND</td>
+<td>880</td>
+<td>520</td>
+</tr>
+<tr class="odd">
+<td>(2) Sau sửa lỗi, hiệu chỉnh, giảm giá</td>
+<td>2.516,8 (không có lỗi, sai lệch)</td>
+<td>2.306,4 (không có lỗi, sai lệch)</td>
+</tr>
+<tr class="even">
+<td>Ưu đãi hàng hóa (Điều 20 Quy chế TCT Alpha (giả định))</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td>Chi phí điện năng (6.9: 140 tỷ đồng/MW)</td>
+<td>3,28 MW × 140 = 459,2</td>
+<td>3,36 MW × 140 = 470,4</td>
+</tr>
+<tr class="even">
+<td>(3) Giá đánh giá; xếp hạng</td>
+<td>2.976,0; thứ hai</td>
+<td><strong>2.776,8; thứ nhất</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Công suất tiêu thụ = suất tiêu thụ điện × 40 tấn/giờ (Kappa 82 kWh/tấn; Beta – Gamma 84 kWh/tấn). Điều 20 Quy chế TCT Alpha (giả định) xét ưu đãi gói hàng hóa theo xuất xứ, mô hình Điều 6 NĐ 214 (xem 6.8); không HSDT nào được ưu đãi. Giá đề nghị trúng thầu của Beta – Gamma: 58 triệu EUR và 520 tỷ đồng (quy đổi 2.306,4 tỷ đồng theo tỷ giá ngày 26/4/2027), không vượt giá gói thầu 2.650 tỷ đồng. Hệ số 140 tỷ đồng/MW tính cho 10 năm, không chiết khấu (6.9); gói sau nên quy về giá trị hiện tại như EPC-03 (12.6).</p>
+</div>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Gói EPC-03: quy đổi bốn HSDT về VND</strong></p>
+<p>Quy đổi theo tỷ giá ngày 01/9/2027, sau sửa lỗi, hiệu chỉnh (12.2) và giảm giá (12.3).</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Nhà thầu</th>
+<th>USD</th>
+<th>VND (tỷ đồng)</th>
+<th>Quy đổi phần USD (tỷ đồng)</th>
+<th>Con số (2) (tỷ đồng)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Theta – Tau</td>
+<td>70 triệu</td>
+<td>995</td>
+<td>70 × 26.500 = 1.855</td>
+<td><strong>2.850,00</strong></td>
+</tr>
+<tr class="even">
+<td>Omicron</td>
+<td>64 triệu</td>
+<td>1.119</td>
+<td>64 × 26.500 = 1.696</td>
+<td><strong>2.815,00</strong></td>
+</tr>
+<tr class="odd">
+<td>Rho</td>
+<td>83,42 triệu</td>
+<td>509,25</td>
+<td>83,42 × 26.500 = 2.210,63</td>
+<td><strong>2.719,88</strong></td>
+</tr>
+<tr class="even">
+<td>Phi – Chi</td>
+<td>60 triệu</td>
+<td>560</td>
+<td>60 × 26.500 = 1.590</td>
+<td><strong>2.150,00</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Phần 46 tỷ đồng hiệu chỉnh của Omicron đã nằm trong cột VND.</p>
+</div>
+<div class="hop luuy">
+<div class="hop-nhan">
+Lưu ý
+</div>
+<p><strong>Ngoài phạm vi đấu thầu – cần tư vấn chuyên ngành</strong></p>
+<ul>
+<li><strong>Thuế:</strong> HSDT ghi giá chưa gồm thuế nhà thầu nước ngoài hoặc thuế giá trị gia tăng (thuế GTGT). Xử lý theo Bảng phạm vi thuế mà Điều 23 Quy chế TCT Alpha (giả định) yêu cầu trong HSMT (xem 5.4, TH-38). Mức thuế, nghĩa vụ khấu trừ: cần ý kiến cơ quan thuế.</li>
+<li><strong>Ngoại hối:</strong> ghi giá, thanh toán bằng ngoại tệ cho nhà thầu làm việc tại Việt Nam cần được kiểm tra theo quy định quản lý ngoại hối trước khi ký. Hỏi ngân hàng thương mại; khi cần, Ngân hàng Nhà nước.</li>
+</ul>
+</div>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a> (dòng 7); bản công bố tỷ giá có xác nhận người lưu.</p>
+<p><strong>Thời hạn.</strong> Không có mốc riêng; ngày áp dụng tỷ giá theo Điều 19 Quy chế TCT Alpha (giả định) (xem 6.3).</p>
+<p><strong>Điểm kiểm soát.</strong></p>
+<div class="ds-kiem">
+<p>☐ Một tỷ giá cho mọi HSDT, đúng nguồn, loại, ngày HSMT ghi; đúng số ngân hàng công bố.</p>
+<p>☐ Giá đề nghị trúng thầu ghi theo từng đồng tiền.</p>
+</div>
+<p><strong>Rủi ro.</strong> Quy đổi theo tỷ giá hoặc ngày không có trong HSMT là đánh giá trái HSMT. Hợp đồng ghi một con số VND quy đổi làm đổi phân bổ rủi ro tỷ giá so với HSDT. Tỷ giá đánh giá không phải tỷ giá thanh toán (EPC-03: không hứa <em>thanh toán theo tỷ giá ngày 01/9/2027</em>).</p>
+<p><strong>Đầu ra.</strong> <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a> dòng 7 của từng nhà thầu; cơ cấu đồng tiền của giá đề nghị trúng thầu.</p>
+<h2 id="s12-5">12.5. Ưu đãi (Điều 6, 7 NĐ 214): ví dụ tính 7,5% cho liên danh<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<p><strong>Việc cần làm.</strong> Ưu đãi cộng một khoản vào giá của nhà thầu <strong>không</strong> thuộc đối tượng ưu đãi để so sánh; không ai được trả khoản đó. Với TCT Alpha, áp dụng hay không là lựa chọn chính sách ghi trong Quy chế, HSMT (xem 6.8), không phải chính sách bắt buộc cho mọi tổng công ty. Mục này chỉ ví dụ mức 7,5% cho liên danh; ưu đãi hàng hóa: xem 6.8.</p>
+<p><strong>Căn cứ.</strong></p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 20 Quy chế TCT Alpha (giả định) áp dụng ưu đãi cho gói quốc tế, ghi các mức 7,5%, 10%, 25% vào HSMT. Điều này tham chiếu Điều 10 Luật Đấu thầu và Điều 6, 7 NĐ 214. Quy định riêng:</p>
+<ul>
+<li>Tỷ lệ của thành viên trong nước = phần việc của thành viên đó trong bảng giá sau sửa lỗi, hiệu chỉnh / con số (2) của liên danh. Tỷ lệ phải từ 25% trở lên.</li>
+<li>Thỏa thuận liên danh ghi phạm vi, kèm bảng phân chia giá. Hợp đồng ghi tỷ lệ này; giảm dưới 25% phải được TCT chấp thuận.</li>
+</ul>
+<div class="cuon"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Chuẩn tham chiếu</th>
+<th>Đến hết 28/02/2027</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Đối tượng (liên danh)</td>
+<td>Điểm d khoản 1 Điều 10 Luật Đấu thầu: “Nhà thầu nước ngoài liên danh với nhà thầu trong nước mà nhà thầu trong nước đảm nhận từ 25% trở lên giá trị công việc của gói thầu;”</td>
+</tr>
+<tr class="even">
+<td>Cách cộng</td>
+<td>Khoản 2 Điều 7 NĐ 214: cộng 7,5% giá sau sửa lỗi, hiệu chỉnh, giảm giá của nhà thầu không được ưu đãi; cộng vào chính giá đó (giá thấp nhất, điểm a) hoặc vào giá đánh giá (điểm b).</td>
+</tr>
+<tr class="odd">
+<td>Hàng hóa</td>
+<td>Điều 6 NĐ 214: mức 7,5% (khoản 1), 10% (khoản 2). Điểm b khoản 5: “D: Là tỷ lệ % chi phí sản xuất trong nước của hàng hóa. D ≥ 30% thì hàng hóa đó được hưởng ưu đãi…”</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức):</strong> luật mới giữ đối tượng liên danh mà nhà thầu trong nước đảm nhận từ 25% trở lên. Chính phủ quy định chi tiết, kể cả mức ưu đãi. Mức 7,5% của ví dụ là lựa chọn của Quy chế. Chưa thể kết luận cho đến khi có toàn văn chính thức.</p>
+<p><strong>Người chịu trách nhiệm.</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Làm</th>
+<th>Kiểm tra, cho ý kiến</th>
+<th>Quyết định</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Xác định đối tượng ưu đãi; tính tỷ lệ thành viên trong nước</td>
+<td>Tổ chuyên gia, kèm bằng chứng</td>
+<td>Ban Pháp chế; tổ thẩm định</td>
+<td>Người phê duyệt kết quả (EPC-03: HĐTV)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Trình tự.</strong></p>
+<p><strong>Bước 1. Kiểm tra HSMT có áp dụng ưu đãi không.</strong> Không ghi thì không cộng. HSMT ghi <em>theo quy định hiện hành</em> mà không ghi mức là lỗi HSMT (6.8): tính ba kịch bản (không ưu đãi; 7,5%; mức theo Điều 6); thứ hạng đổi thì trình <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>.</p>
+<p><strong>Bước 2. Xác định đối tượng</strong> qua thỏa thuận liên danh và bảng phân chia giá. Cộng các bảng giá của thành viên trong nước, chia cho con số (2) của liên danh. Câu <em>thành viên Việt Nam đảm nhận 30%</em> không kèm phạm vi, giá thì chưa đủ. Phần của thành viên trong nước cao bất thường so với dự toán thì tính lại tỷ lệ theo đơn giá dự toán; dưới 25% thì trình <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>.</p>
+<p><strong>Bước 3. Chọn đúng cách cộng</strong> theo phương pháp đánh giá. Ví dụ phương pháp giá thấp nhất ở XL-02: xem 6.8.</p>
+<p><strong>Bước 4. Tính trên con số (2) quy đổi VND,</strong> không trên giá đánh giá; ghi dòng 8 <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a>.</p>
+<p><strong>Bước 5. Thêm cột <em>thứ hạng nếu không có ưu đãi</em></strong> và chênh lệch giá thực vào báo cáo đánh giá.</p>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Gói EPC-03: cộng ưu đãi 7,5%</strong></p>
+<p>EPC-03 đánh giá theo phương pháp giá đánh giá, nên khoản ưu đãi cộng vào giá đánh giá.</p>
+<p><em>Ai là đối tượng ưu đãi.</em> Thỏa thuận liên danh giao Công ty CP Tau năm Bảng giá 2, 3, 4, 5, 7 ở 12.2. Theta giữ thiết kế, quản lý dự án, chạy thử và toàn bộ phần USD.</p>
+<ul>
+<li>Phần của Tau: 310 + 240 + 165 + 120 + 41 = 876 tỷ đồng.</li>
+<li>Tỷ lệ: 876 / 2.850 = 30,74%, không dưới 25%.</li>
+<li>Phép thử dồn giá: Bảng giá 2 cao hơn dự toán 70 tỷ đồng (12.7). Bỏ phần này, tỷ lệ còn (876 − 70) / (2.850 − 70) = 28,99%, vẫn từ 25% trở lên.</li>
+<li>Kết luận: Theta – Tau là đối tượng ưu đãi theo Điều 20 Quy chế TCT Alpha (giả định); ba nhà thầu nước ngoài độc lập thì không.</li>
+</ul>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Nhà thầu</th>
+<th>Con số (2), tỷ đồng (12.4)</th>
+<th>Đối tượng ưu đãi?</th>
+<th>Khoản cộng ưu đãi (tỷ đồng)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Theta – Tau</td>
+<td>2.850,00</td>
+<td>Có</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>Omicron</td>
+<td>2.815,00</td>
+<td>Không</td>
+<td>7,5% × 2.815,00 = 211,13</td>
+</tr>
+<tr class="odd">
+<td>Rho</td>
+<td>2.719,88</td>
+<td>Không</td>
+<td>7,5% × 2.719,88 = 203,99</td>
+</tr>
+<tr class="even">
+<td>Phi – Chi</td>
+<td>2.150,00</td>
+<td>Không</td>
+<td>7,5% × 2.150,00 = 161,25 (HSDT bị loại ở 12.7)</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Ưu đãi đảo hạng thế nào.</em> Chỉ xét con số (2), Rho rẻ hơn Theta – Tau 130,12 tỷ đồng. Sau khi cộng ưu đãi và vòng đời (12.6), giá đánh giá của Theta – Tau thấp hơn Rho 5,37 tỷ đồng. Chọn Theta – Tau là trả giá hợp đồng cao hơn Rho 130,12 tỷ đồng, không phải 5,37 tỷ đồng; tính cả nhiên liệu vòng đời 68,50 tỷ đồng (12.6) thì chênh 198,62 tỷ đồng. Tờ trình nên nêu cả hai con số.</p>
+</div>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a> (dòng 8); thỏa thuận liên danh, bảng phân chia giá, phép tính tỷ lệ, giấy tờ chứng minh tư cách nhà thầu trong nước.</p>
+<p><strong>Thời hạn.</strong> Không có mốc riêng; theo lịch ở 12.1.</p>
+<p><strong>Điểm kiểm soát.</strong></p>
+<div class="ds-kiem">
+<p>☐ Ưu đãi chỉ áp dụng khi HSMT quy định, đúng mức HSMT ghi.</p>
+<p>☐ Tỷ lệ thành viên trong nước tính lại từ bảng giá; đã làm phép thử dồn giá.</p>
+<p>☐ Báo cáo đánh giá có cột thứ hạng nếu không có ưu đãi.</p>
+</div>
+<p><strong>Rủi ro.</strong> Công nhận ưu đãi cho thành viên trong nước chỉ có tên trên giấy làm sai xếp hạng; người ký báo cáo có thể bị xem xét trách nhiệm (Chương 22).</p>
+<p><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong></p>
+<ul>
+<li>Liên danh <em>trên giấy</em>: phần của thành viên trong nước chỉ là <em>lao động phổ thông, cho thuê máy, hậu cần</em>, không có hạng mục, giá. Tổ chuyên gia nên gửi văn bản làm rõ (<a class="bm" href="https://drive.google.com/file/d/1-uQcWemcp4Mp0wEkGpHSxwb8OUiFrzDx/view" target="_blank">BM-15</a>) yêu cầu chỉ ra phần việc trong HSDT đã nộp. Không chỉ ra được thì không công nhận ưu đãi. Không cho sửa thỏa thuận liên danh sau đóng thầu (11.4).</li>
+<li>Nên kiểm tra quan hệ sở hữu giữa hai thành viên và việc giao lại phần việc cho thầu phụ nước ngoài; so cả năm bảng giá của Tau với dự toán.</li>
+<li>Quyết định áp dụng ưu đãi nên có ở tờ trình phê duyệt HSMT, kèm ước chi phí (6.8). Ở XL-02, không có ưu đãi thì Công ty Upsilon (1.950 tỷ đồng) thấp hơn Liên danh Mu – Nu (2.040 tỷ đồng) 90 tỷ đồng (6.8).</li>
+</ul>
+<p><strong>Đầu ra.</strong> Kết luận đối tượng ưu đãi có bằng chứng; <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a> dòng 8; cột thứ hạng nếu không có ưu đãi.</p>
+<h2 id="s12-6">12.6. Chi phí vòng đời<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<p><strong>Việc cần làm.</strong> Một tua-bin rẻ hơn 20 tỷ đồng nhưng tốn nhiên liệu hơn có thể làm TCT tốn thêm vài tỷ đồng mỗi năm. Chi phí vòng đời đưa các khoản đó vào giá đánh giá theo công thức có sẵn trong HSMT. EPC-03 dùng suất tiêu hao nhiệt bảo đảm (guaranteed heat rate) và công suất thuần bảo đảm.</p>
+<p><strong>Căn cứ.</strong></p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 27 Quy chế TCT Alpha (giả định) quy định giá đánh giá; tham chiếu khoản 2 Điều 58 Luật Đấu thầu. Quy định riêng:</p>
+<ul>
+<li>Gói thiết bị, gói EPC từ 1.000 tỷ đồng dùng giá đánh giá, trừ khi người phê duyệt HSMT quyết định khác.</li>
+<li>HSMT ghi mức tham chiếu, hệ số, điều kiện tham chiếu, cách kiểm chứng.</li>
+<li>Thông số bảo đảm có mức tham chiếu (EPC-03): chỉ cộng cho HSDT kém hơn mức tham chiếu, không trừ cho HSDT tốt hơn. Chi phí vận hành theo mức tiêu thụ (TB-01, 6.9): cộng toàn bộ.</li>
+<li>Thông số dùng để tính là thông số bảo đảm trong hợp đồng (19.4).</li>
+</ul>
+<p>Chuẩn tham chiếu đến hết 28/02/2027 (điểm b, c khoản 2 Điều 58 Luật Đấu thầu): giá đánh giá dùng khi chi phí quy đổi được cho cả vòng đời. Yếu tố quy đổi gồm “chi phí cần thiết để vận hành, bảo dưỡng”, chi phí liên quan đến lãi vay, tiến độ, chất lượng, công suất, hiệu suất và yếu tố khác.</p>
+<p><strong>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức):</strong> luật mới vẫn có phương pháp giá đánh giá. Chưa thể kết luận chi tiết cho đến khi có toàn văn chính thức.</p>
+<p><strong>Người chịu trách nhiệm.</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Làm</th>
+<th>Kiểm tra, cho ý kiến</th>
+<th>Quyết định</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Khâu 3: tính hệ số, ghi vào HSMT</td>
+<td>Tư vấn kỹ thuật (EPC-03: Công ty tư vấn Orion)</td>
+<td>Phòng Tài chính – Kế toán</td>
+<td>Người phê duyệt HSMT theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> (ba gói: TGĐ)</td>
+</tr>
+<tr class="even">
+<td>Khâu 6: đọc thông số bảo đảm, tính dòng 9</td>
+<td>Tổ chuyên gia (hai người nhập)</td>
+<td>Tổ trưởng; tổ thẩm định</td>
+<td>– (vào <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Trình tự.</strong></p>
+<p><strong>Bước 1 (Khâu 3). Chọn hai, ba yếu tố đo được, tính hệ số và công bố trong HSMT.</strong> Ghi điều kiện tham chiếu: nhiệt độ, độ ẩm, nhiên liệu chuẩn. Ghi cả lưu lượng, áp suất, nhiệt độ hơi cấp cho dây chuyền. Ghi dung sai thử nghiệm (19.4) và cơ sở tính. Nên dùng nhiệt trị thấp cho cả suất tiêu hao nhiệt và giá nhiên liệu. Công suất là công suất thuần tại điểm đấu nối, ở trạng thái mới, sạch, kèm đường suy giảm bảo đảm (nếu có). Thiếu cơ sở tính thì dễ tranh luận, như HSDT của Công ty Xi (9.5). Hệ số suất tiêu hao nhiệt của EPC-03 (giả định):</p>
+<ul>
+<li>Điện năng phát mỗi năm: 120 MW × 6.000 giờ = 720.000 MWh (720.000.000 kWh).</li>
+<li>Mỗi 10 kJ/kWh tăng thêm: 720.000.000 kWh × 10 kJ/kWh = 7.200 GJ nhiên liệu mỗi năm.</li>
+<li>Giá nhiên liệu giả định 250.000 đồng/GJ: 7.200 × 250.000 = 1,8 tỷ đồng mỗi năm.</li>
+<li>Giá trị hiện tại 15 năm, chiết khấu 10%/năm (hệ số 7,6061 = (1 − 1/1,1¹⁵) / 0,1): 1,8 × 7,6061 = 13,69 tỷ đồng. HSMT làm tròn <strong>13,7 tỷ đồng cho mỗi 10 kJ/kWh</strong> vượt mức tham chiếu.</li>
+</ul>
+<p>Hệ số công suất (giả định): mỗi MW thiếu so với 120 MW phải mua thêm 6.000 MWh điện mỗi năm, đắt hơn tự phát 550 đồng/kWh (3,3 tỷ đồng/năm). Hiện giá: 3,3 × 7,6061 = 25,10, làm tròn <strong>25 tỷ đồng mỗi MW thiếu</strong>. HSMT đặt mức tối thiểu 115 MW; dưới mức này HSDT không đạt kỹ thuật.</p>
+<p><strong>Bước 2 (Khâu 6). Lấy con số nhà thầu cam kết bảo đảm,</strong> không lấy số liệu quảng cáo của nhà sản xuất; cộng vào giá đánh giá, xếp hạng.</p>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Gói EPC-03: yếu tố vòng đời và bảng tổng hợp <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a></strong></p>
+<p>Mức tham chiếu trong HSMT: suất tiêu hao nhiệt 9.800 kJ/kWh; công suất thuần 120 MW.</p>
+<div class="cuon"><table class="the-bang" style="width:100%;">
+<colgroup>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Nhà thầu</th>
+<th>Suất tiêu hao nhiệt bảo đảm</th>
+<th>Cộng vì suất tiêu hao nhiệt</th>
+<th>Công suất thuần bảo đảm</th>
+<th>Cộng vì công suất</th>
+<th>Cộng vòng đời (tỷ đồng)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Theta – Tau</td>
+<td>9.850 kJ/kWh</td>
+<td>5 × 13,7 = 68,50</td>
+<td>120 MW</td>
+<td>0</td>
+<td>68,50</td>
+</tr>
+<tr class="even">
+<td>Omicron</td>
+<td>9.780 kJ/kWh</td>
+<td>0 (tốt hơn, không trừ)</td>
+<td>118 MW</td>
+<td>2 × 25 = 50,00</td>
+<td>50,00</td>
+</tr>
+<tr class="odd">
+<td>Rho</td>
+<td>9.800 kJ/kWh</td>
+<td>0</td>
+<td>120 MW</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>Phi – Chi</td>
+<td>9.950 kJ/kWh</td>
+<td>15 × 13,7 = 205,50</td>
+<td>116 MW</td>
+<td>4 × 25 = 100,00</td>
+<td>305,50</td>
+</tr>
+</tbody>
+</table></div>
+<p>Bảng tổng hợp <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a> (tỷ đồng; số dòng theo khung ở 12.1):</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Dòng <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a></th>
+<th>Theta – Tau</th>
+<th>Omicron</th>
+<th>Rho</th>
+<th>Phi – Chi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Giá dự thầu theo đơn, quy đổi</td>
+<td>2.835,00</td>
+<td>2.769,00</td>
+<td>2.799,00</td>
+<td>2.150,00</td>
+</tr>
+<tr class="even">
+<td>2. Sửa lỗi</td>
+<td>+15,00</td>
+<td>0</td>
+<td>+5,00</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td>3. Hiệu chỉnh sai lệch</td>
+<td>0</td>
+<td>+46,00</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>5. Giảm giá</td>
+<td>0</td>
+<td>0</td>
+<td>−84,12</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td>7. Con số (2)</td>
+<td>2.850,00</td>
+<td>2.815,00</td>
+<td>2.719,88</td>
+<td>2.150,00</td>
+</tr>
+<tr class="even">
+<td>8. Ưu đãi</td>
+<td>0 (Tau 30,74%)</td>
+<td>211,13</td>
+<td>203,99</td>
+<td>161,25</td>
+</tr>
+<tr class="odd">
+<td>9. Vòng đời</td>
+<td>68,50</td>
+<td>50,00</td>
+<td>0</td>
+<td>305,50</td>
+</tr>
+<tr class="even">
+<td>10. Giá đánh giá</td>
+<td>2.918,50</td>
+<td>3.076,13</td>
+<td>2.923,87</td>
+<td>2.616,75</td>
+</tr>
+<tr class="odd">
+<td>11. Xếp hạng nếu không xét 12.7</td>
+<td>2</td>
+<td>4</td>
+<td>3</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>11. Xếp hạng sau 12.7</td>
+<td><strong>1</strong></td>
+<td><strong>3</strong></td>
+<td><strong>2</strong></td>
+<td>Loại</td>
+</tr>
+<tr class="odd">
+<td>Xếp hạng nếu không có ưu đãi (tham khảo)</td>
+<td>3</td>
+<td>2</td>
+<td>1</td>
+<td>Loại</td>
+</tr>
+</tbody>
+</table></div>
+<p>Năm điều đọc ra từ bảng:</p>
+<ol type="1">
+<li><strong>Phi – Chi đứng đầu nếu bỏ qua giá thấp bất thường.</strong> Vì vậy làm 12.7 trước khi kết luận xếp hạng.</li>
+<li><strong>Theta – Tau đứng đầu sau 12.7,</strong> đạt cả ba điều kiện ở Bước 4 (12.1). Giá đề nghị trúng thầu: 70 triệu USD và 995 tỷ đồng (quy đổi 2.850 tỷ đồng theo tỷ giá ngày 01/9/2027).</li>
+<li><strong>Thứ hạng nhạy với ưu đãi:</strong> không có ưu đãi, Rho đứng đầu; tờ trình nên nêu điều này (12.5).</li>
+<li><strong>Chênh lệch dưới 1%</strong> (Theta – Tau và Rho: 5,37 tỷ đồng, 0,18%): tổ thẩm định nên kiểm tra lại <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a>. Nên thử độ nhạy theo tỷ giá, hệ số vòng đời, tỷ lệ của Tau (13.3).</li>
+<li><strong>Quy tắc <em>chỉ cộng, không trừ</em> do Điều 27 Quy chế TCT Alpha (giả định) đặt, HSMT đã công bố</strong>. Tính thử hai chiều, chỉ Omicron đổi (trừ 27,4 tỷ đồng, còn 3.048,73 tỷ đồng); thứ hạng giữ nguyên.</li>
+</ol>
+</div>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a> (dòng 9–11); bản tính hệ số đã duyệt cùng HSMT.</p>
+<p><strong>Thời hạn.</strong> Không có mốc riêng ở Khâu 6. Sửa hệ số sau khi phát hành HSMT theo thời hạn sửa đổi HSMT (8.6).</p>
+<p><strong>Điểm kiểm soát.</strong></p>
+<div class="ds-kiem">
+<p>☐ Yếu tố vòng đời đúng hệ số, điều kiện tham chiếu của HSMT; tính theo thông số bảo đảm.</p>
+<p>☐ Quy tắc một chiều hay hai chiều đúng như HSMT đã công bố.</p>
+</div>
+<p><strong>Rủi ro.</strong> Dùng yếu tố không có trong HSMT, hoặc đổi hệ số sau khi mở thầu, là đánh giá trái HSMT. Nhà thầu xin <em>đính chính</em> thông số sau khi mở túi tài chính (giả sử Omicron xin sửa 118 MW thành 120 MW) là thay đổi đề xuất kỹ thuật (11.4), không phải sửa lỗi.</p>
+<p><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong></p>
+<ul>
+<li>Bồi thường hiệu suất nên tính theo cùng hệ số đánh giá (19.4). Trần bồi thường thấp hơn khoản cộng đánh giá tại mức từ chối thì nhà thầu vẫn có lợi khi cam kết thông số đẹp. Nên xem lại mức từ chối hoặc trần khi lập HSMT.</li>
+<li>Quy tắc <em>chỉ cộng, không trừ</em> khiến nhà thầu chào sát mức tham chiếu. Nên chọn ở Khâu 3, ghi lý do vào tờ trình phê duyệt HSMT; muốn thưởng hiệu suất thì làm ở hợp đồng.</li>
+</ul>
+<p><strong>Đầu ra.</strong> <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a> dòng 9–11; bảng tổng hợp có cột thứ hạng nếu không có ưu đãi.</p>
+<h2 id="s12-7">12.7. Giá thấp bất thường: dấu hiệu, văn bản yêu cầu giải trình, phân tích đơn giá, quyết định<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<p><strong>Việc cần làm.</strong> HSDT có giá thấp bất thường làm TCT lo nhà thầu không làm được hợp đồng với giá đó. Lý do có thể là tính sót chi phí, <em>thắng thầu trước, đòi tăng giá sau</em>, hoặc có trợ cấp. Cũng có khi giá thấp là thật. Tổ chuyên gia yêu cầu nhà thầu chứng minh, rồi kết luận theo bằng chứng (SS-16).</p>
+<p><strong>Căn cứ.</strong></p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 28 Quy chế TCT Alpha (giả định) quy định HSDT có giá thấp bất thường; tham chiếu khoản 11, 12, 17 Điều 140 NĐ 214. Quy định riêng:</p>
+<ul>
+<li>Có một trong ba dấu hiệu thì yêu cầu giải trình. Một: con số (2) dưới 80% giá gói thầu (mọi loại gói). Hai: thấp hơn từ 15% so với bình quân các HSDT khác đạt kỹ thuật. Ba: hạng mục chính thấp hơn từ 30% so với dự toán.</li>
+<li>Không loại tự động. Dùng <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19</a>, hạn 10 ngày.</li>
+<li>Đánh giá theo ba nhóm bằng chứng của khoản 17 Điều 140, kể cả khi giá chưa dưới 50%.</li>
+<li>Kết luận: chấp nhận; chấp nhận kèm bảo đảm thực hiện hợp đồng tối đa 20% và điều kiện nguồn cung; hoặc không chấp nhận.</li>
+<li>Gói EPC: giải trình không thuyết phục thì loại; HSMT ghi trước quy tắc này ở CDNT. Khung Quy chế mẫu ở PL7 ghi quy tắc này tại Điều 28.</li>
+</ul>
+<div class="cuon"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Chuẩn tham chiếu</th>
+<th>Đến hết 28/02/2027</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Gói xây lắp (Luật)</td>
+<td>Đoạn sau điểm e khoản 1 Điều 61 Luật Đấu thầu: gói xây lắp có giá thấp bất thường thì yêu cầu giải trình theo quy định của Chính phủ.</td>
+</tr>
+<tr class="even">
+<td>Khoản 11 Điều 140 NĐ 214: dấu hiệu</td>
+<td>Giá thấp bất thường (văn bản dùng chữ <em>thấp khác thường</em>), ảnh hưởng chất lượng; hoặc gói xây lắp, EC có con số (2) thấp hơn 80% giá gói thầu.</td>
+</tr>
+<tr class="odd">
+<td>Khoản 11: hệ quả</td>
+<td>Nhà thầu phải chứng minh tính khả thi; không thuyết phục thì không chấp nhận giá đó. Gói xây lắp, EC: HSDT bị loại. Gói ngoài xây lắp, EC: trích dưới bảng.</td>
+</tr>
+<tr class="even">
+<td>Điểm b khoản 11</td>
+<td>Bảo đảm thực hiện hợp đồng ở mức “lớn hơn 10% nhưng không quá 30% giá hợp đồng.”</td>
+</tr>
+<tr class="odd">
+<td>Khoản 12 (mất cân đối)</td>
+<td>Gói xây lắp, hỗn hợp quốc tế có dự toán: nhà thầu thứ nhất chào cao đáng kể ở hạng mục đơn giản, thấp đáng kể ở hạng mục phức tạp.</td>
+</tr>
+<tr class="even">
+<td>Khoản 12: hệ quả</td>
+<td>Có thể yêu cầu làm rõ; không thuyết phục thì loại.</td>
+</tr>
+<tr class="odd">
+<td>Khoản 17 (dưới 50%)</td>
+<td>Giá đề nghị trúng thầu dưới 50% giá gói thầu: xem xét bằng chứng về biện pháp (a), lợi thế đặc biệt (b), nguồn gốc (c); có trợ cấp gây cạnh tranh không bình đẳng thì loại.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Câu về gói ngoài xây lắp, EC ở khoản 11 Điều 140 NĐ 214: “Đối với gói thầu ngoài gói thầu xây lắp, EC, các hạng mục có giá chào thấp khác thường dẫn đến giá dự thầu thấp khác thường được coi là sai lệch thiếu và tiến hành hiệu chỉnh sai lệch đối với các hạng mục này theo quy định tại khoản 2 Điều 31 của Nghị định này.”</p>
+<p><strong>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức):</strong> chưa có thông tin công bố về nội dung này.</p>
+<p>Như vậy, theo chuẩn tham chiếu: gói xây lắp, EC (như XL-02) giải trình không thuyết phục thì loại; gói hàng hóa (như TB-01) thì hạng mục giá thấp hiệu chỉnh như sai lệch thiếu. Gói EPC: xem hộp dưới.</p>
+<div class="hop luuy">
+<div class="hop-nhan">
+Lưu ý
+</div>
+<p><strong>Vấn đề chưa có kết luận. Gói EPC thuộc nhóm nào của khoản 11 Điều 140 NĐ 214?</strong></p>
+<ul>
+<li><strong>Các cách hiểu.</strong> (1) Khoản 11 chỉ nêu <em>gói thầu xây lắp, EC</em> và <em>gói thầu ngoài gói thầu xây lắp, EC</em>. Đọc theo câu chữ, gói EPC thuộc nhóm <em>ngoài</em>: hạng mục giá thấp được hiệu chỉnh như sai lệch thiếu, HSDT không bị loại. (2) Gói EPC chứa cả phần thiết kế và xây lắp của gói EC, nên có thể xử lý như gói xây lắp, EC: giải trình không thuyết phục thì loại. Cách hiểu (2) suy ra từ phạm vi công việc, không có câu chữ riêng.</li>
+<li><strong>Rủi ro.</strong> Theo cách hiểu (1), loại HSDT gói EPC có thể bị kiến nghị. Theo cách hiểu (2), chỉ hiệu chỉnh có thể để lọt HSDT không khả thi.</li>
+<li><strong>Phương án an toàn tạm thời.</strong> Điều 28 Quy chế TCT Alpha (giả định), quy định riêng cho gói EPC, chọn hệ quả loại; HSMT EPC-03 ghi trước quy tắc này ở CDNT. Khung Quy chế mẫu ở PL7 ghi quy tắc này tại Điều 28. Báo cáo đánh giá ghi rõ nhà thầu đã có đủ cơ hội giải trình.</li>
+<li><strong>Việc cần xin ý kiến.</strong> Hỏi Bộ Tài chính (quản lý nhà nước về đấu thầu): gói EPC áp dụng hệ quả nào của khoản 11 Điều 140 NĐ 214? Hỏi lại khi có nghị định hướng dẫn luật mới.</li>
+</ul>
+</div>
+<p><strong>Thông lệ quốc tế (tham khảo).</strong> Quy định mua sắm của WB cho bên vay (7th Edition, tháng 9/2025), đoạn 5.65–5.67. Theo đó, bên vay loại HSDT khi nhà thầu không chứng minh được khả năng thực hiện hợp đồng với giá chào. Hướng dẫn của ADB (6/2018): không loại tự động; cho 7–14 ngày phản hồi; bảo lãnh thực hiện kể cả phần tăng thường không quá 20% giá hợp đồng.</p>
+<p><strong>Người chịu trách nhiệm.</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Làm</th>
+<th>Kiểm tra, cho ý kiến</th>
+<th>Quyết định</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sàng lọc, gửi <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19</a>, đánh giá giải trình</td>
+<td>Tổ chuyên gia; Giám đốc Ban QLDA ký gửi</td>
+<td>Ban Pháp chế (văn bản); Tổ trưởng</td>
+<td>Người phê duyệt kết quả (EPC-03: HĐTV)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Trình tự.</strong></p>
+<p><strong>Bước 1. Sàng lọc mọi HSDT đạt kỹ thuật</strong> bằng ba phép so (<a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18.3</a>). Không có dấu hiệu thì ghi lý do. Kết quả sửa lỗi thay đổi thì tính lại ba phép so.</p>
+<p><strong>Bước 2. Phân tích sơ bộ</strong> để tìm 2–3 hạng mục kéo giá xuống.</p>
+<p><strong>Bước 3. Gửi <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19</a></strong> hỏi đúng hạng mục, đúng tài liệu. Không nêu số liệu đánh giá của nhà thầu khác.</p>
+<p><strong>Bước 4. Đánh giá bằng chứng theo ba nhóm</strong> (<a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19.3</a>):</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Nhóm</th>
+<th>Bằng chứng tốt</th>
+<th>Bằng chứng yếu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a) Biện pháp, quy trình</td>
+<td>Phân tích đơn giá có định mức, báo giá vật tư, khớp HSDT kỹ thuật</td>
+<td>Bảng lập sau, không khớp HSDT kỹ thuật</td>
+</tr>
+<tr class="even">
+<td>b) Lợi thế đặc biệt</td>
+<td>Nhà máy riêng, hợp đồng khung với nhà sản xuất</td>
+<td>Chiến lược thâm nhập thị trường không số liệu</td>
+</tr>
+<tr class="odd">
+<td>c) Nguồn gốc, tuân thủ</td>
+<td>Cam kết của nhà sản xuất phủ hiệu lực HSDT; suất sản xuất, ngày giao khớp tiến độ</td>
+<td>Báo giá đại lý, hiệu lực ngắn</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Bước 5. Kết luận có lý do</strong> theo Điều 28 Quy chế TCT Alpha (giả định): chấp nhận, chấp nhận kèm điều kiện, hoặc không chấp nhận. Kèm ý kiến Ban Pháp chế. Điều kiện chấp nhận đưa vào dự thảo hợp đồng.</p>
+<p><strong>Bước 6. Kiểm tra HSDT mất cân đối của nhà thầu thứ nhất</strong> (Điều 28 Quy chế TCT Alpha (giả định), tham chiếu khoản 12): rủi ro dồn giá vào hạng mục làm trước.</p>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Gói EPC-03: sàng lọc dấu hiệu (<a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18.3</a>)</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Phép so</th>
+<th>Theta – Tau</th>
+<th>Omicron</th>
+<th>Rho</th>
+<th>Phi – Chi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Con số (2) / giá gói thầu 2.900 tỷ đồng</td>
+<td>98,28%</td>
+<td>97,07%</td>
+<td>93,79%</td>
+<td><strong>74,14%</strong></td>
+</tr>
+<tr class="even">
+<td>Thấp hơn từ 15% so với bình quân ba HSDT còn lại</td>
+<td>Không</td>
+<td>Không</td>
+<td>Không</td>
+<td><strong>Thấp hơn 23,08%</strong> (bình quân 2.794,96 tỷ đồng)</td>
+</tr>
+<tr class="odd">
+<td>Hạng mục chính thấp hơn từ 30% so với dự toán</td>
+<td>Không</td>
+<td>Không</td>
+<td>Không</td>
+<td><strong>Cụm tua-bin khí – máy phát: 795 tỷ đồng, bằng 69,74% dự toán 1.140 tỷ đồng</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Phi – Chi có cả ba dấu hiệu. Cụm tua-bin khí – máy phát 795 tỷ đồng (30 triệu USD) kéo giá xuống; ba HSDT khác chào 1.120–1.180 tỷ đồng. Lò thu hồi nhiệt 230 tỷ đồng (76,67% dự toán 300 tỷ đồng) chưa tới ngưỡng 30%. Tổ chuyên gia vẫn hỏi vì đây là hạng mục thấp thứ hai của một HSDT đã có ba dấu hiệu.</p>
+<p>XL-02: ba HSDT hợp lệ (Liên danh Mu – Nu 2.040; Công ty TNHH MTV Xây lắp Alpha 2.060; Công ty Upsilon, Nhật Bản, 1.950 tỷ đồng) bằng 92,86–98,10% giá gói thầu 2.100 tỷ đồng. Không HSDT nào dưới ngưỡng 80% (giả sử có: xem TH-21, 10.3).</p>
+</div>
+<div class="hop mau" id="BM-19">
+<div class="hop-nhan">
+Mẫu · <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19</a>
+</div>
+<p><strong>Mẫu văn bản – Khung <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19.1</a>, Văn bản yêu cầu giải trình giá thấp bất thường, điền cho EPC-03 (mẫu đầy đủ, song ngữ ở PL1, <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19</a>)</strong></p>
+<p>Kính gửi: Liên danh Phi – Chi (thành viên đứng đầu, đồng gửi các thành viên). Gói thầu EPC-03. Ngày gửi: 30/11/2027.</p>
+<p>Giá dự thầu sau sửa lỗi, hiệu chỉnh sai lệch của Liên danh bằng 74,14% giá gói thầu, thấp đáng kể so với mặt bằng giá các HSDT khác. Hai hạng mục <em>Cụm tua-bin khí – máy phát</em>, <em>Lò thu hồi nhiệt</em> thấp hơn đáng kể so với dự toán. Đề nghị nộp trước 17 giờ 00 (giờ Việt Nam) ngày 10/12/2027:</p>
+<ol type="1">
+<li>Phân tích đơn giá hai hạng mục (theo bảng <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19.2</a>).</li>
+<li>Cam kết của nhà sản xuất thiết bị chính, có chữ ký của nhà sản xuất, hiệu lực phủ thời gian hiệu lực HSDT.</li>
+<li>Tài liệu về lợi thế riêng.</li>
+<li>Xác nhận nguồn gốc và việc không nhận trợ cấp.</li>
+</ol>
+<p>Theo Điều 28 Quy chế lựa chọn nhà thầu của Tổng công ty, giải trình không được làm thay đổi giá dự thầu. Nếu được chấp nhận, Tổng công ty có thể yêu cầu bảo đảm thực hiện hợp đồng đến 20% giá hợp đồng. Tổng công ty cũng có thể đặt điều kiện về nguồn cung thiết bị chính. ☐ (Gói EPC, khi HSMT đã ghi) Giải trình không thuyết phục thì HSDT bị loại theo Mục …… CDNT.</p>
+<p>Nơi nhận: như trên; tổ chuyên gia; Ban Pháp chế; lưu hồ sơ gói thầu.</p>
+<p><strong>Đại diện Bên mời thầu</strong> / <em>For and on behalf of the Procuring Entity</em> (ký, ghi rõ họ tên, chức vụ, đóng dấu)</p>
+</div>
+<div class="hop tinhhuong" id="TH-39">
+<div class="hop-nhan">
+Tình huống · TH-39
+</div>
+<p><strong>Tình huống TH-39. HSDT có giá thấp bất thường</strong></p>
+<p><strong>Câu hỏi.</strong> Phi – Chi giải trình giá tua-bin thấp vì <em>nhà sản xuất muốn có công trình tham chiếu đầu tiên tại Việt Nam</em>. Kèm theo là báo giá đại lý, không có chữ ký nhà sản xuất, hiệu lực 30 ngày. Giá thép của lò thu hồi nhiệt thấp hơn khoảng 25% so với ba HSDT khác, không có báo giá. Kết luận thế nào?</p>
+<p><strong>Phân tích.</strong></p>
+<ul>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 28 Quy chế TCT Alpha (giả định), quy định riêng cho gói EPC, đã công bố trong HSMT (CDNT): giải trình không thuyết phục thì loại. Khung Quy chế mẫu ở PL7 ghi quy tắc này tại Điều 28. Ba nhóm bằng chứng theo mô hình khoản 17 Điều 140 NĐ 214 (khoản 17 chỉ bắt buộc xét khi dưới 50%).</li>
+<li>Bằng chứng nên đến từ chính nhà sản xuất, có giá trị ràng buộc. Báo giá đại lý 30 ngày không phủ hiệu lực HSDT (đến hết 26/4/2028); giá thép không có báo giá thì không kiểm chứng được.</li>
+<li>Quy định riêng này khác chuẩn tham chiếu (hộp Vấn đề chưa có kết luận ở trên), nên Phi – Chi có thể kiến nghị.</li>
+</ul>
+<p><strong>Cách xử lý từng bước.</strong></p>
+<ol type="1">
+<li>Tổ chuyên gia lập bảng đánh giá giải trình theo ba nhóm bằng chứng (<a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19.3</a>).</li>
+<li>Bên mời thầu có thể gửi <strong>một</strong> văn bản làm rõ về tài liệu đã nộp (đề nghị nhà sản xuất xác nhận trực tiếp), hạn ngắn, không nhận phương án giá mới.</li>
+<li>Kết luận: không có xác nhận của nhà sản xuất thì đề xuất loại theo quy định riêng cho gói EPC (Điều 28 Quy chế TCT Alpha (giả định); HSMT, Mục CDNT). Có xác nhận và báo giá thép thì đề xuất chấp nhận kèm điều kiện (ví dụ dưới).</li>
+<li>Ban Pháp chế cho ý kiến bằng văn bản về căn cứ và rủi ro kiến nghị.</li>
+<li>Báo cáo đánh giá ghi đủ dấu hiệu, <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19</a>, giải trình, đánh giá, kết luận.</li>
+</ol>
+<p><strong>Căn cứ.</strong> Điều 28 Quy chế TCT Alpha (giả định); tham chiếu khoản 11, 17 Điều 140 NĐ 214. <strong>Thông lệ quốc tế:</strong> WB đoạn 5.65–5.67; ADB (2018). <strong>Khuyến nghị thực hành:</strong> bước 2.</p>
+</div>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Gói EPC-03: giả sử chấp nhận Phi – Chi kèm điều kiện</strong></p>
+<p>Giả sử Phi – Chi nộp được cam kết của nhà sản xuất. Điều 28 Quy chế TCT Alpha (giả định) cho nâng bảo đảm thực hiện hợp đồng tối đa 20% (mức ADB nêu); chuẩn tham chiếu điểm b khoản 11 Điều 140 cho tới 30%.</p>
+<ul>
+<li>Giá hợp đồng dự kiến 2.150 tỷ đồng; bảo đảm thực hiện mức thông thường 10%: 215 tỷ đồng; nâng lên 20%: 430 tỷ đồng.</li>
+<li>Điều kiện thêm: cam kết của nhà sản xuất tua-bin là phụ lục hợp đồng; thanh toán thiết bị chính theo chứng từ giao hàng.</li>
+<li><strong>Khuyến nghị thực hành:</strong> ngân hàng xác nhận hạn mức bảo lãnh trước khi ký (xem 10.3). Tạm ứng không quá 10%, chỉ chuyển sau khi xác minh bảo lãnh tạm ứng. Nên yêu cầu thêm bảo lãnh của công ty mẹ.</li>
+</ul>
+</div>
+<div class="hop tinhhuong" id="TH-42">
+<div class="hop-nhan">
+Tình huống · TH-42
+</div>
+<p><strong>Tình huống TH-42. Chênh lệch giá rất lớn giữa hai liên danh</strong></p>
+<p><strong>Câu hỏi.</strong> Sau khi loại Phi – Chi, Chủ tịch HĐTV hỏi: <em>Hai liên danh đều đạt kỹ thuật mà chênh nhau 700 tỷ đồng. Giá gói thầu của mình có đặt quá cao không?</em></p>
+<p><strong>Phân tích.</strong></p>
+<ul>
+<li>Chênh lệch lớn chỉ là dấu hiệu. <strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 28 Quy chế TCT Alpha (giả định) xử lý HSDT giá thấp, HSDT mất cân đối; Điều 27 đặt trần là giá gói thầu.</li>
+<li>Ba HSDT còn lại bằng khoảng 94–98% giá gói thầu: giá gói thầu sát thị trường, chỉ một HSDT nằm ngoài.</li>
+<li>Chênh lệch rất lớn từng xảy ra ở gói T08 Long Phú 1 (VV-5, hộp dưới).</li>
+</ul>
+<p><strong>Cách xử lý từng bước.</strong></p>
+<ol type="1">
+<li>Tổ chuyên gia so theo hạng mục cả bốn HSDT với dự toán, đánh dấu hạng mục tạo chênh lệch.</li>
+<li>Đầu thấp: dẫn kết quả sàng lọc và TH-39. Đầu cao: kiểm tra mất cân đối của Theta – Tau (ví dụ dưới).</li>
+<li>Phòng Tài chính – Kế toán xác nhận lại căn cứ giá gói thầu (5.2, 5.5).</li>
+<li>Tổ chuyên gia trả lời lãnh đạo bằng một trang trong báo cáo đánh giá.</li>
+</ol>
+<p><strong>Căn cứ.</strong> Điều 27, 28 Quy chế TCT Alpha (giả định); tham chiếu khoản 11, 12, 17 Điều 140 NĐ 214, điểm e khoản 1 Điều 61 Luật Đấu thầu. <strong>Khuyến nghị thực hành:</strong> bước 1, 3, 4.</p>
+</div>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Gói EPC-03: kiểm tra HSDT mất cân đối của Theta – Tau</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Hạng mục</th>
+<th>Tính chất</th>
+<th>Theta – Tau</th>
+<th>Dự toán gói thầu</th>
+<th>Chênh</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Móng, nhà điều khiển, công trình phụ</td>
+<td>Đơn giản, làm trước</td>
+<td>310 tỷ đồng</td>
+<td>240 tỷ đồng</td>
+<td>+29,17%</td>
+</tr>
+<tr class="even">
+<td>Lò thu hồi nhiệt</td>
+<td>Phức tạp</td>
+<td>9 triệu USD = 238,5 tỷ đồng</td>
+<td>300 tỷ đồng</td>
+<td>−20,50%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Theta – Tau giải trình qua văn bản làm rõ. Cọc dài hơn thiết kế cơ sở theo khảo sát địa chất, có kèm bảng khối lượng cọc. Lò thu hồi nhiệt do nhà máy của Theta chế tạo, kèm hợp đồng tương tự và cam kết giá, tiến độ. Tổ chuyên gia chấp nhận. Dự thảo hợp đồng giữ <strong>lịch thanh toán theo mốc với tỷ lệ cố định ghi trong HSMT</strong>. <strong>Khuyến nghị thực hành:</strong> biên bản chấp nhận nên ghi khối lượng cọc thuộc giá trọn gói, không đổi phân bổ rủi ro địa chất (Chương 15).</p>
+</div>
+<div class="hop vuviec" id="VV-5">
+<div class="hop-nhan">
+Vụ việc · VV-5
+</div>
+<p><strong>Vụ việc điển hình VV-5. Long Phú 1 – gói T08: chênh khoảng 3.132 tỷ đồng giữa hai liên danh [Việc]</strong></p>
+<p><em>Diễn biến.</em> Theo Báo Đấu thầu (12/02/2026; 26/02/2026), gói T08 Nhà máy Nhiệt điện Long Phú 1 có giá gói thầu khoảng 9.197,7 tỷ đồng. Hình thức đấu thầu rộng rãi quốc tế, một giai đoạn một túi hồ sơ, hợp đồng trọn gói. Hai liên danh có giá đánh giá chênh khoảng 3.132 tỷ đồng; không có kiến nghị.</p>
+<p><em>Khâu cần chú ý.</em> Đánh giá về giá; không có kết luận sai phạm.</p>
+<p><em>Bài học cho mục này.</em> Phân tích cấu trúc chi phí cả hai đầu, lưu trong báo cáo đánh giá dù không ai kiến nghị.</p>
+<p><em>Nguồn.</em> Báo Đấu thầu (12/02/2026; 26/02/2026); hồ sơ ở 21.2.</p>
+</div>
+<div class="hop saisot" id="SS-16">
+<div class="hop-nhan">
+Sai sót thường gặp · SS-16
+</div>
+<p><strong>Sai sót thường gặp SS-16. Bỏ qua HSDT có giá thấp bất thường, hoặc loại tự động theo ngưỡng %</strong></p>
+<ul>
+<li><strong>Mô tả.</strong> Tổ chuyên gia thấy giá thấp nhưng không yêu cầu giải trình vì cho là có lợi. Hoặc ngược lại, loại mọi HSDT dưới một ngưỡng cứng.</li>
+<li><strong>Ví dụ.</strong> Ở EPC-03, bỏ qua ba dấu hiệu thì Phi – Chi đứng đầu (giá đánh giá 2.616,75 tỷ đồng, 12.6). Loại ngay vì dưới 80% thì Phi – Chi không được giải trình, dễ kiến nghị.</li>
+<li><strong>Cách phòng.</strong> Sàng lọc dấu hiệu, gửi <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19</a>, đánh giá theo bằng chứng, quyết định có lý do. Chấp nhận thì nâng bảo đảm thực hiện hợp đồng, yêu cầu cam kết nguồn cung thiết bị chính.</li>
+</ul>
+</div>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18.3</a>; <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19</a> (19.1 có xác nhận ngày nhận; 19.2 phân tích đơn giá; 19.3 đánh giá giải trình); ý kiến Ban Pháp chế; <a class="bm" href="https://drive.google.com/file/d/1mXIk1nJ2ZcBihppo3qrs-RoSzDFrbdDL/view" target="_blank">BM-23</a>; <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> nếu có tình huống.</p>
+<p><strong>Thời hạn.</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mốc</th>
+<th>Thời hạn</th>
+<th>Nguồn</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nộp giải trình</td>
+<td>10 ngày kể từ ngày gửi <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19</a> (EPC-03: gửi 30/11, hạn 17 giờ 00 ngày 10/12/2027)</td>
+<td>Điều 28 Quy chế TCT Alpha (giả định)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Điểm kiểm soát.</strong></p>
+<div class="ds-kiem">
+<p>☐ Ba phép so đã làm cho mọi HSDT đạt kỹ thuật.</p>
+<p>☐ <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19</a> nêu dấu hiệu, hạng mục, tài liệu, thời hạn, câu <em>không được làm thay đổi giá</em>; không nêu số liệu của nhà thầu khác.</p>
+<p>☐ Giải trình được đánh giá theo ba nhóm bằng chứng; Ban Pháp chế đã cho ý kiến.</p>
+<p>☐ Nhà thầu xếp thứ nhất đã được kiểm tra HSDT mất cân đối.</p>
+<p>☐ Chấp nhận có điều kiện: bảo đảm thực hiện, điều kiện nguồn cung đã vào dự thảo hợp đồng.</p>
+</div>
+<p><strong>Rủi ro.</strong> Chấp nhận giá thấp không có bằng chứng thì rủi ro chuyển sang giai đoạn thực hiện. Loại khi giải trình đủ bằng chứng thì đối mặt kiến nghị. Hồ sơ đánh giá đầy đủ bảo vệ người ký (Chương 22).</p>
+<p><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong></p>
+<ul>
+<li>Đừng để giải trình thành đàm phán; bảo đảm thực hiện cao không thay được bằng chứng. HSDT rất thấp có thể báo hiệu giá gói thầu chưa sát thị trường (5.2).</li>
+<li>Liên hệ VV-1 (TISCO giai đoạn 2; xem 10.6, 21.2): tổng thầu dừng thi công, đòi tăng giá sau khi ký. Bằng chứng giải trình là lớp phòng đầu tiên trước rủi ro này.</li>
+</ul>
+<p><strong>Đầu ra.</strong> Kết luận cho từng HSDT có dấu hiệu, có lý do và ý kiến Ban Pháp chế; thứ hạng sau 12.7.</p>
+<h2 id="s12-8">12.8. Giá vượt giá gói thầu: các phương án (khoản 7, 8 Điều 140 NĐ 214)<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<p><strong>Việc cần làm.</strong> Giá gói thầu là trần chi tiêu đã duyệt. Khi giá vượt, đừng <em>nhắm mắt duyệt</em>, cũng đừng vội hủy thầu. Quy chế có sẵn phương án khi nhà thầu thứ nhất vượt, và khi mọi nhà thầu đều vượt. Con số đem so là con số (2).</p>
+<p><strong>Căn cứ.</strong></p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 31 Quy chế TCT Alpha (giả định) quy định xử lý giá vượt giá gói thầu; tham chiếu khoản 7, 8 Điều 140 NĐ 214. Điều 27 không cho phê duyệt giá đề nghị trúng thầu vượt giá gói thầu; Điều 32 quy định hủy thầu. Quy định riêng của Điều 31:</p>
+<ul>
+<li>Với gói quốc tế, TCT chỉ dùng cách a, b, d; không dùng cách c.</li>
+<li>Chào lại giữ đồng tiền, biểu giá, tỷ giá của HSMT.</li>
+<li>Mọi phương án có tờ trình <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>.</li>
+</ul>
+<p>Cấp quyết định theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> (Điều 11 Quy chế TCT Alpha (giả định)). Điều chỉnh giá gói thầu: dòng 1 (người phê duyệt KHLCNT). Hủy thầu: dòng 7. Phương án khác: dòng 20. Với EPC-03, cả ba dòng là HĐTV.</p>
+<div class="cuon"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Chuẩn tham chiếu</th>
+<th>Đến hết 28/02/2027</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Khoản 7 Điều 140 NĐ 214 (nhà thầu thứ nhất vượt)</td>
+<td>Có nhà thầu xếp hạng không vượt thì đàm phán với nhà thầu thứ nhất; giá sau đàm phán không vượt giá gói thầu. Không thành thì mời nhà thầu tiếp theo.</td>
+</tr>
+<tr class="even">
+<td>Khoản 8 (mọi nhà thầu đều vượt)</td>
+<td>Chọn một hoặc kết hợp lần lượt các cách a, b, c, d.</td>
+</tr>
+<tr class="odd">
+<td>Khoản 8: cách a, b</td>
+<td>Cách a: chào lại, nếu giá gói thầu đủ các yếu tố cấu thành. Cách b: chào lại, đồng thời xem lại giá gói thầu, HSMT; nộp không quá 10 ngày; phê duyệt điều chỉnh trong 10 ngày.</td>
+</tr>
+<tr class="even">
+<td>Khoản 8: cách c, d</td>
+<td>Cách c: chào giá trực tuyến rút gọn. Cách d: đàm phán với nhà thầu thứ nhất, giá không vượt con số (2) thấp nhất; phê duyệt điều chỉnh tối đa 10 ngày; chỉ với đấu thầu rộng rãi.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Khoản 1 Điều 88 Luật Đấu thầu: “người có thẩm quyền, chủ đầu tư quyết định và chịu trách nhiệm trước pháp luật về việc xử lý tình huống theo nguyên tắc bảo đảm cạnh tranh, công bằng, minh bạch, hiệu quả kinh tế và trách nhiệm giải trình.”</p>
+<p><strong>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức):</strong> luật mới định nghĩa xử lý tình huống là việc giải quyết trường hợp phát sinh trong đấu thầu. Chưa thể kết luận về các nguyên tắc cho đến khi có toàn văn chính thức. Về giá vượt: chưa có thông tin công bố về nội dung này.</p>
+<p><strong>Người chịu trách nhiệm.</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Làm</th>
+<th>Kiểm tra, cho ý kiến</th>
+<th>Quyết định</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Phân tích nguyên nhân, lập <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>, chọn phương án</td>
+<td>Tổ chuyên gia, bên mời thầu</td>
+<td>Ban Pháp chế, tổ thẩm định</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 1 (điều chỉnh giá gói thầu), dòng 7 (hủy thầu), dòng 20 (còn lại); EPC-03: HĐTV</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Trình tự.</strong></p>
+<p><strong>Bước 1. Xác nhận vượt thật.</strong> Kiểm tra con số (2), tỷ giá, giá gói thầu đang có hiệu lực; xác định trường hợp khoản 7 hay khoản 8.</p>
+<p><strong>Bước 2. Tìm nguyên nhân:</strong> giá gói thầu thiếu chi phí (thuế, bảo hiểm, chạy thử, trượt giá); tỷ giá lập giá gói thầu đã cũ (5.5); yêu cầu kỹ thuật cao hơn mức lập dự toán.</p>
+<p><strong>Bước 3. Chọn phương án.</strong> Giá gói thầu đủ yếu tố: cách a. Thiếu hoặc lạc hậu: cách b. Chênh nhỏ: cách d, trần là con số (2) thấp nhất. Giá sau đàm phán vẫn trên giá gói thầu thì phải kèm điều chỉnh giá gói thầu, HĐTV quyết định. HSMT không phù hợp: cân nhắc hủy thầu (Điều 32 Quy chế TCT Alpha (giả định); 13.3).</p>
+<p><strong>Bước 4. Lập <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> (12.10) và thực hiện.</strong> Chào lại thì gửi mọi nhà thầu xếp hạng cùng ngày, cùng nội dung. <strong>Khuyến nghị thực hành:</strong> tách đàm phán giá khỏi thương thảo hợp đồng (13.1): chỉ bàn giá, trần ghi trong <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>, biên bản riêng.</p>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Gói EPC-03: hai biến thể giá vượt (giả sử, khác ví dụ xuyên suốt ở 12.6)</strong></p>
+<p>Số liệu sau 12.7 (tỷ đồng): con số (2) của Theta – Tau 2.850,00; Omicron 2.815,00; Rho 2.719,88. Thứ hạng: Theta – Tau, Rho, Omicron.</p>
+<p><em>Biến thể 1: giá gói thầu 2.800 tỷ đồng (trường hợp khoản 7).</em></p>
+<div class="cuon"><table class="the-bang">
+<thead>
+<tr class="header">
+<th>Nhà thầu</th>
+<th>Hạng</th>
+<th>Con số (2)</th>
+<th>So với 2.800</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Theta – Tau</td>
+<td>1</td>
+<td>2.850,00</td>
+<td>Vượt 50,00</td>
+</tr>
+<tr class="even">
+<td>Rho</td>
+<td>2</td>
+<td>2.719,88</td>
+<td>Không vượt</td>
+</tr>
+<tr class="odd">
+<td>Omicron</td>
+<td>3</td>
+<td>2.815,00</td>
+<td>Vượt 15,00</td>
+</tr>
+</tbody>
+</table></div>
+<p>Rho không vượt. Theo Điều 31 Quy chế TCT Alpha (giả định), mời Theta – Tau đàm phán; giá sau đàm phán không vượt 2.800 tỷ đồng (giảm ít nhất 50 tỷ đồng). Không thành thì mời Rho. <strong>Khuyến nghị thực hành:</strong> biên bản ghi mức giảm theo từng đồng tiền, phạm vi không đổi; tính lại tỷ lệ phần việc của Tau sau giảm (12.5).</p>
+<p><em>Biến thể 2: giá gói thầu 2.700 tỷ đồng (trường hợp khoản 8).</em> Cả ba đều vượt. Giá gói thầu lập theo tỷ giá tháng 01/2027, chưa có chi phí chạy thử bằng nhiên liệu. Tổ chuyên gia đề xuất cách b: cả ba nhà thầu chào lại trong 10 ngày, HĐTV xem xét điều chỉnh giá gói thầu.</p>
+<p>Nếu chọn cách d: trần đàm phán là 2.719,88 tỷ đồng (con số (2) thấp nhất); Theta – Tau cần giảm ít nhất 130,12 tỷ đồng. Giá sau đàm phán vẫn trên 2.700 tỷ đồng thì Điều 27 Quy chế TCT Alpha (giả định) không cho phê duyệt. HĐTV phải điều chỉnh giá gói thầu, trong tối đa 10 ngày (Điều 31 Quy chế TCT Alpha (giả định)).</p>
+</div>
+<div class="hop tinhhuong" id="TH-40">
+<div class="hop-nhan">
+Tình huống · TH-40
+</div>
+<p><strong>Tình huống TH-40. Tất cả giá dự thầu vượt giá gói thầu</strong></p>
+<p><strong>Câu hỏi.</strong> Ở biến thể 2, một thành viên đề nghị <em>hủy thầu cho nhanh</em>. Người khác đề nghị <em>mời Theta – Tau đàm phán xuống 2.700 tỷ đồng</em>. Nên làm thế nào?</p>
+<p><strong>Phân tích.</strong></p>
+<ul>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 31 Quy chế TCT Alpha (giả định) cho cách a, b, d; hủy thầu chỉ khi có căn cứ ở Điều 32. Chuẩn tham chiếu khoản 8 Điều 140 NĐ 214 không có cách hủy thầu. Cách a chỉ dùng khi giá gói thầu đủ yếu tố cấu thành.</li>
+<li>Tổ chức lại gói EPC quốc tế mất nhiều tháng, nhà thầu đã biết giá của nhau.</li>
+<li>Đàm phán xuống 2.700 tỷ đồng không vượt trần của cách d (2.719,88 tỷ đồng), nhưng không giải quyết gốc: giá gói thầu thiếu yếu tố, lạc hậu tỷ giá. Vì vậy tổ chuyên gia đánh giá cách b phù hợp.</li>
+</ul>
+<p><strong>Cách xử lý từng bước.</strong></p>
+<ol type="1">
+<li>Phòng Tài chính – Kế toán giải trình các yếu tố còn thiếu trong giá gói thầu, kèm số tiền.</li>
+<li>Tổ chuyên gia lập <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> đề xuất cách b: thời hạn, quy tắc chào lại (cùng biểu giá, đồng tiền, tỷ giá HSMT), giá gói thầu dự kiến điều chỉnh.</li>
+<li>HĐTV quyết định phương án và điều chỉnh giá gói thầu trước hạn nộp hồ sơ chào lại.</li>
+<li>Bên mời thầu đề nghị cả ba nhà thầu chào lại, thời hạn không quá 10 ngày; mở công khai như mở thầu; tính lại <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a>.</li>
+<li>Giá chào lại vẫn vượt: tổ chuyên gia lập tờ trình mới (cách d hoặc hủy thầu), không lặp vòng chào lại.</li>
+</ol>
+<p><strong>Căn cứ.</strong> Điều 27, 31, 32 Quy chế TCT Alpha (giả định); tham chiếu khoản 8 Điều 140 NĐ 214, điểm e khoản 1 Điều 61 và khoản 1 Điều 88 Luật Đấu thầu. <strong>Khuyến nghị thực hành:</strong> bước 5.</p>
+</div>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>; <a class="bm" href="https://drive.google.com/file/d/175uFPct5eOetFMZkuPYWMjjTSwMyhwvY/view" target="_blank">BM-24</a> (biên bản thương thảo hợp đồng, xem 13.1); phân tích nguyên nhân; biên bản đàm phán giá; hồ sơ chào lại.</p>
+<p><strong>Thời hạn.</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mốc</th>
+<th>Thời hạn</th>
+<th>Nguồn</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nộp hồ sơ chào lại</td>
+<td>Không quá 10 ngày kể từ ngày gửi đề nghị</td>
+<td>Điều 31 Quy chế TCT Alpha (giả định); tham chiếu điểm b khoản 8 Điều 140 NĐ 214</td>
+</tr>
+<tr class="even">
+<td>Phê duyệt điều chỉnh giá gói thầu</td>
+<td>Trong 10 ngày kể từ ngày nhận đề nghị; cách b: trước hạn nộp hồ sơ chào lại</td>
+<td>Điều 31 Quy chế TCT Alpha (giả định); tham chiếu điểm b, d khoản 8 Điều 140 NĐ 214</td>
+</tr>
+</tbody>
+</table></div>
+<p>Kiểm tra hiệu lực HSDT còn đủ (EPC-03: đến hết 26/4/2028).</p>
+<p><strong>Điểm kiểm soát.</strong></p>
+<div class="ds-kiem">
+<p>☐ Đã xác nhận vượt bằng con số (2), tỷ giá, giá gói thầu đang có hiệu lực.</p>
+<p>☐ <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> nêu nguyên nhân, ít nhất hai phương án, trần đàm phán bằng văn bản.</p>
+<p>☐ Chào lại giữ tỷ giá quy đổi của HSMT (EPC-03: ngày 01/9/2027).</p>
+</div>
+<p><strong>Rủi ro.</strong> Phê duyệt giá đề nghị trúng thầu vượt giá gói thầu là trái Điều 27 Quy chế TCT Alpha (giả định). Với gói thuộc phạm vi Luật Đấu thầu, đến hết 28/02/2027, đó là trái điểm e khoản 1 Điều 61 Luật Đấu thầu. Từ 01/3/2027: theo thông tin đang được công bố, chưa có thông tin công bố về nội dung này. Đàm phán không có tờ trình, không có trần dễ bị xem là thỏa thuận riêng (Chương 22).</p>
+<p><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Giá vượt thường bắt nguồn từ Khâu 2 (Chương 5). Liên hệ VV-6 (Mở rộng Lọc dầu Dung Quất; xem 8.6, 21.6). Theo Báo Đấu thầu (06/02/2026), gói EPC có giá trị dự toán hơn 31.648 tỷ đồng; 2/3 giá chào vượt dự toán; đóng thầu gia hạn hai lần. Phương án giá vượt và cấp quyết định nên có sẵn trong Quy chế.</p>
+<p><strong>Đầu ra.</strong> <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> có quyết định; giá sau đàm phán hoặc hồ sơ chào lại; quyết định điều chỉnh giá gói thầu (nếu có).</p>
+<h2 id="s12-9">12.9. Chỉ một nhà thầu đạt kỹ thuật<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<p><strong>Việc cần làm.</strong> Khi chỉ một HSDT đạt kỹ thuật, tổ chuyên gia vẫn sửa lỗi, hiệu chỉnh, xét giá thấp bất thường, so với giá gói thầu. Phép thử về giá dựa vào dự toán, giá thị trường.</p>
+<p><strong>Căn cứ.</strong></p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 27 Quy chế TCT Alpha (giả định): chỉ một nhà thầu đạt kỹ thuật thì không lập danh sách xếp hạng, kể cả gói hai túi. Điều 31 quy định riêng cho gói từ 1.000 tỷ đồng chỉ một nhà thầu đạt:</p>
+<ul>
+<li>So giá với dự toán và ít nhất hai nguồn giá thị trường.</li>
+<li>Tổ thẩm định kiểm tra riêng lý do các HSDT khác không đạt.</li>
+<li>Tờ trình nêu đánh giá cạnh tranh và phương án hủy thầu đã cân nhắc.</li>
+</ul>
+<div class="cuon"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Chuẩn tham chiếu</th>
+<th>Đến hết 28/02/2027 (NĐ 214)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Không xếp hạng</td>
+<td>Khoản 4 Điều 32 (quy trình một giai đoạn một túi), đoạn cuối: “Trường hợp chỉ có một nhà thầu đạt yêu cầu về kỹ thuật thì không phải xác định danh sách xếp hạng nhà thầu.”</td>
+</tr>
+<tr class="even">
+<td>Giá vượt</td>
+<td>Đoạn cuối khoản 8 Điều 140: theo cách a, b hoặc đàm phán, giá không vượt giá gói thầu.</td>
+</tr>
+<tr class="odd">
+<td>Gói một nhà thầu tham dự</td>
+<td>Khoản 33a Điều 140, bổ sung bởi Điều 16 Nghị định số 349/2026/NĐ-CP (theo bản đăng tải, nguồn thứ cấp; cần soát Công báo số 517): xem đoạn dưới.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Theo bản đăng tải của NĐ 349, khoản 33a chỉ áp dụng khi đủ các điều kiện. Gói chỉ có một nhà thầu tham dự; HSDT đáp ứng cơ bản. HSDT chỉ không đạt kỹ thuật ở hạng mục vật tư, thiết bị thông thường, thông dụng, sẵn có trên thị trường, chiếm không quá 1% giá gói thầu. Khi đó chủ đầu tư có thể cho bổ sung, thay thế, với đơn giá không cao hơn đơn giá đã chào.</p>
+<p><strong>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức):</strong> chưa có thông tin công bố về nội dung này.</p>
+<p><strong>Người chịu trách nhiệm.</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Làm</th>
+<th>Kiểm tra, cho ý kiến</th>
+<th>Quyết định</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Rà lý do không đạt; so giá với dự toán, thị trường</td>
+<td>Tổ trưởng, tổ chuyên gia</td>
+<td>Tổ thẩm định kiểm tra riêng các kết luận <em>không đạt</em></td>
+<td>Cấp theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 20 (EPC-03: HĐTV); hủy thầu: <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 7</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Trình tự.</strong></p>
+<p><strong>Bước 1. Rà lại lý do không đạt</strong> của từng HSDT khác trước khi mở túi tài chính.</p>
+<p><strong>Bước 2. Kiểm tra khoản 33a (chuẩn tham chiếu):</strong> EPC-03 có năm nhà thầu tham dự, nên không áp dụng.</p>
+<p><strong>Bước 3. Tính <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a>,</strong> phần chào thiếu theo đơn giá dự toán. So giá với dự toán, báo giá khi lập giá gói thầu (5.3), hợp đồng tương tự. Vượt giá gói thầu thì theo 12.8.</p>
+<div class="hop tinhhuong" id="TH-41">
+<div class="hop-nhan">
+Tình huống · TH-41
+</div>
+<p><strong>Tình huống TH-41. Chỉ một nhà thầu đạt kỹ thuật</strong></p>
+<p><strong>Câu hỏi.</strong> Giả sử (khác ví dụ xuyên suốt ở 12.6) ở EPC-03 chỉ Rho đạt kỹ thuật. Ngoài Công ty Xi (9.5), ba HSDT kia có công suất bảo đảm dưới 115 MW hoặc chào suất tiêu hao nhiệt ở điều kiện khác Yêu cầu của Chủ đầu tư. Con số (2) của Rho là 2.719,88 tỷ đồng. Có phải xếp hạng, cộng ưu đãi không? Có nên hủy thầu vì <em>không có cạnh tranh</em>?</p>
+<p><strong>Phân tích.</strong></p>
+<ul>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 27 Quy chế TCT Alpha (giả định) không yêu cầu xác định danh sách xếp hạng, kể cả với gói hai túi. Không có xếp hạng thì ưu đãi, vốn chỉ để so sánh, không còn tác dụng. Điều 31 yêu cầu so với dự toán và hai nguồn giá thị trường; Rho bằng 93,79% giá gói thầu.</li>
+<li>Khoản 33a Điều 140 NĐ 214 không áp dụng: EPC-03 có năm nhà thầu tham dự, tức có cạnh tranh ở đầu vào. Câu hỏi là tiêu chí kỹ thuật và giá có hợp lý không.</li>
+</ul>
+<p><strong>Cách xử lý từng bước.</strong></p>
+<ol type="1">
+<li>Tổ trưởng rà lại lý do không đạt của bốn HSDT kia, lập biên bản; tổ thẩm định kiểm tra riêng.</li>
+<li>Tổ chuyên gia so giá Rho theo hạng mục với dự toán, báo giá tua-bin ở Khâu 2 và hợp đồng EPC tương tự.</li>
+<li>Giá hợp lý, không vượt giá gói thầu: tổ chuyên gia đề xuất Rho trúng thầu, tờ trình có mục đánh giá cạnh tranh.</li>
+<li>Tiêu chí kỹ thuật quá hẹp: tổ chuyên gia lập <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> trình phương án hủy thầu, sửa HSMT, tổ chức lại.</li>
+</ol>
+<p><strong>Căn cứ.</strong> Điều 27, 31 Quy chế TCT Alpha (giả định); tham chiếu khoản 4 Điều 32, khoản 33a Điều 140 NĐ 214. <strong>Khuyến nghị thực hành:</strong> bước 2, 4.</p>
+</div>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a> (một cột); <a class="bm" href="https://drive.google.com/file/d/1mXIk1nJ2ZcBihppo3qrs-RoSzDFrbdDL/view" target="_blank">BM-23</a> (mục đánh giá cạnh tranh); <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>; biên bản rà lại lý do không đạt.</p>
+<p><strong>Thời hạn.</strong> Không có mốc riêng; giá vượt: xem 12.8, phần Thời hạn.</p>
+<p><strong>Điểm kiểm soát.</strong></p>
+<div class="ds-kiem">
+<p>☐ Tổ thẩm định đã kiểm tra riêng lý do không đạt của các HSDT khác.</p>
+<p>☐ Giá đã so với dự toán và ít nhất hai nguồn giá thị trường.</p>
+</div>
+<p><strong>Rủi ro.</strong> Tiêu chí <em>may đo</em> để chỉ một nhà thầu đạt có thể bị xem là hạn chế cạnh tranh (3.4, 3.5, Chương 22).</p>
+<p><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Đừng vội hủy, đừng vội duyệt: hủy gói EPC quốc tế tốn nhiều tháng và lộ giá; duyệt thì nên có phép so với thị trường trên giấy. Tiêu chí loại nhiều nhà thầu nhất nên sửa ở gói sau (SS-09, 6.5).</p>
+<p><strong>Đầu ra.</strong> Đề xuất trúng thầu có mục đánh giá cạnh tranh, hoặc <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> trình hủy thầu.</p>
+<h2 id="s12-10">12.10. Tờ trình xử lý tình huống (BM-30)<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<p><strong>Việc cần làm.</strong> Xử lý tình huống là quyết định về việc HSMT, KHLCNT chưa quy định rõ, như ở 12.4, 12.5, 12.8, 12.9. Tờ trình <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> giúp người quyết định chọn đúng và để lại dấu vết cho kiểm toán, thanh tra.</p>
+<p><strong>Căn cứ.</strong></p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 31 Quy chế TCT Alpha (giả định) quy định riêng:</p>
+<ul>
+<li>Mọi tình huống trình bằng <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>, ít nhất hai phương án.</li>
+<li>Tìm căn cứ theo thứ tự: HSMT, KHLCNT, Quy chế; tham chiếu Điều 140 NĐ 214.</li>
+<li>Không có căn cứ thì quyết định theo năm nguyên tắc: cạnh tranh, công bằng, minh bạch, hiệu quả kinh tế, trách nhiệm giải trình (mô hình khoản 1 Điều 88 Luật Đấu thầu).</li>
+<li>Ban Pháp chế cho ý kiến bằng văn bản; cấp quyết định theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 20 (Điều 11 Quy chế TCT Alpha (giả định)).</li>
+<li>Lập tờ trình trong 5 ngày làm việc kể từ khi phát hiện tình huống, kể cả khi nhà thầu từ chối thương thảo (13.2).</li>
+</ul>
+<p>Chuẩn tham chiếu: khoản 1 Điều 88 Luật Đấu thầu (trích ở 12.8). Điều 140 NĐ 214 liệt kê tình huống cụ thể. Khoản 34 Điều 140, được sửa đổi bởi Điều 16 NĐ 349, là quy định chung cho tình huống chưa nêu ở các khoản trước. Nội dung này theo bản đăng tải, nguồn thứ cấp; cần soát Công báo số 517. Từ 01/3/2027: xem 12.8.</p>
+<p><strong>Người chịu trách nhiệm.</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Làm</th>
+<th>Kiểm tra, cho ý kiến</th>
+<th>Quyết định</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lập <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a></td>
+<td>Tổ trưởng tổ chuyên gia; Giám đốc Ban QLDA (bên mời thầu)</td>
+<td>Ban Pháp chế, tổ thẩm định</td>
+<td>HĐTV, TGĐ hoặc Giám đốc Ban QLDA theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 20</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Trình tự.</strong></p>
+<p><strong>Bước 1. Mô tả tình huống bằng sự kiện</strong> (ngày, nhà thầu, con số, tài liệu); không viết nhận xét.</p>
+<p><strong>Bước 2. Tìm căn cứ theo thứ tự</strong> của Điều 31 Quy chế TCT Alpha (giả định); ghi rõ văn bản nào không quy định.</p>
+<p><strong>Bước 3. Nêu ít nhất hai phương án</strong> (căn cứ; tác động đến giá, tiến độ, cạnh tranh; rủi ro). Đề xuất một phương án theo năm nguyên tắc của Điều 31 Quy chế TCT Alpha (giả định).</p>
+<p><strong>Bước 4. Trình đúng cấp</strong> theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 20. Tra theo nội dung: dòng 1 (điều chỉnh giá gói thầu), dòng 2 (sửa đổi HSMT), dòng 3 (gia hạn đóng thầu, mở ngay khi chỉ một HSDT), dòng 7 (hủy thầu). Nội dung khác (bảo lãnh, cách hiểu HSMT, kết quả): cột của dòng 20.</p>
+<p><strong>Bước 5. Thông báo cùng nội dung, cùng ngày</strong> cho mọi nhà thầu chịu ảnh hưởng.</p>
+<div class="hop mau" id="BM-30">
+<div class="hop-nhan">
+Mẫu · <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>
+</div>
+<p><strong>Mẫu văn bản – Khung <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>, Tờ trình xử lý tình huống (mẫu đầy đủ ở PL1, <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>)</strong></p>
+<p>Kính gửi: ☐ Hội đồng thành viên ☐ Tổng giám đốc ☐ Giám đốc Ban QLDA. Cấp quyết định theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>, dòng …… (dòng 20 và dòng của nội dung: 1, 2, 3 hoặc 7; xem Bước 4). Ngày phát hiện tình huống: …… Hạn lập tờ trình (5 ngày làm việc): ……</p>
+<ol type="1">
+<li>Thông tin gói: gói thầu, dự án, giá gói thầu (KHLCNT); hình thức, phương thức, khâu hiện tại; hiệu lực HSDT, bảo đảm liên quan.</li>
+<li>Tình huống: sự kiện (ngày, nhà thầu, con số, tài liệu kèm theo).</li>
+<li>Căn cứ đã tra theo thứ tự Điều 31 Quy chế, mỗi dòng ☐ Có ☐ Không quy định rõ: HSMT; KHLCNT; Quy chế; tham chiếu Điều 140 NĐ 214; văn bản khác.</li>
+<li>Phương án (ít nhất hai): căn cứ; tác động đến giá, tiến độ, cạnh tranh; rủi ro.</li>
+<li>Đề xuất và lý do theo năm nguyên tắc.</li>
+<li>Ý kiến tổ chuyên gia (biểu quyết; ý kiến bảo lưu ghi nguyên văn).</li>
+<li>Ý kiến Ban Pháp chế (☐ đồng ý phương án …… ☐ ý kiến khác), tổ thẩm định.</li>
+<li>Dự thảo văn bản gửi nhà thầu: ☐ Có ☐ Không cần, lý do: ……</li>
+<li>Quyết định của người có thẩm quyền: ☐ Đồng ý phương án …… ☐ Chọn phương án …… với điều kiện …… ☐ Không đồng ý, yêu cầu …… Ngày quyết định: ……</li>
+</ol>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Người lập</th>
+<th>Người kiểm tra</th>
+<th>Người có thẩm quyền quyết định</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tổ trưởng tổ chuyên gia; Giám đốc Ban QLDA (ký, ghi rõ họ tên)</td>
+<td>Ban Pháp chế; tổ thẩm định (ký, ghi rõ họ tên)</td>
+<td>HĐTV, TGĐ hoặc Giám đốc Ban QLDA theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 20 (ký, ghi rõ họ tên, chức vụ, đóng dấu)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> cho biến thể 2 của 12.8 (giả sử giá gói thầu 2.700 tỷ đồng), rút gọn</strong></p>
+<div class="cuon"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Phần</th>
+<th>Nội dung điền</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ngày phát hiện; hạn</td>
+<td>Mở túi tài chính 26/11/2027; lập trong 5 ngày làm việc (Điều 31 Quy chế TCT Alpha (giả định))</td>
+</tr>
+<tr class="even">
+<td>2. Tình huống</td>
+<td>Ba nhà thầu xếp hạng đều vượt 2.700 tỷ đồng: 2.850,00; 2.719,88; 2.815,00 tỷ đồng</td>
+</tr>
+<tr class="odd">
+<td>3. Căn cứ đã tra</td>
+<td>HSMT, KHLCNT: không quy định; Điều 31 Quy chế TCT Alpha (giả định) (tham chiếu khoản 8 Điều 140 NĐ 214): cách a, b, d</td>
+</tr>
+<tr class="even">
+<td>4. Phương án</td>
+<td>PA1 (cách a): chào lại. PA2 (cách b): chào lại, điều chỉnh giá gói thầu. PA3 (cách d): đàm phán với Theta – Tau, trần 2.719,88 tỷ đồng. PA4: hủy thầu</td>
+</tr>
+<tr class="odd">
+<td>5. Đề xuất</td>
+<td>PA2: giá gói thầu thiếu chi phí chạy thử, lập theo tỷ giá tháng 01/2027, nên cách a không đủ điều kiện; PA2 giữ cạnh tranh</td>
+</tr>
+<tr class="even">
+<td>7. Ý kiến Ban Pháp chế, tổ thẩm định</td>
+<td>Ban Pháp chế đồng ý PA2; chào lại vẫn vượt thì trần cách d là con số (2) thấp nhất. Tổ thẩm định đã kiểm tra các yếu tố còn thiếu</td>
+</tr>
+<tr class="odd">
+<td>8. Dự thảo văn bản</td>
+<td>Đề nghị chào lại gửi cả ba nhà thầu cùng ngày, cùng nội dung; hạn không quá 10 ngày</td>
+</tr>
+<tr class="even">
+<td>9. Quyết định</td>
+<td>HĐTV (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 20, dòng 1, vì có điều chỉnh giá gói thầu trong KHLCNT)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> đã ký; ý kiến Ban Pháp chế, tổ thẩm định; quyết định; văn bản gửi nhà thầu.</p>
+<p><strong>Thời hạn.</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mốc</th>
+<th>Thời hạn</th>
+<th>Nguồn</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lập tờ trình</td>
+<td>5 ngày làm việc kể từ khi phát hiện tình huống</td>
+<td>Điều 31 Quy chế TCT Alpha (giả định)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Điểm kiểm soát.</strong></p>
+<div class="ds-kiem">
+<p>☐ Một tình huống, một tờ trình; có cả phương án không chọn.</p>
+<p>☐ Mục 3 ghi rõ văn bản nào không quy định; trình đúng cấp theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>.</p>
+</div>
+<p><strong>Rủi ro.</strong> Xử lý bằng trao đổi miệng, thư điện tử nội bộ hoặc <em>theo tiền lệ</em> thì khó chứng minh. Không có tờ trình, không thể cho thấy quyết định theo các nguyên tắc của Điều 31 Quy chế TCT Alpha (giả định).</p>
+<p><strong>Đầu ra.</strong> <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> có quyết định của người có thẩm quyền; văn bản đã gửi nhà thầu.</p>
+<h2 id="c12-m1">Không được nhầm<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<ul>
+<li><strong>Không phải</strong> so giá đánh giá với giá gói thầu, <strong>mà là</strong> so con số (2): giá sau sửa lỗi, hiệu chỉnh sai lệch, trừ giảm giá.</li>
+<li><strong>Không phải</strong> giá đánh giá là giá hợp đồng, <strong>mà là</strong> giá đề nghị trúng thầu (con số (4)), giữ cơ cấu từng đồng tiền.</li>
+<li><strong>Không phải</strong> điều Luật, NĐ dẫn trong chương là căn cứ trực tiếp của ba gói, <strong>mà là</strong> chuẩn tham chiếu; căn cứ trực tiếp là Quy chế TCT Alpha (giả định) và HSMT.</li>
+<li><strong>Không phải</strong> HSDT dưới 80% giá gói thầu thì loại ngay, <strong>mà là</strong> gửi <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19</a> và kết luận theo bằng chứng.</li>
+<li><strong>Không phải</strong> ưu đãi 7,5% là nghĩa vụ của mọi tổng công ty, <strong>mà là</strong> lựa chọn của Quy chế TCT Alpha (giả định) đã ghi trong HSMT.</li>
+<li><strong>Không phải</strong> tỷ giá đánh giá là tỷ giá thanh toán, <strong>mà là</strong> tỷ giá ngày quy đổi HSMT đã ghi, chỉ dùng để so sánh.</li>
+<li><strong>Không phải</strong> khoản 11 Điều 140 NĐ 214 nói rõ gói EPC bị loại, <strong>mà là</strong> Điều 28 Quy chế TCT Alpha (giả định) đặt hệ quả này, ghi trước trong HSMT (12.7).</li>
+</ul>
+<h2 id="c12-m2">Việc phải làm ngay<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<ol type="1">
+<li>Tổ chuyên gia – dựng, khóa <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a> – trước giờ mở túi tài chính (EPC-03: 10 giờ 00 ngày 26/11/2027) – <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18.1</a>.</li>
+<li>Bên mời thầu – gửi thông báo sửa lỗi riêng từng nhà thầu, lấy xác nhận đã nhận – EPC-03: 30/11/2027 – <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18.2</a>.</li>
+<li>Tổ chuyên gia – sàng lọc ba dấu hiệu, gửi yêu cầu giải trình – EPC-03: 30/11/2027 – <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18.3</a>, <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19</a>.</li>
+<li>Bên mời thầu – nhắc nhà thầu chưa trả lời một lần; tổ chuyên gia chỉ xếp hạng sau hạn cuối – EPC-03: nhắc 06/12, hạn 08/12/2027 – <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a>.</li>
+<li>Tổ chuyên gia, Ban Pháp chế – đánh giá giải trình theo ba nhóm bằng chứng – EPC-03: 13/12 – 15/12/2027 – <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19.3</a>.</li>
+<li>Tổ chuyên gia, bên mời thầu – lập tờ trình cho mọi tình huống – trong 5 ngày làm việc từ khi phát hiện – <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>.</li>
+<li>Tổ chuyên gia – nộp báo cáo đánh giá có cột thứ hạng nếu không có ưu đãi – EPC-03: 17/12/2027 – <a class="bm" href="https://drive.google.com/file/d/1mXIk1nJ2ZcBihppo3qrs-RoSzDFrbdDL/view" target="_blank">BM-23</a>.</li>
+<li>Phòng Mua sắm – ghi vào mẫu HSMT: mỗi hạng mục một dòng giá; giá sau giảm chỉ để tham khảo; không xét thư giảm giá có điều kiện – Khâu 3 gói sau.</li>
+</ol>
+<h2 id="c12-m3">Checklist chương<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<div class="hop checklist">
+<div class="hop-nhan">
+Checklist
+</div>
+<div class="ds-kiem">
+<p>☐ <a class="bm" href="https://drive.google.com/file/d/19NCEgErCbfCuLZGxnqZOGqjQimJ8vvD_/view" target="_blank">BM-18</a> dựng, khóa công thức, có tỷ giá và hệ số vòng đời trước khi mở túi tài chính.</p>
+<p>☐ Sửa lỗi, hiệu chỉnh, giảm giá làm trong từng đồng tiền, đúng thứ tự Điều 27 Quy chế TCT Alpha (giả định); nhà thầu đã trả lời hoặc đã qua hạn cuối.</p>
+<p>☐ Quy đổi dùng đúng nguồn, loại, ngày tỷ giá ghi trong HSMT; bản công bố tỷ giá đã lưu.</p>
+<p>☐ Ưu đãi chỉ áp dụng khi HSMT quy định; tỷ lệ thành viên trong nước tính lại từ bảng giá.</p>
+<p>☐ Yếu tố vòng đời đúng hệ số của HSMT, theo thông số bảo đảm.</p>
+<p>☐ Mọi HSDT có dấu hiệu giá thấp bất thường đã nhận <a class="bm" href="https://drive.google.com/file/d/1z3FF5H3QuVXIW1B4-R0uD6n3lIRXoTE4/view" target="_blank">BM-19</a> và có kết luận bằng văn bản.</p>
+<p>☐ Con số so với giá gói thầu là con số (2); nếu vượt đã có <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>.</p>
+<p>☐ Giá đề nghị trúng thầu tính riêng, phần chào thiếu theo đơn giá thấp nhất.</p>
+</div>
+</div>
+<h2 id="c12-m4">Dành cho lãnh đạo<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<div class="hop lanhdao">
+<div class="hop-nhan">
+Dành cho lãnh đạo
+</div>
+<ul>
+<li><strong>Quyết định đến bàn HĐTV (EPC-03):</strong> chấp nhận hay loại HSDT giá thấp bất thường; phương án khi giá vượt, nhất là điều chỉnh giá gói thầu; tình huống HSMT chưa quy định.</li>
+<li><strong>Rủi ro lớn nhất:</strong> thứ hạng nhạy với ưu đãi. Không có ưu đãi thì Rho đứng đầu; chọn Theta – Tau trả giá hợp đồng cao hơn 130,12 tỷ đồng (198,62 tỷ đồng nếu tính vòng đời).</li>
+<li><strong>Hỏi tổ chuyên gia:</strong> con số nào đem so với giá gói thầu; nhà thầu đã chấp thuận sửa lỗi chưa; bằng chứng giải trình là gì.</li>
+<li><strong>Dấu hiệu bất thường:</strong> thư giảm giá không có trong biên bản mở thầu; tỷ giá, hệ số khác HSMT. Cũng bất thường: HSDT thấp hẳn mà không bị yêu cầu giải trình; đàm phán giá không có tờ trình.</li>
+<li><strong>Điểm chưa có kết luận:</strong> hệ quả của khoản 11 Điều 140 NĐ 214 với gói EPC (12.7); văn bản hướng dẫn luật mới từ 01/3/2027.</li>
+</ul>
+</div>
+<h2 id="c12-m5">Tóm tắt 10 dòng<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<ol type="1">
+<li>Giá đánh giá chỉ để xếp hạng; giá đề nghị trúng thầu mới là cơ sở giá hợp đồng.</li>
+<li>Điều 27 Quy chế TCT Alpha (giả định) cố định bảy bước, từ sửa lỗi đến xếp hạng.</li>
+<li>Số và chữ không khớp thì giá ghi bằng chữ là cơ sở, trừ khi chữ không có nghĩa hoặc có lỗi số học.</li>
+<li>Chào thiếu: so sánh theo đơn giá cao nhất, giá đề nghị trúng thầu theo đơn giá thấp nhất; sai lệch thiếu không quá 10%.</li>
+<li>Nhà thầu có 3 ngày làm việc để chấp thuận, được nhắc một lần; không đồng ý thì HSDT bị loại, trừ khi hiệu chỉnh sai.</li>
+<li>Thư giảm giá chỉ được xét khi có trong biên bản mở thầu; giảm giá sau sửa lỗi; tỷ lệ thắng số tiền.</li>
+<li>Quy đổi đúng tỷ giá, đúng ngày HSMT đã ghi; giữ cơ cấu đồng tiền cho giá hợp đồng.</li>
+<li>Ưu đãi 7,5% là lựa chọn của Quy chế, tính trên con số (2), có thể đảo hạng.</li>
+<li>Giá thấp bất thường: sàng lọc mọi HSDT, không loại tự động; gói EPC giải trình không thuyết phục thì loại (quy định riêng của Điều 28, ghi trong HSMT).</li>
+<li>Giá vượt: Điều 31 Quy chế TCT Alpha (giả định) có sẵn cách a, b, d; mọi phương án qua <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>.</li>
+</ol>
+<h2 id="c12-m6">Tự kiểm tra<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<ol type="1">
+<li>Ở gói EPC-03, vì sao Liên danh Phi – Chi có giá đánh giá thấp nhất nhưng không đứng đầu?</li>
+<li>Công ty Rho tự ghi phần VND sau giảm là 504,4 tỷ đồng; tổ chuyên gia dùng 509,25 tỷ đồng. Căn cứ nào?</li>
+<li>Giả sử giá gói thầu 2.800 tỷ đồng, Theta – Tau đứng đầu với con số (2) 2.850 tỷ đồng, Rho không vượt. Xử lý thế nào?</li>
+<li>Phần việc của Công ty CP Tau chiếm bao nhiêu phần trăm, tính thế nào?</li>
+<li>Omicron không đồng ý phần hiệu chỉnh 46 tỷ đồng. Có loại HSDT ngay không?</li>
+</ol>
+<div class="hop dapan">
+<div class="hop-nhan">
+Đáp án
+</div>
+<ol type="1">
+<li>Phi – Chi có ba dấu hiệu giá thấp bất thường, giải trình không có xác nhận của nhà sản xuất. Điều 28 Quy chế TCT Alpha (giả định) có quy định riêng cho gói EPC, đã ghi trong HSMT: giải trình không thuyết phục thì loại (12.7).</li>
+<li>Điều 27 Quy chế TCT Alpha (giả định): sửa lỗi trước, giảm giá sau. Phần VND sau sửa lỗi là 525 tỷ đồng (giá ghi bằng chữ); tỷ lệ 3% là cơ sở: 525 × 97% = 509,25 tỷ đồng (TH-37).</li>
+<li>Theo Điều 31 Quy chế TCT Alpha (giả định), tham chiếu khoản 7 Điều 140 NĐ 214: đàm phán với Theta – Tau, giá không vượt 2.800 tỷ đồng. Không thành thì mời Rho; lập <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> (12.8).</li>
+<li>876 / 2.850 = 30,74%; bỏ phần dồn giá 70 tỷ đồng còn 28,99%, vẫn từ 25% trở lên (12.5).</li>
+<li>Không. Kiểm tra bảng giá có dòng giá của trạm không: có thì hủy hiệu chỉnh. Không có thì Ban Pháp chế xác nhận, cho xác nhận lần cuối; vẫn không đồng ý mới đề xuất loại (TH-36).</li>
+</ol>
+</div>
+
+</main>
+<footer class="chan"><p>Hãng luật Capital - www.luatcapital.com - 0918762086 · info@luatcapital.com</p><p>Tác giả: ThS. LS Lê Văn Lên · v1.0 · Cập nhật văn bản đến ngày 28/11/2026</p></footer>
+</div>
+<nav class="duoi khong-doc" aria-label="Các mục của trang"><a href="#muc-luc">Mục lục</a><a href="#">Đầu trang</a></nav>
+<script>
+(function(){
+"use strict";
+var D=document,W=window,MOBI=D.documentElement.getAttribute('data-che-do')==='mobile';
+var SS=null;try{SS=W.speechSynthesis||null;}catch(e){SS=null;}
+var SEL='h1,h2,h3,h4,h5,h6,p,li,tr,summary,dt,dd,.hop-nhan,.doc-don,caption,blockquote,figcaption';
+var S={q:[],i:0,dang:false,tam:false,toc:1,giong:null,tok:0,el:null};
+function $(s,r){return (r||D).querySelector(s);}
+function $$(s,r){return [].slice.call((r||D).querySelectorAll(s));}
+function hien(el){return !!(el.offsetWidth||el.offsetHeight||el.getClientRects().length);}
+function thanhTren(){var t=$('#tts');var tb=$('.tabs');var h=0;if(t)h+=t.offsetHeight;if(tb&&hien(tb))h+=tb.offsetHeight;return h+8;}
+function cuonToi(el){try{var y=el.getBoundingClientRect().top+(W.pageYOffset||D.documentElement.scrollTop)-thanhTren();W.scrollTo(0,Math.max(0,y));}catch(e){}}
+function moRa(el){var sec=el.closest?el.closest('section.tab'):null;if(sec&&sec.hidden)chonTab(sec.id);for(var p=el;p;p=p.parentElement){if(p.tagName==='DETAILS')p.open=true;}}
+/* ---------- chữ để đọc ---------- */
+function chuRieng(el){var t='';(function di(n){for(var c=n.firstChild;c;c=c.nextSibling){if(c.nodeType===3){t+=c.nodeValue;}else if(c.nodeType===1){var tg=c.tagName;if(tg==='SCRIPT'||tg==='STYLE'||tg==='svg'||tg==='SVG'||tg==='BUTTON'||tg==='INPUT'||tg==='SELECT')continue;if(c.classList&&c.classList.contains('khong-doc'))continue;if(el.tagName!=='TR'&&c.matches&&c.matches(SEL))continue;if(tg==='TD'||tg==='TH'){t+=' ';di(c);t+='. ';continue;}if(tg==='BR'){t+=' ';continue;}di(c);}}})(el);return t;}
+function sach(t){t=t.replace(/[│┃┌┐└┘├┤┬┴┼─━═║╔╗╚╝|•▪►▶◆◇■□☐☒✓✔✗✘#*_~`^<>{}\[\]]/g,' ').replace(/[→⇒]/g,', ').replace(/[←↑↓]/g,' ');
+ t=t.replace(/\b([A-ZĐ]{1,6})-(\d)/g,'$1 $2').replace(/\s*\.\s*(\.\s*)+/g,'. ').replace(/\s+/g,' ').trim();return t;}
+function cat(t){var ra=[];var cau=t.match(/[^.!?;:]+[.!?;:]*\s*/g)||[t];var bo='';
+ function day(s){s=s.trim();if(!s)return;while(s.length>200){var k=s.lastIndexOf(', ',200);if(k<60)k=s.lastIndexOf(' ',200);if(k<60)k=200;ra.push(s.slice(0,k+1).trim());s=s.slice(k+1).trim();}if(s)ra.push(s);}
+ cau.forEach(function(c){if((bo+c).length<=200){bo+=c;}else{day(bo);bo=c;}});day(bo);return ra;}
+function khoi(goc,hienThoi){var ds=$$(SEL,goc);if(goc.matches&&goc.matches(SEL))ds.unshift(goc);
+ return ds.filter(function(el){if(el.closest('.khong-doc'))return false;if(el.tagName!=='TR'&&el.parentElement&&el.parentElement.closest('tr'))return false;if(hienThoi&&!hien(el))return false;return true;});}
+function hangDoi(ds){var q=[];ds.forEach(function(el){var t=sach(chuRieng(el));if(!/[0-9A-Za-zÀ-ỹ]/.test(t))return;cat(t).forEach(function(c){q.push({t:c,el:el});});});return q;}
+/* ---------- giọng ---------- */
+function chonGiong(){if(!SS)return;try{var vs=SS.getVoices()||[];var vi=vs.filter(function(v){return /^vi([-_]|$)/i.test(v.lang||'');});
+ vi.sort(function(a,b){function d(v){var n=v.name||'';return (/HoaiMy|NamMinh/i.test(n)?0:/Google/i.test(n)?1:/Natural|Online/i.test(n)?2:3);}return d(a)-d(b);});
+ S.giong=vi[0]||null;var tt=$('.tts-tt');if(tt)tt.textContent=S.giong?('Giọng: '+S.giong.name):'';var c=$('#tts-canh');if(c&&vs.length)c.hidden=!!S.giong;}catch(e){}}
+function danhDau(el){if(S.el&&S.el!==el)S.el.classList.remove('dang-doc');S.el=el;if(!el)return;el.classList.add('dang-doc');
+ try{var r=el.getBoundingClientRect();var tren=thanhTren();var duoi=MOBI?80:10;if(r.top<tren||r.bottom>W.innerHeight-duoi)cuonToi(el);}catch(e){}}
+function noi(){if(!S.dang||S.tam||!SS)return;if(S.i>=S.q.length){dung();return;}var m=S.q[S.i];danhDau(m.el);
+ var tok=++S.tok;try{var u=new SpeechSynthesisUtterance(m.t);u.lang='vi-VN';if(S.giong)u.voice=S.giong;u.rate=S.toc;
+ u.onend=function(){if(tok!==S.tok)return;S.i++;noi();};
+ u.onerror=function(ev){if(tok!==S.tok)return;if(ev&&(ev.error==='interrupted'||ev.error==='canceled'))return;S.i++;setTimeout(noi,50);};
+ SS.speak(u);}catch(e){S.i++;setTimeout(noi,50);}}
+function batDau(q){dung();if(!SS){var c=$('#tts-canh');if(c)c.hidden=false;return;}if(!q.length)return;S.q=q;S.i=0;S.dang=true;S.tam=false;try{SS.cancel();}catch(e){}setTimeout(noi,60);}
+function tamDung(){if(!S.dang)return;S.tam=true;S.tok++;try{SS.cancel();}catch(e){}}
+function tiep(){if(S.dang&&S.tam){S.tam=false;noi();}}
+function dung(){S.dang=false;S.tam=false;S.tok++;try{if(SS)SS.cancel();}catch(e){}danhDau(null);if(S.el)S.el.classList.remove('dang-doc');}
+function gocTrang(){var t=$('section.tab:not([hidden])');return t||$('main')||D.body;}
+function docTrang(tuViTri){var ds=khoi(gocTrang(),true);if(tuViTri){var tren=thanhTren();var k=0;for(var i=0;i<ds.length;i++){if(ds[i].getBoundingClientRect().bottom>tren){k=i;break;}}ds=ds.slice(k);}batDau(hangDoi(ds));}
+function docMuc(nut){var h=nut.closest('h1,h2,h3,h4,h5,h6');var dich=nut.getAttribute('data-doc');var goc;
+ if(dich){goc=D.getElementById(dich);}else if(!h){goc=nut.closest('details,article,section,.the,li')||nut.parentElement;}
+ if(h&&!dich){var cap=+h.tagName[1];var tat=khoi(gocTrang(),false);var i=tat.indexOf(h);var ra=[h];for(var j=i+1;j<tat.length;j++){var x=tat[j];if(/^H[1-6]$/.test(x.tagName)&&+x.tagName[1]<=cap)break;if(hien(x))ra.push(x);}batDau(hangDoi(ra));return;}
+ if(!goc)return;if(goc.tagName==='DETAILS')goc.open=true;moRa(goc);setTimeout(function(){batDau(hangDoi(khoi(goc,true)));},30);}
+/* ---------- tab (bản gộp) ---------- */
+function chonTab(id){$$('section.tab').forEach(function(s){s.hidden=(s.id!==id);});$$('.tabs button').forEach(function(b){b.setAttribute('aria-selected',b.getAttribute('data-tab')===id?'true':'false');});dung();W.scrollTo(0,0);}
+/* ---------- hỏi đáp theo khâu ---------- */
+function hoiKhau(nut){var k=nut.getAttribute('data-hoi-khau');var hop=D.getElementById('fk-'+k);if(!hop)return;
+ if(!hop.getAttribute('data-da')){var nguon=$$('#faq-kho .faq[data-khau="'+k+'"]');if(!nguon.length)nguon=$$('.ds-faq .faq[data-khau="'+k+'"]');
+  if(!nguon.length){hop.innerHTML='<p>Đang cập nhật.</p>';}nguon.forEach(function(f){var c=f.cloneNode(true);c.removeAttribute('id');c.open=false;$$('[id]',c).forEach(function(x){x.removeAttribute('id');});hop.appendChild(c);});hop.setAttribute('data-da','1');}
+ hop.hidden=!hop.hidden;nut.setAttribute('aria-expanded',hop.hidden?'false':'true');if(!hop.hidden)cuonToi(nut);}
+/* ---------- lọc, tìm ---------- */
+function boDau(s){return (s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();}
+function locKhoi(bl){var pv=D.getElementById(bl.getAttribute('data-pham-vi'))||D;var muc=$$(bl.getAttribute('data-muc'),pv);
+ var o=$('.loc-tim',bl);var tu=o?boDau(o.value).split(/\s+/).filter(Boolean):[];var dk={};
+ $$('select[data-truong]',bl).forEach(function(s){if(s.value)dk[s.getAttribute('data-truong')]=s.value;});var n=0;
+ muc.forEach(function(m){if(!m._i)m._i=boDau(m.textContent);var ok=true;
+  for(var k in dk){var v=(m.getAttribute('data-'+k)||'').split('|');if(v.indexOf(dk[k])<0){ok=false;break;}}
+  if(ok)for(var i=0;i<tu.length;i++){if(m._i.indexOf(tu[i])<0){ok=false;break;}}
+  m.classList.toggle('an',!ok);if(ok)n++;});
+ var dem=$('.loc-dem',bl);if(dem)dem.textContent='Đang hiện '+n+' / '+muc.length+' mục';
+ var r=$('.loc-rong',pv.parentElement||D);if(r)r.hidden=n>0;}
+function chuDe(bl){var s=$('select[data-truong=chude]',bl);if(!s)return;var pv=D.getElementById(bl.getAttribute('data-pham-vi'))||D;var muc=$$(bl.getAttribute('data-muc'),pv);
+ var sk=$('select[data-truong=khau]',bl);var k=sk?sk.value:'';var cu=s.value;var dem={};
+ muc.forEach(function(m){if(k&&(m.getAttribute('data-khau')||'').split('|').indexOf(k)<0)return;var c=m.getAttribute('data-chude');if(c)dem[c]=(dem[c]||0)+1;});
+ var ds=Object.keys(dem).sort(function(a,b){return a.localeCompare(b,'vi');});s.innerHTML='';var o0=D.createElement('option');o0.value='';o0.textContent='Tất cả chủ đề ('+ds.length+')';s.appendChild(o0);
+ ds.forEach(function(c){var o=D.createElement('option');o.value=c;o.textContent=c+' ('+dem[c]+')';if(c===cu)o.selected=true;s.appendChild(o);});}
+/* ---------- bảng: nhãn cột cho thẻ (điện thoại), gợi ý cuộn ---------- */
+function bang(){$$('table.the-bang').forEach(function(t){var th=$$('thead th',t).map(function(x){return x.textContent.trim();});
+ $$('tbody tr',t).forEach(function(tr){$$('td',tr).forEach(function(td,i){if(th[i])td.setAttribute('data-nhan',th[i]);});});});
+ $$('.cuon').forEach(function(c){var tran=c.scrollWidth>c.clientWidth+4;c.classList.toggle('tran',tran);
+  if(tran&&!(c.nextElementSibling&&c.nextElementSibling.classList.contains('cuon-goi-y'))){var p=D.createElement('p');p.className='cuon-goi-y khong-doc';p.textContent='Vuốt hoặc cuộn ngang để xem hết bảng →';c.parentNode.insertBefore(p,c.nextSibling);}});}
+/* ---------- sự kiện ---------- */
+D.addEventListener('click',function(ev){var t=ev.target;if(!t||!t.closest)return;var x;
+ if((x=t.closest('[data-tts]'))){ev.preventDefault();var l=x.getAttribute('data-tts');
+  if(l==='trang')docTrang(false);else if(l==='choi'){if(S.dang&&S.tam)tiep();else if(!S.dang)docTrang(true);}
+  else if(l==='tam')tamDung();else if(l==='tiep')tiep();else if(l==='dung')dung();return;}
+ if((x=t.closest('.doc'))){ev.preventDefault();ev.stopPropagation();docMuc(x);return;}
+ if((x=t.closest('[data-tab]'))){ev.preventDefault();chonTab(x.getAttribute('data-tab'));return;}
+ if((x=t.closest('[data-den-khau]'))){ev.preventDefault();var el=D.getElementById('khau-'+x.getAttribute('data-den-khau'));if(el){moRa(el);el.open=true;cuonToi(el);}return;}
+ if((x=t.closest('[data-hoi-khau]'))){ev.preventDefault();hoiKhau(x);return;}
+ if((x=t.closest('[data-mo-het]'))){ev.preventDefault();var mo=x.getAttribute('data-trang')!=='mo';$$(x.getAttribute('data-mo-het')).forEach(function(d){if(!d.classList.contains('an'))d.open=mo;});x.setAttribute('data-trang',mo?'mo':'dong');x.textContent=mo?'Thu gọn tất cả':'Mở tất cả';return;}
+ if((x=t.closest('[data-mo-muc]'))){ev.preventDefault();var m=D.getElementById(x.getAttribute('data-mo-muc'));if(m){moRa(m);if(m.tagName==='DETAILS')m.open=true;cuonToi(m);}return;}
+ if((x=t.closest('a[href^="#"]'))){var id=decodeURIComponent(x.getAttribute('href').slice(1));if(!id){ev.preventDefault();W.scrollTo(0,0);return;}var el2=D.getElementById(id);if(el2){ev.preventDefault();moRa(el2);cuonToi(el2);}return;}
+},false);
+D.addEventListener('keydown',function(ev){var t=ev.target;if((ev.key==='Enter'||ev.key===' ')&&t&&t.getAttribute&&t.getAttribute('data-den-khau')&&t.tagName!=='BUTTON'){ev.preventDefault();t.dispatchEvent(new MouseEvent('click',{bubbles:true}));}});
+function khoiDong(){
+ var r=$('#tts-toc');if(r){var o=$('#tts-toc-so');r.addEventListener('input',function(){S.toc=parseFloat(r.value)||1;if(o)o.textContent=S.toc.toFixed(1).replace('.',',');});}
+ if(!SS){var c=$('#tts-canh');if(c){c.hidden=false;}$$('[data-tts],.doc').forEach(function(b){b.disabled=true;});}
+ else{chonGiong();try{SS.addEventListener?SS.addEventListener('voiceschanged',chonGiong):(SS.onvoiceschanged=chonGiong);}catch(e){}
+  setTimeout(function(){chonGiong();var c=$('#tts-canh');if(c&&!S.giong)c.hidden=false;},1800);}
+ $$('.bo-loc').forEach(function(bl){chuDe(bl);var h=function(ev){if(ev&&ev.target&&ev.target.getAttribute('data-truong')==='khau')chuDe(bl);locKhoi(bl);};
+  $$('input,select',bl).forEach(function(i){i.addEventListener('input',h);i.addEventListener('change',h);});locKhoi(bl);});
+ bang();W.addEventListener('resize',function(){clearTimeout(W.__b);W.__b=setTimeout(bang,200);});
+ W.addEventListener('pagehide',dung);
+}
+if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',khoiDong);else khoiDong();
+})();
+</script>
+</body>
+</html>

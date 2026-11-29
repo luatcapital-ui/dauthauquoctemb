@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="vi" data-che-do="mobile">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trang chủ – Sổ tay công tác đấu thầu mua sắm quốc tế</title>
+<style>
+:root{--nau:#7a2e1f;--nau2:#5c2216;--nau-nhat:#f6ece8;--xam:#5f5f5f;--ke:#d3cbc3;--nen:#faf7f4;--chu:#1b1b1b}
+*{box-sizing:border-box}
+html{font-family:"Times New Roman",Times,"Liberation Serif","Noto Serif",serif;font-size:17px;line-height:1.55;color:var(--chu);background:#fff;-webkit-text-size-adjust:100%}
+body{margin:0}
+.khung{max-width:980px;margin:0 auto;padding:0 18px 32px}
+a{color:var(--nau);text-underline-offset:2px}a:visited{color:var(--nau2)}
+:focus-visible{outline:3px solid #b5651d;outline-offset:2px}
+button,input,select{font:inherit;color:inherit}
+h1{font-size:1.55rem;line-height:1.25;color:var(--nau);margin:.6em 0 .4em}
+h2{font-size:1.3rem;line-height:1.3;color:var(--nau);margin:1.3em 0 .5em}
+h3{font-size:1.12rem;line-height:1.3;margin:1.1em 0 .4em}
+h4{font-size:1.02rem;font-style:italic;margin:1em 0 .3em}
+h5,h6{font-size:1rem;margin:.8em 0 .3em}
+p{margin:0 0 .65em}
+ul,ol{margin:0 0 .7em;padding-left:1.4em}li{margin:0 0 .3em}
+.dau{border-bottom:3px solid var(--nau);padding:10px 0 6px;margin-bottom:6px}
+.dau .ten-sach{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--xam);margin:0}
+.dau h1{margin:.15em 0 .1em}
+.phu{color:var(--xam);font-size:.92rem}
+.nut{display:inline-flex;align-items:center;justify-content:center;gap:.35em;min-height:40px;padding:.3em .85em;border:1px solid var(--nau);background:#fff;color:var(--nau);border-radius:6px;cursor:pointer;text-decoration:none;line-height:1.2}
+.nut:hover{background:var(--nau-nhat)}.nut:visited{color:var(--nau)}
+.nut.dam{background:var(--nau);color:#fff}.nut.dam:hover{background:var(--nau2)}.nut.dam:visited{color:#fff}
+.doc{border:1px solid var(--ke);background:#fff;border-radius:50%;width:34px;height:34px;min-width:34px;cursor:pointer;font-size:15px;line-height:1;padding:0;vertical-align:middle;margin-left:.35em}
+.doc:hover{background:var(--nau-nhat);border-color:var(--nau)}
+.tts{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--ke);display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:6px 0}
+.tts button{min-height:38px;padding:.2em .7em;border:1px solid var(--nau);background:#fff;color:var(--nau);border-radius:6px;cursor:pointer}
+.tts button:hover{background:var(--nau-nhat)}
+.tts .tts-toc{display:flex;align-items:center;gap:6px;font-size:.92rem;color:var(--xam)}
+.tts input[type=range]{accent-color:#7a2e1f;width:110px}
+.tts .tts-tt{font-size:.85rem;color:var(--xam)}
+.tts-canh{background:#fbefd9;border:1px solid #d9b77a;border-radius:6px;padding:8px 12px;font-size:.92rem;margin:8px 0}
+.dang-doc{background:#fbe8c8 !important;box-shadow:0 0 0 3px #fbe8c8;border-radius:2px}
+.chan{border-top:2px solid var(--nau);margin-top:36px;padding:12px 0 18px;font-size:.9rem;color:#333;text-align:center}
+.chan p{margin:.2em 0}
+.ve-dau{position:fixed;right:14px;bottom:14px;z-index:15}
+.nhan{display:inline-block;font-size:.8rem;font-weight:bold;padding:.05em .5em;border-radius:4px;border:1px solid;line-height:1.5;white-space:nowrap}
+strong.nhan{font-size:.85em}
+.nhan-bb{background:#f6ddd6;color:#6b1f12;border-color:#e2b7ab}
+.nhan-nb{background:#ece7e0;color:#463c33;border-color:#cfc5b9}
+.nhan-kn{background:#e2eedb;color:#2d4c1e;border-color:#bcd3ae}
+.nhan-tl{background:#f0e1ec;color:#5b2749;border-color:#d9bcd0}
+.nhan-cl{background:#fce6cb;color:#6e3a00;border-color:#e9c493}
+.nhan-khac{background:#eee;color:#333;border-color:#ccc}
+.tt{display:inline-block;font-size:.78rem;padding:.05em .45em;border-radius:4px;background:#f3f1ee;color:#444;border:1px dashed #bdb5ac;white-space:nowrap}
+.cuon{overflow-x:auto;margin:.4em 0 1em;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.93rem;line-height:1.4}
+th,td{border:1px solid #b9b0a7;padding:5px 7px;vertical-align:top;text-align:left}
+th{background:#efe8e1}
+td p,th p{margin:0 0 .3em}
+.cuon-goi-y{display:none;font-size:.82rem;color:var(--xam);margin:.2em 0 0}
+.cuon.tran+.cuon-goi-y,.cuon.tran .cuon-goi-y{display:block}
+.hop{border:1px solid #d5cabf;border-left:4px solid var(--nau);background:var(--nen);padding:.6em .9em .2em;margin:.8em 0 1em;border-radius:3px}
+.hop>.hop-nhan{font-size:.78rem;font-weight:bold;letter-spacing:.06em;text-transform:uppercase;color:var(--nau);margin:0 0 .35em}
+.hop table{background:#fff}
+.mochuong{background:#f3ede7;border-left-color:#5c4033}.canhbao{border-left-color:#8b1e1e}
+.saisot{border-left-color:#8b1e1e}.lanhdao{background:#f5f0ea}
+.sodo{text-align:center}.sodo-nhom{border:1px solid #999;background:#fff;padding:.5em;margin:0 auto;max-width:640px}
+.sodo-mui{font-size:1.3rem}
+.ds-chu p,.ds-kiem p{margin:0 0 .35em;padding-left:1em}
+.bia{text-align:center;border:1px solid var(--ke);padding:1em;background:var(--nen)}
+details>summary{cursor:pointer}
+.the{border:1px solid var(--ke);border-radius:8px;padding:.7em 1em;margin:0 0 .9em;background:#fff}
+.the h3{margin-top:.1em}
+.meta{font-size:.9rem;color:var(--xam)}
+.tieu{font-weight:bold;color:var(--nau);margin:.6em 0 .2em}
+.bo-loc{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;background:var(--nen);border:1px solid var(--ke);border-radius:8px;padding:10px 12px;margin:10px 0 14px}
+.bo-loc label{display:flex;flex-direction:column;font-size:.85rem;color:var(--xam);gap:2px;flex:1 1 160px;min-width:140px}
+.bo-loc input,.bo-loc select{width:100%;min-height:40px;border:1px solid #b9b0a7;border-radius:6px;padding:4px 8px;background:#fff;font-size:1rem;max-width:100%}
+.bo-loc .loc-tim-o{flex:2 1 260px}
+.loc-dem{font-size:.9rem;color:var(--xam);flex-basis:100%}
+.an{display:none !important}
+.faq{border:1px solid var(--ke);border-radius:8px;margin:0 0 .6em;background:#fff}
+.faq>summary{padding:.55em .8em;list-style-position:inside}
+.faq[open]>summary{border-bottom:1px solid var(--ke);background:var(--nen);border-radius:8px 8px 0 0}
+.faq-ma{font-size:.78rem;color:var(--xam);margin-right:.3em}
+.faq-hoi{font-weight:bold}
+.the-tag{display:block;font-size:.8rem;color:var(--xam);margin-top:.15em}
+.faq-than{padding:.5em .9em .6em}
+.cc{list-style:none;padding:0}.cc li{border-left:3px solid var(--ke);padding:.15em .6em;margin:.3em 0}
+.cc-vb{font-weight:bold}.cc .nhan,.cc .tt{margin-left:.3em}
+.goi-y{font-size:.85rem;color:var(--xam)}
+.bm-ds a{margin-right:.5em}
+.khau{border:1px solid var(--ke);border-radius:8px;margin:0 0 .9em;background:#fff;scroll-margin-top:70px}
+.khau>summary{padding:.6em .9em;font-size:1.1rem;font-weight:bold;color:var(--nau)}
+.khau[open]>summary{border-bottom:1px solid var(--ke);background:var(--nen)}
+.khau-than{padding:.6em 1em .8em}
+.buoc>li{margin:0 0 .9em;padding-left:.2em}
+.buoc-viec{font-weight:bold;margin-bottom:.2em}
+dl.tt-buoc{display:grid;grid-template-columns:9.5em 1fr;gap:2px 10px;margin:.2em 0 .4em;font-size:.95rem}
+dl.tt-buoc dt{color:var(--xam);font-style:italic}dl.tt-buoc dd{margin:0}
+.sai{font-weight:bold;color:#8b1e1e}.dung{font-weight:bold;color:#2d4c1e}
+.ndn p{margin:0 0 .15em}.ndn{border-left:3px solid var(--ke);padding-left:.6em;margin:0 0 .6em}
+.faq-khau{margin:.6em 0 0;padding:.6em;border:1px dashed var(--ke);border-radius:8px;background:var(--nen)}
+.luoi-tab{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:.6em 0 1em}
+.chip-tab{display:block;border:1px solid var(--nau);border-radius:8px;padding:.6em .8em;background:#fff;color:var(--nau);font-weight:bold;text-align:left}
+.chip-tab small{display:block;font-weight:normal;color:var(--xam);font-size:.85rem}
+button.chip-tab{cursor:pointer;font:inherit;font-weight:bold;width:100%}
+button.chip-tab:hover{background:var(--nau-nhat)}
+.muc-luc ol,.muc-luc ul{padding-left:1.2em}.muc-luc li{margin:.15em 0}
+.muc-luc>summary{font-weight:bold;color:var(--nau);padding:.4em 0}
+.muc-luc{border:1px solid var(--ke);border-radius:8px;padding:.2em 1em .5em;background:var(--nen);margin:.6em 0 1em}
+.bao-cho{background:#f3f1ee;border:1px dashed #a9a097;border-radius:8px;padding:1em;text-align:center;color:#444}
+.ld-svg{width:100%;max-width:780px;height:auto;display:block;margin:0 auto}
+.ld-svg .nut-ld{cursor:pointer}.ld-svg .nut-ld:hover rect,.ld-svg .nut-ld:hover polygon,.ld-svg .nut-ld:focus rect,.ld-svg .nut-ld:focus polygon{fill:#f3ddd4}
+.ld-svg text{font-family:"Times New Roman",Times,"Liberation Serif",serif}
+.vu{scroll-margin-top:70px}
+.pdf-khung{width:100%;height:640px;border:1px solid var(--ke);border-radius:6px;background:#f3f1ee}
+.hang-nut{display:flex;flex-wrap:wrap;gap:8px;margin:.4em 0 .8em}
+.tabs{position:sticky;top:51px;z-index:19;background:#fff;display:flex;flex-wrap:wrap;gap:4px;border-bottom:2px solid var(--nau);padding:6px 0}
+.tabs button{border:1px solid var(--ke);background:#fff;border-radius:6px 6px 0 0;padding:.35em .8em;cursor:pointer;min-height:38px}
+.tabs button[aria-selected=true]{background:var(--nau);color:#fff;border-color:var(--nau)}
+.th>summary{padding:.6em .9em}
+.th .hoi-th{font-weight:bold}
+
+html{font-size:18px;line-height:1.6}
+body{padding-top:64px;padding-bottom:76px}
+.khung{padding:0 12px 24px;max-width:640px}
+h1{font-size:1.35rem}h2{font-size:1.18rem}h3{font-size:1.06rem}
+.nut{min-height:44px;min-width:44px;padding:.35em .9em}
+.doc{width:44px;height:44px;min-width:44px;font-size:18px}
+.tts{position:fixed;top:0;left:0;right:0;padding:8px 10px;gap:6px;flex-wrap:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.tts button{min-height:44px;min-width:48px;font-size:1.05rem;padding:0 .5em}
+.tts .tts-toc{flex:1;min-width:0}
+.tts input[type=range]{width:100%;min-width:60px;height:44px}
+.tts .tts-tt{display:none}
+.duoi{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:2px solid var(--nau);display:flex;box-shadow:0 -1px 4px rgba(0,0,0,.1)}
+.duoi a,.duoi button{flex:1;min-height:56px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:.8rem;line-height:1.15;color:var(--nau);text-decoration:none;border:0;border-right:1px solid var(--ke);background:#fff;padding:2px 3px;cursor:pointer}
+.duoi a:last-child,.duoi button:last-child{border-right:0}
+.ve-dau{display:none}
+.bo-loc{flex-direction:column;align-items:stretch}.bo-loc label{flex:0 0 auto;min-width:0}.bo-loc input,.bo-loc select{width:100%}
+main{overflow-wrap:break-word}.tts .tts-toc span{font-size:.8rem;white-space:nowrap}.bo-loc .loc-tim-o{flex:0 0 auto}
+.bo-loc input,.bo-loc select{min-height:48px}
+dl.tt-buoc{display:block}dl.tt-buoc dt{margin-top:.3em}
+table{font-size:.95rem}
+table.the-bang thead{display:none}
+table.the-bang,table.the-bang tbody,table.the-bang tr,table.the-bang td{display:block;width:100% !important}
+table.the-bang tr{border:1px solid #b9b0a7;border-radius:8px;margin:0 0 .6em;padding:.3em .1em;background:#fff}
+table.the-bang td{border:0;border-bottom:1px dotted #d3cbc3;padding:4px 8px}
+table.the-bang td:last-child{border-bottom:0}
+table.the-bang td[data-nhan]::before{content:attr(data-nhan);display:block;font-size:.78rem;font-weight:bold;color:var(--nau);text-transform:uppercase;letter-spacing:.03em}
+table.the-bang colgroup{display:none}
+.luong{list-style:none;padding:0;margin:.4em 0 1em}
+.luong li{margin:0}
+.luong .o{display:block;width:100%;text-align:left;border:2px solid var(--nau);border-radius:10px;background:#fff;padding:.6em .8em;min-height:48px;cursor:pointer;font:inherit;color:inherit}
+.luong .o b{color:var(--nau)}
+.luong .o small{display:block;color:var(--xam);font-size:.85rem}
+.luong .o.qd{border-style:dashed;background:var(--nau-nhat)}
+.luong .o.xl{border:1px dashed #777;background:#f3f1ee;margin-left:1.2em;width:calc(100% - 1.2em)}
+.luong .mui{text-align:center;color:var(--xam);font-size:.85rem;padding:.15em 0}
+.luong .nhanh{font-size:.88rem;margin:.25em 0 .4em 1.2em;color:#4a3b33}
+.pdf-khung{display:none}
+.tabs{display:none}
+</style>
+</head>
+<body>
+<div id="tts" class="tts khong-doc" role="region" aria-label="Đọc to">
+<button type="button" data-tts="choi" aria-label="Đọc từ chỗ đang xem hoặc đọc tiếp">▶</button>
+<button type="button" data-tts="tam" aria-label="Tạm dừng">⏸</button>
+<button type="button" data-tts="dung" aria-label="Dừng">⏹</button>
+<label class="tts-toc"><span>Tốc độ</span> <input id="tts-toc" type="range" min="0.8" max="1.5" step="0.1" value="1" aria-label="Tốc độ đọc"> <output id="tts-toc-so">1,0</output></label>
+<span class="tts-tt" aria-live="polite"></span>
+</div>
+<div class="khung">
+<header class="dau"><p class="ten-sach">Sổ tay công tác đấu thầu mua sắm quốc tế · Hãng Luật Capital · v1.0</p><h1 id="dau-trang">Trang chủ</h1><p class="phu">Phiên bản v1.0 · Cập nhật văn bản đến ngày 28/11/2026</p></header>
+<p id="tts-canh" class="tts-canh khong-doc" hidden>Máy này chưa có giọng đọc tiếng Việt nên nút đọc to chưa dùng được. Hãy mở trang bằng Chrome hoặc Edge. Trên Windows: Cài đặt › Thời gian và ngôn ngữ › Giọng nói › Thêm giọng › Tiếng Việt. Trên Android: Cài đặt › Hệ thống › Ngôn ngữ › Đầu ra chuyển văn bản thành giọng nói › Công cụ của Google › cài dữ liệu giọng nói tiếng Việt. Trên iPhone, iPad: Cài đặt › Trợ năng › Nội dung được đọc › Giọng nói › Tiếng Việt.</p>
+<main>
+<section id="tc-gioithieu">
+<p><b>Sổ tay công tác đấu thầu mua sắm quốc tế cho Tổng công ty nhà nước – Gói thầu 2.000–3.000 tỷ đồng.</b> <button type="button" class="doc khong-doc" data-doc="tc-gioithieu" aria-label="Đọc to mục này" title="Đọc to mục này">🔊</button></p>
+<p>Tác giả: ThS. Luật sư Lê Văn Lên, Giám đốc Hãng Luật Capital. Phiên bản v1.0. <b>Cập nhật văn bản đến ngày 28/11/2026.</b></p>
+<p class="khong-doc">Nhãn màu dùng trên các trang: <span class="nhan nhan-bb">Quy định bắt buộc</span> <span class="nhan nhan-nb">Quy định nội bộ giả định</span> <span class="nhan nhan-kn">Khuyến nghị thực hành</span> <span class="nhan nhan-tl">Thông lệ quốc tế</span> <span class="nhan nhan-cl">Vấn đề chưa có kết luận</span></p>
+<p class="hang-nut khong-doc"><a class="nut" id="ban-kia" href="https://sites.google.com/view/dauthauquocte" target="_blank" rel="noopener">Bản máy tính</a></p>
+</section>
+<section id="tc-tab"><h2>Các tab của trang <button type="button" class="doc khong-doc" data-doc="tc-tab" aria-label="Đọc to mục này" title="Đọc to mục này">🔊</button></h2><p class="phu">Mở các tab dưới đây trên thanh menu của trang (tên tab đúng như ô).</p><div class="luoi-tab"><div class="chip-tab">Lưu đồ 12 khâu<small>Bấm vào khâu để xem các bước</small></div><div class="chip-tab">Biểu mẫu<small>45 biểu mẫu, tải mẫu Word</small></div><div class="chip-tab">Hỏi đáp<small>Tra cứu câu hỏi thường gặp</small></div><div class="chip-tab">Tình huống<small>Cách xử lý từng bước</small></div><div class="chip-tab">Vụ việc – bài học<small>Vụ việc đã công bố, bài học</small></div><div class="chip-tab">Cẩm nang<small>Đọc sổ tay theo chương, xem PDF</small></div></div></section>
+<h2 id="tc-mucdich">Mục đích<button type="button" class="doc khong-doc" aria-label="Đọc to mục này" title="Đọc to mục này">🔊</button></h2>
+<p>Sổ tay này viết cho cán bộ mua sắm, ban quản lý dự án và lãnh đạo của tổng công ty nhà nước. Họ là người tổ chức các gói thầu quốc tế quy mô 2.000–3.000 tỷ đồng.</p>
+<p>Mục tiêu của sách rất cụ thể. Cán bộ mới đọc xong tự tổ chức được trọn vòng một gói thầu quốc tế. Đó là lập kế hoạch, lập hồ sơ mời thầu (HSMT), phát hành, làm rõ, mở thầu, đánh giá, thương thảo, trình duyệt, ký và quản lý hợp đồng. Người đọc nhận diện được sai sót thường gặp và biết ranh giới trách nhiệm pháp lý của mình.</p>
+<p>Nhiều gói thầu của tổng công ty dùng vốn doanh nghiệp, không dùng vốn ngân sách nhà nước. Khi đó, tổng công ty lựa chọn nhà thầu theo quy chế do mình ban hành. Luật vẫn ràng buộc ở bốn yêu cầu: công khai, minh bạch, hiệu quả và trách nhiệm giải trình (xem 2.2.1). Luật Đấu thầu và Nghị định 214/2025/NĐ-CP là chuẩn tham chiếu, trừ phần quy chế chọn áp dụng (xem 2.2.3).</p>
+<p>Sách ra đời trong giai đoạn chuyển tiếp. Quốc hội thông qua Luật Đấu thầu (sửa đổi) ngày 21/11/2026. Theo thông tin đang được công bố, luật có hiệu lực từ 01/3/2027. Tại ngày cập nhật, luật chưa có toàn văn chính thức. Vì vậy, sách tách hai mốc thời gian và gắn nhãn mức chắc chắn cho từng kết luận.</p>
+<p>Ví dụ xuyên suốt là Tổng công ty Công nghiệp Alpha (TCT Alpha) với ba gói TB-01, XL-02, EPC-03. Đây là ví dụ giả định. Quy chế lựa chọn nhà thầu của TCT Alpha là quy định nội bộ giả định, không phải quy định pháp luật.</p>
+<p>Mỗi chương mở bằng khối cho biết ai dùng, dùng khi nào, đầu ra là gì. Mỗi chương kết bằng việc phải làm ngay và phần dành cho lãnh đạo. Bản tra cứu nhanh in rời giúp lãnh đạo, cán bộ mới và cán bộ từng khâu tìm đúng việc trong vài phút.</p>
+<h2 id="tc-cachdung">Cách dùng<button type="button" class="doc khong-doc" aria-label="Đọc to mục này" title="Đọc to mục này">🔊</button></h2>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Bạn là</th>
+<th>Đọc trước</th>
+<th>Dùng hằng ngày</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cán bộ mới Phòng Mua sắm</td>
+<td>Chương 1, 2, 3; 1.4.4 (90 ngày đầu); Chương 23</td>
+<td>Bản tra cứu nhanh, phần B; Bảng tra cứu theo công việc</td>
+</tr>
+<tr class="even">
+<td>Cán bộ xử lý một khâu</td>
+<td>Bản đồ 12 khâu; chương của khâu</td>
+<td>Thẻ tra cứu theo khâu; PL2</td>
+</tr>
+<tr class="odd">
+<td>Thành viên tổ chuyên gia, tổ thẩm định</td>
+<td>Chương 3, 11, 12, 13</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1-uQcWemcp4Mp0wEkGpHSxwb8OUiFrzDx/view" target="_blank">BM-15</a> đến <a class="bm" href="https://drive.google.com/file/d/160U2QxYOUquLeNW9ku13eGNZmjyVFDQf/view" target="_blank">BM-25</a>; PL2 Khâu 6, 7</td>
+</tr>
+<tr class="even">
+<td>Ban Quản lý dự án</td>
+<td>Chương 14, 15, 16 và chương của loại gói (17–19)</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1MukSHvvBsRUnb4yyH4Avuh0rMisc2dpo/view" target="_blank">BM-32</a> đến <a class="bm" href="https://drive.google.com/file/d/1TEUXwZDy9_K8DIxIYBmcRbY9Plgr4jBy/view" target="_blank">BM-41</a></td>
+</tr>
+<tr class="odd">
+<td>Ban Pháp chế</td>
+<td>Chương 2, 14, 16, 22; 2.10</td>
+<td>PL5, PL6, PL7</td>
+</tr>
+<tr class="even">
+<td>Lãnh đạo</td>
+<td>Bản tra cứu nhanh, phần A; mục <em>Dành cho lãnh đạo</em> cuối mỗi chương</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> (3.2)</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="tìm-việc-theo-khâu">Tìm việc theo khâu</h3>
+<ol type="1">
+<li>Xác định gói đang ở khâu nào qua quyết định gần nhất: KHLCNT, HSMT, kết quả hay hợp đồng (1.2).</li>
+<li>Kiểm tra đầu ra của khâu trước. Chưa có kế hoạch lựa chọn nhà thầu (KHLCNT) được duyệt thì không phát hành HSMT (SS-01).</li>
+<li>Mở Bản đồ 12 khâu, tìm chương của khâu hiện tại.</li>
+<li>Đọc khối mở chương và mục <em>Việc phải làm ngay</em> của chương đó.</li>
+<li>Tra Bảng tra cứu theo công việc để tới đúng mục, đúng biểu mẫu.</li>
+<li>Trước mốc phê duyệt, chạy checklist của khâu hiện tại và khâu trước (PL2).</li>
+<li>Tra người phê duyệt theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> (3.2).</li>
+</ol>
+<h2 id="tc-nhan">Năm nhãn mức chắc chắn<button type="button" class="doc khong-doc" aria-label="Đọc to mục này" title="Đọc to mục này">🔊</button></h2>
+<p>Mỗi đoạn căn cứ, mỗi hộp dễ hiểu nhầm mở bằng một trong năm nhãn in đậm.</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Nhãn</th>
+<th>Ý nghĩa</th>
+<th>Cách dùng khi đọc</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong class="nhan nhan-bb">Quy định bắt buộc.</strong></td>
+<td>Có văn bản chính thức đã kiểm chứng, phạm vi áp dụng đã xác định</td>
+<td>Dùng làm căn cứ; vẫn kiểm điều kiện, ngoại lệ, thời điểm</td>
+</tr>
+<tr class="even">
+<td><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong></td>
+<td>Điều của Quy chế TCT Alpha, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>, phân quyền; không phải quy định pháp luật</td>
+<td>Thay bằng con số trong quy chế của đơn vị bạn</td>
+</tr>
+<tr class="odd">
+<td><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong></td>
+<td>Phương án an toàn hoặc hiệu quả; viết bằng chữ <em>nên</em></td>
+<td>Không phải nghĩa vụ luật định; quyết định theo thẩm quyền</td>
+</tr>
+<tr class="even">
+<td><strong class="nhan nhan-tl">Thông lệ quốc tế.</strong></td>
+<td>FIDIC, UCP 600, URDG 758, Incoterms® 2020, quy định của WB, ADB</td>
+<td>Ràng buộc khi hợp đồng, hồ sơ chọn dùng</td>
+</tr>
+<tr class="odd">
+<td><strong class="nhan nhan-cl">Vấn đề chưa có kết luận.</strong></td>
+<td>Văn bản chưa rõ hoặc còn tranh luận</td>
+<td>Đọc đủ bốn ý: các cách hiểu, rủi ro, phương án an toàn tạm thời, việc cần xin ý kiến</td>
+</tr>
+</tbody>
+</table></div>
+<p>Nguồn tham khảo (hỏi đáp, hướng dẫn, báo chí) có chữ <em>(tham khảo)</em> ngay sau tên nguồn. Nguồn này không đặt ngang luật, nghị định.</p>
+<h2 id="tc-gioihan">Giới hạn trách nhiệm<button type="button" class="doc khong-doc" aria-label="Đọc to mục này" title="Đọc to mục này">🔊</button></h2>
+<ol type="1">
+<li><strong>Ví dụ giả định.</strong> TCT Alpha, Dự án Nhà máy Alpha, ba gói thầu, nhà thầu, ngân hàng và mọi số liệu ví dụ đều giả định. Chúng không mô tả doanh nghiệp thật nào.</li>
+<li><strong>Quy chế giả định.</strong> Quy chế lựa chọn nhà thầu của TCT Alpha và bảng phân quyền <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> là quy định nội bộ giả định, không phải quy định pháp luật. Tổng công ty của bạn dùng con số trong quy chế của mình.</li>
+<li><strong>Mốc cập nhật.</strong> Văn bản được cập nhật đến ngày 28/11/2026. Văn bản ban hành hoặc sửa đổi sau ngày này chưa được phản ánh.</li>
+<li><strong>Nội dung chưa có toàn văn chính thức.</strong> Nội dung ghi <em>theo thông tin đang được công bố</em> chưa có toàn văn chính thức. Người dùng phải kiểm lại khi có toàn văn chính thức, trước khi dùng làm căn cứ.</li>
+<li><strong>Không thay thế tư vấn pháp lý.</strong> Sổ tay không thay thế tư vấn pháp lý cho từng gói thầu, từng hợp đồng. Mỗi việc cần xem văn bản có hiệu lực tại thời điểm sự kiện, quy chế của đơn vị và hồ sơ thực tế.</li>
+<li><strong>Ngoài phạm vi đấu thầu – cần tư vấn chuyên ngành.</strong> Thuế, hải quan, ngoại hối cần ý kiến chuyên ngành và xác nhận của cơ quan có thẩm quyền.</li>
+<li><strong>Vụ việc.</strong> Vụ việc lấy theo nguồn công khai ghi ở dòng <em>Nguồn</em> của từng hộp. Sách không nêu tên cá nhân. Chi tiết <em>theo lời khai</em>, <em>theo cáo trạng</em> không phải kết luận của tòa án.</li>
+<li><strong>Biểu mẫu.</strong> Biểu mẫu <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a> đến <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> là mẫu tham khảo. Người dùng điều chỉnh theo quy chế và thực tế của đơn vị.</li>
+</ol>
+
+</main>
+<footer class="chan"><p>Hãng luật Capital - www.luatcapital.com - 0918762086 · info@luatcapital.com</p><p>Tác giả: ThS. LS Lê Văn Lên · v1.0 · Cập nhật văn bản đến ngày 28/11/2026</p></footer>
+</div>
+<nav class="duoi khong-doc" aria-label="Các mục của trang"><a href="#tc-gioithieu">Giới thiệu</a><a href="#tc-cachdung">Cách dùng</a><a href="#tc-nhan">Nhãn</a><a href="#tc-gioihan">Giới hạn</a><a href="#">Đầu trang</a></nav>
+<script>
+(function(){
+"use strict";
+var D=document,W=window,MOBI=D.documentElement.getAttribute('data-che-do')==='mobile';
+var SS=null;try{SS=W.speechSynthesis||null;}catch(e){SS=null;}
+var SEL='h1,h2,h3,h4,h5,h6,p,li,tr,summary,dt,dd,.hop-nhan,.doc-don,caption,blockquote,figcaption';
+var S={q:[],i:0,dang:false,tam:false,toc:1,giong:null,tok:0,el:null};
+function $(s,r){return (r||D).querySelector(s);}
+function $$(s,r){return [].slice.call((r||D).querySelectorAll(s));}
+function hien(el){return !!(el.offsetWidth||el.offsetHeight||el.getClientRects().length);}
+function thanhTren(){var t=$('#tts');var tb=$('.tabs');var h=0;if(t)h+=t.offsetHeight;if(tb&&hien(tb))h+=tb.offsetHeight;return h+8;}
+function cuonToi(el){try{var y=el.getBoundingClientRect().top+(W.pageYOffset||D.documentElement.scrollTop)-thanhTren();W.scrollTo(0,Math.max(0,y));}catch(e){}}
+function moRa(el){var sec=el.closest?el.closest('section.tab'):null;if(sec&&sec.hidden)chonTab(sec.id);for(var p=el;p;p=p.parentElement){if(p.tagName==='DETAILS')p.open=true;}}
+/* ---------- chữ để đọc ---------- */
+function chuRieng(el){var t='';(function di(n){for(var c=n.firstChild;c;c=c.nextSibling){if(c.nodeType===3){t+=c.nodeValue;}else if(c.nodeType===1){var tg=c.tagName;if(tg==='SCRIPT'||tg==='STYLE'||tg==='svg'||tg==='SVG'||tg==='BUTTON'||tg==='INPUT'||tg==='SELECT')continue;if(c.classList&&c.classList.contains('khong-doc'))continue;if(el.tagName!=='TR'&&c.matches&&c.matches(SEL))continue;if(tg==='TD'||tg==='TH'){t+=' ';di(c);t+='. ';continue;}if(tg==='BR'){t+=' ';continue;}di(c);}}})(el);return t;}
+function sach(t){t=t.replace(/[│┃┌┐└┘├┤┬┴┼─━═║╔╗╚╝|•▪►▶◆◇■□☐☒✓✔✗✘#*_~`^<>{}\[\]]/g,' ').replace(/[→⇒]/g,', ').replace(/[←↑↓]/g,' ');
+ t=t.replace(/\b([A-ZĐ]{1,6})-(\d)/g,'$1 $2').replace(/\s*\.\s*(\.\s*)+/g,'. ').replace(/\s+/g,' ').trim();return t;}
+function cat(t){var ra=[];var cau=t.match(/[^.!?;:]+[.!?;:]*\s*/g)||[t];var bo='';
+ function day(s){s=s.trim();if(!s)return;while(s.length>200){var k=s.lastIndexOf(', ',200);if(k<60)k=s.lastIndexOf(' ',200);if(k<60)k=200;ra.push(s.slice(0,k+1).trim());s=s.slice(k+1).trim();}if(s)ra.push(s);}
+ cau.forEach(function(c){if((bo+c).length<=200){bo+=c;}else{day(bo);bo=c;}});day(bo);return ra;}
+function khoi(goc,hienThoi){var ds=$$(SEL,goc);if(goc.matches&&goc.matches(SEL))ds.unshift(goc);
+ return ds.filter(function(el){if(el.closest('.khong-doc'))return false;if(el.tagName!=='TR'&&el.parentElement&&el.parentElement.closest('tr'))return false;if(hienThoi&&!hien(el))return false;return true;});}
+function hangDoi(ds){var q=[];ds.forEach(function(el){var t=sach(chuRieng(el));if(!/[0-9A-Za-zÀ-ỹ]/.test(t))return;cat(t).forEach(function(c){q.push({t:c,el:el});});});return q;}
+/* ---------- giọng ---------- */
+function chonGiong(){if(!SS)return;try{var vs=SS.getVoices()||[];var vi=vs.filter(function(v){return /^vi([-_]|$)/i.test(v.lang||'');});
+ vi.sort(function(a,b){function d(v){var n=v.name||'';return (/HoaiMy|NamMinh/i.test(n)?0:/Google/i.test(n)?1:/Natural|Online/i.test(n)?2:3);}return d(a)-d(b);});
+ S.giong=vi[0]||null;var tt=$('.tts-tt');if(tt)tt.textContent=S.giong?('Giọng: '+S.giong.name):'';var c=$('#tts-canh');if(c&&vs.length)c.hidden=!!S.giong;}catch(e){}}
+function danhDau(el){if(S.el&&S.el!==el)S.el.classList.remove('dang-doc');S.el=el;if(!el)return;el.classList.add('dang-doc');
+ try{var r=el.getBoundingClientRect();var tren=thanhTren();var duoi=MOBI?80:10;if(r.top<tren||r.bottom>W.innerHeight-duoi)cuonToi(el);}catch(e){}}
+function noi(){if(!S.dang||S.tam||!SS)return;if(S.i>=S.q.length){dung();return;}var m=S.q[S.i];danhDau(m.el);
+ var tok=++S.tok;try{var u=new SpeechSynthesisUtterance(m.t);u.lang='vi-VN';if(S.giong)u.voice=S.giong;u.rate=S.toc;
+ u.onend=function(){if(tok!==S.tok)return;S.i++;noi();};
+ u.onerror=function(ev){if(tok!==S.tok)return;if(ev&&(ev.error==='interrupted'||ev.error==='canceled'))return;S.i++;setTimeout(noi,50);};
+ SS.speak(u);}catch(e){S.i++;setTimeout(noi,50);}}
+function batDau(q){dung();if(!SS){var c=$('#tts-canh');if(c)c.hidden=false;return;}if(!q.length)return;S.q=q;S.i=0;S.dang=true;S.tam=false;try{SS.cancel();}catch(e){}setTimeout(noi,60);}
+function tamDung(){if(!S.dang)return;S.tam=true;S.tok++;try{SS.cancel();}catch(e){}}
+function tiep(){if(S.dang&&S.tam){S.tam=false;noi();}}
+function dung(){S.dang=false;S.tam=false;S.tok++;try{if(SS)SS.cancel();}catch(e){}danhDau(null);if(S.el)S.el.classList.remove('dang-doc');}
+function gocTrang(){var t=$('section.tab:not([hidden])');return t||$('main')||D.body;}
+function docTrang(tuViTri){var ds=khoi(gocTrang(),true);if(tuViTri){var tren=thanhTren();var k=0;for(var i=0;i<ds.length;i++){if(ds[i].getBoundingClientRect().bottom>tren){k=i;break;}}ds=ds.slice(k);}batDau(hangDoi(ds));}
+function docMuc(nut){var h=nut.closest('h1,h2,h3,h4,h5,h6');var dich=nut.getAttribute('data-doc');var goc;
+ if(dich){goc=D.getElementById(dich);}else if(!h){goc=nut.closest('details,article,section,.the,li')||nut.parentElement;}
+ if(h&&!dich){var cap=+h.tagName[1];var tat=khoi(gocTrang(),false);var i=tat.indexOf(h);var ra=[h];for(var j=i+1;j<tat.length;j++){var x=tat[j];if(/^H[1-6]$/.test(x.tagName)&&+x.tagName[1]<=cap)break;if(hien(x))ra.push(x);}batDau(hangDoi(ra));return;}
+ if(!goc)return;if(goc.tagName==='DETAILS')goc.open=true;moRa(goc);setTimeout(function(){batDau(hangDoi(khoi(goc,true)));},30);}
+/* ---------- tab (bản gộp) ---------- */
+function chonTab(id){$$('section.tab').forEach(function(s){s.hidden=(s.id!==id);});$$('.tabs button').forEach(function(b){b.setAttribute('aria-selected',b.getAttribute('data-tab')===id?'true':'false');});dung();W.scrollTo(0,0);}
+/* ---------- hỏi đáp theo khâu ---------- */
+function hoiKhau(nut){var k=nut.getAttribute('data-hoi-khau');var hop=D.getElementById('fk-'+k);if(!hop)return;
+ if(!hop.getAttribute('data-da')){var nguon=$$('#faq-kho .faq[data-khau="'+k+'"]');if(!nguon.length)nguon=$$('.ds-faq .faq[data-khau="'+k+'"]');
+  if(!nguon.length){hop.innerHTML='<p>Đang cập nhật.</p>';}nguon.forEach(function(f){var c=f.cloneNode(true);c.removeAttribute('id');c.open=false;$$('[id]',c).forEach(function(x){x.removeAttribute('id');});hop.appendChild(c);});hop.setAttribute('data-da','1');}
+ hop.hidden=!hop.hidden;nut.setAttribute('aria-expanded',hop.hidden?'false':'true');if(!hop.hidden)cuonToi(nut);}
+/* ---------- lọc, tìm ---------- */
+function boDau(s){return (s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();}
+function locKhoi(bl){var pv=D.getElementById(bl.getAttribute('data-pham-vi'))||D;var muc=$$(bl.getAttribute('data-muc'),pv);
+ var o=$('.loc-tim',bl);var tu=o?boDau(o.value).split(/\s+/).filter(Boolean):[];var dk={};
+ $$('select[data-truong]',bl).forEach(function(s){if(s.value)dk[s.getAttribute('data-truong')]=s.value;});var n=0;
+ muc.forEach(function(m){if(!m._i)m._i=boDau(m.textContent);var ok=true;
+  for(var k in dk){var v=(m.getAttribute('data-'+k)||'').split('|');if(v.indexOf(dk[k])<0){ok=false;break;}}
+  if(ok)for(var i=0;i<tu.length;i++){if(m._i.indexOf(tu[i])<0){ok=false;break;}}
+  m.classList.toggle('an',!ok);if(ok)n++;});
+ var dem=$('.loc-dem',bl);if(dem)dem.textContent='Đang hiện '+n+' / '+muc.length+' mục';
+ var r=$('.loc-rong',pv.parentElement||D);if(r)r.hidden=n>0;}
+function chuDe(bl){var s=$('select[data-truong=chude]',bl);if(!s)return;var pv=D.getElementById(bl.getAttribute('data-pham-vi'))||D;var muc=$$(bl.getAttribute('data-muc'),pv);
+ var sk=$('select[data-truong=khau]',bl);var k=sk?sk.value:'';var cu=s.value;var dem={};
+ muc.forEach(function(m){if(k&&(m.getAttribute('data-khau')||'').split('|').indexOf(k)<0)return;var c=m.getAttribute('data-chude');if(c)dem[c]=(dem[c]||0)+1;});
+ var ds=Object.keys(dem).sort(function(a,b){return a.localeCompare(b,'vi');});s.innerHTML='';var o0=D.createElement('option');o0.value='';o0.textContent='Tất cả chủ đề ('+ds.length+')';s.appendChild(o0);
+ ds.forEach(function(c){var o=D.createElement('option');o.value=c;o.textContent=c+' ('+dem[c]+')';if(c===cu)o.selected=true;s.appendChild(o);});}
+/* ---------- bảng: nhãn cột cho thẻ (điện thoại), gợi ý cuộn ---------- */
+function bang(){$$('table.the-bang').forEach(function(t){var th=$$('thead th',t).map(function(x){return x.textContent.trim();});
+ $$('tbody tr',t).forEach(function(tr){$$('td',tr).forEach(function(td,i){if(th[i])td.setAttribute('data-nhan',th[i]);});});});
+ $$('.cuon').forEach(function(c){var tran=c.scrollWidth>c.clientWidth+4;c.classList.toggle('tran',tran);
+  if(tran&&!(c.nextElementSibling&&c.nextElementSibling.classList.contains('cuon-goi-y'))){var p=D.createElement('p');p.className='cuon-goi-y khong-doc';p.textContent='Vuốt hoặc cuộn ngang để xem hết bảng →';c.parentNode.insertBefore(p,c.nextSibling);}});}
+/* ---------- sự kiện ---------- */
+D.addEventListener('click',function(ev){var t=ev.target;if(!t||!t.closest)return;var x;
+ if((x=t.closest('[data-tts]'))){ev.preventDefault();var l=x.getAttribute('data-tts');
+  if(l==='trang')docTrang(false);else if(l==='choi'){if(S.dang&&S.tam)tiep();else if(!S.dang)docTrang(true);}
+  else if(l==='tam')tamDung();else if(l==='tiep')tiep();else if(l==='dung')dung();return;}
+ if((x=t.closest('.doc'))){ev.preventDefault();ev.stopPropagation();docMuc(x);return;}
+ if((x=t.closest('[data-tab]'))){ev.preventDefault();chonTab(x.getAttribute('data-tab'));return;}
+ if((x=t.closest('[data-den-khau]'))){ev.preventDefault();var el=D.getElementById('khau-'+x.getAttribute('data-den-khau'));if(el){moRa(el);el.open=true;cuonToi(el);}return;}
+ if((x=t.closest('[data-hoi-khau]'))){ev.preventDefault();hoiKhau(x);return;}
+ if((x=t.closest('[data-mo-het]'))){ev.preventDefault();var mo=x.getAttribute('data-trang')!=='mo';$$(x.getAttribute('data-mo-het')).forEach(function(d){if(!d.classList.contains('an'))d.open=mo;});x.setAttribute('data-trang',mo?'mo':'dong');x.textContent=mo?'Thu gọn tất cả':'Mở tất cả';return;}
+ if((x=t.closest('[data-mo-muc]'))){ev.preventDefault();var m=D.getElementById(x.getAttribute('data-mo-muc'));if(m){moRa(m);if(m.tagName==='DETAILS')m.open=true;cuonToi(m);}return;}
+ if((x=t.closest('a[href^="#"]'))){var id=decodeURIComponent(x.getAttribute('href').slice(1));if(!id){ev.preventDefault();W.scrollTo(0,0);return;}var el2=D.getElementById(id);if(el2){ev.preventDefault();moRa(el2);cuonToi(el2);}return;}
+},false);
+D.addEventListener('keydown',function(ev){var t=ev.target;if((ev.key==='Enter'||ev.key===' ')&&t&&t.getAttribute&&t.getAttribute('data-den-khau')&&t.tagName!=='BUTTON'){ev.preventDefault();t.dispatchEvent(new MouseEvent('click',{bubbles:true}));}});
+function khoiDong(){
+ var r=$('#tts-toc');if(r){var o=$('#tts-toc-so');r.addEventListener('input',function(){S.toc=parseFloat(r.value)||1;if(o)o.textContent=S.toc.toFixed(1).replace('.',',');});}
+ if(!SS){var c=$('#tts-canh');if(c){c.hidden=false;}$$('[data-tts],.doc').forEach(function(b){b.disabled=true;});}
+ else{chonGiong();try{SS.addEventListener?SS.addEventListener('voiceschanged',chonGiong):(SS.onvoiceschanged=chonGiong);}catch(e){}
+  setTimeout(function(){chonGiong();var c=$('#tts-canh');if(c&&!S.giong)c.hidden=false;},1800);}
+ $$('.bo-loc').forEach(function(bl){chuDe(bl);var h=function(ev){if(ev&&ev.target&&ev.target.getAttribute('data-truong')==='khau')chuDe(bl);locKhoi(bl);};
+  $$('input,select',bl).forEach(function(i){i.addEventListener('input',h);i.addEventListener('change',h);});locKhoi(bl);});
+ bang();W.addEventListener('resize',function(){clearTimeout(W.__b);W.__b=setTimeout(bang,200);});
+ W.addEventListener('pagehide',dung);
+}
+if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',khoiDong);else khoiDong();
+})();
+</script>
+</body>
+</html>

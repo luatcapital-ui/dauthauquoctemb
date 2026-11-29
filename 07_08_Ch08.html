@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="vi" data-che-do="mobile">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chương 8. Sơ tuyển, phát hành, làm rõ và sửa đổi HSMT – Sổ tay công tác đấu thầu mua sắm quốc tế</title>
+<style>
+:root{--nau:#7a2e1f;--nau2:#5c2216;--nau-nhat:#f6ece8;--xam:#5f5f5f;--ke:#d3cbc3;--nen:#faf7f4;--chu:#1b1b1b}
+*{box-sizing:border-box}
+html{font-family:"Times New Roman",Times,"Liberation Serif","Noto Serif",serif;font-size:17px;line-height:1.55;color:var(--chu);background:#fff;-webkit-text-size-adjust:100%}
+body{margin:0}
+.khung{max-width:980px;margin:0 auto;padding:0 18px 32px}
+a{color:var(--nau);text-underline-offset:2px}a:visited{color:var(--nau2)}
+:focus-visible{outline:3px solid #b5651d;outline-offset:2px}
+button,input,select{font:inherit;color:inherit}
+h1{font-size:1.55rem;line-height:1.25;color:var(--nau);margin:.6em 0 .4em}
+h2{font-size:1.3rem;line-height:1.3;color:var(--nau);margin:1.3em 0 .5em}
+h3{font-size:1.12rem;line-height:1.3;margin:1.1em 0 .4em}
+h4{font-size:1.02rem;font-style:italic;margin:1em 0 .3em}
+h5,h6{font-size:1rem;margin:.8em 0 .3em}
+p{margin:0 0 .65em}
+ul,ol{margin:0 0 .7em;padding-left:1.4em}li{margin:0 0 .3em}
+.dau{border-bottom:3px solid var(--nau);padding:10px 0 6px;margin-bottom:6px}
+.dau .ten-sach{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--xam);margin:0}
+.dau h1{margin:.15em 0 .1em}
+.phu{color:var(--xam);font-size:.92rem}
+.nut{display:inline-flex;align-items:center;justify-content:center;gap:.35em;min-height:40px;padding:.3em .85em;border:1px solid var(--nau);background:#fff;color:var(--nau);border-radius:6px;cursor:pointer;text-decoration:none;line-height:1.2}
+.nut:hover{background:var(--nau-nhat)}.nut:visited{color:var(--nau)}
+.nut.dam{background:var(--nau);color:#fff}.nut.dam:hover{background:var(--nau2)}.nut.dam:visited{color:#fff}
+.doc{border:1px solid var(--ke);background:#fff;border-radius:50%;width:34px;height:34px;min-width:34px;cursor:pointer;font-size:15px;line-height:1;padding:0;vertical-align:middle;margin-left:.35em}
+.doc:hover{background:var(--nau-nhat);border-color:var(--nau)}
+.tts{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--ke);display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:6px 0}
+.tts button{min-height:38px;padding:.2em .7em;border:1px solid var(--nau);background:#fff;color:var(--nau);border-radius:6px;cursor:pointer}
+.tts button:hover{background:var(--nau-nhat)}
+.tts .tts-toc{display:flex;align-items:center;gap:6px;font-size:.92rem;color:var(--xam)}
+.tts input[type=range]{accent-color:#7a2e1f;width:110px}
+.tts .tts-tt{font-size:.85rem;color:var(--xam)}
+.tts-canh{background:#fbefd9;border:1px solid #d9b77a;border-radius:6px;padding:8px 12px;font-size:.92rem;margin:8px 0}
+.dang-doc{background:#fbe8c8 !important;box-shadow:0 0 0 3px #fbe8c8;border-radius:2px}
+.chan{border-top:2px solid var(--nau);margin-top:36px;padding:12px 0 18px;font-size:.9rem;color:#333;text-align:center}
+.chan p{margin:.2em 0}
+.ve-dau{position:fixed;right:14px;bottom:14px;z-index:15}
+.nhan{display:inline-block;font-size:.8rem;font-weight:bold;padding:.05em .5em;border-radius:4px;border:1px solid;line-height:1.5;white-space:nowrap}
+strong.nhan{font-size:.85em}
+.nhan-bb{background:#f6ddd6;color:#6b1f12;border-color:#e2b7ab}
+.nhan-nb{background:#ece7e0;color:#463c33;border-color:#cfc5b9}
+.nhan-kn{background:#e2eedb;color:#2d4c1e;border-color:#bcd3ae}
+.nhan-tl{background:#f0e1ec;color:#5b2749;border-color:#d9bcd0}
+.nhan-cl{background:#fce6cb;color:#6e3a00;border-color:#e9c493}
+.nhan-khac{background:#eee;color:#333;border-color:#ccc}
+.tt{display:inline-block;font-size:.78rem;padding:.05em .45em;border-radius:4px;background:#f3f1ee;color:#444;border:1px dashed #bdb5ac;white-space:nowrap}
+.cuon{overflow-x:auto;margin:.4em 0 1em;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.93rem;line-height:1.4}
+th,td{border:1px solid #b9b0a7;padding:5px 7px;vertical-align:top;text-align:left}
+th{background:#efe8e1}
+td p,th p{margin:0 0 .3em}
+.cuon-goi-y{display:none;font-size:.82rem;color:var(--xam);margin:.2em 0 0}
+.cuon.tran+.cuon-goi-y,.cuon.tran .cuon-goi-y{display:block}
+.hop{border:1px solid #d5cabf;border-left:4px solid var(--nau);background:var(--nen);padding:.6em .9em .2em;margin:.8em 0 1em;border-radius:3px}
+.hop>.hop-nhan{font-size:.78rem;font-weight:bold;letter-spacing:.06em;text-transform:uppercase;color:var(--nau);margin:0 0 .35em}
+.hop table{background:#fff}
+.mochuong{background:#f3ede7;border-left-color:#5c4033}.canhbao{border-left-color:#8b1e1e}
+.saisot{border-left-color:#8b1e1e}.lanhdao{background:#f5f0ea}
+.sodo{text-align:center}.sodo-nhom{border:1px solid #999;background:#fff;padding:.5em;margin:0 auto;max-width:640px}
+.sodo-mui{font-size:1.3rem}
+.ds-chu p,.ds-kiem p{margin:0 0 .35em;padding-left:1em}
+.bia{text-align:center;border:1px solid var(--ke);padding:1em;background:var(--nen)}
+details>summary{cursor:pointer}
+.the{border:1px solid var(--ke);border-radius:8px;padding:.7em 1em;margin:0 0 .9em;background:#fff}
+.the h3{margin-top:.1em}
+.meta{font-size:.9rem;color:var(--xam)}
+.tieu{font-weight:bold;color:var(--nau);margin:.6em 0 .2em}
+.bo-loc{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;background:var(--nen);border:1px solid var(--ke);border-radius:8px;padding:10px 12px;margin:10px 0 14px}
+.bo-loc label{display:flex;flex-direction:column;font-size:.85rem;color:var(--xam);gap:2px;flex:1 1 160px;min-width:140px}
+.bo-loc input,.bo-loc select{width:100%;min-height:40px;border:1px solid #b9b0a7;border-radius:6px;padding:4px 8px;background:#fff;font-size:1rem;max-width:100%}
+.bo-loc .loc-tim-o{flex:2 1 260px}
+.loc-dem{font-size:.9rem;color:var(--xam);flex-basis:100%}
+.an{display:none !important}
+.faq{border:1px solid var(--ke);border-radius:8px;margin:0 0 .6em;background:#fff}
+.faq>summary{padding:.55em .8em;list-style-position:inside}
+.faq[open]>summary{border-bottom:1px solid var(--ke);background:var(--nen);border-radius:8px 8px 0 0}
+.faq-ma{font-size:.78rem;color:var(--xam);margin-right:.3em}
+.faq-hoi{font-weight:bold}
+.the-tag{display:block;font-size:.8rem;color:var(--xam);margin-top:.15em}
+.faq-than{padding:.5em .9em .6em}
+.cc{list-style:none;padding:0}.cc li{border-left:3px solid var(--ke);padding:.15em .6em;margin:.3em 0}
+.cc-vb{font-weight:bold}.cc .nhan,.cc .tt{margin-left:.3em}
+.goi-y{font-size:.85rem;color:var(--xam)}
+.bm-ds a{margin-right:.5em}
+.khau{border:1px solid var(--ke);border-radius:8px;margin:0 0 .9em;background:#fff;scroll-margin-top:70px}
+.khau>summary{padding:.6em .9em;font-size:1.1rem;font-weight:bold;color:var(--nau)}
+.khau[open]>summary{border-bottom:1px solid var(--ke);background:var(--nen)}
+.khau-than{padding:.6em 1em .8em}
+.buoc>li{margin:0 0 .9em;padding-left:.2em}
+.buoc-viec{font-weight:bold;margin-bottom:.2em}
+dl.tt-buoc{display:grid;grid-template-columns:9.5em 1fr;gap:2px 10px;margin:.2em 0 .4em;font-size:.95rem}
+dl.tt-buoc dt{color:var(--xam);font-style:italic}dl.tt-buoc dd{margin:0}
+.sai{font-weight:bold;color:#8b1e1e}.dung{font-weight:bold;color:#2d4c1e}
+.ndn p{margin:0 0 .15em}.ndn{border-left:3px solid var(--ke);padding-left:.6em;margin:0 0 .6em}
+.faq-khau{margin:.6em 0 0;padding:.6em;border:1px dashed var(--ke);border-radius:8px;background:var(--nen)}
+.luoi-tab{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:.6em 0 1em}
+.chip-tab{display:block;border:1px solid var(--nau);border-radius:8px;padding:.6em .8em;background:#fff;color:var(--nau);font-weight:bold;text-align:left}
+.chip-tab small{display:block;font-weight:normal;color:var(--xam);font-size:.85rem}
+button.chip-tab{cursor:pointer;font:inherit;font-weight:bold;width:100%}
+button.chip-tab:hover{background:var(--nau-nhat)}
+.muc-luc ol,.muc-luc ul{padding-left:1.2em}.muc-luc li{margin:.15em 0}
+.muc-luc>summary{font-weight:bold;color:var(--nau);padding:.4em 0}
+.muc-luc{border:1px solid var(--ke);border-radius:8px;padding:.2em 1em .5em;background:var(--nen);margin:.6em 0 1em}
+.bao-cho{background:#f3f1ee;border:1px dashed #a9a097;border-radius:8px;padding:1em;text-align:center;color:#444}
+.ld-svg{width:100%;max-width:780px;height:auto;display:block;margin:0 auto}
+.ld-svg .nut-ld{cursor:pointer}.ld-svg .nut-ld:hover rect,.ld-svg .nut-ld:hover polygon,.ld-svg .nut-ld:focus rect,.ld-svg .nut-ld:focus polygon{fill:#f3ddd4}
+.ld-svg text{font-family:"Times New Roman",Times,"Liberation Serif",serif}
+.vu{scroll-margin-top:70px}
+.pdf-khung{width:100%;height:640px;border:1px solid var(--ke);border-radius:6px;background:#f3f1ee}
+.hang-nut{display:flex;flex-wrap:wrap;gap:8px;margin:.4em 0 .8em}
+.tabs{position:sticky;top:51px;z-index:19;background:#fff;display:flex;flex-wrap:wrap;gap:4px;border-bottom:2px solid var(--nau);padding:6px 0}
+.tabs button{border:1px solid var(--ke);background:#fff;border-radius:6px 6px 0 0;padding:.35em .8em;cursor:pointer;min-height:38px}
+.tabs button[aria-selected=true]{background:var(--nau);color:#fff;border-color:var(--nau)}
+.th>summary{padding:.6em .9em}
+.th .hoi-th{font-weight:bold}
+
+html{font-size:18px;line-height:1.6}
+body{padding-top:64px;padding-bottom:76px}
+.khung{padding:0 12px 24px;max-width:640px}
+h1{font-size:1.35rem}h2{font-size:1.18rem}h3{font-size:1.06rem}
+.nut{min-height:44px;min-width:44px;padding:.35em .9em}
+.doc{width:44px;height:44px;min-width:44px;font-size:18px}
+.tts{position:fixed;top:0;left:0;right:0;padding:8px 10px;gap:6px;flex-wrap:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.tts button{min-height:44px;min-width:48px;font-size:1.05rem;padding:0 .5em}
+.tts .tts-toc{flex:1;min-width:0}
+.tts input[type=range]{width:100%;min-width:60px;height:44px}
+.tts .tts-tt{display:none}
+.duoi{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:2px solid var(--nau);display:flex;box-shadow:0 -1px 4px rgba(0,0,0,.1)}
+.duoi a,.duoi button{flex:1;min-height:56px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:.8rem;line-height:1.15;color:var(--nau);text-decoration:none;border:0;border-right:1px solid var(--ke);background:#fff;padding:2px 3px;cursor:pointer}
+.duoi a:last-child,.duoi button:last-child{border-right:0}
+.ve-dau{display:none}
+.bo-loc{flex-direction:column;align-items:stretch}.bo-loc label{flex:0 0 auto;min-width:0}.bo-loc input,.bo-loc select{width:100%}
+main{overflow-wrap:break-word}.tts .tts-toc span{font-size:.8rem;white-space:nowrap}.bo-loc .loc-tim-o{flex:0 0 auto}
+.bo-loc input,.bo-loc select{min-height:48px}
+dl.tt-buoc{display:block}dl.tt-buoc dt{margin-top:.3em}
+table{font-size:.95rem}
+table.the-bang thead{display:none}
+table.the-bang,table.the-bang tbody,table.the-bang tr,table.the-bang td{display:block;width:100% !important}
+table.the-bang tr{border:1px solid #b9b0a7;border-radius:8px;margin:0 0 .6em;padding:.3em .1em;background:#fff}
+table.the-bang td{border:0;border-bottom:1px dotted #d3cbc3;padding:4px 8px}
+table.the-bang td:last-child{border-bottom:0}
+table.the-bang td[data-nhan]::before{content:attr(data-nhan);display:block;font-size:.78rem;font-weight:bold;color:var(--nau);text-transform:uppercase;letter-spacing:.03em}
+table.the-bang colgroup{display:none}
+.luong{list-style:none;padding:0;margin:.4em 0 1em}
+.luong li{margin:0}
+.luong .o{display:block;width:100%;text-align:left;border:2px solid var(--nau);border-radius:10px;background:#fff;padding:.6em .8em;min-height:48px;cursor:pointer;font:inherit;color:inherit}
+.luong .o b{color:var(--nau)}
+.luong .o small{display:block;color:var(--xam);font-size:.85rem}
+.luong .o.qd{border-style:dashed;background:var(--nau-nhat)}
+.luong .o.xl{border:1px dashed #777;background:#f3f1ee;margin-left:1.2em;width:calc(100% - 1.2em)}
+.luong .mui{text-align:center;color:var(--xam);font-size:.85rem;padding:.15em 0}
+.luong .nhanh{font-size:.88rem;margin:.25em 0 .4em 1.2em;color:#4a3b33}
+.pdf-khung{display:none}
+.tabs{display:none}
+</style>
+</head>
+<body>
+<div id="tts" class="tts khong-doc" role="region" aria-label="Đọc to">
+<button type="button" data-tts="choi" aria-label="Đọc từ chỗ đang xem hoặc đọc tiếp">▶</button>
+<button type="button" data-tts="tam" aria-label="Tạm dừng">⏸</button>
+<button type="button" data-tts="dung" aria-label="Dừng">⏹</button>
+<label class="tts-toc"><span>Tốc độ</span> <input id="tts-toc" type="range" min="0.8" max="1.5" step="0.1" value="1" aria-label="Tốc độ đọc"> <output id="tts-toc-so">1,0</output></label>
+<span class="tts-tt" aria-live="polite"></span>
+</div>
+<div class="khung">
+<header class="dau"><p class="ten-sach">Sổ tay công tác đấu thầu mua sắm quốc tế · Hãng Luật Capital · v1.0</p><h1 id="dau-trang">Chương 8. Sơ tuyển, phát hành, làm rõ và sửa đổi HSMT</h1></header>
+<p id="tts-canh" class="tts-canh khong-doc" hidden>Máy này chưa có giọng đọc tiếng Việt nên nút đọc to chưa dùng được. Hãy mở trang bằng Chrome hoặc Edge. Trên Windows: Cài đặt › Thời gian và ngôn ngữ › Giọng nói › Thêm giọng › Tiếng Việt. Trên Android: Cài đặt › Hệ thống › Ngôn ngữ › Đầu ra chuyển văn bản thành giọng nói › Công cụ của Google › cài dữ liệu giọng nói tiếng Việt. Trên iPhone, iPad: Cài đặt › Trợ năng › Nội dung được đọc › Giọng nói › Tiếng Việt.</p>
+<main>
+<details class="muc-luc khong-doc" id="muc-luc"><summary>Mục lục chương</summary><ul><li><a href="#s8-1">8.1. Sơ tuyển gói quốc tế: khi nào dùng; thời gian chuẩn bị hồ sơ dự sơ tuyển</a></li><li><a href="#s8-2">8.2. Thông báo mời thầu quốc tế và kênh đăng tải (BM-12)</a></li><li><a href="#s8-3">8.3. Thời gian chuẩn bị HSDT: mức tối thiểu và thực tế 60–90 ngày cho EPC</a></li><li><a href="#s8-4">8.4. Hội nghị tiền đấu thầu, khảo sát hiện trường; biên bản gửi mọi nhà thầu</a></li><li><a href="#s8-5">8.5. Làm rõ HSMT: thời hạn hỏi và trả lời; không nêu tên nhà thầu hỏi</a></li><li><a href="#s8-6">8.6. Sửa đổi HSMT và gia hạn đóng thầu; nhắc gia hạn bảo đảm dự thầu</a></li><li><a href="#s8-7">8.7. Sổ theo dõi câu hỏi, phân quyền và nhật ký hồ sơ</a></li><li><a href="#c08-m1">Không được nhầm</a></li><li><a href="#c08-m2">Việc phải làm ngay</a></li><li><a href="#c08-m3">Checklist chương</a></li><li><a href="#c08-m4">Dành cho lãnh đạo</a></li><li><a href="#c08-m5">Tóm tắt 10 dòng</a></li><li><a href="#c08-m6">Tự kiểm tra</a></li></ul></details>
+<div class="hop mochuong">
+<div class="hop-nhan">
+Khối mở chương
+</div>
+<p><strong>Mục tiêu:</strong> tổ chức sơ tuyển; phát hành hồ sơ mời thầu (HSMT); làm rõ, sửa đổi, gia hạn đúng hạn, đúng kênh, giữ mật.<br/>
+<strong>Ai dùng:</strong> Phòng Mua sắm, tổ chuyên gia, Ban Pháp chế, Tổng giám đốc (TGĐ) của Tổng công ty Công nghiệp Alpha – Công ty trách nhiệm hữu hạn một thành viên (TCT Alpha). Ban Quản lý dự án Nhà máy Alpha (Ban QLDA), bên mời thầu.<br/>
+<strong>Dùng khi nào:</strong> Khâu 4 – Phát hành, làm rõ, sửa đổi HSMT; sơ tuyển EPC-03: cuối Khâu 3 – Lập HSMT.<br/>
+<strong>Đầu ra cần đạt:</strong> danh sách ngắn; thông báo đã đăng; ngày đóng thầu có bảng tính ngược; làm rõ, sửa đổi, gia hạn gửi mọi nhà thầu; ma trận phân quyền.<br/>
+<strong>Biểu mẫu liên quan:</strong> <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a>, <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>, <a class="bm" href="https://drive.google.com/file/d/1G1Qb4v7kKQ9c3CJnTTDNsOxLRlP7bx2j/view" target="_blank">BM-08</a>, <a class="bm" href="https://drive.google.com/file/d/1VPvKKZm7_dtmWEvg3iW56mEJ7ExDN0_x/view" target="_blank">BM-12</a>, <a class="bm" href="https://drive.google.com/file/d/1PkDbgQmyd-xPnFTZyRnIrfwvoF61XEUm/view" target="_blank">BM-13</a>, <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a>, <a class="bm" href="https://drive.google.com/file/d/1fzjm5MMiN0shrEJOW3_XSk0ZVgt8b-pp/view" target="_blank">BM-20</a>, <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a>, <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>, <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>, <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>.<br/>
+<strong>Khung pháp lý tại thời điểm ví dụ:</strong> Căn cứ trực tiếp (từ 01/3/2027): Quy chế lựa chọn nhà thầu của TCT Alpha (quy định nội bộ giả định, không phải quy định pháp luật). · Chỉ tham chiếu, đến hết 28/02/2027: Luật Đấu thầu số 22/2023/QH15 (VBHN số 74/VBHN-VPQH), Nghị định 214/2025/NĐ-CP (đã sửa đổi; VBHN 36/2026/VBHN-NĐ-BTC), TT 79/2025/TT-BTC. · Phạm vi riêng: NĐ 374/2026/NĐ-CP (FTA); BLHS số 100/2015/QH13 (hành vi đến hết 28/02/2027). · Dự kiến thay đổi (chưa có toàn văn chính thức): Luật Đấu thầu (sửa đổi), BLHS (sửa đổi), hiệu lực từ 01/3/2027 theo thông tin đang được công bố.</p>
+</div>
+<p>Viết tắt về hồ sơ: Chỉ dẫn nhà thầu (CDNT, Instructions to Bidders – ITB); Bảng dữ liệu đấu thầu (BDL, Bid Data Sheet – BDS); hồ sơ dự thầu (HSDT). Hồ sơ sơ tuyển, kế hoạch: hồ sơ mời sơ tuyển (HSMST); hồ sơ dự sơ tuyển (HSDST); kế hoạch lựa chọn nhà thầu (KHLCNT). Viết tắt về chủ thể, hệ thống: Hội đồng thành viên (HĐTV); doanh nghiệp nhà nước (DNNN); ngân sách nhà nước (NSNN); Hệ thống mạng đấu thầu quốc gia (HTMĐTQG).</p>
+<p><strong>Cách đọc.</strong> Trong chương, NĐ 214 là Nghị định 214/2025/NĐ-CP (được sửa đổi, bổ sung bởi NĐ 165/2026, NĐ 170/2026 và NĐ 349/2026; VBHN 36/2026/VBHN-NĐ-BTC). Phần Căn cứ trích Luật Đấu thầu, NĐ 214 đến hết 28/02/2027. Đây là <strong class="nhan nhan-bb">Quy định bắt buộc</strong> với gói thuộc phạm vi Luật. Với TCT Alpha (DNNN, dự án không dùng vốn NSNN), đây là <strong>chuẩn tham chiếu</strong>. Căn cứ trực tiếp là Quy chế TCT Alpha (giả định) tại ngày phát hành HSMT (Điều 39); Điều 21 Quy chế ghi thẳng các con số của NĐ 214. Riêng khoản 7 Điều 16 Luật Đấu thầu (8.7) được Quy chế chọn áp dụng (Phụ lục 1, xem 2.2.3); đoạn đó mang nhãn Quy định nội bộ giả định. Từ 01/3/2027, điều luật thuộc Phụ lục 1 ràng buộc TCT như nội dung Quy chế đã chọn áp dụng. Ban Pháp chế trình phương án sửa Phụ lục 1 trong 30 ngày (Điều 5, 40 Quy chế, giả định; xem 2.10, Vấn đề 1). Đoạn <em>Từ 01/3/2027</em> chỉ ghi thông tin đang được công bố.</p>
+<div class="hop canhbao">
+<div class="hop-nhan">
+Cảnh báo
+</div>
+<p><strong>Ba gói phát hành HSMT sau ngày 01/3/2027: dùng mốc nào?</strong></p>
+<p><strong class="nhan nhan-cl">Vấn đề chưa có kết luận.</strong> Theo thông tin đang được công bố, Luật Đấu thầu (sửa đổi) có hiệu lực từ 01/3/2027, không ghi số ngày tối thiểu chung. Chưa thể kết luận cho đến khi có toàn văn chính thức. TB-01 (22/3/2027), EPC-03 (HSMST 05/4/2027; HSMT 01/7/2027), XL-02 (18/10/2027) đều phát hành sau mốc này. KHLCNT ba gói được duyệt trước mốc (02/02/2027; xem 2.10, Vấn đề 1). Tại 28/11/2026 chưa có nghị định thay NĐ 214.</p>
+<ul>
+<li><em>Các cách hiểu.</em> (1) NĐ 214 tiếp tục làm chuẩn tham chiếu ở phần không trái luật mới cho đến khi có nghị định thay thế, nếu điều khoản chuyển tiếp cho phép. (2) NĐ 214 hết hiệu lực cùng luật nó hướng dẫn; cần đối chiếu Luật Ban hành văn bản quy phạm pháp luật.</li>
+<li><em>Rủi ro.</em> Phần Quy chế chỉ dẫn chiếu NĐ 214 không rõ căn cứ; nghị định mới ban hành giữa HSMST và HSMT EPC-03 có thể đặt yêu cầu khác.</li>
+<li><em>Phương án an toàn tạm thời.</em> Điều 21 Quy chế TCT Alpha (giả định) ghi thẳng các mốc: 18, 35, 45, 60 ngày; 10 ngày; 5 và 2 ngày làm việc. Gói theo HSMT và Quy chế tại ngày phát hành (Điều 39). Đổi căn cứ giữa chừng thì phải ra văn bản sửa đổi HSMT.</li>
+<li><em>Việc cần xin ý kiến.</em> Ban Pháp chế hỏi Bộ Tài chính: từ 01/3/2027, NĐ 214 và TT 79 còn được dùng làm chuẩn tham chiếu không? Xem mục 2.10 – Ma trận áp dụng pháp luật theo thời gian (Vấn đề 2).</li>
+</ul>
+</div>
+<hr/>
+<h2 id="s8-1">8.1. Sơ tuyển gói quốc tế: khi nào dùng; thời gian chuẩn bị hồ sơ dự sơ tuyển<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<p><strong>Việc cần làm.</strong> Sơ tuyển lọc năng lực, kinh nghiệm <strong>trước khi</strong> phát hành HSMT. Chỉ nhà thầu đạt mọi nội dung mới vào danh sách ngắn. Gói EPC lớn lọc được rủi ro sớm, đổi lại mất thêm khoảng 8–13 tuần (EPC-03: 87 ngày; xem 4.3). Nguy hiểm nhất: HSMT đặt tiêu chí năng lực <strong>khác</strong> HSMST, nhà thầu bị loại có cơ sở kiến nghị.</p>
+<p><strong>Căn cứ.</strong> Chuẩn tham chiếu với TCT Alpha; <strong class="nhan nhan-bb">Quy định bắt buộc</strong> với gói thuộc phạm vi Luật (xem đoạn Cách đọc).</p>
+<div class="cuon"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Nội dung</th>
+<th>Đến hết 28/02/2027</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ai quyết định sơ tuyển</td>
+<td>Đoạn mở đầu Điều 25 NĐ 214: “Căn cứ quy mô, tính chất của gói thầu, chủ đầu tư quyết định áp dụng thủ tục lựa chọn danh sách ngắn.”</td>
+</tr>
+<tr class="even">
+<td>Ghi trong KHLCNT</td>
+<td>Đoạn mở đầu Điều 25 NĐ 214: “Việc áp dụng thủ tục lựa chọn danh sách ngắn phải được ghi trong kế hoạch lựa chọn nhà thầu.”</td>
+</tr>
+<tr class="odd">
+<td>Tiêu chuẩn đánh giá</td>
+<td>Điểm a khoản 1 Điều 25 NĐ 214: “Tiêu chuẩn đánh giá hồ sơ dự sơ tuyển được xây dựng theo các tiêu chí đạt, không đạt …”</td>
+</tr>
+<tr class="even">
+<td>Thời gian chuẩn bị HSDST</td>
+<td>Điểm d khoản 1 Điều 25 NĐ 214: thời gian chuẩn bị HSDST “tối thiểu là 09 ngày đối với đấu thầu trong nước, 18 ngày đối với đấu thầu quốc tế.”</td>
+</tr>
+<tr class="odd">
+<td>Sửa đổi HSMST</td>
+<td>Điểm d khoản 1 Điều 25 NĐ 214: “Trường hợp sửa đổi hồ sơ mời sơ tuyển thì thực hiện trong thời gian tối thiểu 03 ngày làm việc trước ngày có thời điểm đóng thầu;”</td>
+</tr>
+<tr class="even">
+<td>Cách tính thời gian chuẩn bị</td>
+<td>Điểm a khoản 1 Điều 45 Luật Đấu thầu: từ ngày đầu tiên phát hành HSMST, HSMT đến ngày có thời điểm đóng thầu.</td>
+</tr>
+<tr class="odd">
+<td>Danh sách ngắn</td>
+<td>Điểm e khoản 1 Điều 25 NĐ 214: nhà thầu có HSDST đạt mọi nội dung về năng lực, kinh nghiệm được đưa vào danh sách ngắn.</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức):</em> số ngày tối thiểu: xem hộp đầu chương. Cách tính thời gian cho HSDT chưa thấy thay đổi; quy định này không nêu HSDST. Các nội dung khác: chưa có thông tin công bố về nội dung này. Chưa thể kết luận cho đến khi có toàn văn chính thức.</p>
+<p>Gói thuộc phạm vi NĐ 374: khoản 1 Điều 9 NĐ 374 đặt “thời gian chuẩn bị hồ sơ quan tâm hoặc hồ sơ dự sơ tuyển tối thiểu là 25 ngày …” (theo bản đăng tải, cần soát Công báo số 545). TCT Alpha không thuộc danh mục (giả định của ví dụ).</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 17 Quy chế TCT Alpha (giả định) tham chiếu Điều 25 NĐ 214. Điều 21 ghi thẳng mức 18 ngày. Điều về sơ tuyển của Quy chế quy định riêng:</p>
+<ul>
+<li>HSMT không đánh giá lại năng lực đã đạt ở sơ tuyển;</li>
+<li>gói quốc tế từ 1.000 tỷ đồng: nhà thầu kê khai chủ sở hữu hưởng lợi, cam kết không thuộc danh sách cấm, trừng phạt;</li>
+<li>danh sách ngắn dưới 3 nhà thầu: TGĐ quyết định phát hành HSMT hay sơ tuyển lại.</li>
+</ul>
+<div class="hop luuy">
+<div class="hop-nhan">
+Lưu ý
+</div>
+<p><strong>Sơ tuyển EPC-03 phát hành sau 01/3/2027 – Vấn đề chưa có kết luận.</strong></p>
+<ul>
+<li><em>Các cách hiểu.</em> (1) Sơ tuyển vẫn dùng được, chi tiết do nghị định quy định. Căn cứ: theo thông tin đang được công bố, luật mới giao Chính phủ quy định chi tiết (xem 2.1.3). (2) Thủ tục này bị thay đổi hoặc không còn ở luật. Căn cứ: theo thông tin đang được công bố, quy định về thời gian của luật mới không nêu HSMST, HSDST. Chưa thể chọn khi chưa có toàn văn chính thức.</li>
+<li><em>Rủi ro.</em> HSMST EPC-03 (05/4/2027) dẫn căn cứ không còn hiệu lực; nhà thầu bị loại kiến nghị.</li>
+<li><em>Phương án an toàn tạm thời.</em> Điều về sơ tuyển của Quy chế TCT Alpha (giả định) quy định đủ quy trình; HSMST dẫn Quy chế, không dẫn riêng NĐ 214.</li>
+<li><em>Việc cần xin ý kiến.</em> Ban Pháp chế hỏi Bộ Tài chính: luật mới còn thủ tục sơ tuyển không, áp dụng thế nào với DNNN tự quyết?</li>
+</ul>
+</div>
+<p><strong>Người chịu trách nhiệm.</strong> Bảng chung cho cả chương:</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Người làm</th>
+<th>Người kiểm tra</th>
+<th>Người phê duyệt</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>HSMST, danh sách ngắn (8.1)</td>
+<td>Tổ chuyên gia (EPC-03: Công ty tư vấn Orion soạn dự thảo); Ban QLDA phát hành</td>
+<td>Ban Pháp chế, cả sàng lọc</td>
+<td>TGĐ (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>, 3.2)</td>
+</tr>
+<tr class="even">
+<td>Thông báo <a class="bm" href="https://drive.google.com/file/d/1VPvKKZm7_dtmWEvg3iW56mEJ7ExDN0_x/view" target="_blank">BM-12</a>, bảng tính ngược (8.2, 8.3)</td>
+<td>Cán bộ Phòng Mua sắm</td>
+<td>Tổ chuyên gia; Ban Pháp chế (bản tiếng Anh)</td>
+<td>TGĐ duyệt HSMT, ngày đóng thầu; Giám đốc Ban QLDA ký phát hành</td>
+</tr>
+<tr class="odd">
+<td>Hội nghị, khảo sát, biên bản (8.4)</td>
+<td>Tổ chuyên gia (EPC-03: cả Orion); thư ký tổ ghi biên bản</td>
+<td>Ban Pháp chế</td>
+<td>Giám đốc Ban QLDA chủ trì, ký gửi</td>
+</tr>
+<tr class="even">
+<td>Làm rõ HSMT, sổ <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a> (8.5)</td>
+<td>Cán bộ Phòng Mua sắm (hộp thư chung, sổ, gửi, lưu)</td>
+<td>Tổ trưởng tổ chuyên gia; Ban Pháp chế (hợp đồng, bảo lãnh, thuế)</td>
+<td>Giám đốc Ban QLDA</td>
+</tr>
+<tr class="odd">
+<td>Sửa đổi, gia hạn (8.6)</td>
+<td>Tổ chuyên gia; cán bộ Phòng Mua sắm cập nhật Sổ mốc</td>
+<td>Ban Pháp chế; tổ thẩm định nếu sửa nội dung cơ bản</td>
+<td>TGĐ (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>); Phòng Tài chính – Kế toán cập nhật <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a></td>
+</tr>
+<tr class="even">
+<td>Danh mục mật, ma trận phân quyền (8.7)</td>
+<td>Trưởng phòng Mua sắm; người được truy cập ký <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a></td>
+<td>Ban Kiểm toán nội bộ (nhật ký truy cập)</td>
+<td>Giám đốc Ban QLDA</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Trình tự.</strong></p>
+<p><strong>Bước 1. Kiểm tra KHLCNT.</strong> KHLCNT chưa ghi có sơ tuyển mà nay cần thì trình điều chỉnh KHLCNT (xem 4.6).</p>
+<p><strong>Bước 2. Soạn HSMST.</strong> Gói thuộc phạm vi TT 79 dùng mẫu hồ sơ mời sơ tuyển điện tử của TT 79. Gói theo Quy chế TCT Alpha (giả định) tham khảo cấu trúc đó (xem 6.1). Mỗi tiêu chí ghi nội dung, mức đạt, tài liệu chứng minh, đối chiếu bằng <a class="bm" href="https://drive.google.com/file/d/1G1Qb4v7kKQ9c3CJnTTDNsOxLRlP7bx2j/view" target="_blank">BM-08</a> (bảng hiệu chuẩn tiêu chí năng lực, kinh nghiệm, xem 6.5). Câu khóa: <em>Nhà thầu trong danh sách ngắn sẽ không bị đánh giá lại về năng lực và kinh nghiệm trong HSDT, trừ việc cập nhật thông tin đã thay đổi</em>. Gói EPC nhà máy điện nên đòi kê khai nhà chế tạo tua-bin dự kiến, kèm thư cam kết.</p>
+<p><strong>Bước 3. Đặt thời gian.</strong> Tối thiểu 18 ngày (Điều 21 Quy chế TCT Alpha (giả định)). <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> EPC quốc tế nên dành 30–35 ngày. Nhà thầu cần thời gian xác nhận hợp đồng tương tự, ký liên danh, làm chứng nhận Apostille (với nước có quan hệ áp dụng Công ước với Việt Nam; xem 6.6). Giờ đóng ghi giờ Việt Nam kèm GMT+7 ở cả hai bản ngôn ngữ.</p>
+<p><strong>Bước 4. Phát hành HSMST cùng ngày thông báo</strong> (xem 8.2). Làm rõ, sửa đổi: xem 8.5, 8.6. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Quy chế chưa ghi mốc sửa đổi HSMST. Nên phát hành sửa đổi HSMST tối thiểu 3 <strong>ngày làm việc</strong> trước ngày đóng, theo mô hình điểm d khoản 1 Điều 25 NĐ 214; không tính ngày nghỉ lễ, nghỉ bù. Đóng, mở: xem Chương 9.</p>
+<p><strong>Bước 5. Đánh giá, sàng lọc.</strong> Ghi đạt hoặc không đạt kèm trang chứng minh (làm rõ: xem 11.4). <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Ban Pháp chế nên tra nhà thầu, thành viên liên danh, chủ sở hữu hưởng lợi trên các danh sách cấm, trừng phạt. Danh sách gồm: Ngân hàng Thế giới (WB); OFAC (Bộ Tài chính Hoa Kỳ); Liên minh châu Âu (EU); Liên hợp quốc (UN). Việc tra này không phải quy định pháp luật Việt Nam (xem 3.8, VV-17).</p>
+<p><strong>Bước 6. Trình duyệt, thông báo</strong> cho mọi nhà thầu đã nộp (nêu tiêu chí không đạt); gửi HSMT cho cả danh sách ngắn cùng ngày.</p>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Sơ tuyển gói EPC-03</strong></p>
+<ul>
+<li>Phát hành HSMST thứ Hai 05/4/2027; đóng 10 giờ 00 thứ Hai 10/5/2027 (35 ngày); hạn nội bộ sửa đổi thứ Tư 28/4/2027, trước kỳ nghỉ lễ 30/4, 01/5.</li>
+<li>Tiêu chí kinh nghiệm (giả định): <em>Ít nhất 1 hợp đồng EPC nhà máy nhiệt điện hoặc đồng phát, từ 80 MW, đã nghiệm thu bàn giao trong 10 năm gần nhất.</em></li>
+<li>7 HSDST. Đạt: Liên danh Theta – Tau, Công ty Rho, Tập đoàn Omicron, Liên danh Phi – Chi, Công ty Xi, Công ty Upsilon. Không đạt: Công ty Pi (hợp đồng lớn nhất 45 MW).</li>
+<li>Thứ Sáu 11/6/2027: TGĐ phê duyệt danh sách ngắn 6 nhà thầu; thứ Hai 14/6/2027 thông báo cho 7 nhà thầu; thứ Năm 01/7/2027 phát hành HSMT.</li>
+</ul>
+</div>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1G1Qb4v7kKQ9c3CJnTTDNsOxLRlP7bx2j/view" target="_blank">BM-08</a>, <a class="bm" href="https://drive.google.com/file/d/1VPvKKZm7_dtmWEvg3iW56mEJ7ExDN0_x/view" target="_blank">BM-12</a>, <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a>, <a class="bm" href="https://drive.google.com/file/d/1fzjm5MMiN0shrEJOW3_XSk0ZVgt8b-pp/view" target="_blank">BM-20</a> (biên bản đóng sơ tuyển), <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>; mẫu đầy đủ: xem PL1. Lưu kết quả sàng lọc (ngày tra, danh sách tra, người tra).</p>
+<p><strong>Thời hạn.</strong> HSMST tối thiểu 18 ngày (Điều 21 Quy chế TCT Alpha (giả định)); khuyến nghị EPC 30–35 ngày. Sửa đổi HSMST: nên tối thiểu 3 ngày làm việc trước ngày đóng (tham chiếu điểm d khoản 1 Điều 25 NĐ 214).</p>
+<p><strong>Điểm kiểm soát.</strong> Trước khi TGĐ duyệt HSMST, Ban Pháp chế đối chiếu tiêu chí HSMST với HSMT dự kiến bằng <a class="bm" href="https://drive.google.com/file/d/1G1Qb4v7kKQ9c3CJnTTDNsOxLRlP7bx2j/view" target="_blank">BM-08</a>. Trước khi TGĐ duyệt danh sách ngắn EPC, tổ chuyên gia đếm số nhà thầu có nguồn thiết bị chính độc lập.</p>
+<p><strong>Rủi ro.</strong> Danh sách ngắn hẹp thì giá cao. Tiêu chí không nhất quán thì dễ bị kiến nghị, phải sơ tuyển lại. Tiêu chí <em>may đo</em> cho một nhà thầu có thể bị xem xét là không bảo đảm công bằng. Thành viên liên danh đã trượt muốn vào sau sơ tuyển: trình TGĐ (<a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>, xem 12.10), nên có sẵn điều khoản trong HSMST. Trách nhiệm cá nhân (hình sự, hành chính, dân sự, kỷ luật, theo Quy chế): xem 22.5, 22.6. Hành vi đến hết 28/02/2027: BLHS 2015, trừ quy định có lợi của Bộ luật mới (theo thông tin đang được công bố về Nghị quyết thi hành). Hành vi từ 01/3/2027 và vi phạm Quy chế nội bộ: vấn đề chưa có kết luận (xem 2.10.7, Vấn đề 8; 22.6).</p>
+<p><strong>Đầu ra.</strong> Quyết định phê duyệt danh sách ngắn; thông báo kết quả sơ tuyển đã gửi mọi nhà thầu nộp HSDST; hồ sơ sàng lọc lưu theo <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>.</p>
+<hr/>
+<h2 id="s8-2">8.2. Thông báo mời thầu quốc tế và kênh đăng tải (BM-12)<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<p><strong>Việc cần làm.</strong> Soạn thông báo mời thầu song ngữ khớp BDL, đăng ở các kênh của Quy chế TCT Alpha (giả định), phát hành HSMT cùng ngày. Đăng sai chỗ thì có khi chỉ một nhà thầu nộp (xem 9.4).</p>
+<p><strong>Căn cứ.</strong> Dòng đầu: <strong class="nhan nhan-bb">Quy định bắt buộc</strong>, áp dụng trực tiếp với DNNN tự quyết. Các dòng còn lại: chuẩn tham chiếu với TCT Alpha; <strong class="nhan nhan-bb">Quy định bắt buộc</strong> với gói thuộc phạm vi Luật.</p>
+<div class="cuon"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Nội dung</th>
+<th>Đến hết 28/02/2027</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nguyên tắc công khai của cơ chế tự quyết</td>
+<td>Câu dẫn khoản 7 Điều 3 Luật Đấu thầu (trích ở 2.2)</td>
+</tr>
+<tr class="even">
+<td>Thông tin phải công khai (gói thuộc phạm vi Luật)</td>
+<td>Điểm b, c, d khoản 1 Điều 7 Luật Đấu thầu: thông báo mời sơ tuyển, thông báo mời thầu, danh sách ngắn.</td>
+</tr>
+<tr class="odd">
+<td>Nơi đăng thông tin đó</td>
+<td>Khoản 3 Điều 7: “Các thông tin quy định tại khoản 1 và khoản 2 Điều này được đăng tải trên Hệ thống mạng đấu thầu quốc gia …”</td>
+</tr>
+<tr class="even">
+<td>Phát hành đồng thời</td>
+<td>Điểm c khoản 1 Điều 45 Luật Đấu thầu: HSMST, HSMT phát hành đồng thời với thông báo mời sơ tuyển, thông báo mời thầu.</td>
+</tr>
+<tr class="odd">
+<td>Nơi phát hành</td>
+<td>Điểm a khoản 2 Điều 28 NĐ 214: “Hồ sơ mời thầu được phát hành trên Hệ thống mạng đấu thầu quốc gia.”</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức):</em> DNNN có văn bản quy định về mua sắm, đấu thầu phải công khai văn bản đó trên HTMĐTQG. Việc phát hành đồng thời chưa thấy thay đổi. Các nội dung khác: chưa có thông tin công bố về nội dung này. Chưa thể kết luận cho đến khi có toàn văn chính thức. Gói thuộc phạm vi NĐ 374 (lựa chọn không qua mạng với đấu thầu quốc tế): xem 2.3.2.</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Quy chế TCT Alpha (giả định) không chọn áp dụng Điều 7 Luật Đấu thầu và TT 79 cho việc phát hành HSMT. Điều 9 Quy chế TCT Alpha (giả định) quy định kênh công khai và việc đăng Quy chế lên HTMĐTQG từ 01/3/2027 (xem 2.5.4; 2.10, Vấn đề 3). Điều 25 Quy chế TCT Alpha (giả định) quy định riêng:</p>
+<ul>
+<li>thông báo <a class="bm" href="https://drive.google.com/file/d/1VPvKKZm7_dtmWEvg3iW56mEJ7ExDN0_x/view" target="_blank">BM-12</a> song ngữ, đăng trên trang thông tin điện tử của TCT, thêm ít nhất một trang chuyên ngành quốc tế;</li>
+<li>HSMT miễn phí, phát hành qua phòng dữ liệu điện tử (data room) cùng ngày;</li>
+<li>danh sách nhận HSMT là tài liệu mật (xem 8.7).</li>
+</ul>
+<p><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> TCT nên cân nhắc đăng thêm thông báo trên HTMĐTQG; Quy chế TCT Alpha (giả định) không bắt buộc việc này.</p>
+<p><strong>Người chịu trách nhiệm.</strong> Xem bảng ở 8.1.</p>
+<p><strong>Trình tự.</strong></p>
+<p><strong>Bước 1. Kiểm tra điều kiện.</strong> Chưa có quyết định phê duyệt HSMT thì không đăng (SS-01, xem 4.6). Bản đưa lên đúng mã phiên bản đã duyệt (xem 8.7).</p>
+<p><strong>Bước 2. Soạn <a class="bm" href="https://drive.google.com/file/d/1VPvKKZm7_dtmWEvg3iW56mEJ7ExDN0_x/view" target="_blank">BM-12</a> theo khung dưới đây,</strong> dò từng thông số với BDL. Lệch một chỗ thì cần sửa đổi HSMT.</p>
+<p><strong>Bước 3. Đăng cùng ngày ở mọi kênh, phát hành HSMT,</strong> lưu ảnh chụp có ngày giờ. Ghi mỗi nhà thầu đăng ký: tên, nước, đầu mối, giờ tải.</p>
+<p><strong>Bước 4. Sau một tuần, đếm số nhà thầu đã tải.</strong> Ít hơn dự kiến (xem 4.1) thì đăng thêm kênh, ví dụ thư báo cho các phòng thương mại nước ngoài tại Việt Nam.</p>
+<div class="hop mau" id="BM-12">
+<div class="hop-nhan">
+Mẫu · <a class="bm" href="https://drive.google.com/file/d/1VPvKKZm7_dtmWEvg3iW56mEJ7ExDN0_x/view" target="_blank">BM-12</a>
+</div>
+<p><strong><a class="bm" href="https://drive.google.com/file/d/1VPvKKZm7_dtmWEvg3iW56mEJ7ExDN0_x/view" target="_blank">BM-12</a>. Thông báo mời thầu quốc tế (khung; mẫu đầy đủ: xem PL1, <a class="bm" href="https://drive.google.com/file/d/1VPvKKZm7_dtmWEvg3iW56mEJ7ExDN0_x/view" target="_blank">BM-12</a>), điền cho gói TB-01</strong></p>
+<div class="cuon"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mục</th>
+<th>Nội dung</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Employer (Chủ đầu tư)</td>
+<td>Alpha Industrial Corporation; bên mời thầu: Ban QLDA Nhà máy Alpha</td>
+</tr>
+<tr class="even">
+<td>Package (Gói thầu)</td>
+<td>TB-01 – Supply of Main Production Line Equipment</td>
+</tr>
+<tr class="odd">
+<td>Method (Hình thức, phương thức)</td>
+<td>Đấu thầu rộng rãi quốc tế; một giai đoạn một túi hồ sơ</td>
+</tr>
+<tr class="even">
+<td>Source of funds (Nguồn vốn)</td>
+<td>Vốn của TCT Alpha, không sử dụng ngân sách nhà nước</td>
+</tr>
+<tr class="odd">
+<td>Eligibility (Tư cách hợp lệ)</td>
+<td>Theo CDNT và BDL</td>
+</tr>
+<tr class="even">
+<td>Bidding Documents (Nhận HSMT)</td>
+<td>Miễn phí, tải từ phòng dữ liệu từ 22/3/2027</td>
+</tr>
+<tr class="odd">
+<td>Clarification (Hạn hỏi)</td>
+<td>17 giờ 00 ngày 14/5/2027, giờ Việt Nam (GMT+7)</td>
+</tr>
+<tr class="even">
+<td>Bid submission (Đóng thầu; nơi nộp)</td>
+<td>10 giờ 00 ngày 24/5/2027, giờ Việt Nam (GMT+7); phòng 501, trụ sở TCT Alpha</td>
+</tr>
+<tr class="odd">
+<td>Bid opening (Mở thầu)</td>
+<td>10 giờ 30 ngày 24/5/2027, phòng 502; mở công khai</td>
+</tr>
+<tr class="even">
+<td>Bid validity; Bid security (Hiệu lực HSDT; bảo đảm dự thầu)</td>
+<td>Đến hết ngày 20/11/2027 (180 ngày); 40 tỷ đồng, đến hết ngày 20/12/2027</td>
+</tr>
+<tr class="odd">
+<td>Contact (Liên hệ); ký phát hành</td>
+<td>Một địa chỉ thư chung; Giám đốc Ban QLDA ký ngày 22/3/2027</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Phát hành gói TB-01</strong></p>
+<ul>
+<li>Thứ Tư 17/3/2027: TGĐ phê duyệt HSMT. Thứ Hai 22/3/2027: đăng thông báo ở hai kênh của Điều 25 Quy chế TCT Alpha (giả định), mở quyền tải HSMT.</li>
+<li>Thứ Hai 29/3/2027: 7 nhà thầu từ 5 nước đã đăng ký (danh sách mật).</li>
+<li>Thứ Hai 24/5/2027: đóng thầu với 3 HSDT đúng hạn, 1 HSDT nộp muộn (xem 9.1).</li>
+</ul>
+</div>
+<div class="hop saisot" id="SS-11">
+<div class="hop-nhan">
+Sai sót thường gặp · SS-11
+</div>
+<p><strong>Sai sót SS-11. Không đăng tải hoặc không công khai thông tin đấu thầu</strong></p>
+<p><em>Lỗi thường gặp.</em> Quy chế không quy định kênh, mỗi gói đăng một kiểu; không lưu bằng chứng đăng.</p>
+<p><em>Hậu quả.</em> Khó chứng minh <em>công khai, minh bạch</em> khi kiểm toán, thanh tra.</p>
+<p><em>Cách phòng.</em> Điều 9 Quy chế TCT Alpha (giả định) có bảng kênh cho từng mốc (xem 2.5.4); <a class="bm" href="https://drive.google.com/file/d/1VPvKKZm7_dtmWEvg3iW56mEJ7ExDN0_x/view" target="_blank">BM-12</a> có mục Đăng tải ghi kênh, ngày đăng, bằng chứng.</p>
+</div>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1VPvKKZm7_dtmWEvg3iW56mEJ7ExDN0_x/view" target="_blank">BM-12</a>, <a class="bm" href="https://drive.google.com/file/d/1PkDbgQmyd-xPnFTZyRnIrfwvoF61XEUm/view" target="_blank">BM-13</a> (xem 6.4), <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a> (phiếu xác định khung áp dụng, xem 2.3.5). Lưu bằng chứng đăng, danh sách nhận HSMT, nhật ký phòng dữ liệu.</p>
+<p><strong>Thời hạn.</strong> Thông báo và HSMT phát hành cùng ngày. Khảo sát nhà thầu trong nước (tối thiểu 5 ngày làm việc, Điều 20 Quy chế TCT Alpha (giả định)): xem 6.4.</p>
+<p><strong>Điểm kiểm soát.</strong> Trước khi đăng: có quyết định phê duyệt HSMT; <a class="bm" href="https://drive.google.com/file/d/1VPvKKZm7_dtmWEvg3iW56mEJ7ExDN0_x/view" target="_blank">BM-12</a> đã dò với BDL. Gói thuộc phạm vi Luật đăng trên HTMĐTQG (khoản 3 Điều 7); TB-01 đăng đúng kênh của Điều 9, Điều 25 Quy chế.</p>
+<p><strong>Rủi ro.</strong> Ít nhà thầu biết gói thì giá cao. Cố ý đăng kênh ít người đọc có thể bị xem xét là hạn chế cạnh tranh (xem 3.5). Xử phạt vi phạm hành chính: xem 22.2.</p>
+<p><strong>Đầu ra.</strong> <a class="bm" href="https://drive.google.com/file/d/1VPvKKZm7_dtmWEvg3iW56mEJ7ExDN0_x/view" target="_blank">BM-12</a> đã đăng cùng ngày ở mọi kênh, có ảnh chụp; HSMT đã phát hành; danh sách nhận HSMT (mật).</p>
+<hr/>
+<h2 id="s8-3">8.3. Thời gian chuẩn bị HSDT: mức tối thiểu và thực tế 60–90 ngày cho EPC<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<p><strong>Việc cần làm.</strong> Tính số ngày từ phát hành HSMT đến đóng thầu theo việc nhà thầu cần làm. Mức tối thiểu 35 ngày cho đấu thầu quốc tế là <strong>sàn, không phải mục tiêu</strong>. Gói lớn cho quá ít ngày thì ít HSDT, nhiều HSDT đặt điều kiện, rồi phải gia hạn (VV-6 ở 8.6). TH-22 đã trả lời ở 4.5.</p>
+<p><strong>Căn cứ.</strong> Chuẩn tham chiếu với TCT Alpha; <strong class="nhan nhan-bb">Quy định bắt buộc</strong> với gói thuộc phạm vi Luật. Điểm a khoản 2 Điều 28 NĐ 214: “Thời gian chuẩn bị hồ sơ dự thầu tối thiểu là 18 ngày đối với đấu thầu trong nước, 35 ngày đối với đấu thầu quốc tế …”. Gói thuộc phạm vi NĐ 374: khoản 2 Điều 9 NĐ 374 đặt “… thời gian chuẩn bị hồ sơ dự thầu tối thiểu là 30 ngày, kể từ ngày đăng tải thông báo mời thầu” (ngoại lệ: khoản 3 Điều 9; nộp qua mạng 25 ngày; theo bản đăng tải, cần soát Công báo số 545).</p>
+<p><em>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức):</em> xem hộp đầu chương.</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 21 Quy chế TCT Alpha (giả định) ghi thẳng mức 35 ngày (theo mô hình điểm a khoản 2 Điều 28 NĐ 214). Quy định riêng: gói quốc tế từ 1.000 tỷ đồng tối thiểu 45 ngày; gói EPC từ 1.000 tỷ đồng tối thiểu 60 ngày; ngày phát hành là ngày thứ nhất.</p>
+<p><strong>Người chịu trách nhiệm.</strong> Xem bảng ở 8.1.</p>
+<p><strong>Trình tự.</strong></p>
+<p><strong>Bước 1. Lấy khung từ KHLCNT</strong> (xem 4.5); lệch khung thì trình HĐTV.</p>
+<p><strong>Bước 2. Lập bảng tính ngược.</strong> Hỏi hai, ba nhà thầu tiềm năng và một ngân hàng bằng cùng một văn bản, lưu vào nhật ký hồ sơ (xem 8.7). <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Bảng EPC-03 dưới đây là ước tính nghề nghiệp, không phải định mức:</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc của nhà thầu</th>
+<th>Số ngày</th>
+<th>Cách tính</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Đọc HSMT, lập đội</td>
+<td>7</td>
+<td>Nối tiếp</td>
+</tr>
+<tr class="even">
+<td>Thiết kế sơ bộ, tính khối lượng</td>
+<td>35</td>
+<td>Nối tiếp</td>
+</tr>
+<tr class="odd">
+<td>Báo giá ràng buộc của nhà chế tạo tua-bin; khảo sát; làm rõ; chốt liên danh</td>
+<td>30</td>
+<td>Song song</td>
+</tr>
+<tr class="even">
+<td>Bảo lãnh dự thầu qua bảo lãnh đối ứng</td>
+<td>15–20</td>
+<td>Nối tiếp</td>
+</tr>
+<tr class="odd">
+<td>Công ty mẹ phê duyệt rủi ro và giá</td>
+<td>14–21</td>
+<td>Nối tiếp</td>
+</tr>
+<tr class="even">
+<td>Giấy tờ cần chứng nhận Apostille, nếu HSMT đòi nộp kèm (xem 6.6)</td>
+<td>10</td>
+<td>Song song</td>
+</tr>
+<tr class="odd">
+<td>Chuyển phát</td>
+<td>5</td>
+<td>Nối tiếp</td>
+</tr>
+<tr class="even">
+<td>Cộng việc nối tiếp (76–88), thêm dự phòng</td>
+<td><strong>Đường găng khoảng 85–90</strong></td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Đường găng</em> (critical path) là chuỗi việc nối tiếp dài nhất. Việc song song không cộng thêm.</p>
+<p><strong>Bước 3. Lấy số lớn hơn</strong> giữa đường găng và mức của Quy chế (giả định): 35, 45 hoặc 60 ngày. EPC-03: chọn 90.</p>
+<p><strong>Bước 4. Chọn ngày đóng thầu:</strong> ngày làm việc giữa tuần, buổi sáng; tránh kỳ nghỉ dài ở Việt Nam, nước nhà thầu (EPC-03: nghỉ hè châu Âu, Obon của Nhật Bản).</p>
+<p><strong>Bước 5. Tính các mốc phụ thuộc,</strong> ghi vào BDL và Sổ mốc của gói, cập nhật sau mỗi sửa đổi (xem 8.5, 8.6, 10.2, 6.3).</p>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Thời gian chuẩn bị HSDT của ba gói</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Gói</th>
+<th>Phát hành HSMT</th>
+<th>Đóng thầu (giờ Việt Nam)</th>
+<th>Số ngày</th>
+<th>Mức tối thiểu theo Quy chế TCT Alpha (giả định)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>TB-01 (hàng hóa, 2.650 tỷ đồng)</td>
+<td>Thứ Hai 22/3/2027</td>
+<td>10 giờ 00 thứ Hai 24/5/2027</td>
+<td>63</td>
+<td>45</td>
+</tr>
+<tr class="even">
+<td>XL-02 (xây lắp, 2.100 tỷ đồng)</td>
+<td>Thứ Hai 18/10/2027</td>
+<td>10 giờ 00 thứ Tư 15/12/2027</td>
+<td>58</td>
+<td>45</td>
+</tr>
+<tr class="odd">
+<td>EPC-03 (hỗn hợp, 2.900 tỷ đồng)</td>
+<td>Thứ Năm 01/7/2027</td>
+<td>10 giờ 00 thứ Tư 29/9/2027</td>
+<td>90</td>
+<td>60</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sổ mốc:</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mốc</th>
+<th>TB-01</th>
+<th>XL-02</th>
+<th>EPC-03</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hạn nhận câu hỏi; hạn trả lời (17 giờ 00)</td>
+<td>Thứ Sáu 14/5/2027; thứ Tư 19/5/2027</td>
+<td>Thứ Sáu 26/11/2027; thứ Tư 01/12/2027</td>
+<td>Thứ Ba 21/9/2027; thứ Sáu 24/9/2027</td>
+</tr>
+<tr class="even">
+<td>Phát hành sửa đổi chậm nhất</td>
+<td>Thứ Năm 13/5/2027</td>
+<td>Thứ Sáu 03/12/2027</td>
+<td>Thứ Sáu 17/9/2027</td>
+</tr>
+<tr class="odd">
+<td>Ngày tỷ giá, ngày tính mức thuế</td>
+<td>26/4/2027</td>
+<td>17/11/2027</td>
+<td>01/9/2027</td>
+</tr>
+<tr class="even">
+<td>Hết hiệu lực HSDT</td>
+<td>20/11/2027 (180 ngày)</td>
+<td>12/6/2028 (180 ngày)</td>
+<td>26/4/2028 (210 ngày)</td>
+</tr>
+<tr class="odd">
+<td>Bảo đảm dự thầu; hiệu lực đến hết</td>
+<td>40 tỷ đồng; 20/12/2027</td>
+<td>32 tỷ đồng; 12/7/2028</td>
+<td>44 tỷ đồng; 26/5/2028</td>
+</tr>
+</tbody>
+</table></div>
+<p>TB-01, EPC-03 đặt hạn hỏi sát mức tối thiểu, sau hạn sửa đổi: câu hỏi sát hạn chỉ ra lỗi HSMT thì sẽ cần gia hạn (xem TH-24). XL-02 đặt hạn hỏi trước hạn sửa đổi, nên vẫn sửa được mà không gia hạn.</p>
+</div>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>, <a class="bm" href="https://drive.google.com/file/d/1VPvKKZm7_dtmWEvg3iW56mEJ7ExDN0_x/view" target="_blank">BM-12</a>; bảng tính ngược (phụ lục tờ trình HSMT); Sổ mốc của gói.</p>
+<p><strong>Thời hạn.</strong> Điều 21 Quy chế TCT Alpha (giả định): 35, 45 hoặc 60 ngày. Khuyến nghị EPC trên 2.000 tỷ đồng: 60–90 ngày.</p>
+<p><strong>Điểm kiểm soát.</strong> Tờ trình HSMT kèm bảng tính ngược; BDL ghi ngày giờ mọi hạn. Quy chế (giả định) không có thủ tục rút dưới mức của Điều 21. Cần rút tiến độ thì tổ chuyên gia lập <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> so sánh các phương án từ 45 ngày trở lên (TB-01: 63 hoặc 45 ngày), kèm rủi ro, trình TGĐ. Nên rút ở khâu đánh giá, không rút thời gian chuẩn bị HSDT (xem 4.5).</p>
+<p><strong>Rủi ro.</strong> Quá ngắn thì dễ phải gia hạn; quá dài thì chậm dự án. Thời gian ngắn bất thường là dấu hiệu hạn chế cạnh tranh mà kiểm toán thường soi; bảng tính ngược là bằng chứng giải trình.</p>
+<p><strong>Đầu ra.</strong> Ngày giờ đóng thầu trong BDL đã được TGĐ duyệt; bảng tính ngược lưu kèm tờ trình; Sổ mốc của gói.</p>
+<hr/>
+<h2 id="s8-4">8.4. Hội nghị tiền đấu thầu, khảo sát hiện trường; biên bản gửi mọi nhà thầu<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<p><strong>Việc cần làm.</strong> Hội nghị tiền đấu thầu nhận câu hỏi. Khảo sát hiện trường cho nhà thầu xem điều kiện thi công, để không cộng rủi ro vào giá hay chào thấp rồi đòi bồi thường. Nguyên tắc: <strong>cái gì nói ở hội nghị chỉ có giá trị khi đã thành văn bản gửi cho mọi nhà thầu</strong>.</p>
+<p><strong>Căn cứ.</strong> Chuẩn tham chiếu với TCT Alpha; <strong class="nhan nhan-bb">Quy định bắt buộc</strong> với gói thuộc phạm vi Luật. Điểm c khoản 2 Điều 28 NĐ 214: “Trường hợp cần thiết, chủ đầu tư tổ chức hội nghị tiền đấu thầu …”. Giá trị của văn bản làm rõ: xem 8.5. <em>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức):</em> chưa có thông tin công bố về nội dung này.</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 25 Quy chế TCT Alpha (giả định) quy định riêng:</p>
+<ul>
+<li>gói xây lắp, hỗn hợp từ 1.000 tỷ đồng bắt buộc có hội nghị, khảo sát, cho dự trực tuyến (cả EPC-03 và XL-02);</li>
+<li>biên bản gửi <strong>mọi</strong> nhà thầu đã nhận HSMT trong 3 ngày làm việc, không nêu tên người hỏi, không gửi danh sách người dự;</li>
+<li>nội dung làm đổi HSMT chỉ có hiệu lực khi có quyết định sửa đổi (xem 8.6).</li>
+</ul>
+<p><strong class="nhan nhan-tl">Thông lệ quốc tế.</strong> Theo FIDIC Silver 2017 (tái bản có sửa đổi 2022) của EPC-03, khoản 4.12 (Unforeseeable Difficulties) đặt rủi ro khó khăn không lường trước cho nhà thầu (xem 7.5, 19.2). Nên đọc thêm điều khoản về sử dụng dữ liệu công trường (Use of Site Data) trong hợp đồng.</p>
+<p><strong>Người chịu trách nhiệm.</strong> Xem bảng ở 8.1.</p>
+<p><strong>Trình tự.</strong></p>
+<p><strong>Bước 1. Đặt lịch</strong> trong một phần ba đầu thời gian chuẩn bị HSDT. Chuẩn bị tài liệu khảo sát TCT đang có (gửi cả nhà thầu không dự).</p>
+<p><strong>Bước 2. Mở đầu bằng tuyên bố</strong>, ghi vào biên bản: <em>Mọi giải thích tại hội nghị này chỉ có tính chất thông tin. Chỉ văn bản làm rõ và quyết định sửa đổi HSMT do bên mời thầu phát hành mới là một phần của HSMT.</em></p>
+<p><strong>Bước 3. Nhận câu hỏi, khảo sát.</strong> Câu chưa chắc thì đáp: <em>Chúng tôi sẽ trả lời bằng văn bản.</em> Mọi nhà thầu đi một lượt, một lộ trình; người dẫn không bình luận giải pháp. Trước khi vào công trường, phổ biến nội quy an toàn, số người tối đa, quy định chụp ảnh, flycam.</p>
+<p><strong>Bước 4. Gửi biên bản cho mọi nhà thầu đã nhận HSMT</strong> (<a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14.4</a>), không tên người hỏi. Câu hỏi làm đổi HSMT thì ghi <em>Nội dung này sẽ được xử lý bằng sửa đổi HSMT</em>, rồi chuyển sang 8.6.</p>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Hội nghị tiền đấu thầu và khảo sát hiện trường gói EPC-03</strong></p>
+<ul>
+<li>Thứ Ba 20/7/2027: hội nghị, cả 6 nhà thầu trong danh sách ngắn dự (5 trực tiếp, 1 trực tuyến). Thứ Tư 21/7/2027: khảo sát, một đoàn, một lộ trình.</li>
+<li>23 câu hỏi; 3 câu cần sửa HSMT: điểm cấp nước thô; kết quả 6 hố khoan địa chất; ranh giới giữa trạm biến áp EPC-03 và tủ phân phối nhà xưởng XL-02.</li>
+<li>Thứ Sáu 23/7/2027: biên bản song ngữ gửi 6 nhà thầu.</li>
+<li>Thứ Ba 03/8/2027: khảo sát bổ sung cho cả 6 nhà thầu, vì một nhà thầu xin khảo sát riêng.</li>
+<li>Thứ Năm 05/8/2027: TGĐ phê duyệt Sửa đổi số 1. Còn 55 ngày đến đóng thầu, không cần gia hạn.</li>
+</ul>
+</div>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14.4</a>. Lưu danh sách dự (nội bộ), biên bản, bằng chứng gửi.</p>
+<p><strong>Thời hạn.</strong> Biên bản: 3 ngày làm việc (Điều 25 Quy chế TCT Alpha (giả định)). Sửa đổi phát sinh: xem 8.6.</p>
+<p><strong>Điểm kiểm soát.</strong> Giám đốc Ban QLDA chỉ ký biên bản khi đã bỏ tên người hỏi. Nhà thầu xin khảo sát riêng: nếu HSMT không cấm, nên mở buổi bổ sung cho <strong>mọi</strong> nhà thầu, trả lời bằng văn bản gửi tất cả.</p>
+<p><strong>Rủi ro.</strong> Giữ lại dữ liệu hiện trường TCT đã có là mầm của yêu cầu bồi thường (xem 15.7). Thông tin riêng cho một nhà thầu có thể bị xem xét là không bảo đảm công bằng (xem 8.7). Dữ liệu địa chất mỏng (6 hố khoan cho nhà máy 120 MW) làm nhà thầu theo FIDIC Silver cộng dự phòng lớn. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Nên khoan bổ sung trước khi phát hành HSMT. Cách khác: Điều kiện cụ thể của hợp đồng (Particular Conditions) nhận về TCT phần địa chất khác rõ với báo cáo khảo sát (xem 7.5).</p>
+<p><strong>Đầu ra.</strong> Biên bản song ngữ đã gửi mọi nhà thầu nhận HSMT; danh sách câu cần sửa đổi HSMT chuyển sang 8.6.</p>
+<hr/>
+<h2 id="s8-5">8.5. Làm rõ HSMT: thời hạn hỏi và trả lời; không nêu tên nhà thầu hỏi<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<p><strong>Việc cần làm.</strong> Nhận, phân loại, trả lời câu hỏi của nhà thầu. Mỗi văn bản làm rõ là <strong>một phần của HSMT</strong>. Ba nguyên tắc: <strong>một kênh vào, một kênh ra</strong>; <strong>không nêu tên nhà thầu hỏi</strong>; <strong>làm rõ không trái HSMT</strong> (muốn đổi thì xem 8.6).</p>
+<p><strong>Căn cứ.</strong> Chuẩn tham chiếu với TCT Alpha; <strong class="nhan nhan-bb">Quy định bắt buộc</strong> với gói thuộc phạm vi Luật.</p>
+<div class="cuon"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Nội dung</th>
+<th>Đến hết 28/02/2027 (điểm c, d khoản 2 Điều 28 NĐ 214)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hạn hỏi</td>
+<td>Điểm c: nhà thầu hỏi trước đóng thầu tối thiểu 3 ngày làm việc (trong nước), “05 ngày làm việc (đối với đấu thầu quốc tế)”.</td>
+</tr>
+<tr class="even">
+<td>Hạn trả lời</td>
+<td>Điểm c: chủ đầu tư trả lời “trong thời gian tối thiểu 02 ngày làm việc trước ngày có thời điểm đóng thầu”.</td>
+</tr>
+<tr class="odd">
+<td>Không nêu tên người hỏi</td>
+<td>Văn bản làm rõ không nêu tên nhà thầu đề nghị làm rõ (điểm c).</td>
+</tr>
+<tr class="even">
+<td>Không trái HSMT</td>
+<td>Điểm c: “Nội dung làm rõ hồ sơ mời thầu không được trái với nội dung của hồ sơ mời thầu đã được phê duyệt”.</td>
+</tr>
+<tr class="odd">
+<td>Giá trị của văn bản làm rõ</td>
+<td>Điểm d: “Quyết định sửa đổi, văn bản làm rõ hồ sơ mời thầu là một phần của hồ sơ mời thầu.”</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức):</em> số ngày tối thiểu: xem hộp đầu chương. Các nội dung khác: chưa có thông tin công bố về nội dung này.</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 21 Quy chế TCT Alpha (giả định) ghi thẳng mốc 5 và 2 ngày làm việc (theo mô hình điểm c khoản 2 Điều 28 NĐ 214). Điều 25 Quy chế TCT Alpha (giả định) quy định riêng:</p>
+<ul>
+<li>câu hỏi chỉ nhận bằng văn bản qua một địa chỉ thư chung; BDL ghi <strong>ngày giờ cụ thể</strong> của các hạn;</li>
+<li>trả lời trong 3 ngày làm việc kể từ ngày nhận;</li>
+<li>câu hỏi sau hạn không bắt buộc trả lời, nhưng bên mời thầu phải đọc, ghi sổ; câu chỉ ra lỗi HSMT thì xử lý theo 8.6.</li>
+</ul>
+<p><strong>Người chịu trách nhiệm.</strong> Xem bảng ở 8.1.</p>
+<p><strong>Trình tự.</strong></p>
+<p><strong>Bước 1. Vào sổ <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a> trong ngày:</strong> mỗi câu một dòng, ghi giờ Việt Nam; cột nhà thầu là thông tin mật. Câu hỏi qua điện thoại, thư cá nhân: đề nghị gửi lại qua kênh chính thức (xem 3.7, 8.7).</p>
+<p><strong>Bước 2. Phân loại.</strong></p>
+<div class="ds-chu">
+<p>A. HSMT đã có câu trả lời: làm rõ, dẫn mục.</p>
+<p>B. Cần thêm, bớt, đổi HSMT: trong 3 ngày làm việc, gửi văn bản làm rõ ghi <em>Nội dung này sẽ được xử lý bằng sửa đổi HSMT</em>; sửa đổi theo 8.6. Phân vân thì xếp loại B.</p>
+<p>C. Ngoài HSMT (giá gói thầu, tên nhà thầu khác): không cung cấp.</p>
+</div>
+<p><strong>Bước 3. Soạn.</strong> Viết lại câu hỏi, bỏ dấu hiệu nhận diện (tên, sản phẩm riêng, thuộc tính tệp); không chuyển tiếp tệp gốc. Dẫn mục của CDNT, ví dụ <em>Refer to ITB 14.3 and Section VI, item 2.4.</em> Viết song ngữ (xem 6.2); không hứa <em>linh hoạt khi đánh giá</em>.</p>
+<p><strong>Bước 4. Ký, gửi.</strong> Đánh số Làm rõ số 01, 02… Đăng lên phòng dữ liệu, gửi thư báo cùng lúc cho mọi nhà thầu nhận HSMT, đề nghị xác nhận trong 2 ngày làm việc.</p>
+<div class="hop mau" id="BM-14">
+<div class="hop-nhan">
+Mẫu · <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a>
+</div>
+<p><strong><a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a>. Văn bản làm rõ HSMT (khung, bản tiếng Anh; mẫu đầy đủ: xem PL1, <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a>)</strong></p>
+<p>Clarification No. 04 – Package TB-01. This Clarification is issued to all bidders who have obtained the Bidding Documents. It forms part of the Bidding Documents.</p>
+<p>Question 4.1: Section VI, item 47 (variable frequency drives) specifies the efficiency class but not the tolerance of the rated output. Please clarify.</p>
+<p>Response 4.1: The tolerance is specified in Section VI, Annex 3, Table A3-2 (±2%). No change is made to the Bidding Documents.</p>
+<p>Bidders are requested to acknowledge receipt within two working days. Issued by: Director, Alpha Plant Project Management Unit. Signature: … Date: 29 April 2027.</p>
+</div>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Sổ câu hỏi gói TB-01 cuối tháng 4/2027 (trích <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a>, bản nội bộ)</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Số; nhận lúc (giờ Việt Nam)</th>
+<th>Nhà thầu (mật)</th>
+<th>Mục HSMT</th>
+<th>Loại</th>
+<th>Xử lý</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>4.1; 9 giờ 15 thứ Hai 26/4/2027</td>
+<td>Kappa</td>
+<td>Chương VI, dòng 47</td>
+<td>A</td>
+<td>Làm rõ số 04, ngày 29/4/2027</td>
+</tr>
+<tr class="even">
+<td>4.2; 14 giờ 40 thứ Hai 26/4/2027</td>
+<td>Omega</td>
+<td>Bảng phạm vi thuế</td>
+<td>B</td>
+<td>Báo trong Làm rõ số 04; Sửa đổi số 2 (xem 8.6)</td>
+</tr>
+<tr class="odd">
+<td>4.3; 16 giờ 05 thứ Ba 27/4/2027</td>
+<td>Lambda</td>
+<td>Giá gói thầu</td>
+<td>C</td>
+<td>Không cung cấp; ghi trong Làm rõ số 04</td>
+</tr>
+</tbody>
+</table></div>
+<p>Làm rõ số 04 gửi cả 7 nhà thầu đã nhận HSMT, không có cột nhà thầu.</p>
+</div>
+<div class="hop tinhhuong" id="TH-24">
+<div class="hop-nhan">
+Tình huống · TH-24
+</div>
+<p><strong>Tình huống TH-24. Nhà thầu nước ngoài gửi câu hỏi làm rõ sát hạn</strong></p>
+<p><strong>Câu hỏi.</strong> Giả sử (khác ví dụ ở 9.1): hạn hỏi gói TB-01 là 17 giờ 00 thứ Sáu 14/5/2027 (giờ Việt Nam). Liên danh Beta – Gamma gửi thư lúc 23 giờ 10 theo giờ Frankfurt, tức 4 giờ 10 ngày 15/5/2027 theo giờ Việt Nam. Thư nêu: dòng 112 Chương VI ghi độ ồn máy nén đo ở 1 m, phụ lục đo kiểm lại ghi 7 m. Có cần trả lời không?</p>
+<p><strong>Phân tích.</strong></p>
+<ul>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 21 Quy chế TCT Alpha (giả định) ghi thẳng mốc hỏi, trả lời (xem 8.5). Câu hỏi đến sau hạn: Điều 25 cho phép không trả lời, nhưng bên mời thầu phải đọc, ghi sổ.</li>
+<li>Câu hỏi chỉ ra một mâu thuẫn <strong>thật</strong>: im lặng thì mỗi nhà thầu chào một cách hiểu. Sửa HSMT phải phát hành tối thiểu 10 ngày trước đóng thầu (Điều 21); từ 15/5 đến 24/5/2027 không còn đủ.</li>
+</ul>
+<p><strong>Cách xử lý từng bước.</strong></p>
+<ol type="1">
+<li>Sáng thứ Hai 17/5/2027 (ngày 15/5 là thứ Bảy), cán bộ mua sắm vào sổ <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a>, ghi <em>đến sau hạn</em>, giờ nhận theo giờ Việt Nam.</li>
+<li>Tổ chuyên gia kiểm tra trong ngày, trước hết xem điều khoản thứ tự ưu tiên tài liệu trong CDNT: nếu điều khoản đó đã giải quyết mâu thuẫn thì chỉ cần làm rõ.</li>
+<li>Mâu thuẫn còn: tổ chuyên gia đề xuất sửa HSMT (chốt một mức đo), gia hạn đóng thầu cho đủ 10 ngày (tờ trình <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>).</li>
+<li>TGĐ phê duyệt (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>). Văn bản gửi <strong>mọi</strong> nhà thầu đã nhận HSMT, không nêu ai hỏi (xem TH-23, TH-25).</li>
+<li>Nếu HSMT không mâu thuẫn: Quy chế (giả định) không bắt buộc trả lời, nhưng nên làm rõ trước 19/5/2027 nếu kịp.</li>
+<li>Lần sau, đặt hạn hỏi sớm hơn mức tối thiểu một tuần.</li>
+</ol>
+<p><strong>Căn cứ.</strong> Bước 1, 3, 4: Điều 21, Điều 25 Quy chế TCT Alpha (giả định); chuẩn tham chiếu: điểm b, c, d khoản 2 Điều 28 NĐ 214. Bước 2, 5, 6: <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong></p>
+</div>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14.3</a> (sổ); <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14.1</a> (văn bản làm rõ); <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a> (khi dẫn đến sửa đổi, gia hạn). Lưu thư hỏi gốc, bằng chứng gửi.</p>
+<p><strong>Thời hạn.</strong> Hạn hỏi, hạn trả lời theo BDL (Điều 21 Quy chế TCT Alpha (giả định)); trả lời nội bộ trong 3 ngày làm việc kể từ ngày nhận (Điều 25).</p>
+<p><strong>Điểm kiểm soát.</strong> Ngày hạn trả lời, tổ trưởng tổ chuyên gia đối chiếu sổ <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a> với văn bản đã gửi. Giám đốc Ban QLDA chỉ ký khi văn bản không còn dấu hiệu nhận diện người hỏi.</p>
+<p><strong>Rủi ro.</strong> Làm rõ trái HSMT làm đánh giá sai, có khi dẫn đến hủy thầu. Việc không trả lời làm rõ còn là nội dung giám sát (xem 2.7). Lộ người hỏi có thể bị xem xét là tiết lộ thông tin (xem 8.7).</p>
+<p><strong>Đầu ra.</strong> Văn bản làm rõ có số, đã gửi mọi nhà thầu nhận HSMT, có xác nhận; sổ <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a> hai bản đã cập nhật.</p>
+<hr/>
+<h2 id="s8-6">8.6. Sửa đổi HSMT và gia hạn đóng thầu; nhắc gia hạn bảo đảm dự thầu<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<p><strong>Việc cần làm.</strong> Sửa đổi HSMT <strong>thay đổi đề bài</strong>: phải qua người phê duyệt HSMT, cho nhà thầu đủ thời gian làm lại; không đủ thì gia hạn. Lỗi hay gặp nhất khi gia hạn: <strong>quên nhắc gia hạn bảo đảm dự thầu</strong>.</p>
+<p><strong>Căn cứ.</strong> Chuẩn tham chiếu với TCT Alpha; <strong class="nhan nhan-bb">Quy định bắt buộc</strong> với gói thuộc phạm vi Luật.</p>
+<div class="cuon"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Nội dung</th>
+<th>Đến hết 28/02/2027</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sửa đổi trước đóng thầu</td>
+<td>Điểm b khoản 1 Điều 45 Luật Đấu thầu: “Thời gian sửa đổi hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu được thực hiện trước ngày có thời điểm đóng thầu;”</td>
+</tr>
+<tr class="even">
+<td>Tối thiểu 10 ngày</td>
+<td>Điểm b khoản 2 Điều 28 NĐ 214: “Việc sửa đổi hồ sơ mời thầu được thực hiện trong thời gian tối thiểu là 10 ngày trước ngày có thời điểm đóng thầu …”</td>
+</tr>
+<tr class="odd">
+<td>Không đủ thì gia hạn</td>
+<td>Điểm b khoản 2 Điều 28 NĐ 214: “Trường hợp không bảo đảm đủ thời gian thì phải gia hạn thời điểm đóng thầu”</td>
+</tr>
+<tr class="even">
+<td>Sửa đổi, rút HSDT đã nộp</td>
+<td>Điểm c khoản 3 Điều 28 NĐ 214: chủ đầu tư “chỉ chấp thuận việc sửa đổi hoặc rút hồ sơ dự thầu” khi “nhận được văn bản đề nghị trước thời điểm đóng thầu”.</td>
+</tr>
+<tr class="odd">
+<td>Hiệu lực bảo đảm dự thầu</td>
+<td>Khoản 5 Điều 14 Luật Đấu thầu: bằng thời gian có hiệu lực của HSDT cộng thêm 30 ngày.</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức):</em> việc sửa đổi trước ngày có thời điểm đóng thầu chưa thấy thay đổi. Số ngày tối thiểu: xem hộp đầu chương. Quy định về hiệu lực bảo đảm dự thầu được sửa đổi. Chưa thể kết luận cho đến khi có toàn văn chính thức.</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 21 Quy chế TCT Alpha (giả định) ghi thẳng mức 10 ngày (theo mô hình điểm b khoản 2 Điều 28 NĐ 214). Điều 24: hiệu lực bảo đảm dự thầu bằng hiệu lực HSDT cộng 30 ngày. Điều 25 quy định riêng:</p>
+<ul>
+<li>sửa đổi, gia hạn gói từ 1.000 tỷ đồng do TGĐ duyệt (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>); sửa nội dung cơ bản thì tổ thẩm định xem trước;</li>
+<li>văn bản gia hạn ghi đủ đóng, mở thầu mới; hiệu lực HSDT mới; <strong>ngày hết hiệu lực tối thiểu mới của bảo đảm dự thầu</strong>; hạn hỏi, trả lời mới.</li>
+</ul>
+<p>Theo Điều 19, Điều 23 Quy chế TCT Alpha (giả định) (xem 6.3), ngày tỷ giá và ngày tính mức thuế giữ nguyên khi gia hạn, trừ khi văn bản sửa đổi HSMT ghi khác.</p>
+<p><strong>Người chịu trách nhiệm.</strong> Xem bảng ở 8.1.</p>
+<p><strong>Trình tự.</strong></p>
+<p><strong>Bước 1. Tính số ngày.</strong> Cách an toàn: phát hành <strong>trước</strong> ngày (đóng thầu trừ 10 ngày); đóng 24/5/2027 thì chậm nhất 13/5/2027. Không đủ thì sửa đổi <strong>và</strong> gia hạn.</p>
+<p><strong>Bước 2. Chọn thời điểm đóng thầu mới:</strong> đủ 10 ngày và đủ để ngân hàng nước ngoài sửa thư bảo lãnh (có khi một, hai tuần, xem 10.2); tính lại Sổ mốc (xem 8.3).</p>
+<p><strong>Bước 3. Soạn, duyệt.</strong> Sửa đổi có số, có bảng cũ – mới. Câu cuối: <em>Các nội dung khác của HSMT giữ nguyên.</em> Văn bản gia hạn ghi <em>Ngày hết hiệu lực tối thiểu của bảo đảm dự thầu là ngày …</em>.</p>
+<p><strong>Bước 4. Gửi, cập nhật.</strong> Gửi mọi nhà thầu nhận HSMT, đề nghị xác nhận trong 2 ngày làm việc. Đơn dự thầu nên có dòng <em>We have examined and have no reservations to the Bidding Documents, including Addenda No.: …</em> (xem 9.2).</p>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Sửa đổi số 2 gói TB-01: không cần gia hạn</strong></p>
+<p>Câu 4.2 của Omega (8.5) cho thấy Bảng phạm vi thuế thiếu dòng thuế nhà thầu nước ngoài với dịch vụ giám sát lắp đặt (TH-38 ở 5.4). Thứ Sáu 07/5/2027, TGĐ phê duyệt Sửa đổi số 2, gửi 7 nhà thầu; còn 17 ngày, không cần gia hạn. Sửa đổi số 1 trước đó cũng không đổi thời điểm đóng thầu. Mức thuế: ngoài phạm vi đấu thầu – cần tư vấn chuyên ngành.</p>
+</div>
+<div class="hop tinhhuong" id="TH-23">
+<div class="hop-nhan">
+Tình huống · TH-23
+</div>
+<p><strong>Tình huống TH-23. Cần sửa HSMT khi chỉ còn 7 ngày đến đóng thầu</strong></p>
+<p><strong>Câu hỏi.</strong> Giả sử (khác ví dụ xuyên suốt ở 7.7 và 9.1) thứ Hai 17/5/2027, tổ chuyên gia gói TB-01 phát hiện một lỗi. Tập HSMT đã phát hành sót Bảng giá số 4 (phụ tùng 2 năm, xem 7.7). Đóng thầu lúc 10 giờ 00 thứ Hai 24/5/2027, còn 7 ngày. Làm gì?</p>
+<p><strong>Phân tích.</strong> <strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 21 Quy chế TCT Alpha (giả định) ghi thẳng mức sửa đổi tối thiểu 10 ngày trước đóng thầu. Không đủ thời gian thì phải gia hạn. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Không sửa thì mỗi nhà thầu chào phụ tùng một kiểu, không so sánh được giá.</p>
+<p><strong>Cách xử lý từng bước.</strong></p>
+<ol type="1">
+<li>Ngay ngày 17/5/2027, tổ chuyên gia lập tờ trình (<a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>) đề xuất sửa và gia hạn đến 10 giờ 00 thứ Hai 07/6/2027.</li>
+<li>Cán bộ mua sắm tính lại Sổ mốc (bảng dưới).</li>
+</ol>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mốc</th>
+<th>Cũ</th>
+<th>Mới</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Đóng thầu</td>
+<td>10 giờ 00 thứ Hai 24/5/2027</td>
+<td>10 giờ 00 thứ Hai 07/6/2027</td>
+</tr>
+<tr class="even">
+<td>Hạn hỏi; hạn trả lời (17 giờ 00)</td>
+<td>Thứ Sáu 14/5/2027; thứ Tư 19/5/2027</td>
+<td>Thứ Sáu 28/5/2027; thứ Tư 02/6/2027</td>
+</tr>
+<tr class="odd">
+<td>Hết hiệu lực HSDT (180 ngày)</td>
+<td>20/11/2027</td>
+<td>04/12/2027</td>
+</tr>
+<tr class="even">
+<td>Hết hiệu lực tối thiểu của bảo đảm dự thầu</td>
+<td>20/12/2027</td>
+<td>03/01/2028</td>
+</tr>
+<tr class="odd">
+<td>Ngày tỷ giá, ngày tính mức thuế</td>
+<td>26/4/2027</td>
+<td>Giữ nguyên (Điều 19, Điều 23)</td>
+</tr>
+</tbody>
+</table></div>
+<ol start="3" type="1">
+<li>Thứ Ba 18/5/2027: TGĐ phê duyệt Sửa đổi số 3 (bổ sung Bảng giá số 4) và văn bản gia hạn; còn 20 ngày, đủ mức 10 ngày. Bên mời thầu gửi ngay cho 7 nhà thầu, đề nghị xác nhận.</li>
+<li>Kappa đã nộp HSDT lúc 15 giờ 20 ngày 17/5/2027 (xem 9.1). Theo CDNT và chuẩn tham chiếu (điểm c khoản 3 Điều 28 NĐ 214), Kappa được nộp văn bản sửa đổi hoặc rút HSDT trước thời điểm đóng thầu mới; thư bảo lãnh: xem TH-25.</li>
+<li>Gia hạn 14 ngày vẫn trong thời gian lựa chọn nhà thầu của KHLCNT (giả định): Ban QLDA báo cáo HĐTV, không điều chỉnh KHLCNT.</li>
+</ol>
+<p><strong>Căn cứ.</strong> Điều 19, 21, 23, 24, 25 Quy chế TCT Alpha (giả định). Chuẩn tham chiếu: khoản 5 Điều 14 Luật Đấu thầu; điểm b khoản 2, điểm c khoản 3 Điều 28 NĐ 214.</p>
+</div>
+<div class="hop tinhhuong" id="TH-25">
+<div class="hop-nhan">
+Tình huống · TH-25
+</div>
+<p><strong>Tình huống TH-25. Văn bản gia hạn đóng thầu phải ghi gì về bảo đảm dự thầu?</strong></p>
+<p><strong>Câu hỏi.</strong> Tiếp TH-23 (giả sử). Thư bảo lãnh dự thầu của Kappa do Ngân hàng TMCP Zeta phát hành, hiệu lực đến hết 20/12/2027. Văn bản gia hạn ghi gì, Kappa làm gì?</p>
+<p><strong>Phân tích.</strong></p>
+<ul>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Theo Điều 24 Quy chế TCT Alpha (giả định), hiệu lực bảo đảm dự thầu bằng hiệu lực HSDT cộng 30 ngày. Theo mốc mới, đó là hết ngày 03/01/2028. Điều 25 yêu cầu văn bản gia hạn ghi ngày này.</li>
+<li>Báo Đấu thầu (tham khảo) ngày 23/10/2024 đăng trả lời của Bộ Kế hoạch và Đầu tư, dựa trên mẫu E-HSMT kèm Thông tư 06/2024/TT-BKHĐT, nay đã hết hiệu lực. Theo bài này, khi gia hạn đóng thầu, nghĩa vụ gắn với thời điểm đóng thầu chuyển sang thời điểm mới. Theo trả lời của Bộ Tài chính trên báo này ngày 19/11/2025, nhà thầu phải tự theo dõi E-HSMT, chịu bất lợi nếu không cập nhật.</li>
+</ul>
+<p><strong>Cách xử lý từng bước.</strong></p>
+<ol type="1">
+<li>Văn bản gia hạn ngày 18/5/2027 ghi: <em>Ngày hết hiệu lực tối thiểu của bảo đảm dự thầu là ngày 03/01/2028.</em></li>
+<li>Ban QLDA theo dõi việc nhà thầu sửa thư; cán bộ mua sắm báo Phòng Tài chính – Kế toán ghi Kappa vào <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a> (người giữ Sổ).</li>
+<li><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Kappa nên đề nghị Zeta sửa đổi thư, nộp kèm văn bản sửa đổi HSDT trước 10 giờ 00 ngày 07/6/2027. Tính cả thời gian sửa bảo lãnh đối ứng (xem 10.2).</li>
+<li>Kappa không nộp thì thư thiếu thời hạn, xử lý như TH-31 ở 10.2 (tình huống giả sử khác ngày gia hạn, cùng cách xử lý thư).</li>
+</ol>
+<p><strong>Căn cứ.</strong> Điều 24, 25 Quy chế TCT Alpha (giả định). Chuẩn tham chiếu: khoản 5 Điều 14 Luật Đấu thầu; điểm c khoản 3 Điều 28 NĐ 214. Hỏi đáp trên Báo Đấu thầu (tham khảo).</p>
+</div>
+<div class="hop vuviec">
+<div class="hop-nhan">
+Vụ việc
+</div>
+<p><strong>Vụ việc điển hình – Gia hạn đóng thầu hai lần ở gói EPC lớn (VV-6, Mở rộng Lọc dầu Dung Quất) [Việc]</strong></p>
+<p><em>Diễn biến.</em> Theo Báo Đấu thầu (06/02/2026), gói EPC mở rộng Nhà máy Lọc dầu Dung Quất có dự toán hơn 31.648 tỷ đồng, gia hạn đóng thầu hai lần (tới 19/01/2026, rồi tới 03/02/2026). Hai trong ba nhà thầu chào giá vượt dự toán.</p>
+<p><em>Khâu cần chú ý.</em> Không có thông tin về sai phạm; rủi ro ở làm rõ, gia hạn với nhà thầu quốc tế và giá vượt.</p>
+<p><em>Kết quả xử lý.</em> Theo Thời báo Tài chính Việt Nam (09/7/2026), hợp đồng EPC được ký ngày 09/7/2026.</p>
+<p><em>Bài học cho cán bộ mua sắm.</em> Mỗi lần gia hạn là một lần tính lại mọi mốc, nhắc bảo đảm dự thầu. Thời gian chuẩn bị đủ dài (xem 8.3), sửa đổi gom đợt giúp ít phải gia hạn. Hội nghị đã báo hiệu giá vượt thì nên rà lại giá gói thầu ngay (xem Chương 5, 12.8).</p>
+<p><em>Nguồn.</em> Báo Đấu thầu (06/02/2026); Thời báo Tài chính Việt Nam (09/7/2026). Hồ sơ đầy đủ ở 21.6.</p>
+</div>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a>, <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>, <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>, <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>. Lưu xác nhận của nhà thầu, Sổ mốc trước và sau gia hạn.</p>
+<p><strong>Thời hạn.</strong> Sửa đổi phát hành tối thiểu 10 ngày trước đóng thầu (Điều 21 Quy chế TCT Alpha (giả định)); bảo đảm dự thầu bằng hiệu lực HSDT mới cộng 30 ngày (Điều 24).</p>
+<p><strong>Điểm kiểm soát.</strong> Trước khi TGĐ ký, Ban Pháp chế kiểm tra văn bản gia hạn có đủ các mốc của Điều 25. Mốc quan trọng nhất: ngày hết hiệu lực tối thiểu mới của bảo đảm dự thầu. Rà HSMT một lần giữa kỳ để sửa sớm, sửa gom.</p>
+<p><strong>Rủi ro.</strong> Gia hạn không nhắc bảo đảm dự thầu có thể làm mất nhà thầu tốt (TH-25; TH-31 ở 10.2). Sửa HSMT sau phát hành để thêm tiêu chí có lợi cho một nhà thầu là dấu hiệu <em>cài thầu</em> cần đánh giá (VV-12 ở 6.11). Gia hạn để chờ một nhà thầu là dấu hiệu thiên vị.</p>
+<p><strong>Đầu ra.</strong> Sửa đổi, văn bản gia hạn (<a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14.2</a>) đã duyệt, đã gửi, có xác nhận; Sổ mốc mới; <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a> đã cập nhật.</p>
+<hr/>
+<h2 id="s8-7">8.7. Sổ theo dõi câu hỏi, phân quyền và nhật ký hồ sơ<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<p><strong>Việc cần làm.</strong> Giữ mật dự toán, HSMT trước phát hành, danh sách nhận HSMT, việc ai hỏi gì (bảo mật nói chung: xem 3.7). Ba công cụ: <strong>sổ <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a> hai bản</strong>, <strong>ma trận phân quyền</strong>, <strong>nhật ký hồ sơ</strong>.</p>
+<p><strong>Căn cứ.</strong> <strong class="nhan nhan-bb">Quy định bắt buộc</strong> với gói thuộc phạm vi Luật; với TCT Alpha: xem đoạn Cách đọc. Khoản 7 Điều 16 Luật Đấu thầu cấm “Tiết lộ những tài liệu, thông tin về quá trình lựa chọn nhà thầu, nhà đầu tư, trừ trường hợp …”; khoản này có liệt kê các trường hợp ngoại lệ (xem 3.7). Điểm a khoản 3 Điều 28 NĐ 214: HSDT được quản lý “theo chế độ quản lý hồ sơ mật cho đến khi công khai kết quả lựa chọn nhà thầu”. <em>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức):</em> chưa có thông tin công bố về nội dung này.</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 8 Quy chế TCT Alpha (giả định) chọn áp dụng Điều 16 Luật Đấu thầu và bắt buộc ký cam kết <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a> (xem 3.6). Điều 10 chọn áp dụng khoản 7 Điều 16, kèm các trường hợp ngoại lệ (Phụ lục 1). Điều 10 còn quy định riêng danh mục tài liệu mật (gồm tài liệu trước phát hành), ma trận phân quyền, nhật ký truy cập. <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a> bản nội bộ và danh sách nhận HSMT giữ mật đến khi công khai kết quả.</p>
+<p><strong>Người chịu trách nhiệm.</strong> Xem bảng ở 8.1.</p>
+<p><strong>Trình tự.</strong></p>
+<p><strong>Bước 1. Lập danh mục tài liệu mật:</strong></p>
+<ul>
+<li>dự toán, giá gói thầu chi tiết (<a class="bm" href="https://drive.google.com/file/d/1nJVhWWquClHWVugFlxgdGs453cRZVsCY/view" target="_blank">BM-06</a>); HSMT trước phát hành;</li>
+<li>danh sách nhận HSMT, danh sách người dự hội nghị;</li>
+<li><a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a> bản nội bộ; HSDT.</li>
+</ul>
+<p><strong>Bước 2. Lập ma trận phân quyền.</strong> Mỗi ô ghi một trong ba quyền (xem; sửa; không truy cập) và ngày hết quyền.</p>
+<p><strong>Bước 3. Giữ sổ <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a> hai bản.</strong> Bản nội bộ ghi tên nhà thầu, kênh, câu hỏi nguyên văn, loại A, B, C. Bản công khai soạn từ văn bản làm rõ đã ký, không có tên.</p>
+<p><strong>Bước 4. Đặt quy tắc phiên bản:</strong> TB-01_HSMT_v0.3 (dự thảo), v1.0 (phát hành 22/3/2027), v1.1 (sau Sửa đổi số 1). Chỉ bản v1.x lên phòng dữ liệu.</p>
+<p><strong>Bước 5. Kiểm tra.</strong> Xem nhật ký truy cập giữa kỳ và trước đóng thầu; người rời gói bị thu hồi quyền trong ngày.</p>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Ma trận phân quyền gói TB-01 (một phần)</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tài liệu</th>
+<th>Tổ chuyên gia</th>
+<th>Tổ thẩm định</th>
+<th>Phòng Tài chính – Kế toán</th>
+<th>Phòng Kỹ thuật – Công nghệ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Giá gói thầu chi tiết (<a class="bm" href="https://drive.google.com/file/d/1nJVhWWquClHWVugFlxgdGs453cRZVsCY/view" target="_blank">BM-06</a>)</td>
+<td>Xem</td>
+<td>Xem</td>
+<td>Xem, sửa</td>
+<td>Xem đến 17/3/2027</td>
+</tr>
+<tr class="even">
+<td>HSMT dự thảo (v0.x)</td>
+<td>Xem, sửa</td>
+<td>Xem</td>
+<td>Không</td>
+<td>Xem, sửa đến 17/3/2027</td>
+</tr>
+<tr class="odd">
+<td>Danh sách nhận HSMT; <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a> nội bộ</td>
+<td>Xem, sửa</td>
+<td>Không</td>
+<td>Không</td>
+<td>Không</td>
+</tr>
+<tr class="even">
+<td>HSMT đã phát hành (v1.x)</td>
+<td>Xem</td>
+<td>Xem</td>
+<td>Xem</td>
+<td>Xem</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<div class="hop vuviec">
+<div class="hop-nhan">
+Vụ việc
+</div>
+<p><strong>Vụ việc điển hình – HSMT bị tiết lộ trước cho nhà thầu (VV-18, VICEM, gói thầu số 19) [Án]</strong></p>
+<p><em>Diễn biến.</em> Theo Tuổi Trẻ (31/12/2025), HSMT gói thầu số 19 (tường vây, cọc khoan nhồi) dự án tòa tháp trụ sở Tổng công ty Xi măng Việt Nam (VICEM) bị lộ trước. Năng lực nhà thầu bị làm khống. Theo Nhân Dân (03/02/2026) và Tuổi Trẻ, thiệt hại hơn 381 tỷ đồng.</p>
+<p><em>Khâu sai.</em> Lộ HSMT, khống năng lực ở khâu HSMT và đánh giá (khâu lập dự án: xem 5.7).</p>
+<p><em>Kết quả xử lý.</em> Tòa án nhân dân (TAND) TP. Hà Nội xét xử sơ thẩm ngày 03/02/2026. Theo Báo Nhân Dân (03/02/2026), tội danh gồm vi phạm quy định về quản lý, sử dụng tài sản Nhà nước gây thất thoát, lãng phí và vi phạm quy định về đấu thầu. Cựu Tổng giám đốc bị tuyên 15 năm tù. Phúc thẩm ngày 02/6/2026 (Tòa Phúc thẩm TAND tối cao tại Hà Nội); theo Báo Đầu tư (02/6/2026), mức án này còn 13 năm.</p>
+<p><em>Bài học cho cán bộ mua sắm.</em> HSMT trước ngày phát hành là tài liệu mật. Ma trận phân quyền, nhật ký phiên bản, nhật ký truy cập giúp bạn chứng minh hồ sơ không bị lộ từ chỗ mình.</p>
+<p><em>Nguồn.</em> Tuổi Trẻ (31/12/2025); Nhân Dân (03/02/2026); Báo Đầu tư (02/6/2026). Hồ sơ đầy đủ ở 21.4.</p>
+</div>
+<p><strong>Hồ sơ.</strong> <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a>, <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a>, <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a> (Danh mục lưu trữ hồ sơ gói thầu, xem 15.14). Lưu ma trận, nhật ký phiên bản, bản trích nhật ký truy cập.</p>
+<p><strong>Thời hạn.</strong> Lập ma trận trước khi giao dự toán, HSMT dự thảo cho bất kỳ ai; giữ mật đến khi công khai kết quả (Điều 10 Quy chế TCT Alpha (giả định)).</p>
+<p><strong>Điểm kiểm soát.</strong> Giám đốc Ban QLDA duyệt ma trận trước khi giao tài liệu. Nhà thầu gọi hỏi đã bao nhiêu hãng tải HSMT: không trả lời, ghi vào <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a> nội bộ (loại C). Không gửi HSMT dự thảo xin ý kiến nhà thầu (khảo sát thị trường: <a class="bm" href="https://drive.google.com/file/d/1UXETRtKE2evHSJMnggANtcL7PpKRWkXq/view" target="_blank">BM-07</a>, xem 5.3).</p>
+<p><strong>Rủi ro.</strong> Lộ HSMT làm mất cạnh tranh, kết quả có thể bị hủy. Ở vụ VICEM (VV-18), từ cựu lãnh đạo đến cựu trưởng phòng thẩm định đều bị xét xử về hình sự (xem 22.5). Hành vi từ 01/3/2027: xem phần Rủi ro ở 8.1.</p>
+<p><strong>Đầu ra.</strong> Danh mục tài liệu mật; ma trận phân quyền đã duyệt; <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a> đã ký; nhật ký phiên bản, nhật ký truy cập lưu theo <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>.</p>
+<hr/>
+<h2 id="c08-m1">Không được nhầm<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<ul>
+<li><strong>Không phải</strong> 35 ngày là mục tiêu, <strong>mà là</strong> sàn; gói EPC lớn tính bằng bảng tính ngược (EPC-03: 90 ngày).</li>
+<li><strong>Không phải</strong> NĐ 214 ràng buộc gói của TCT Alpha, <strong>mà là</strong> Điều 21 Quy chế (giả định) ghi thẳng các mốc lấy từ NĐ 214. NĐ 214 chỉ là chuẩn tham chiếu.</li>
+<li><strong>Không phải</strong> nội dung Luật Đấu thầu (sửa đổi) đã chắc chắn, <strong>mà là</strong> thông tin đang được công bố, chưa có toàn văn chính thức.</li>
+<li><strong>Không phải</strong> lời nói ở hội nghị tiền đấu thầu, <strong>mà là</strong> văn bản làm rõ, quyết định sửa đổi gửi mọi nhà thầu mới là một phần của HSMT.</li>
+<li><strong>Không phải</strong> gia hạn đóng thầu tự kéo dài thư bảo lãnh, <strong>mà là</strong> văn bản gia hạn ghi ngày hết hiệu lực tối thiểu mới, nhà thầu phải sửa thư.</li>
+<li><strong>Không phải</strong> ngày tỷ giá dời theo gia hạn, <strong>mà là</strong> giữ nguyên trừ khi sửa đổi HSMT ghi khác (Điều 19).</li>
+</ul>
+<h2 id="c08-m2">Việc phải làm ngay<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<ol type="1">
+<li>Ban Pháp chế – soát tình trạng NĐ 214, luật mới, căn cứ ghi trong HSMT – trước mỗi lần phát hành – <a class="bm" href="https://drive.google.com/file/d/1Z4q01DHU84qdSJnyqKo1SmjlQnCGqM5M/view" target="_blank">BM-01</a>.</li>
+<li>Trưởng phòng Mua sắm – lập danh mục mật, ma trận phân quyền, thu cam kết – trước khi giao dự toán, HSMT dự thảo – <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a>, <a class="bm" href="https://drive.google.com/file/d/139J34TBuoCZdUgchDRcJhhyfInYatKdF/view" target="_blank">BM-43</a>.</li>
+<li>Cán bộ Phòng Mua sắm – lập bảng tính ngược, Sổ mốc – trước khi trình duyệt HSMT – <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>.</li>
+<li>Cán bộ Phòng Mua sắm – đăng <a class="bm" href="https://drive.google.com/file/d/1VPvKKZm7_dtmWEvg3iW56mEJ7ExDN0_x/view" target="_blank">BM-12</a> mọi kênh, mở hộp thư chung và sổ <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a> – ngày phát hành HSMT – <a class="bm" href="https://drive.google.com/file/d/1VPvKKZm7_dtmWEvg3iW56mEJ7ExDN0_x/view" target="_blank">BM-12</a>, <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a>.</li>
+<li>Tổ chuyên gia – tổ chức hội nghị, khảo sát; gửi biên bản trong 3 ngày làm việc – một phần ba đầu thời gian chuẩn bị HSDT – <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a>.</li>
+<li>Tổ chuyên gia – rà HSMT giữa kỳ, gom sửa đổi – trước hạn sửa đổi (đóng thầu trừ 10 ngày) – <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a>, <a class="bm" href="https://drive.google.com/file/d/1RMbLpUbMnh_o057yQowHmBc_VWwuM4va/view" target="_blank">BM-30</a>.</li>
+<li>Ban QLDA – ghi ngày hết hiệu lực tối thiểu mới của bảo đảm dự thầu trong văn bản gia hạn, theo dõi nhà thầu sửa thư – khi TGĐ duyệt gia hạn – <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a>.</li>
+<li>Phòng Tài chính – Kế toán, Ban Pháp chế – cập nhật, kiểm tra <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a> – ngay sau khi gửi văn bản gia hạn – <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>.</li>
+</ol>
+<h2 id="c08-m3">Checklist chương<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<div class="ds-kiem">
+<p>☐ Tiêu chí HSMT khớp HSMST, có câu khóa không đánh giá lại; danh sách ngắn đã duyệt, đã thông báo.</p>
+<p>☐ Thông báo song ngữ, đúng kênh, có bằng chứng đăng; HSMT phát hành cùng ngày.</p>
+<p>☐ Thời gian chuẩn bị HSDT có bảng tính ngược; BDL ghi ngày, giờ mọi hạn.</p>
+<p>☐ Biên bản hội nghị, khảo sát đã gửi mọi nhà thầu nhận HSMT.</p>
+<p>☐ Mọi câu hỏi đã vào <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a>; văn bản làm rõ không lộ nhà thầu hỏi.</p>
+<p>☐ Sửa đổi có quyết định của TGĐ, phát hành tối thiểu 10 ngày trước đóng thầu.</p>
+<p>☐ Văn bản gia hạn ghi hiệu lực mới của bảo đảm dự thầu; Sổ mốc, <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a> đã cập nhật.</p>
+<p>☐ Ma trận phân quyền đã duyệt; danh sách nhận HSMT giữ mật; nhật ký truy cập đã kiểm tra.</p>
+<p>☐ Căn cứ trong HSMST, HSMT đã soát theo tình trạng văn bản tại ngày phát hành.</p>
+</div>
+<h2 id="c08-m4">Dành cho lãnh đạo<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<ul>
+<li><strong>TGĐ quyết định:</strong> danh sách ngắn EPC-03; HSMT và ngày đóng thầu (kèm bảng tính ngược); sửa đổi, gia hạn (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>).</li>
+<li><strong>HĐTV cân nhắc:</strong> Quy chế ghi thẳng các mốc thời gian; đăng thêm thông báo lên HTMĐTQG.</li>
+<li><strong>Rủi ro lớn nhất:</strong> lộ dự toán, HSMT (VV-18); gia hạn không nhắc bảo đảm dự thầu; dẫn NĐ 214 sau 01/3/2027; ghi <em>chọn áp dụng</em> cho điều ngoài Phụ lục 1.</li>
+<li><strong>Hỏi cấp dưới:</strong> <em>Bao nhiêu nhà thầu nhận HSMT? Câu nào chưa trả lời? Ai xem được dự toán?</em></li>
+<li><strong>Dấu hiệu bất thường:</strong> rút thời gian gói EPC sát tối thiểu; gia hạn ngay khi một nhà thầu xin; nhà thầu biết nội dung chưa công khai.</li>
+</ul>
+<h2 id="c08-m5">Tóm tắt 10 dòng<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<ol type="1">
+<li>Việc áp dụng sơ tuyển được ghi trong KHLCNT (Điều 25 NĐ 214, chuẩn tham chiếu).</li>
+<li>HSMT không đánh giá lại năng lực đã đạt ở sơ tuyển (Quy chế TCT Alpha, giả định).</li>
+<li>Thông báo song ngữ, đúng kênh của Điều 9, Điều 25 Quy chế (giả định), cùng ngày phát hành HSMT.</li>
+<li>Mức 35 ngày là sàn; gói EPC lớn nên dành 60–90 ngày theo bảng tính ngược.</li>
+<li>Luật mới chưa có toàn văn chính thức; Quy chế nên ghi thẳng các mốc thời gian.</li>
+<li>Lời nói ở hội nghị chỉ có giá trị khi thành văn bản gửi mọi nhà thầu.</li>
+<li>Làm rõ: một kênh vào, một kênh ra, không nêu người hỏi, không trái HSMT.</li>
+<li>Sửa đổi tối thiểu 10 ngày trước đóng thầu (Điều 21); không đủ thì gia hạn.</li>
+<li>Văn bản gia hạn ghi ngày hết hiệu lực tối thiểu mới của bảo đảm dự thầu.</li>
+<li>Sổ <a class="bm" href="https://drive.google.com/file/d/1WnWQfSRB8s67aI5g5nmQosEjmw-gXMkn/view" target="_blank">BM-14</a> hai bản, ma trận phân quyền, nhật ký phiên bản giữ HSMT không bị lộ.</li>
+</ol>
+<h2 id="c08-m6">Tự kiểm tra<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<ol type="1">
+<li>TB-01 đóng thầu 10 giờ 00 thứ Hai 24/5/2027. Sửa đổi HSMT phát hành chậm nhất ngày nào?</li>
+<li>Giả sử gia hạn TB-01 đến 07/6/2027. Văn bản gia hạn ghi bảo đảm dự thầu hết hiệu lực tối thiểu ngày nào?</li>
+<li>Câu trả lời miệng ở hội nghị tiền đấu thầu EPC-03 đã là một phần của HSMT chưa?</li>
+<li>Có được ghi trong tờ trình HSMT rằng luật mới đã bỏ mức 35 ngày không?</li>
+</ol>
+<div class="hop dapan">
+<div class="hop-nhan">
+Đáp án
+</div>
+<ol type="1">
+<li>Thứ Năm 13/5/2027 (trước ngày đóng thầu trừ 10 ngày; xem 8.6).</li>
+<li>Hết ngày 03/01/2028: hiệu lực HSDT mới đến 04/12/2027 cộng 30 ngày (Điều 24, 25 Quy chế (giả định); TH-25).</li>
+<li>Chưa. Chỉ văn bản làm rõ hoặc quyết định sửa đổi gửi mọi nhà thầu mới là một phần của HSMT (xem 8.4).</li>
+<li>Không. Luật mới chưa có toàn văn chính thức; chỉ ghi theo thông tin đang được công bố, không kết luận (hộp đầu chương).</li>
+</ol>
+</div>
+
+</main>
+<footer class="chan"><p>Hãng luật Capital - www.luatcapital.com - 0918762086 · info@luatcapital.com</p><p>Tác giả: ThS. LS Lê Văn Lên · v1.0 · Cập nhật văn bản đến ngày 28/11/2026</p></footer>
+</div>
+<nav class="duoi khong-doc" aria-label="Các mục của trang"><a href="#muc-luc">Mục lục</a><a href="#">Đầu trang</a></nav>
+<script>
+(function(){
+"use strict";
+var D=document,W=window,MOBI=D.documentElement.getAttribute('data-che-do')==='mobile';
+var SS=null;try{SS=W.speechSynthesis||null;}catch(e){SS=null;}
+var SEL='h1,h2,h3,h4,h5,h6,p,li,tr,summary,dt,dd,.hop-nhan,.doc-don,caption,blockquote,figcaption';
+var S={q:[],i:0,dang:false,tam:false,toc:1,giong:null,tok:0,el:null};
+function $(s,r){return (r||D).querySelector(s);}
+function $$(s,r){return [].slice.call((r||D).querySelectorAll(s));}
+function hien(el){return !!(el.offsetWidth||el.offsetHeight||el.getClientRects().length);}
+function thanhTren(){var t=$('#tts');var tb=$('.tabs');var h=0;if(t)h+=t.offsetHeight;if(tb&&hien(tb))h+=tb.offsetHeight;return h+8;}
+function cuonToi(el){try{var y=el.getBoundingClientRect().top+(W.pageYOffset||D.documentElement.scrollTop)-thanhTren();W.scrollTo(0,Math.max(0,y));}catch(e){}}
+function moRa(el){var sec=el.closest?el.closest('section.tab'):null;if(sec&&sec.hidden)chonTab(sec.id);for(var p=el;p;p=p.parentElement){if(p.tagName==='DETAILS')p.open=true;}}
+/* ---------- chữ để đọc ---------- */
+function chuRieng(el){var t='';(function di(n){for(var c=n.firstChild;c;c=c.nextSibling){if(c.nodeType===3){t+=c.nodeValue;}else if(c.nodeType===1){var tg=c.tagName;if(tg==='SCRIPT'||tg==='STYLE'||tg==='svg'||tg==='SVG'||tg==='BUTTON'||tg==='INPUT'||tg==='SELECT')continue;if(c.classList&&c.classList.contains('khong-doc'))continue;if(el.tagName!=='TR'&&c.matches&&c.matches(SEL))continue;if(tg==='TD'||tg==='TH'){t+=' ';di(c);t+='. ';continue;}if(tg==='BR'){t+=' ';continue;}di(c);}}})(el);return t;}
+function sach(t){t=t.replace(/[│┃┌┐└┘├┤┬┴┼─━═║╔╗╚╝|•▪►▶◆◇■□☐☒✓✔✗✘#*_~`^<>{}\[\]]/g,' ').replace(/[→⇒]/g,', ').replace(/[←↑↓]/g,' ');
+ t=t.replace(/\b([A-ZĐ]{1,6})-(\d)/g,'$1 $2').replace(/\s*\.\s*(\.\s*)+/g,'. ').replace(/\s+/g,' ').trim();return t;}
+function cat(t){var ra=[];var cau=t.match(/[^.!?;:]+[.!?;:]*\s*/g)||[t];var bo='';
+ function day(s){s=s.trim();if(!s)return;while(s.length>200){var k=s.lastIndexOf(', ',200);if(k<60)k=s.lastIndexOf(' ',200);if(k<60)k=200;ra.push(s.slice(0,k+1).trim());s=s.slice(k+1).trim();}if(s)ra.push(s);}
+ cau.forEach(function(c){if((bo+c).length<=200){bo+=c;}else{day(bo);bo=c;}});day(bo);return ra;}
+function khoi(goc,hienThoi){var ds=$$(SEL,goc);if(goc.matches&&goc.matches(SEL))ds.unshift(goc);
+ return ds.filter(function(el){if(el.closest('.khong-doc'))return false;if(el.tagName!=='TR'&&el.parentElement&&el.parentElement.closest('tr'))return false;if(hienThoi&&!hien(el))return false;return true;});}
+function hangDoi(ds){var q=[];ds.forEach(function(el){var t=sach(chuRieng(el));if(!/[0-9A-Za-zÀ-ỹ]/.test(t))return;cat(t).forEach(function(c){q.push({t:c,el:el});});});return q;}
+/* ---------- giọng ---------- */
+function chonGiong(){if(!SS)return;try{var vs=SS.getVoices()||[];var vi=vs.filter(function(v){return /^vi([-_]|$)/i.test(v.lang||'');});
+ vi.sort(function(a,b){function d(v){var n=v.name||'';return (/HoaiMy|NamMinh/i.test(n)?0:/Google/i.test(n)?1:/Natural|Online/i.test(n)?2:3);}return d(a)-d(b);});
+ S.giong=vi[0]||null;var tt=$('.tts-tt');if(tt)tt.textContent=S.giong?('Giọng: '+S.giong.name):'';var c=$('#tts-canh');if(c&&vs.length)c.hidden=!!S.giong;}catch(e){}}
+function danhDau(el){if(S.el&&S.el!==el)S.el.classList.remove('dang-doc');S.el=el;if(!el)return;el.classList.add('dang-doc');
+ try{var r=el.getBoundingClientRect();var tren=thanhTren();var duoi=MOBI?80:10;if(r.top<tren||r.bottom>W.innerHeight-duoi)cuonToi(el);}catch(e){}}
+function noi(){if(!S.dang||S.tam||!SS)return;if(S.i>=S.q.length){dung();return;}var m=S.q[S.i];danhDau(m.el);
+ var tok=++S.tok;try{var u=new SpeechSynthesisUtterance(m.t);u.lang='vi-VN';if(S.giong)u.voice=S.giong;u.rate=S.toc;
+ u.onend=function(){if(tok!==S.tok)return;S.i++;noi();};
+ u.onerror=function(ev){if(tok!==S.tok)return;if(ev&&(ev.error==='interrupted'||ev.error==='canceled'))return;S.i++;setTimeout(noi,50);};
+ SS.speak(u);}catch(e){S.i++;setTimeout(noi,50);}}
+function batDau(q){dung();if(!SS){var c=$('#tts-canh');if(c)c.hidden=false;return;}if(!q.length)return;S.q=q;S.i=0;S.dang=true;S.tam=false;try{SS.cancel();}catch(e){}setTimeout(noi,60);}
+function tamDung(){if(!S.dang)return;S.tam=true;S.tok++;try{SS.cancel();}catch(e){}}
+function tiep(){if(S.dang&&S.tam){S.tam=false;noi();}}
+function dung(){S.dang=false;S.tam=false;S.tok++;try{if(SS)SS.cancel();}catch(e){}danhDau(null);if(S.el)S.el.classList.remove('dang-doc');}
+function gocTrang(){var t=$('section.tab:not([hidden])');return t||$('main')||D.body;}
+function docTrang(tuViTri){var ds=khoi(gocTrang(),true);if(tuViTri){var tren=thanhTren();var k=0;for(var i=0;i<ds.length;i++){if(ds[i].getBoundingClientRect().bottom>tren){k=i;break;}}ds=ds.slice(k);}batDau(hangDoi(ds));}
+function docMuc(nut){var h=nut.closest('h1,h2,h3,h4,h5,h6');var dich=nut.getAttribute('data-doc');var goc;
+ if(dich){goc=D.getElementById(dich);}else if(!h){goc=nut.closest('details,article,section,.the,li')||nut.parentElement;}
+ if(h&&!dich){var cap=+h.tagName[1];var tat=khoi(gocTrang(),false);var i=tat.indexOf(h);var ra=[h];for(var j=i+1;j<tat.length;j++){var x=tat[j];if(/^H[1-6]$/.test(x.tagName)&&+x.tagName[1]<=cap)break;if(hien(x))ra.push(x);}batDau(hangDoi(ra));return;}
+ if(!goc)return;if(goc.tagName==='DETAILS')goc.open=true;moRa(goc);setTimeout(function(){batDau(hangDoi(khoi(goc,true)));},30);}
+/* ---------- tab (bản gộp) ---------- */
+function chonTab(id){$$('section.tab').forEach(function(s){s.hidden=(s.id!==id);});$$('.tabs button').forEach(function(b){b.setAttribute('aria-selected',b.getAttribute('data-tab')===id?'true':'false');});dung();W.scrollTo(0,0);}
+/* ---------- hỏi đáp theo khâu ---------- */
+function hoiKhau(nut){var k=nut.getAttribute('data-hoi-khau');var hop=D.getElementById('fk-'+k);if(!hop)return;
+ if(!hop.getAttribute('data-da')){var nguon=$$('#faq-kho .faq[data-khau="'+k+'"]');if(!nguon.length)nguon=$$('.ds-faq .faq[data-khau="'+k+'"]');
+  if(!nguon.length){hop.innerHTML='<p>Đang cập nhật.</p>';}nguon.forEach(function(f){var c=f.cloneNode(true);c.removeAttribute('id');c.open=false;$$('[id]',c).forEach(function(x){x.removeAttribute('id');});hop.appendChild(c);});hop.setAttribute('data-da','1');}
+ hop.hidden=!hop.hidden;nut.setAttribute('aria-expanded',hop.hidden?'false':'true');if(!hop.hidden)cuonToi(nut);}
+/* ---------- lọc, tìm ---------- */
+function boDau(s){return (s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();}
+function locKhoi(bl){var pv=D.getElementById(bl.getAttribute('data-pham-vi'))||D;var muc=$$(bl.getAttribute('data-muc'),pv);
+ var o=$('.loc-tim',bl);var tu=o?boDau(o.value).split(/\s+/).filter(Boolean):[];var dk={};
+ $$('select[data-truong]',bl).forEach(function(s){if(s.value)dk[s.getAttribute('data-truong')]=s.value;});var n=0;
+ muc.forEach(function(m){if(!m._i)m._i=boDau(m.textContent);var ok=true;
+  for(var k in dk){var v=(m.getAttribute('data-'+k)||'').split('|');if(v.indexOf(dk[k])<0){ok=false;break;}}
+  if(ok)for(var i=0;i<tu.length;i++){if(m._i.indexOf(tu[i])<0){ok=false;break;}}
+  m.classList.toggle('an',!ok);if(ok)n++;});
+ var dem=$('.loc-dem',bl);if(dem)dem.textContent='Đang hiện '+n+' / '+muc.length+' mục';
+ var r=$('.loc-rong',pv.parentElement||D);if(r)r.hidden=n>0;}
+function chuDe(bl){var s=$('select[data-truong=chude]',bl);if(!s)return;var pv=D.getElementById(bl.getAttribute('data-pham-vi'))||D;var muc=$$(bl.getAttribute('data-muc'),pv);
+ var sk=$('select[data-truong=khau]',bl);var k=sk?sk.value:'';var cu=s.value;var dem={};
+ muc.forEach(function(m){if(k&&(m.getAttribute('data-khau')||'').split('|').indexOf(k)<0)return;var c=m.getAttribute('data-chude');if(c)dem[c]=(dem[c]||0)+1;});
+ var ds=Object.keys(dem).sort(function(a,b){return a.localeCompare(b,'vi');});s.innerHTML='';var o0=D.createElement('option');o0.value='';o0.textContent='Tất cả chủ đề ('+ds.length+')';s.appendChild(o0);
+ ds.forEach(function(c){var o=D.createElement('option');o.value=c;o.textContent=c+' ('+dem[c]+')';if(c===cu)o.selected=true;s.appendChild(o);});}
+/* ---------- bảng: nhãn cột cho thẻ (điện thoại), gợi ý cuộn ---------- */
+function bang(){$$('table.the-bang').forEach(function(t){var th=$$('thead th',t).map(function(x){return x.textContent.trim();});
+ $$('tbody tr',t).forEach(function(tr){$$('td',tr).forEach(function(td,i){if(th[i])td.setAttribute('data-nhan',th[i]);});});});
+ $$('.cuon').forEach(function(c){var tran=c.scrollWidth>c.clientWidth+4;c.classList.toggle('tran',tran);
+  if(tran&&!(c.nextElementSibling&&c.nextElementSibling.classList.contains('cuon-goi-y'))){var p=D.createElement('p');p.className='cuon-goi-y khong-doc';p.textContent='Vuốt hoặc cuộn ngang để xem hết bảng →';c.parentNode.insertBefore(p,c.nextSibling);}});}
+/* ---------- sự kiện ---------- */
+D.addEventListener('click',function(ev){var t=ev.target;if(!t||!t.closest)return;var x;
+ if((x=t.closest('[data-tts]'))){ev.preventDefault();var l=x.getAttribute('data-tts');
+  if(l==='trang')docTrang(false);else if(l==='choi'){if(S.dang&&S.tam)tiep();else if(!S.dang)docTrang(true);}
+  else if(l==='tam')tamDung();else if(l==='tiep')tiep();else if(l==='dung')dung();return;}
+ if((x=t.closest('.doc'))){ev.preventDefault();ev.stopPropagation();docMuc(x);return;}
+ if((x=t.closest('[data-tab]'))){ev.preventDefault();chonTab(x.getAttribute('data-tab'));return;}
+ if((x=t.closest('[data-den-khau]'))){ev.preventDefault();var el=D.getElementById('khau-'+x.getAttribute('data-den-khau'));if(el){moRa(el);el.open=true;cuonToi(el);}return;}
+ if((x=t.closest('[data-hoi-khau]'))){ev.preventDefault();hoiKhau(x);return;}
+ if((x=t.closest('[data-mo-het]'))){ev.preventDefault();var mo=x.getAttribute('data-trang')!=='mo';$$(x.getAttribute('data-mo-het')).forEach(function(d){if(!d.classList.contains('an'))d.open=mo;});x.setAttribute('data-trang',mo?'mo':'dong');x.textContent=mo?'Thu gọn tất cả':'Mở tất cả';return;}
+ if((x=t.closest('[data-mo-muc]'))){ev.preventDefault();var m=D.getElementById(x.getAttribute('data-mo-muc'));if(m){moRa(m);if(m.tagName==='DETAILS')m.open=true;cuonToi(m);}return;}
+ if((x=t.closest('a[href^="#"]'))){var id=decodeURIComponent(x.getAttribute('href').slice(1));if(!id){ev.preventDefault();W.scrollTo(0,0);return;}var el2=D.getElementById(id);if(el2){ev.preventDefault();moRa(el2);cuonToi(el2);}return;}
+},false);
+D.addEventListener('keydown',function(ev){var t=ev.target;if((ev.key==='Enter'||ev.key===' ')&&t&&t.getAttribute&&t.getAttribute('data-den-khau')&&t.tagName!=='BUTTON'){ev.preventDefault();t.dispatchEvent(new MouseEvent('click',{bubbles:true}));}});
+function khoiDong(){
+ var r=$('#tts-toc');if(r){var o=$('#tts-toc-so');r.addEventListener('input',function(){S.toc=parseFloat(r.value)||1;if(o)o.textContent=S.toc.toFixed(1).replace('.',',');});}
+ if(!SS){var c=$('#tts-canh');if(c){c.hidden=false;}$$('[data-tts],.doc').forEach(function(b){b.disabled=true;});}
+ else{chonGiong();try{SS.addEventListener?SS.addEventListener('voiceschanged',chonGiong):(SS.onvoiceschanged=chonGiong);}catch(e){}
+  setTimeout(function(){chonGiong();var c=$('#tts-canh');if(c&&!S.giong)c.hidden=false;},1800);}
+ $$('.bo-loc').forEach(function(bl){chuDe(bl);var h=function(ev){if(ev&&ev.target&&ev.target.getAttribute('data-truong')==='khau')chuDe(bl);locKhoi(bl);};
+  $$('input,select',bl).forEach(function(i){i.addEventListener('input',h);i.addEventListener('change',h);});locKhoi(bl);});
+ bang();W.addEventListener('resize',function(){clearTimeout(W.__b);W.__b=setTimeout(bang,200);});
+ W.addEventListener('pagehide',dung);
+}
+if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',khoiDong);else khoiDong();
+})();
+</script>
+</body>
+</html>

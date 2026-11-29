@@ -1,0 +1,2171 @@
+<!DOCTYPE html>
+<html lang="vi" data-che-do="mobile">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chương 17. Gói mua sắm hàng hóa, thiết bị nhập khẩu (gói TB-01) – Sổ tay công tác đấu thầu mua sắm quốc tế</title>
+<style>
+:root{--nau:#7a2e1f;--nau2:#5c2216;--nau-nhat:#f6ece8;--xam:#5f5f5f;--ke:#d3cbc3;--nen:#faf7f4;--chu:#1b1b1b}
+*{box-sizing:border-box}
+html{font-family:"Times New Roman",Times,"Liberation Serif","Noto Serif",serif;font-size:17px;line-height:1.55;color:var(--chu);background:#fff;-webkit-text-size-adjust:100%}
+body{margin:0}
+.khung{max-width:980px;margin:0 auto;padding:0 18px 32px}
+a{color:var(--nau);text-underline-offset:2px}a:visited{color:var(--nau2)}
+:focus-visible{outline:3px solid #b5651d;outline-offset:2px}
+button,input,select{font:inherit;color:inherit}
+h1{font-size:1.55rem;line-height:1.25;color:var(--nau);margin:.6em 0 .4em}
+h2{font-size:1.3rem;line-height:1.3;color:var(--nau);margin:1.3em 0 .5em}
+h3{font-size:1.12rem;line-height:1.3;margin:1.1em 0 .4em}
+h4{font-size:1.02rem;font-style:italic;margin:1em 0 .3em}
+h5,h6{font-size:1rem;margin:.8em 0 .3em}
+p{margin:0 0 .65em}
+ul,ol{margin:0 0 .7em;padding-left:1.4em}li{margin:0 0 .3em}
+.dau{border-bottom:3px solid var(--nau);padding:10px 0 6px;margin-bottom:6px}
+.dau .ten-sach{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--xam);margin:0}
+.dau h1{margin:.15em 0 .1em}
+.phu{color:var(--xam);font-size:.92rem}
+.nut{display:inline-flex;align-items:center;justify-content:center;gap:.35em;min-height:40px;padding:.3em .85em;border:1px solid var(--nau);background:#fff;color:var(--nau);border-radius:6px;cursor:pointer;text-decoration:none;line-height:1.2}
+.nut:hover{background:var(--nau-nhat)}.nut:visited{color:var(--nau)}
+.nut.dam{background:var(--nau);color:#fff}.nut.dam:hover{background:var(--nau2)}.nut.dam:visited{color:#fff}
+.doc{border:1px solid var(--ke);background:#fff;border-radius:50%;width:34px;height:34px;min-width:34px;cursor:pointer;font-size:15px;line-height:1;padding:0;vertical-align:middle;margin-left:.35em}
+.doc:hover{background:var(--nau-nhat);border-color:var(--nau)}
+.tts{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--ke);display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:6px 0}
+.tts button{min-height:38px;padding:.2em .7em;border:1px solid var(--nau);background:#fff;color:var(--nau);border-radius:6px;cursor:pointer}
+.tts button:hover{background:var(--nau-nhat)}
+.tts .tts-toc{display:flex;align-items:center;gap:6px;font-size:.92rem;color:var(--xam)}
+.tts input[type=range]{accent-color:#7a2e1f;width:110px}
+.tts .tts-tt{font-size:.85rem;color:var(--xam)}
+.tts-canh{background:#fbefd9;border:1px solid #d9b77a;border-radius:6px;padding:8px 12px;font-size:.92rem;margin:8px 0}
+.dang-doc{background:#fbe8c8 !important;box-shadow:0 0 0 3px #fbe8c8;border-radius:2px}
+.chan{border-top:2px solid var(--nau);margin-top:36px;padding:12px 0 18px;font-size:.9rem;color:#333;text-align:center}
+.chan p{margin:.2em 0}
+.ve-dau{position:fixed;right:14px;bottom:14px;z-index:15}
+.nhan{display:inline-block;font-size:.8rem;font-weight:bold;padding:.05em .5em;border-radius:4px;border:1px solid;line-height:1.5;white-space:nowrap}
+strong.nhan{font-size:.85em}
+.nhan-bb{background:#f6ddd6;color:#6b1f12;border-color:#e2b7ab}
+.nhan-nb{background:#ece7e0;color:#463c33;border-color:#cfc5b9}
+.nhan-kn{background:#e2eedb;color:#2d4c1e;border-color:#bcd3ae}
+.nhan-tl{background:#f0e1ec;color:#5b2749;border-color:#d9bcd0}
+.nhan-cl{background:#fce6cb;color:#6e3a00;border-color:#e9c493}
+.nhan-khac{background:#eee;color:#333;border-color:#ccc}
+.tt{display:inline-block;font-size:.78rem;padding:.05em .45em;border-radius:4px;background:#f3f1ee;color:#444;border:1px dashed #bdb5ac;white-space:nowrap}
+.cuon{overflow-x:auto;margin:.4em 0 1em;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.93rem;line-height:1.4}
+th,td{border:1px solid #b9b0a7;padding:5px 7px;vertical-align:top;text-align:left}
+th{background:#efe8e1}
+td p,th p{margin:0 0 .3em}
+.cuon-goi-y{display:none;font-size:.82rem;color:var(--xam);margin:.2em 0 0}
+.cuon.tran+.cuon-goi-y,.cuon.tran .cuon-goi-y{display:block}
+.hop{border:1px solid #d5cabf;border-left:4px solid var(--nau);background:var(--nen);padding:.6em .9em .2em;margin:.8em 0 1em;border-radius:3px}
+.hop>.hop-nhan{font-size:.78rem;font-weight:bold;letter-spacing:.06em;text-transform:uppercase;color:var(--nau);margin:0 0 .35em}
+.hop table{background:#fff}
+.mochuong{background:#f3ede7;border-left-color:#5c4033}.canhbao{border-left-color:#8b1e1e}
+.saisot{border-left-color:#8b1e1e}.lanhdao{background:#f5f0ea}
+.sodo{text-align:center}.sodo-nhom{border:1px solid #999;background:#fff;padding:.5em;margin:0 auto;max-width:640px}
+.sodo-mui{font-size:1.3rem}
+.ds-chu p,.ds-kiem p{margin:0 0 .35em;padding-left:1em}
+.bia{text-align:center;border:1px solid var(--ke);padding:1em;background:var(--nen)}
+details>summary{cursor:pointer}
+.the{border:1px solid var(--ke);border-radius:8px;padding:.7em 1em;margin:0 0 .9em;background:#fff}
+.the h3{margin-top:.1em}
+.meta{font-size:.9rem;color:var(--xam)}
+.tieu{font-weight:bold;color:var(--nau);margin:.6em 0 .2em}
+.bo-loc{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;background:var(--nen);border:1px solid var(--ke);border-radius:8px;padding:10px 12px;margin:10px 0 14px}
+.bo-loc label{display:flex;flex-direction:column;font-size:.85rem;color:var(--xam);gap:2px;flex:1 1 160px;min-width:140px}
+.bo-loc input,.bo-loc select{width:100%;min-height:40px;border:1px solid #b9b0a7;border-radius:6px;padding:4px 8px;background:#fff;font-size:1rem;max-width:100%}
+.bo-loc .loc-tim-o{flex:2 1 260px}
+.loc-dem{font-size:.9rem;color:var(--xam);flex-basis:100%}
+.an{display:none !important}
+.faq{border:1px solid var(--ke);border-radius:8px;margin:0 0 .6em;background:#fff}
+.faq>summary{padding:.55em .8em;list-style-position:inside}
+.faq[open]>summary{border-bottom:1px solid var(--ke);background:var(--nen);border-radius:8px 8px 0 0}
+.faq-ma{font-size:.78rem;color:var(--xam);margin-right:.3em}
+.faq-hoi{font-weight:bold}
+.the-tag{display:block;font-size:.8rem;color:var(--xam);margin-top:.15em}
+.faq-than{padding:.5em .9em .6em}
+.cc{list-style:none;padding:0}.cc li{border-left:3px solid var(--ke);padding:.15em .6em;margin:.3em 0}
+.cc-vb{font-weight:bold}.cc .nhan,.cc .tt{margin-left:.3em}
+.goi-y{font-size:.85rem;color:var(--xam)}
+.bm-ds a{margin-right:.5em}
+.khau{border:1px solid var(--ke);border-radius:8px;margin:0 0 .9em;background:#fff;scroll-margin-top:70px}
+.khau>summary{padding:.6em .9em;font-size:1.1rem;font-weight:bold;color:var(--nau)}
+.khau[open]>summary{border-bottom:1px solid var(--ke);background:var(--nen)}
+.khau-than{padding:.6em 1em .8em}
+.buoc>li{margin:0 0 .9em;padding-left:.2em}
+.buoc-viec{font-weight:bold;margin-bottom:.2em}
+dl.tt-buoc{display:grid;grid-template-columns:9.5em 1fr;gap:2px 10px;margin:.2em 0 .4em;font-size:.95rem}
+dl.tt-buoc dt{color:var(--xam);font-style:italic}dl.tt-buoc dd{margin:0}
+.sai{font-weight:bold;color:#8b1e1e}.dung{font-weight:bold;color:#2d4c1e}
+.ndn p{margin:0 0 .15em}.ndn{border-left:3px solid var(--ke);padding-left:.6em;margin:0 0 .6em}
+.faq-khau{margin:.6em 0 0;padding:.6em;border:1px dashed var(--ke);border-radius:8px;background:var(--nen)}
+.luoi-tab{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:.6em 0 1em}
+.chip-tab{display:block;border:1px solid var(--nau);border-radius:8px;padding:.6em .8em;background:#fff;color:var(--nau);font-weight:bold;text-align:left}
+.chip-tab small{display:block;font-weight:normal;color:var(--xam);font-size:.85rem}
+button.chip-tab{cursor:pointer;font:inherit;font-weight:bold;width:100%}
+button.chip-tab:hover{background:var(--nau-nhat)}
+.muc-luc ol,.muc-luc ul{padding-left:1.2em}.muc-luc li{margin:.15em 0}
+.muc-luc>summary{font-weight:bold;color:var(--nau);padding:.4em 0}
+.muc-luc{border:1px solid var(--ke);border-radius:8px;padding:.2em 1em .5em;background:var(--nen);margin:.6em 0 1em}
+.bao-cho{background:#f3f1ee;border:1px dashed #a9a097;border-radius:8px;padding:1em;text-align:center;color:#444}
+.ld-svg{width:100%;max-width:780px;height:auto;display:block;margin:0 auto}
+.ld-svg .nut-ld{cursor:pointer}.ld-svg .nut-ld:hover rect,.ld-svg .nut-ld:hover polygon,.ld-svg .nut-ld:focus rect,.ld-svg .nut-ld:focus polygon{fill:#f3ddd4}
+.ld-svg text{font-family:"Times New Roman",Times,"Liberation Serif",serif}
+.vu{scroll-margin-top:70px}
+.pdf-khung{width:100%;height:640px;border:1px solid var(--ke);border-radius:6px;background:#f3f1ee}
+.hang-nut{display:flex;flex-wrap:wrap;gap:8px;margin:.4em 0 .8em}
+.tabs{position:sticky;top:51px;z-index:19;background:#fff;display:flex;flex-wrap:wrap;gap:4px;border-bottom:2px solid var(--nau);padding:6px 0}
+.tabs button{border:1px solid var(--ke);background:#fff;border-radius:6px 6px 0 0;padding:.35em .8em;cursor:pointer;min-height:38px}
+.tabs button[aria-selected=true]{background:var(--nau);color:#fff;border-color:var(--nau)}
+.th>summary{padding:.6em .9em}
+.th .hoi-th{font-weight:bold}
+
+html{font-size:18px;line-height:1.6}
+body{padding-top:64px;padding-bottom:76px}
+.khung{padding:0 12px 24px;max-width:640px}
+h1{font-size:1.35rem}h2{font-size:1.18rem}h3{font-size:1.06rem}
+.nut{min-height:44px;min-width:44px;padding:.35em .9em}
+.doc{width:44px;height:44px;min-width:44px;font-size:18px}
+.tts{position:fixed;top:0;left:0;right:0;padding:8px 10px;gap:6px;flex-wrap:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.tts button{min-height:44px;min-width:48px;font-size:1.05rem;padding:0 .5em}
+.tts .tts-toc{flex:1;min-width:0}
+.tts input[type=range]{width:100%;min-width:60px;height:44px}
+.tts .tts-tt{display:none}
+.duoi{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:2px solid var(--nau);display:flex;box-shadow:0 -1px 4px rgba(0,0,0,.1)}
+.duoi a,.duoi button{flex:1;min-height:56px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:.8rem;line-height:1.15;color:var(--nau);text-decoration:none;border:0;border-right:1px solid var(--ke);background:#fff;padding:2px 3px;cursor:pointer}
+.duoi a:last-child,.duoi button:last-child{border-right:0}
+.ve-dau{display:none}
+.bo-loc{flex-direction:column;align-items:stretch}.bo-loc label{flex:0 0 auto;min-width:0}.bo-loc input,.bo-loc select{width:100%}
+main{overflow-wrap:break-word}.tts .tts-toc span{font-size:.8rem;white-space:nowrap}.bo-loc .loc-tim-o{flex:0 0 auto}
+.bo-loc input,.bo-loc select{min-height:48px}
+dl.tt-buoc{display:block}dl.tt-buoc dt{margin-top:.3em}
+table{font-size:.95rem}
+table.the-bang thead{display:none}
+table.the-bang,table.the-bang tbody,table.the-bang tr,table.the-bang td{display:block;width:100% !important}
+table.the-bang tr{border:1px solid #b9b0a7;border-radius:8px;margin:0 0 .6em;padding:.3em .1em;background:#fff}
+table.the-bang td{border:0;border-bottom:1px dotted #d3cbc3;padding:4px 8px}
+table.the-bang td:last-child{border-bottom:0}
+table.the-bang td[data-nhan]::before{content:attr(data-nhan);display:block;font-size:.78rem;font-weight:bold;color:var(--nau);text-transform:uppercase;letter-spacing:.03em}
+table.the-bang colgroup{display:none}
+.luong{list-style:none;padding:0;margin:.4em 0 1em}
+.luong li{margin:0}
+.luong .o{display:block;width:100%;text-align:left;border:2px solid var(--nau);border-radius:10px;background:#fff;padding:.6em .8em;min-height:48px;cursor:pointer;font:inherit;color:inherit}
+.luong .o b{color:var(--nau)}
+.luong .o small{display:block;color:var(--xam);font-size:.85rem}
+.luong .o.qd{border-style:dashed;background:var(--nau-nhat)}
+.luong .o.xl{border:1px dashed #777;background:#f3f1ee;margin-left:1.2em;width:calc(100% - 1.2em)}
+.luong .mui{text-align:center;color:var(--xam);font-size:.85rem;padding:.15em 0}
+.luong .nhanh{font-size:.88rem;margin:.25em 0 .4em 1.2em;color:#4a3b33}
+.pdf-khung{display:none}
+.tabs{display:none}
+</style>
+</head>
+<body>
+<div id="tts" class="tts khong-doc" role="region" aria-label="Đọc to">
+<button type="button" data-tts="choi" aria-label="Đọc từ chỗ đang xem hoặc đọc tiếp">▶</button>
+<button type="button" data-tts="tam" aria-label="Tạm dừng">⏸</button>
+<button type="button" data-tts="dung" aria-label="Dừng">⏹</button>
+<label class="tts-toc"><span>Tốc độ</span> <input id="tts-toc" type="range" min="0.8" max="1.5" step="0.1" value="1" aria-label="Tốc độ đọc"> <output id="tts-toc-so">1,0</output></label>
+<span class="tts-tt" aria-live="polite"></span>
+</div>
+<div class="khung">
+<header class="dau"><p class="ten-sach">Sổ tay công tác đấu thầu mua sắm quốc tế · Hãng Luật Capital · v1.0</p><h1 id="dau-trang">Chương 17. Gói mua sắm hàng hóa, thiết bị nhập khẩu (gói TB-01)</h1></header>
+<p id="tts-canh" class="tts-canh khong-doc" hidden>Máy này chưa có giọng đọc tiếng Việt nên nút đọc to chưa dùng được. Hãy mở trang bằng Chrome hoặc Edge. Trên Windows: Cài đặt › Thời gian và ngôn ngữ › Giọng nói › Thêm giọng › Tiếng Việt. Trên Android: Cài đặt › Hệ thống › Ngôn ngữ › Đầu ra chuyển văn bản thành giọng nói › Công cụ của Google › cài dữ liệu giọng nói tiếng Việt. Trên iPhone, iPad: Cài đặt › Trợ năng › Nội dung được đọc › Giọng nói › Tiếng Việt.</p>
+<main>
+<details class="muc-luc khong-doc" id="muc-luc"><summary>Mục lục chương</summary><ul><li><a href="#s17-1">17.1. Đặc thù gói thiết bị: nhiều nhà sản xuất, xuất xứ, giao hàng nhiều đợt</a></li><li><a href="#s17-2">17.2. Chọn Incoterms và đồng bộ với gói lắp đặt (khoảng hở rủi ro giữa CIP và điều khoản chăm sóc công trình của FIDIC)</a></li><li><a href="#s17-3">17.3. Kiểm tra tại xưởng (FAT), giám định, C/O, CQ</a></li><li><a href="#s17-4">17.4. Vận chuyển hàng siêu trường, siêu trọng; bảo hiểm hàng hóa</a></li><li><a href="#s17-5">17.5. Thông quan, thuế nhập khẩu; thiết bị đã qua sử dụng – VV-15</a></li><li><a href="#s17-6">17.6. Lắp đặt, chạy thử, nghiệm thu thông số (BM-39); bảo hành, phụ tùng</a></li><li><a href="#s17-7">17.7. Gói TB-01 trên một trang: lịch, bảo lãnh, L/C, mốc thanh toán</a></li><li><a href="#c17-m64">Không được nhầm</a></li><li><a href="#c17-m65">Việc phải làm ngay</a></li><li><a href="#c17-m66">Checklist chương</a></li><li><a href="#c17-m67">Dành cho lãnh đạo</a></li><li><a href="#c17-m68">Tóm tắt 10 dòng</a></li><li><a href="#c17-m69">Tự kiểm tra</a></li></ul></details>
+<div class="hop mochuong">
+<div class="hop-nhan">
+Khối mở chương
+</div>
+<p><strong>Mục tiêu:</strong> làm đúng việc riêng của gói thiết bị nhập khẩu (danh mục, lịch giao, FAT, thông quan, nghiệm thu thông số, bảo hành, L/C).<br/>
+<strong>Ai dùng:</strong> Phòng Mua sắm, Ban Quản lý dự án Nhà máy Alpha (Ban QLDA), Phòng Kỹ thuật – Công nghệ, Phòng Tài chính – Kế toán, Ban Pháp chế. Phê duyệt: Tổng giám đốc (TGĐ), Hội đồng thành viên (HĐTV).<br/>
+<strong>Dùng khi nào:</strong> Khâu 1 – Kế hoạch; Khâu 3 – Lập hồ sơ mời thầu (HSMT). Khâu 8 – Hoàn thiện, ký hợp đồng; Khâu 9 – Quản lý hợp đồng; Khâu 10 – Nghiệm thu, quyết toán, thanh lý.<br/>
+<strong>Đầu ra cần đạt:</strong> HSMT, hợp đồng có danh mục thiết bị, lịch giao, ma trận rủi ro; chứng từ khớp L/C; <a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a>; trang tóm tắt gói.<br/>
+<strong>Biểu mẫu liên quan:</strong> <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a>, <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>, <a class="bm" href="https://drive.google.com/file/d/1nJVhWWquClHWVugFlxgdGs453cRZVsCY/view" target="_blank">BM-06</a>, <a class="bm" href="https://drive.google.com/file/d/1MkoR4y2kjbX39CfobgxAwIqyXk9DHpQV/view" target="_blank">BM-09</a>, <a class="bm" href="https://drive.google.com/file/d/16q4KYspqljM2Xe9QJLu1LqB2NbuvKcTO/view" target="_blank">BM-10</a>, <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a>, <a class="bm" href="https://drive.google.com/file/d/16Exk0mvaXRvi_L_BuX0YkLr--SDb-JgD/view" target="_blank">BM-27</a>, <a class="bm" href="https://drive.google.com/file/d/1GvWwtdhTdCaafpKp69RTKPGe8lsuPuoJ/view" target="_blank">BM-28</a>, <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>, <a class="bm" href="https://drive.google.com/file/d/13__61DDaKEo5wIqpaDpPfcNK-EaW0ZiO/view" target="_blank">BM-36</a>, <a class="bm" href="https://drive.google.com/file/d/1fFyeAQcgyZ4vOfwlGRRtO2yGkIndjDBW/view" target="_blank">BM-37</a>, <a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a>, <a class="bm" href="https://drive.google.com/file/d/1qP53L4l3c5ECZipKvLXXeLC9SvwPRKRy/view" target="_blank">BM-40</a>, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>.<br/>
+<strong>Khung pháp lý tại thời điểm ví dụ:</strong> Đang có hiệu lực: Quy chế TCT Alpha sửa đổi (giả định); Bộ luật Dân sự; Luật Thương mại; Luật số 11/2026/QH16 (Hải quan, từ 01/3/2027). · Chỉ tham chiếu: Luật Đấu thầu (đến hết 28/02/2027), NĐ 214; Incoterms® 2020, UCP 600. · Dự kiến thay đổi (chưa có toàn văn; theo thông tin đang được công bố): Luật Đấu thầu (sửa đổi), Bộ luật Hình sự (sửa đổi) từ 01/3/2027. Luật Thương mại sửa đổi: hiệu lực chung 01/7/2027, bãi bỏ Chương VII từ 01/01/2028. Xem 2.10.</p>
+</div>
+<p><strong>Văn bản và tên gọi.</strong> Ví dụ xuyên suốt là Tổng công ty Công nghiệp Alpha – Công ty trách nhiệm hữu hạn một thành viên (TCT Alpha). Dự án Nhà máy Alpha không dùng vốn ngân sách nhà nước (NSNN). Gói của TCT Alpha theo Quy chế lựa chọn nhà thầu của TCT Alpha (quy định nội bộ giả định, không phải quy định pháp luật).</p>
+<p>Văn bản tham chiếu:</p>
+<ul>
+<li>Luật Đấu thầu số 22/2023/QH15 (Văn bản hợp nhất số 74/VBHN-VPQH ngày 25/3/2026), sau đây gọi là Luật Đấu thầu.</li>
+<li>Nghị định 214/2025/NĐ-CP (được sửa đổi, bổ sung bởi NĐ 165/2026, NĐ 170/2026 và NĐ 349/2026; VBHN 36/2026/VBHN-NĐ-BTC), sau đây gọi là NĐ 214. Các Điều 6, 7, 118, 120 NĐ 214 dẫn trong chương được trích theo bản ký số ngày 04/8/2025. Ban Pháp chế soát Văn bản hợp nhất số 36/2026/VBHN-NĐ-BTC trước khi dùng nguyên văn.</li>
+<li>Bộ luật Dân sự số 91/2015/QH13 (BLDS); Luật Thương mại số 36/2005/QH11 (LTM); Luật Xây dựng số 135/2025/QH15 (Luật Xây dựng 2025); Luật An toàn, vệ sinh lao động số 84/2015/QH13.</li>
+<li>Văn bản chuyên ngành: Nghị định 207/2026/NĐ-CP (phần lắp đặt, thuộc hợp đồng XL-02); Nghị định 293/2026/NĐ-CP; Thông tư 16/2026/TT-BNV; Thông tư 56/2026/TT-BKHCN; Nghị định 384/2026/NĐ-CP.</li>
+</ul>
+<p>Viết tắt: hồ sơ dự thầu (HSDT), kế hoạch lựa chọn nhà thầu (KHLCNT), thuế giá trị gia tăng (thuế GTGT). Thuật ngữ Anh – Việt: bảng dưới và PL4.</p>
+<p><strong>Khung áp dụng.</strong> <strong class="nhan nhan-bb">Quy định bắt buộc</strong> (đến hết 28/02/2027). TCT Alpha là doanh nghiệp nhà nước, dùng vốn không thuộc NSNN. Vì vậy TCT tự quyết việc lựa chọn nhà thầu theo điểm d khoản 7 Điều 3 Luật Đấu thầu (xem 2.2.1). Từ 01/3/2027, theo thông tin đang được công bố, cơ chế tự quyết được giữ; chưa thể kết luận cho đến khi có toàn văn chính thức. KHLCNT (HĐTV duyệt 02/02/2027) và khảo sát nhà thầu trong nước (đăng 22/02/2027) làm theo Quy chế TCT Alpha trước sửa đổi (giả định). Từ khâu HSMT (phát hành 22/3/2027), căn cứ trực tiếp là Quy chế TCT Alpha sửa đổi (giả định) theo Điều 39 và hợp đồng TB-01 (xem 2.10.7, Vấn đề 1 và 9).</p>
+<p><strong>Cách đọc phần Căn cứ.</strong> Cột trái là điều khoản đã kiểm chứng, bắt buộc với gói phải theo Luật Đấu thầu (xem 2.3). Với TCT Alpha, đó là chuẩn tham chiếu: Phụ lục 1 của Quy chế (giả định) không chọn áp dụng điều nào về đấu thầu quốc tế, ưu đãi, hợp đồng (xem 2.2.3). Cột phải không dùng để kết luận. Văn bản dân sự, thương mại, an toàn lao động, chất lượng, hải quan, thuế, xây dựng áp dụng trực tiếp theo phạm vi của chính chúng. Ban Pháp chế xác định văn bản cho từng thiết bị.</p>
+<div class="hop canhbao">
+<div class="hop-nhan">
+Cảnh báo
+</div>
+<p><strong>Cảnh báo: NĐ 214 từ 01/3/2027</strong></p>
+<p>Từ 01/3/2027, tình trạng của NĐ 214 chưa xác định; phương án an toàn tạm thời, câu hỏi xin ý kiến Bộ Tài chính: xem 2.10.7, Vấn đề 2. Con số Quy chế (giả định) tự ghi vẫn dùng được.</p>
+</div>
+<p><strong>Gói TB-01 trong một đoạn.</strong> Gói cung cấp thiết bị dây chuyền sản xuất chính của Nhà máy Alpha, giá gói thầu 2.650 tỷ đồng. Đấu thầu rộng rãi quốc tế, một giai đoạn một túi hồ sơ, hợp đồng trọn gói theo mẫu hợp đồng cung cấp thiết bị của TCT Alpha (không dùng FIDIC). Điều kiện giao hàng: DAP công trường (Incoterms® 2020), có điều kiện riêng giao người bán dỡ hàng; TCT Alpha đứng tên nhập khẩu. Lắp đặt cơ khí thuộc XL-02 (xem 1.3.2). Liên danh Beta – Gamma trúng thầu (xem Chương 13). Hợp đồng ký ngày 06/9/2027, có hiệu lực ngày 15/9/2027.</p>
+<p>Hai nguyên tắc của chương: <strong>tiền đi theo chứng từ, chứng từ đi theo hàng</strong>; <strong>chỗ nối giữa các gói</strong> (XL-02 lắp thiết bị, EPC-03 cấp hơi) là nơi hay phát sinh tranh chấp nhất.</p>
+<div class="hop thuatngu">
+<div class="hop-nhan">
+Thuật ngữ
+</div>
+<p><strong>Tiếng Anh nghiệp vụ</strong></p>
+<div class="cuon"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>English</th>
+<th>Tiếng Việt dùng trong sách</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Factory Acceptance Test (FAT)</td>
+<td>Thử nghiệm tại xưởng</td>
+</tr>
+<tr class="even">
+<td>Inspection and Test Plan (ITP)</td>
+<td>Kế hoạch kiểm tra và thử nghiệm</td>
+</tr>
+<tr class="odd">
+<td>Pre-shipment Inspection</td>
+<td>Giám định trước khi giao hàng</td>
+</tr>
+<tr class="even">
+<td>Certificate of Origin (C/O); Certificate of Quality (CQ)</td>
+<td>Giấy chứng nhận xuất xứ; giấy chứng nhận chất lượng</td>
+</tr>
+<tr class="odd">
+<td>Delivered at Place (DAP); Delivered at Place Unloaded (DPU)</td>
+<td>Giao tại nơi đến; giao tại nơi đến đã dỡ hàng</td>
+</tr>
+<tr class="even">
+<td>Out-of-gauge / Heavy-lift Cargo</td>
+<td>Hàng siêu trường, siêu trọng</td>
+</tr>
+<tr class="odd">
+<td>Bill of Lading (B/L)</td>
+<td>Vận đơn</td>
+</tr>
+<tr class="even">
+<td>Letter of Credit (L/C)</td>
+<td>Thư tín dụng</td>
+</tr>
+<tr class="odd">
+<td>Performance Guarantees</td>
+<td>Thông số bảo đảm</td>
+</tr>
+<tr class="even">
+<td>Claim</td>
+<td>Khiếu nại</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<h2 id="s17-1">17.1. Đặc thù gói thiết bị: nhiều nhà sản xuất, xuất xứ, giao hàng nhiều đợt<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<h4 id="c17-m1">Việc cần làm<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Gói thiết bị có <strong>hàng nghìn kiện hàng</strong> từ nhiều nước, về theo nhiều chuyến. Đưa ba đặc điểm dưới vào HSMT và hợp đồng bằng ba công cụ: <strong>danh mục thiết bị</strong>, <strong>danh sách nhà cung cấp phụ</strong>, <strong>lịch giao hàng theo đợt</strong>. Phần lập HSMT chung: Chương 6, 7.</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Đặc điểm</th>
+<th>Nghĩa là gì với bạn</th>
+<th>Sai thì mất gì</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nhiều nhà sản xuất</td>
+<td>Nhà thầu chính thường chỉ chế tạo thiết bị lõi; động cơ, hộp số, hệ điều khiển, cầu trục do nhà cung cấp phụ làm</td>
+<td>Nhà thầu đổi nhà cung cấp phụ sang hàng rẻ hơn mà bạn không biết</td>
+</tr>
+<tr class="even">
+<td>Xuất xứ theo từng thiết bị</td>
+<td>Một dây chuyền có năm, sáu xuất xứ, ảnh hưởng yêu cầu kỹ thuật, ưu đãi, hải quan, lệnh trừng phạt</td>
+<td>Hàng về khác xuất xứ đã chào; nhà cung cấp phụ bị trừng phạt giữa chừng</td>
+</tr>
+<tr class="odd">
+<td>Giao nhiều đợt</td>
+<td>Mỗi đợt có FAT, bộ chứng từ, chuyến tàu, thông quan, giao nhận, thanh toán riêng</td>
+<td>Về sớm thì nằm kho, TCT chịu rủi ro; về muộn thì nhà thầu lắp đặt đòi bồi thường</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="c17-m2">Căn cứ<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p><strong class="nhan nhan-bb">Quy định bắt buộc</strong> với gói theo Luật Đấu thầu; với TCT Alpha là chuẩn tham chiếu.</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Nội dung</th>
+<th>Đến hết 28/02/2027 (đã kiểm chứng)</th>
+<th>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Đấu thầu quốc tế với gói hàng hóa</td>
+<td>Điểm d khoản 1 Điều 11 Luật Đấu thầu: xem đoạn dưới bảng</td>
+<td>Theo thông tin đang được công bố, luật mới vẫn có trường hợp hàng hóa trong nước không sản xuất được. Chưa thể kết luận cho đến khi có toàn văn chính thức.</td>
+</tr>
+<tr class="even">
+<td>Ưu đãi hàng hóa xuất xứ Việt Nam</td>
+<td>Khoản 3 Điều 7, điểm b khoản 5 Điều 6 NĐ 214: xem đoạn dưới bảng</td>
+<td>Theo thông tin đang được công bố, mức ưu đãi do Chính phủ quy định. Chưa thể kết luận cho đến khi có toàn văn chính thức.</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Điểm d khoản 1 Điều 11 Luật Đấu thầu: “Gói thầu mua sắm hàng hóa mà hàng hóa đó trong nước không sản xuất được” hoặc sản xuất được nhưng không đáp ứng một trong các yêu cầu về kỹ thuật, chất lượng, giá. Hàng hóa thông dụng đã được nhập khẩu và chào bán tại Việt Nam thì không tổ chức đấu thầu quốc tế.</li>
+<li>Khoản 3 Điều 7 NĐ 214: “Đối với gói thầu mua sắm hàng hóa, việc áp dụng ưu đãi đối với hàng hóa có xuất xứ Việt Nam thực hiện theo quy định tại Điều 6 của Nghị định này, việc áp dụng ưu đãi đối với sản phẩm quy định tại điểm i khoản 1 Điều 10 của Luật Đấu thầu thực hiện theo quy định tại khoản 3 Điều 6 của Nghị định này.” Điểm b khoản 5 Điều 6: “D ≥ 30% thì hàng hóa đó được hưởng ưu đãi theo quy định tại Điều này …”.</li>
+</ul>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong></p>
+<ul>
+<li>Điều 18 Quy chế TCT Alpha (giả định) dùng bốn trường hợp ở khoản 1 Điều 11 Luật Đấu thầu làm tiêu chí tham chiếu cho đấu thầu quốc tế. Ban Pháp chế cho ý kiến.</li>
+<li>Điều 20 Quy chế (giả định) quy định ưu đãi hàng hóa xuất xứ Việt Nam, mức ưu đãi ghi ngay trong Quy chế. Đây là lựa chọn của Quy chế, không phải chính sách bắt buộc cho mọi TCT. Ở TB-01, không HSDT nào được ưu đãi (xem Chương 12).</li>
+<li>Điều 23 Quy chế (giả định) yêu cầu HSMT gói thiết bị có danh mục thiết bị, danh sách nhà cung cấp phụ cho thiết bị chính, lịch giao theo đợt. Đổi nhà sản xuất ngoài danh sách phải được TCT chấp thuận bằng văn bản.</li>
+</ul>
+<p>Văn bản ngoài Luật Đấu thầu:</p>
+<ul>
+<li><strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Khoản 1 Điều 683 BLDS: “Các bên trong quan hệ hợp đồng được thỏa thuận lựa chọn pháp luật áp dụng đối với hợp đồng …”. Hợp đồng TB-01 chọn pháp luật Việt Nam (xem 14.5).</li>
+<li>Theo Trung tâm WTO và Hội nhập – VCCI (tham khảo), Việt Nam là thành viên Công ước Liên hợp quốc về hợp đồng mua bán hàng hóa quốc tế (CISG) từ 01/01/2017. CISG có thể áp dụng như luật nếu đủ điều kiện và không bị loại trừ. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Ban Pháp chế nên kiểm tra CISG có áp dụng cho TB-01 không, có loại trừ không. Kết luận ghi trong Điều kiện cụ thể của hợp đồng (Particular Conditions), xem 14.4.</li>
+<li><strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Nghị định 384/2026/NĐ-CP ngày 09/10/2026 quy định xác định xuất xứ Việt Nam đối với hàng hóa sản xuất và lưu thông trong nước, có hiệu lực từ 01/01/2027. Soát toàn văn trước khi dẫn điều khoản (xem 7.3).</li>
+</ul>
+<h4 id="c17-m3">Người chịu trách nhiệm<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Người làm</th>
+<th>Người kiểm tra</th>
+<th>Người phê duyệt</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Danh mục thiết bị; lịch giao khớp XL-02, EPC-03</td>
+<td>Phòng Kỹ thuật – Công nghệ; Ban QLDA</td>
+<td>Phòng Mua sắm</td>
+<td>TGĐ (cùng HSMT)</td>
+</tr>
+<tr class="even">
+<td>Biểu mẫu kê nhà cung cấp phụ, xuất xứ</td>
+<td>Phòng Mua sắm</td>
+<td>Phòng Kỹ thuật – Công nghệ</td>
+<td>TGĐ (cùng HSMT)</td>
+</tr>
+<tr class="odd">
+<td>Ý kiến về CISG, lệnh trừng phạt</td>
+<td>Ban Pháp chế</td>
+<td>–</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="c17-m4">Trình tự<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Năm bước dưới là cách làm khuyến nghị, trừ chỗ ghi Quy chế (giả định).</p>
+<p><strong>Bước 1. Lập danh mục thiết bị.</strong> Chia dây chuyền thành cụm, mỗi cụm liệt kê thiết bị chính. Mỗi dòng có mã, tên, số lượng, thông số chính (xem 7.1), có FAT hay không. Danh mục là <em>xương sống</em>: đợt giao, chứng từ, nghiệm thu, phụ tùng đều theo mã của danh mục.</p>
+<p><strong>Bước 2. Yêu cầu danh sách nhà cung cấp phụ cho thiết bị chính.</strong> Biểu mẫu dự thầu có bảng: thiết bị, nhà sản xuất, nước sản xuất, nhà máy sản xuất. Mỗi thiết bị chính cho kê <strong>tối đa hai</strong> nhà sản xuất. Đổi nhà sản xuất ngoài danh sách phải được TCT chấp thuận bằng văn bản (Điều 23 Quy chế TCT Alpha (giả định); <a class="bm" href="https://drive.google.com/file/d/1fFyeAQcgyZ4vOfwlGRRtO2yGkIndjDBW/view" target="_blank">BM-37</a>, xem 15.4).</p>
+<p><strong>Bước 3. Xử lý xuất xứ trong HSMT.</strong> Chỉ yêu cầu xuất xứ theo nhóm nước khi có lý do kỹ thuật ghi trong tờ trình (TH-16, xem 7.3). Biểu mẫu kê khai nên yêu cầu mỗi thiết bị chỉ có <strong>một</strong> xuất xứ. Nhà thầu kê nhiều xuất xứ cho một mặt hàng thì tổ chuyên gia làm rõ (TH-35, xem 11.4).</p>
+<p><strong>Bước 4. Lập lịch giao hàng tính ngược từ công trường.</strong> Hỏi Ban QLDA ba ngày. Một: ngày nhà thầu XL-02 (Liên danh Mu – Nu) cần bu lông neo để đổ móng. Hai: ngày nhà xưởng nhận được thiết bị. Ba: ngày có điện, hơi cho chạy thử. Mỗi đợt có <em>ngày sớm nhất</em>, <em>ngày muộn nhất</em>; giao trước ngày sớm nhất phải được TCT chấp thuận (Điều 23 Quy chế (giả định)). Mỗi đợt gắn với FAT, chứng từ (17.3), vận chuyển (17.4), giao nhận (17.2), thanh toán (17.7).</p>
+<p>Hàng về trước móng thì nằm kho nhiều tháng. Hợp đồng nên có yêu cầu bảo quản dài hạn, quyền của TCT dời ngày giao trong một khung, kèm đơn giá lưu kho (xem 4.5).</p>
+<p><strong>Bước 5. Xin ý kiến Ban Pháp chế về CISG và lệnh trừng phạt.</strong> Rà cả nhà thầu và nhà cung cấp phụ của thiết bị chính (xem 3.8, 14.4). Lệnh trừng phạt nước ngoài không phải pháp luật Việt Nam; nó tác động qua hợp đồng, ngân hàng, nhà cung cấp. Ngày 26/01/2018, Bộ Tài chính Hoa Kỳ đưa Power Machines, nhà thầu Long Phú 1, vào danh sách trừng phạt. Theo VnExpress International (tháng 9/2019), khoảng 20.000 tấn thiết bị nằm trong kho (VV-17, xem 16.5).</p>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Gói TB-01: danh mục thiết bị và lịch giao bốn đợt</strong></p>
+<p>Chuỗi cung ứng của Liên danh Beta – Gamma (rút gọn).</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Cụm</th>
+<th>Thiết bị chính</th>
+<th>Nhà sản xuất (theo HSDT)</th>
+<th>Xuất xứ</th>
+<th>FAT</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>Thiết bị lõi dây chuyền</td>
+<td>Beta</td>
+<td>Châu Âu</td>
+<td>Có</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>Hệ truyền động, hộp số</td>
+<td>Nhà cung cấp phụ của Beta</td>
+<td>Nhật Bản</td>
+<td>Có</td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td>Hệ thống điều khiển tự động, giám sát</td>
+<td>Nhà cung cấp phụ của Beta</td>
+<td>Châu Âu</td>
+<td>Có</td>
+</tr>
+<tr class="even">
+<td>D</td>
+<td>Cầu trục nhà xưởng</td>
+<td>Nhà cung cấp phụ của Beta</td>
+<td>Hàn Quốc</td>
+<td>Có</td>
+</tr>
+<tr class="odd">
+<td>E</td>
+<td>Kết cấu thép đỡ, bồn bể</td>
+<td>Công ty CP Gamma</td>
+<td>Việt Nam</td>
+<td>Kiểm tra tại xưởng Gamma</td>
+</tr>
+</tbody>
+</table></div>
+<p>Lịch giao hàng (ngày muộn nhất, tính từ ngày hợp đồng có hiệu lực 15/9/2027).</p>
+<div class="cuon"><table class="the-bang" style="width:100%;">
+<colgroup>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Đợt</th>
+<th>Nội dung</th>
+<th>Tháng thứ</th>
+<th>Ngày muộn nhất</th>
+<th>Phần EUR (triệu)</th>
+<th>Phần VND (tỷ đồng)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Bu lông neo, khung đế, kết cấu thép (cụm E)</td>
+<td>9</td>
+<td>15/6/2028</td>
+<td>2,0</td>
+<td>180</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Cụm A, B</td>
+<td>13</td>
+<td>15/10/2028</td>
+<td>26,0</td>
+<td>120</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Cụm C, D</td>
+<td>16</td>
+<td>15/01/2029</td>
+<td>22,0</td>
+<td>140</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Thiết bị thí nghiệm, phụ tùng hai năm, tài liệu</td>
+<td>18</td>
+<td>15/3/2029</td>
+<td>8,0</td>
+<td>80</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>Cộng</strong></td>
+<td></td>
+<td></td>
+<td><strong>58,0</strong></td>
+<td><strong>520</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Đợt 4 rơi đúng mốc 18 tháng của thẻ gói thầu. Số liệu tải trọng, bu lông neo đến tư vấn thiết kế XL-02 (Liên danh tư vấn Vega – Lyra) <strong>trước ngày 14/11/2027</strong>, tức 60 ngày kể từ ngày hợp đồng có hiệu lực. TCT dùng số liệu này để sửa đổi HSMT XL-02 trước khi đóng thầu (xem 4.2). Ngày 03/7/2028, bản vẽ móng thiết bị chính thức giao cho nhà thầu XL-02 (xem 18.4).</p>
+</div>
+<div class="hop tinhhuong">
+<div class="hop-nhan">
+Tình huống
+</div>
+<p><strong>Tình huống. Nhà thầu muốn đưa cụm C đi chung tàu với đợt 2 để về sớm, đỡ cước</strong></p>
+<p><strong>Câu hỏi.</strong> Tháng 4/2028, Beta – Gamma đề nghị đưa cụm C (đợt 3, xuất xứ châu Âu) đi cùng chuyến tàu với cụm A (đợt 2), giao trước ngày 15/10/2028. Nhà thầu muốn được thanh toán chứng từ của cụm C ngay khi tàu chạy. Có nên đồng ý?</p>
+<p><strong>Phân tích.</strong></p>
+<ul>
+<li>Với DAP, rủi ro ở người bán đến khi hàng đến công trường, dỡ xong theo điều kiện riêng (17.2). Cụm C về sớm ba tháng thì TCT gánh rủi ro, chi phí lưu kho, bảo hiểm thêm ba tháng.</li>
+<li>Trả sớm 40% giá trị cụm C (50% theo chứng từ trừ 10% thu hồi tạm ứng, 17.7) là trả trước khi cần; bảo đảm thực hiện chỉ 10%.</li>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 23 Quy chế TCT Alpha (giả định) yêu cầu hợp đồng ghi: giao trước ngày sớm nhất phải được TCT chấp thuận. Nhà thầu không tự quyết.</li>
+</ul>
+<p><strong>Cách xử lý từng bước.</strong></p>
+<ol type="1">
+<li>Ban QLDA hỏi nhà thầu XL-02 bằng văn bản ngày kho khô sẵn sàng (cụm C là thiết bị điện tử). Phòng Tài chính – Kế toán tính chi phí lưu kho, bảo hiểm, chi phí vốn.</li>
+<li>Phòng Mua sắm đề xuất chỉ đồng ý nếu nhà thầu chịu chi phí đó đến ngày sớm nhất của đợt 3; thanh toán cụm C giữ theo đợt 3.</li>
+<li>Ban Pháp chế soạn văn bản thay đổi tiến độ (<a class="bm" href="https://drive.google.com/file/d/1fFyeAQcgyZ4vOfwlGRRtO2yGkIndjDBW/view" target="_blank">BM-37</a>). TGĐ quyết định (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>).</li>
+</ol>
+<p><strong>Căn cứ.</strong> <strong class="nhan nhan-tl">Thông lệ quốc tế.</strong> Điều kiện DAP (Incoterms® 2020) của hợp đồng TB-01. <strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 23, Điều 34 Quy chế TCT Alpha (giả định); điều khoản thay đổi tiến độ của hợp đồng (xem 15.4).</p>
+</div>
+<div class="hop saisot">
+<div class="hop-nhan">
+Sai sót thường gặp
+</div>
+<p><strong>Sai sót thường gặp</strong></p>
+<ul>
+<li><strong>HSMT chỉ ghi <em>một dây chuyền hoàn chỉnh</em>.</strong> Không có danh mục thì không kiểm được đợt giao, chứng từ, phụ tùng. Cách phòng: danh mục có mã, dùng từ HSMT đến nghiệm thu.</li>
+<li><strong>Lịch giao chỉ có một dòng <em>trong 18 tháng</em>.</strong> Nhà thầu giao dồn cuối kỳ hoặc giao sớm tùy ý. Cách phòng: lịch theo đợt, có ngày sớm nhất, ngày muộn nhất.</li>
+<li><strong>Chỉ rà lệnh trừng phạt với nhà thầu chính.</strong> Cách phòng: rà cả nhà cung cấp phụ của thiết bị chính, mỗi năm một lần.</li>
+</ul>
+</div>
+<h4 id="c17-m5">Hồ sơ<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Danh mục thiết bị; bảng kê nhà cung cấp phụ, xuất xứ (phụ lục hợp đồng); lịch giao theo đợt; ý kiến của Ban Pháp chế; <a class="bm" href="https://drive.google.com/file/d/1WePvqj6aw5CKVW4uhzkU_57E30XFONey/view" target="_blank">BM-04</a> (4.2), <a class="bm" href="https://drive.google.com/file/d/16q4KYspqljM2Xe9QJLu1LqB2NbuvKcTO/view" target="_blank">BM-10</a> (6.11), <a class="bm" href="https://drive.google.com/file/d/1fFyeAQcgyZ4vOfwlGRRtO2yGkIndjDBW/view" target="_blank">BM-37</a> (15.4). Mẫu ở PL1.</p>
+<h4 id="c17-m6">Thời hạn<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Pháp luật không quy định riêng. Mốc của TB-01:</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mốc</th>
+<th>Thời hạn</th>
+<th>Nguồn</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chốt danh mục thiết bị, lịch giao</td>
+<td>Trước khi trình HSMT (phát hành 22/3/2027)</td>
+<td>Kế hoạch TB-01 (giả định)</td>
+</tr>
+<tr class="even">
+<td>Số liệu tải trọng, bu lông neo cho tư vấn thiết kế XL-02</td>
+<td>60 ngày kể từ ngày hợp đồng có hiệu lực: trước 14/11/2027</td>
+<td>Hợp đồng TB-01 (giả định); xem 4.2</td>
+</tr>
+<tr class="odd">
+<td>Giao đợt cuối</td>
+<td>Trước 15/3/2029</td>
+<td>Hợp đồng TB-01 (giả định)</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="c17-m7">Điểm kiểm soát<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<ul>
+<li><strong>Phòng Mua sắm</strong> soát danh mục, bảng kê xuất xứ, lịch giao khớp nhau trước khi trình HSMT (<a class="bm" href="https://drive.google.com/file/d/16q4KYspqljM2Xe9QJLu1LqB2NbuvKcTO/view" target="_blank">BM-10</a>, dòng C1).</li>
+<li><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Đề nghị nhà thầu dùng mã của danh mục trên nhãn kiện, phiếu đóng gói, hóa đơn. Một kiện hỏng, bạn tra ngay được thiết bị nào, đợt nào.</li>
+</ul>
+<h4 id="c17-m8">Rủi ro<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<ul>
+<li><em>Cho TCT.</em> Hàng về không đồng bộ làm chậm XL-02, EPC-03, phát sinh khiếu nại (claim) chéo (xem 1.3.2, 15.7). Nhà cung cấp phụ bị trừng phạt làm đứt chuỗi cung ứng (VV-17).</li>
+<li><em>Cho cá nhân.</em> Chấp thuận đổi nhà cung cấp, xuất xứ không qua thủ tục là điểm thanh tra, kiểm toán thường kiểm tra kỹ. Tùy hành vi, có thể bị xem xét trách nhiệm kỷ luật, dân sự, theo Quy chế (giả định); xem Chương 22.</li>
+</ul>
+<h4 id="c17-m9">Đầu ra<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Danh mục thiết bị có mã; bảng kê xuất xứ trong phụ lục hợp đồng; lịch giao bốn đợt; ý kiến của Ban Pháp chế về CISG, lệnh trừng phạt.</p>
+<h2 id="s17-2">17.2. Chọn Incoterms và đồng bộ với gói lắp đặt (khoảng hở rủi ro giữa CIP và điều khoản chăm sóc công trình của FIDIC)<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<h4 id="c17-m10">Việc cần làm<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Incoterms® 2020 của Phòng Thương mại quốc tế (ICC) trả lời ba câu: giao hàng ở đâu, rủi ro chuyển lúc nào, ai trả chi phí nào (xem 5.4, 14.8). Việc riêng của mục này: <strong>nối điều kiện giao hàng TB-01 với hợp đồng XL-02</strong>, để không lúc nào thiết bị nằm ngoài trách nhiệm của mọi bên.</p>
+<p><strong class="nhan nhan-tl">Thông lệ quốc tế.</strong> Theo cách hiểu thông dụng, Incoterms không quyết việc chuyển quyền sở hữu, không quy định chế tài; hợp đồng phải tự quy định. Với CIP, rủi ro chuyển sang người mua khi hàng giao cho người chuyên chở đầu tiên ở nước xuất khẩu. Hợp đồng XL-02 (FIDIC Red 2017, tái bản có sửa đổi 2022) có điều khoản về trách nhiệm chăm sóc công trình của nhà thầu; nên đọc nguyên văn điều khoản đó. Từ lúc rủi ro chuyển sang TCT đến lúc nhà thầu XL-02 (Liên danh Mu – Nu) nhận thiết bị là một <strong>khoảng hở</strong>.</p>
+<p>TCT Alpha chọn <strong>DAP công trường Nhà máy Alpha</strong>, kèm điều kiện riêng của DAP: Beta – Gamma dỡ hàng tại vị trí chỉ định, chịu rủi ro đến khi dỡ xong (xem 5.4). Khoảng hở ngắn lại nhưng còn: từ lúc dỡ xong đến lúc nhà thầu XL-02 nhận thiết bị để lắp. Bạn lấp khoảng đó bằng hợp đồng.</p>
+<h4 id="c17-m11">Căn cứ<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Luật Đấu thầu không quy định điều kiện giao hàng. Thuế trong giá dự thầu và người nhập khẩu: xem 5.4 (TH-38), 14.9.</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 23 Quy chế TCT Alpha (giả định) quy định cho gói thiết bị:</p>
+<ul>
+<li>Điều kiện giao hàng mặc định cho thiết bị nặng là DAP công trường; dùng điều kiện khác phải có lý do trong tờ trình HSMT.</li>
+<li>HSMT gói thiết bị và HSMT gói lắp đặt có cùng một <strong>ma trận chuyển rủi ro</strong>. Ban QLDA rà ma trận trước khi phát hành HSMT gói lắp đặt (<a class="bm" href="https://drive.google.com/file/d/16q4KYspqljM2Xe9QJLu1LqB2NbuvKcTO/view" target="_blank">BM-10</a>, dòng C2).</li>
+<li>Hợp đồng ghi rõ thời điểm chuyển quyền sở hữu.</li>
+</ul>
+<p><strong class="nhan nhan-tl">Thông lệ quốc tế.</strong> Incoterms® 2020 là quy tắc các bên chọn đưa vào hợp đồng, không phải văn bản pháp luật. Với DAP, người bán giao hàng trên phương tiện vận tải tại nơi đến, sẵn sàng để dỡ; người mua dỡ hàng. Muốn người bán dỡ thì thỏa thuận riêng như TB-01, hoặc dùng DPU.</p>
+<p><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Với nhà thầu nước ngoài, không nên dùng DDP, vì người bán phải làm thủ tục nhập khẩu tại Việt Nam (xem 5.4).</p>
+<h4 id="c17-m12">Người chịu trách nhiệm<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Người làm</th>
+<th>Người kiểm tra</th>
+<th>Người phê duyệt</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Điều kiện giao hàng, người nhập khẩu</td>
+<td>Phòng Mua sắm</td>
+<td>Phòng Tài chính – Kế toán, Ban Pháp chế</td>
+<td>HĐTV (cùng KHLCNT)</td>
+</tr>
+<tr class="even">
+<td>Ma trận chuyển rủi ro; giao nhận kiện hàng</td>
+<td>Ban QLDA</td>
+<td>Phòng Mua sắm</td>
+<td>TGĐ (cùng HSMT)</td>
+</tr>
+<tr class="odd">
+<td>Nghĩa vụ nhận, trông giữ thiết bị trong HSMT XL-02</td>
+<td>Tổ soạn HSMT XL-02</td>
+<td>Ban QLDA</td>
+<td>TGĐ (cùng HSMT XL-02)</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="c17-m13">Trình tự<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p><strong>Bước 1. Chọn điều kiện giao hàng ở khâu KHLCNT.</strong> Dùng bảng so sánh ở 5.4. Chốt luôn người nhập khẩu, vì giá gói thầu và Bảng phạm vi thuế phụ thuộc vào đó. Ảnh hưởng của điểm giao hàng tới thuế nhà thầu nước ngoài: ngoài phạm vi đấu thầu, cần tư vấn thuế (xem 14.9).</p>
+<p><strong>Bước 2. Ghi đúng cách.</strong> Ví dụ: <em>DAP công trường Nhà máy Alpha, [địa chỉ], Việt Nam, Incoterms® 2020</em>. Kèm vị trí dỡ hàng chỉ định và điều kiện riêng của DAP về người dỡ hàng.</p>
+<p><strong>Bước 3. Chia vòng đời thiết bị thành các chặng.</strong> Lập ma trận chuyển rủi ro (ví dụ dưới). Mỗi chặng trả lời bốn câu: hàng ở đâu, ai chịu mất mát, ai mua bảo hiểm, chứng từ nào đánh dấu chuyển chặng.</p>
+<p><strong>Bước 4. Lấp các khoảng hở bằng điều khoản.</strong> <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong></p>
+<div class="cuon"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Khoảng hở</th>
+<th>Cách lấp</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Dỡ hàng (DAP mặc định người mua dỡ)</td>
+<td>Điều kiện riêng của DAP: người bán dỡ tại vị trí chỉ định, chịu rủi ro đến khi dỡ xong; hoặc dùng DPU</td>
+</tr>
+<tr class="even">
+<td>Lưu kho công trường, từ dỡ xong đến giao lắp</td>
+<td>Hợp đồng XL-02 giao trông giữ từ khi ký biên bản giao nhận kiện hàng; nếu không, TCT mua bảo hiểm tài sản</td>
+</tr>
+<tr class="odd">
+<td>Hư hỏng phát hiện khi mở kiện</td>
+<td>Kiểm tra bên ngoài, chụp ảnh trước và sau khi dỡ; mở kiện có mặt ba bên trong thời hạn ngắn ghi trong hợp đồng</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Bước 5. Chốt thời điểm chuyển quyền sở hữu.</strong> Ban Pháp chế quyết câu chữ (xem 14.8). Ví dụ: <em>quyền sở hữu mỗi lô chuyển cho Chủ đầu tư khi lô được thanh toán hoặc khi ký biên bản giao nhận kiện hàng của lô, tùy việc nào đến trước</em>.</p>
+<p><strong>Bước 6. Đưa ma trận vào cả hai HSMT.</strong> HSMT XL-02 phát hành ngày 18/10/2027, sau khi TB-01 đã ký. Vì vậy HSMT XL-02 đưa được đúng điều kiện DAP và lịch giao TB-01 vào nghĩa vụ nhận, trông giữ, lắp đặt của XL-02.</p>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Ma trận chuyển rủi ro TB-01 – XL-02 (rút gọn)</strong></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Chặng</th>
+<th>Hàng ở đâu</th>
+<th>Ai chịu mất mát, hư hỏng</th>
+<th>Bảo hiểm</th>
+<th>Chứng từ chuyển chặng</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1a</td>
+<td>Từ nhà máy đến cảng dỡ</td>
+<td>Beta – Gamma (DAP)</td>
+<td>Nhà thầu mua; TCT là người được bảo hiểm bổ sung (17.4)</td>
+<td>Vận đơn; thông báo hàng đến</td>
+</tr>
+<tr class="even">
+<td>1b</td>
+<td>Chờ thông quan tại cảng; TCT làm thủ tục</td>
+<td>Beta – Gamma; chi phí lưu bãi do bên gây chậm chịu</td>
+<td>Như 1a, kể cả lưu kho tạm</td>
+<td>Tờ khai đã thông quan</td>
+</tr>
+<tr class="odd">
+<td>1c</td>
+<td>Từ cảng đến vị trí dỡ chỉ định ở công trường</td>
+<td>Beta – Gamma</td>
+<td>Như 1a</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Dỡ hàng tại vị trí chỉ định</td>
+<td>Beta – Gamma (điều kiện riêng của DAP)</td>
+<td>Như 1a</td>
+<td>Biên bản giao nhận kiện hàng: kiểm đếm, kiểm tra bên ngoài, ảnh</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Trong kho công trường, chờ lắp</td>
+<td>TCT; nhà thầu XL-02 trông giữ</td>
+<td>Bảo hiểm của nhà thầu XL-02 cho thiết bị của Chủ đầu tư</td>
+<td>Phiếu nhập kho; biên bản giao thiết bị để lắp</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Đang lắp, chạy thử</td>
+<td>Nhà thầu XL-02 theo điều khoản chăm sóc công trình; khuyết tật của thiết bị vẫn do Beta – Gamma chịu</td>
+<td>Bảo hiểm công trình của nhà thầu XL-02</td>
+<td>Biên bản nghiệm thu phần lắp đặt (XL-02)</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Sau nghiệm thu</td>
+<td>TCT; khuyết tật thiết bị do Beta – Gamma bảo hành (17.6)</td>
+<td>Bảo hiểm tài sản của TCT</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<p>Nếu chọn CIP cảng dỡ hàng, rủi ro chuyển sang TCT từ khi Beta – Gamma giao hàng cho người chuyên chở đầu tiên ở nước xuất khẩu. TCT chịu rủi ro suốt hành trình biển, cộng chặng nội địa và việc dỡ hàng. Vì vậy Quy chế (giả định) chọn DAP cho thiết bị nặng. Ban QLDA rà ma trận theo <a class="bm" href="https://drive.google.com/file/d/16q4KYspqljM2Xe9QJLu1LqB2NbuvKcTO/view" target="_blank">BM-10</a>, dòng C2; khung ma trận là bảng ví dụ ở trên.</p>
+</div>
+<div class="hop tinhhuong">
+<div class="hop-nhan">
+Tình huống
+</div>
+<p><strong>Tình huống. Tủ điều khiển rơi khi dỡ hàng tại công trường</strong></p>
+<p><strong>Câu hỏi.</strong> Ngày 10/01/2029, đợt 3 đến công trường. Đơn vị cẩu do Beta – Gamma thuê dỡ hàng tại bãi tập kết; một kiện tủ điều khiển trượt cáp, rơi, móp vỏ. Beta – Gamma cho rằng nền bãi do nhà thầu XL-02 (Liên danh Mu – Nu) chuẩn bị bị lún làm cẩu nghiêng. Nhà thầu XL-02 cho rằng kiện đóng gói sai điểm móc cáp. Ai chịu?</p>
+<p><strong>Phân tích.</strong></p>
+<ul>
+<li><strong class="nhan nhan-tl">Thông lệ quốc tế.</strong> Theo điều kiện riêng của DAP trong hợp đồng TB-01, người bán dỡ hàng, chịu rủi ro đến khi dỡ xong. Điểm xuất phát: Beta – Gamma chịu.</li>
+<li>Đóng gói, đánh dấu điểm móc cáp sai là vi phạm nghĩa vụ đóng gói của hợp đồng TB-01. Nếu nền bãi không đạt yêu cầu mà hợp đồng TB-01 giao TCT bảo đảm, Beta – Gamma có thể đòi TCT; TCT đòi lại nhà thầu XL-02 theo hợp đồng XL-02. Câu trả lời phụ thuộc bằng chứng.</li>
+<li><strong class="nhan nhan-bb">Quy định bắt buộc</strong> (hai hợp đồng theo pháp luật Việt Nam). Khoản 1 Điều 351 BLDS quy định bên có nghĩa vụ mà vi phạm nghĩa vụ thì phải chịu trách nhiệm dân sự đối với bên có quyền.</li>
+</ul>
+<p><strong>Cách xử lý từng bước.</strong></p>
+<ol type="1">
+<li>Ban QLDA dừng dỡ, lập biên bản hiện trường ba bên ký; chụp ảnh điểm móc cáp, nhãn kiện, cáp, cẩu, nền bãi.</li>
+<li>Ban QLDA mời giám định độc lập; TCT tạm ứng chi phí, phân bổ sau. Thông báo bằng văn bản cho Beta – Gamma, nhà thầu XL-02, các công ty bảo hiểm trong thời hạn từng hợp đồng (xem 15.2).</li>
+<li>Phòng Kỹ thuật – Công nghệ yêu cầu Beta – Gamma báo phương án sửa hoặc thay.</li>
+<li>Theo kết luận giám định, Phòng Mua sắm và Ban Pháp chế đề xuất bên chịu chi phí; không trừ tiền bên nào trước đó.</li>
+</ol>
+<p><strong>Căn cứ.</strong> <strong class="nhan nhan-tl">Thông lệ quốc tế.</strong> Điều kiện DAP và điều kiện riêng về dỡ hàng của hợp đồng TB-01. <strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Ma trận chuyển rủi ro theo Điều 23 Quy chế TCT Alpha (giả định). <strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Khoản 1 Điều 351 BLDS.</p>
+</div>
+<div class="hop saisot">
+<div class="hop-nhan">
+Sai sót thường gặp
+</div>
+<p><strong>Sai sót thường gặp</strong></p>
+<ul>
+<li><strong>Ghi DAP hoặc CIP Việt Nam mà không có địa điểm.</strong> Không biết rủi ro chuyển ở đâu. Cách phòng: ghi điều kiện, địa điểm cụ thể và Incoterms® 2020.</li>
+<li><strong>Ghi DAP mà không nói ai dỡ hàng.</strong> Kiện rơi lúc dỡ thì hai bên đổ lỗi cho nhau. Cách phòng: điều kiện riêng về dỡ hàng hoặc dùng DPU.</li>
+<li><strong>HSMT gói lắp đặt không nhắc việc nhận, trông giữ thiết bị của gói khác.</strong> Kiện hỏng trong kho thì không ai chịu. Cách phòng: ma trận chuyển rủi ro dùng chung.</li>
+</ul>
+</div>
+<h4 id="c17-m14">Hồ sơ<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Ma trận chuyển rủi ro (phụ lục hai HSMT); biên bản giao nhận kiện hàng; phiếu nhập kho; biên bản giao thiết bị để lắp; <a class="bm" href="https://drive.google.com/file/d/1nJVhWWquClHWVugFlxgdGs453cRZVsCY/view" target="_blank">BM-06</a> Bảng giá gói thầu có nguồn (5.4); <a class="bm" href="https://drive.google.com/file/d/16q4KYspqljM2Xe9QJLu1LqB2NbuvKcTO/view" target="_blank">BM-10</a>.</p>
+<h4 id="c17-m15">Thời hạn<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Pháp luật không quy định riêng.</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mốc</th>
+<th>Thời hạn</th>
+<th>Nguồn</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Rà ma trận chuyển rủi ro</td>
+<td>Trước khi trình duyệt HSMT gói lắp đặt</td>
+<td>Điều 23 Quy chế TCT Alpha (giả định)</td>
+</tr>
+<tr class="even">
+<td>Kiểm tra bên ngoài kiện hàng; mở kiện</td>
+<td>Trước và sau khi dỡ; mở kiện trong thời hạn ghi trong hợp đồng</td>
+<td>Hợp đồng TB-01, XL-02 (giả định)</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="c17-m16">Điểm kiểm soát<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<ul>
+<li><strong>Ban QLDA</strong> ký biên bản giao nhận kiện hàng với nội dung <em>nhận đủ số kiện, bên ngoài nguyên vẹn, chưa kiểm tra bên trong</em>. Đừng ký <em>nhận đủ hàng, đúng chất lượng</em>.</li>
+<li><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Mời hai công ty bảo hiểm của TB-01 và XL-02 họp chung trước đợt giao đầu tiên để hai đơn nối nhau không hở.</li>
+</ul>
+<h4 id="c17-m17">Rủi ro<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<ul>
+<li><em>Cho TCT.</em> Tổn thất trong khoảng hở rủi ro do TCT gánh. Hỏng một kiện thiết bị lõi có thể làm chậm cả dây chuyền nhiều tháng.</li>
+<li><em>Cho cá nhân.</em> Để thiết bị của TCT lâu ngày không được bảo hiểm, không được trông giữ có thể bị xem xét trách nhiệm quản lý tài sản (xem Chương 22).</li>
+</ul>
+<h4 id="c17-m18">Đầu ra<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Điều kiện giao hàng đủ địa điểm, có điều kiện riêng về dỡ hàng. Ma trận chuyển rủi ro trong hai HSMT; điều khoản quyền sở hữu; nghĩa vụ nhận, trông giữ của nhà thầu XL-02.</p>
+<h2 id="s17-3">17.3. Kiểm tra tại xưởng (FAT), giám định, C/O, CQ<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<h4 id="c17-m19">Việc cần làm<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Lỗi phát hiện ở xưởng thì sửa vài tuần; ở công trường thì có khi phải gửi về châu Âu. Vì vậy gói thiết bị có ba lớp kiểm tra <strong>trước khi hàng rời nước xuất khẩu</strong>.</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lớp</th>
+<th>Là gì</th>
+<th>Trả lời câu hỏi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Thử nghiệm tại xưởng (FAT)</td>
+<td>TCT chứng kiến nhà sản xuất thử thiết bị theo ITP đã duyệt</td>
+<td>Thiết bị có đạt thông số không?</td>
+</tr>
+<tr class="even">
+<td>Giám định trước khi giao hàng</td>
+<td>Tổ chức độc lập kiểm số lượng, chủng loại, đóng gói, đánh dấu</td>
+<td>Đúng hàng, đủ hàng chưa?</td>
+</tr>
+<tr class="odd">
+<td>Chứng từ chất lượng, xuất xứ</td>
+<td>CQ của nhà sản xuất, C/O của tổ chức cấp ở nước xuất khẩu</td>
+<td>Giấy tờ có khớp hợp đồng, dùng được cho hải quan không?</td>
+</tr>
+</tbody>
+</table></div>
+<p>Hàng về còn hai lớp theo pháp luật chuyên ngành: thủ tục chất lượng hàng nhập khẩu thuộc danh mục quản lý, và kiểm định an toàn lao động (17.6). FAT đạt <strong>không</strong> có nghĩa là TCT đã nghiệm thu; hợp đồng nên ghi rõ.</p>
+<h4 id="c17-m20">Căn cứ<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p><strong class="nhan nhan-bb">Quy định bắt buộc</strong> với gói theo Luật Đấu thầu; với TCT Alpha là chuẩn tham chiếu.</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Nội dung</th>
+<th>Đến hết 28/02/2027 (đã kiểm chứng)</th>
+<th>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mức bảo đảm thực hiện hợp đồng</td>
+<td>Khoản 4 Điều 68 Luật Đấu thầu: “… giá trị bảo đảm thực hiện hợp đồng được quy định trong hồ sơ mời thầu, hồ sơ yêu cầu theo mức xác định từ 2% đến 10% giá hợp đồng”</td>
+<td>Theo thông tin đang được công bố, Chính phủ quy định chi tiết nội dung này. Chưa thể kết luận cho đến khi có toàn văn chính thức.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 33 Quy chế TCT Alpha (giả định) quy định bảo đảm thực hiện 10% giá hợp đồng. Điều 23 (HSMT) và Điều 34 (quản lý hợp đồng) quy định cho gói thiết bị:</p>
+<ul>
+<li>Chứng từ bắt buộc của mỗi đợt: hóa đơn, phiếu đóng gói, chứng từ vận tải, C/O, CQ, chứng thư giám định, giấy chứng nhận bảo hiểm. Kèm biên bản FAT hoặc văn bản TCT miễn chứng kiến.</li>
+<li>Nhà thầu nộp ITP trong 60 ngày kể từ ngày hợp đồng có hiệu lực.</li>
+<li>TCT có quyền chứng kiến FAT. Nhà thầu báo dự kiến ngày FAT trước 60 ngày, xác nhận ngày thử trước ít nhất 21 ngày.</li>
+<li><strong>Chi phí đi lại, ăn ở của người chứng kiến do TCT trả</strong> (xem 3.6).</li>
+<li>FAT không đạt thì không giao hàng, không thanh toán đợt đó.</li>
+<li>Hợp đồng ghi rõ bên làm, bên chịu chi phí thủ tục chất lượng hàng nhập khẩu và kiểm định an toàn lao động lần đầu.</li>
+</ul>
+<p>Văn bản ngoài Luật Đấu thầu (<strong class="nhan nhan-bb">Quy định bắt buộc</strong>, áp dụng theo phạm vi của từng văn bản):</p>
+<ul>
+<li>Khoản 1 Điều 30 Luật An toàn, vệ sinh lao động: “Các loại máy, thiết bị, vật tư có yêu cầu nghiêm ngặt về an toàn, vệ sinh lao động phải có nguồn gốc, xuất xứ rõ ràng, trong thời hạn sử dụng, bảo đảm chất lượng, phải được kiểm định theo quy định tại khoản 1 Điều 31 của Luật này, trừ trường hợp luật chuyên ngành có quy định khác.” Đoạn trích theo bản ban hành năm 2015. Ban Pháp chế kiểm tra văn bản sửa đổi trước khi viện dẫn.</li>
+<li>Thông tư số 16/2026/TT-BNV ngày 28/7/2026 của Bộ Nội vụ có hiệu lực từ 28/7/2026. Thông tư quy định Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao thuộc trách nhiệm quản lý nhà nước của Bộ Nội vụ. Nhóm rủi ro trung bình: “Hàng hóa nhập khẩu thực hiện công bố hợp quy trước khi lưu thông trên thị trường.” Nhóm rủi ro cao: “Hàng hóa nhập khẩu thực hiện kiểm tra nhà nước về chất lượng theo quy định.” Danh mục nhóm rủi ro trung bình có “Cần trục”; “Cầu trục và cổng trục”; “Nồi hơi có áp suất làm việc định mức của hơi trên 0,7 bar”.</li>
+<li>Khoản 1 Điều 26 Nghị định 293/2026/NĐ-CP (hiệu lực 11/9/2026): “Giấy tờ có chứng nhận Apostille không phải giấy tờ công theo pháp luật của quốc gia nơi giấy tờ được lập hoặc giấy tờ do viên chức ngoại giao, viên chức lãnh sự lập hoặc giấy tờ hành chính liên quan trực tiếp đến hoạt động thương mại hoặc hải quan.” Apostille chỉ dùng với quốc gia thành viên có quan hệ áp dụng Công ước với Việt Nam.</li>
+<li>Kiểm tra xuất xứ hàng nhập khẩu, C/O: Ban Pháp chế và đại lý hải quan xác định văn bản hiện hành cho từng lô.</li>
+</ul>
+<p><strong class="nhan nhan-cl">Vấn đề chưa có kết luận.</strong> Thiết bị TCT nhập về để tự dùng (như cầu trục cụm D) có phải công bố hợp quy theo Thông tư 16/2026/TT-BNV không?</p>
+<ul>
+<li><em>Các cách hiểu.</em> (1) Không, vì yêu cầu gắn với việc <em>lưu thông trên thị trường</em>, còn thiết bị lắp cho nhà máy của chính TCT. (2) Có, vì danh mục xác định theo loại hàng hóa nhập khẩu, không theo mục đích dùng.</li>
+<li><em>Rủi ro.</em> Hàng nằm cảng vì thiếu hồ sơ; chậm lắp đặt; bị xử lý theo pháp luật về chất lượng.</li>
+<li><em>Phương án an toàn tạm thời.</em> Hợp đồng TB-01 buộc nhà thầu chuẩn bị hồ sơ hợp quy cho thiết bị thuộc danh mục; TCT làm thủ tục nếu được yêu cầu.</li>
+<li><em>Việc cần xin ý kiến.</em> Bộ Nội vụ (cơ quan ban hành danh mục): thủ tục với hàng thuộc danh mục do doanh nghiệp nhập khẩu để tự dùng.</li>
+</ul>
+<h4 id="c17-m21">Người chịu trách nhiệm<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Người làm</th>
+<th>Người kiểm tra</th>
+<th>Người phê duyệt</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Duyệt ITP</td>
+<td>Phòng Kỹ thuật – Công nghệ</td>
+<td>–</td>
+<td>Giám đốc Ban QLDA</td>
+</tr>
+<tr class="even">
+<td>Cử người chứng kiến FAT</td>
+<td>Ban QLDA đề xuất</td>
+<td>Ban Pháp chế (xung đột lợi ích, 3.6)</td>
+<td>TGĐ hoặc người được ủy quyền</td>
+</tr>
+<tr class="odd">
+<td>Chấp thuận tổ chức giám định; kiểm bộ chứng từ</td>
+<td>Phòng Mua sắm</td>
+<td>Phòng Tài chính – Kế toán (<a class="bm" href="https://drive.google.com/file/d/13__61DDaKEo5wIqpaDpPfcNK-EaW0ZiO/view" target="_blank">BM-36</a>)</td>
+<td>Theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a></td>
+</tr>
+<tr class="even">
+<td>Thủ tục chất lượng, kiểm định</td>
+<td>Ban QLDA, với hồ sơ do nhà thầu cung cấp</td>
+<td>Ban Pháp chế</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="c17-m22">Trình tự<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p><strong>Bước 1. Đưa ITP vào hợp đồng.</strong> Nhà thầu nộp ITP cho từng thiết bị có FAT trong 60 ngày kể từ ngày hợp đồng có hiệu lực (Điều 34 Quy chế (giả định)). ITP ghi: thử gì, theo tiêu chuẩn nào, tiêu chí đạt, điểm TCT bắt buộc có mặt (hold point), điểm TCT được mời (witness point).</p>
+<p><strong>Bước 2. Nhận thông báo FAT và cử người.</strong> Có thông báo dự kiến (trước 60 ngày) là xin ngay quyết định cử đi nước ngoài và thị thực. Cử 2–3 người: kỹ sư công nghệ, người của Ban QLDA, có thể kèm tư vấn. Người được cử ký <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a> Cam kết bảo mật, không xung đột lợi ích (3.6), đi bằng kinh phí của TCT.</p>
+<p><strong>Bước 3. Chứng kiến và ghi biên bản.</strong> Biên bản FAT ghi kết quả từng thông số theo ITP: đạt, không đạt, đạt có điều kiện kèm danh sách tồn tại. Người chứng kiến ký với tư cách <em>đã chứng kiến</em>, không ký <em>đã nghiệm thu</em>.</p>
+<p><strong>Bước 4. Xử lý FAT không đạt.</strong> Nhà thầu sửa, thử lại, chịu chi phí thử lại và chi phí đi lại lần hai của người chứng kiến (ghi trong hợp đồng). Đợt hàng chứa thiết bị đó chưa được giao.</p>
+<p><strong>Bước 5. Giám định trước giao hàng.</strong> Tổ chức giám định độc lập kiểm số lượng, mã thiết bị, nhãn kiện, đóng gói, điểm móc cáp (17.2). Chứng thư giám định là một chứng từ thanh toán.</p>
+<p><strong>Bước 6. Kiểm bộ chứng từ.</strong> Đối chiếu từng chứng từ với danh mục thiết bị và bảng kê xuất xứ (17.1): đúng nước, đúng mặt hàng, đúng số lượng. Nghi ngờ thì xác minh C/O với tổ chức cấp. Giấy tờ liên quan trực tiếp đến thương mại, hải quan nằm ngoài phạm vi Apostille; Ban Pháp chế xác định cách chứng nhận C/O, CQ. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Hợp pháp hóa lãnh sự, nếu cần, đặt ở khâu giao hàng, không ở khâu nộp HSDT (xem 6.6, SS-10).</p>
+<p><strong>Bước 7. Rà danh mục quản lý chất lượng ngay từ HSMT.</strong> Phòng Kỹ thuật – Công nghệ đánh dấu thiết bị có trong danh mục của Thông tư 16/2026/TT-BNV, như cầu trục, nồi hơi. Phòng cũng đánh dấu thiết bị có yêu cầu nghiêm ngặt về an toàn lao động. Ban Pháp chế xác định thủ tục, người làm, thời điểm; kết luận đưa vào hợp đồng.</p>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Gói TB-01: FAT cụm A và bộ chứng từ đợt 2</strong></p>
+<ul>
+<li>05/5/2028: Beta báo dự kiến FAT cụm A ngày 05–07/7/2028 tại xưởng ở châu Âu (trước 61 ngày). TGĐ ký quyết định cử ba người.</li>
+<li>02/6/2028: Beta xác nhận ngày thử (trước 33 ngày). Cả ba người ký <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a>; TCT Alpha trả chi phí đi lại.</li>
+<li>Kết quả: 41/43 thông số đạt; độ rung trục chính của A-07, A-08 vượt ngưỡng, biên bản ghi <em>không đạt</em>. Beta cân chỉnh, thử lại ngày 27/7/2028; Beta chịu chi phí.</li>
+<li>Đợt 2 đi hai lô, mỗi lô một vận đơn, một bộ chứng từ (L/C cho xuất trình từng phần). Lô cụm A rời cảng châu Âu ngày 25/8/2028, đến cảng dỡ ngày 03/10/2028. Lô cụm B (C/O Nhật Bản) rời cảng ngày 12/9/2028, đến ngày 26/9/2028. Cả hai lô đến công trường trước ngày 10/10/2028, sớm hơn ngày muộn nhất 15/10/2028.</li>
+</ul>
+<p>Bài học: thử lại muộn ba tuần mà lịch vẫn kịp, vì FAT đặt trước ngày xuất hàng gần hai tháng.</p>
+</div>
+<div class="hop tinhhuong">
+<div class="hop-nhan">
+Tình huống
+</div>
+<p><strong>Tình huống. C/O của hộp số ghi một nước khác với HSDT</strong></p>
+<p><strong>Câu hỏi.</strong> Giả sử (khác ví dụ xuyên suốt ở 17.3) C/O của hai hộp số cụm B ghi xuất xứ một nước Đông Nam Á. Bảng kê xuất xứ trong HSDT ghi Nhật Bản. Nhà thầu giải thích: cùng hãng, nhà máy mới, chất lượng như nhau. Có trả tiền đợt 2 không?</p>
+<p><strong>Phân tích.</strong></p>
+<ul>
+<li>Bảng kê nhà cung cấp phụ và xuất xứ là phụ lục hợp đồng TB-01 (17.1). Giao khác xuất xứ là giao khác hợp đồng, dù cùng hãng.</li>
+<li>Ở giai đoạn đánh giá, kê nhiều xuất xứ cho một mặt hàng được xử lý bằng làm rõ (TH-35, xem 11.4). Đây là trả lời của Bộ Tài chính trên Báo Đấu thầu ngày 30/7/2026 (tham khảo). Sau khi ký, đây là câu hỏi thay đổi hợp đồng (TH-53, xem 15.4).</li>
+<li>Xuất xứ ảnh hưởng ưu đãi, thuế nhập khẩu, rà soát lệnh trừng phạt; nên kiểm cả ba.</li>
+</ul>
+<p><strong>Cách xử lý từng bước.</strong></p>
+<ol type="1">
+<li>Phòng Mua sắm tạm dừng thanh toán phần của <strong>hai hộp số</strong> (nếu hợp đồng cho thanh toán theo hạng mục), báo nhà thầu bằng văn bản.</li>
+<li>Nhà thầu nộp văn bản của nhà sản xuất về nhà máy, CQ, kết quả thử, cam kết bảo hành, đề nghị điều chỉnh giá nếu có.</li>
+<li>Phòng Kỹ thuật – Công nghệ đánh giá tương đương (<a class="bm" href="https://drive.google.com/file/d/1MkoR4y2kjbX39CfobgxAwIqyXk9DHpQV/view" target="_blank">BM-09</a>, xem 7.2). Ban Pháp chế, đại lý hải quan đánh giá thuế, thủ tục, lệnh trừng phạt.</li>
+<li>Người có thẩm quyền theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> quyết định bằng văn bản. Chấp nhận thì lập <a class="bm" href="https://drive.google.com/file/d/1fFyeAQcgyZ4vOfwlGRRtO2yGkIndjDBW/view" target="_blank">BM-37</a>, giảm giá nếu có. Không chấp nhận thì nhà thầu thay hàng đúng xuất xứ, chịu chi phí, rủi ro tiến độ.</li>
+</ol>
+<p><strong>Căn cứ.</strong> Phụ lục hợp đồng về nhà cung cấp phụ và xuất xứ. Trả lời của Bộ Tài chính (TH-35, tham khảo). <strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 11, Điều 34 Quy chế TCT Alpha (giả định).</p>
+</div>
+<div class="hop saisot">
+<div class="hop-nhan">
+Sai sót thường gặp
+</div>
+<p><strong>Sai sót thường gặp</strong></p>
+<ul>
+<li><strong>Ký biên bản FAT là <em>đã nghiệm thu</em>.</strong> Nhà thầu dùng biên bản đó đòi thanh toán mốc nghiệm thu. Cách phòng: mẫu biên bản FAT trong hợp đồng chỉ có chữ <em>chứng kiến</em>.</li>
+<li><strong>Nhận lời mời FAT kèm chương trình tham quan do nhà thầu trả.</strong> Rủi ro liêm chính (xem 3.6). Cách phòng: TCT tự trả, đi đúng ngày thử.</li>
+<li><strong>Chấm đạt cho thiết bị chưa đủ thông số.</strong> Ở khâu đánh giá, sai sót này đã làm một số kết quả không được công nhận (SS-12, xem 11.5). Cách phòng: ở FAT, <em>đạt có điều kiện</em> luôn kèm danh sách tồn tại và hạn khắc phục.</li>
+</ul>
+</div>
+<h4 id="c17-m23">Hồ sơ<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>ITP; thông báo FAT; quyết định cử người, <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a>; biên bản FAT; chứng thư giám định; bộ chứng từ từng đợt; kết quả xác minh C/O. Hồ sơ chất lượng, kiểm định (nếu có); <a class="bm" href="https://drive.google.com/file/d/13__61DDaKEo5wIqpaDpPfcNK-EaW0ZiO/view" target="_blank">BM-36</a> Phần B (15.3).</p>
+<h4 id="c17-m24">Thời hạn<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Pháp luật không quy định riêng.</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mốc</th>
+<th>Thời hạn</th>
+<th>Nguồn</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nộp ITP</td>
+<td>60 ngày kể từ ngày hợp đồng có hiệu lực</td>
+<td>Điều 34 Quy chế TCT Alpha (giả định)</td>
+</tr>
+<tr class="even">
+<td>Thông báo FAT</td>
+<td>Dự kiến trước 60 ngày; xác nhận ngày thử trước ít nhất 21 ngày</td>
+<td>Điều 34 Quy chế TCT Alpha (giả định)</td>
+</tr>
+<tr class="odd">
+<td>Ý kiến của TCT về biên bản FAT</td>
+<td>7 ngày làm việc</td>
+<td>Hợp đồng TB-01 (giả định)</td>
+</tr>
+<tr class="even">
+<td>Kiểm bộ chứng từ</td>
+<td>Trong thời hạn xử lý hồ sơ thanh toán (17.7)</td>
+<td>Điều 34 Quy chế TCT Alpha (giả định)</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="c17-m25">Điểm kiểm soát<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<ul>
+<li><strong>Phòng Kỹ thuật – Công nghệ</strong> đọc ITP như đọc hợp đồng. Nhà thầu hay đặt <em>thử điển hình</em> (type test) thay cho <em>thử từng chiếc</em> (routine test); với thiết bị lõi, đòi thử từng chiếc.</li>
+<li><strong>Người chứng kiến</strong> chụp ảnh nhãn thiết bị tại FAT. Khi hàng về, đối chiếu số chế tạo (serial number) với ảnh.</li>
+<li><strong>Phòng Tài chính – Kế toán</strong> kiểm bộ chứng từ theo <a class="bm" href="https://drive.google.com/file/d/13__61DDaKEo5wIqpaDpPfcNK-EaW0ZiO/view" target="_blank">BM-36</a> Phần B trước mỗi lần thanh toán.</li>
+</ul>
+<h4 id="c17-m26">Rủi ro<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<ul>
+<li><em>Cho TCT.</em> Thiết bị lỗi đã về công trường thì sửa, gửi trả tốn hơn nhiều so với sửa tại xưởng. Bảo đảm thực hiện là công cụ giữ quyền; trường hợp không hoàn trả ghi trong hợp đồng TB-01 (tham chiếu khoản 6 Điều 68 Luật Đấu thầu; xem 10.3).</li>
+<li><em>Cho cá nhân.</em> Ký đạt cho thiết bị không đạt, hoặc nhận lợi ích của nhà thầu khi đi FAT, có thể bị xem xét kỷ luật, bồi thường. Trách nhiệm hình sự chỉ đặt ra khi có đủ dấu hiệu tội phạm (xem Chương 22).</li>
+</ul>
+<h4 id="c17-m27">Đầu ra<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>ITP đã duyệt; biên bản FAT; chứng thư giám định; bộ chứng từ khớp hợp đồng và L/C; danh sách thiết bị thuộc diện kiểm định, quản lý chất lượng.</p>
+<h2 id="s17-4">17.4. Vận chuyển hàng siêu trường, siêu trọng; bảo hiểm hàng hóa<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<h4 id="c17-m28">Việc cần làm<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Dây chuyền công nghiệp thường có vài kiện không đi được đường thường: nặng hàng trăm tấn, cao hơn gầm cầu, dài hơn xe. Một kiện kẹt ở cảng ba tháng là cả dây chuyền chờ ba tháng.</p>
+<p>Với DAP, vận chuyển đến công trường là việc và rủi ro của nhà thầu. TCT vẫn nên <strong>biết trước</strong> kiện nào siêu trường, siêu trọng; <strong>buộc nhà thầu có kế hoạch vận chuyển</strong> được kiểm tra; <strong>giữ bảo hiểm liên tục</strong> đến khi XL-02 nhận lắp.</p>
+<h4 id="c17-m29">Căn cứ<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Luật Đấu thầu không quy định riêng. Thủ tục cấp phép phương tiện quá khổ, quá tải và bảo hiểm trong hoạt động xây dựng cho phần lắp đặt (Luật Xây dựng 2025) là quy định chuyên ngành. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Ban Pháp chế xác định văn bản hiện hành trước khi chốt HSMT.</p>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 23 Quy chế TCT Alpha (giả định) quy định cho gói thiết bị:</p>
+<ul>
+<li>HSDT có danh sách kiện siêu trường, siêu trọng và kế hoạch vận chuyển sơ bộ.</li>
+<li>Nhà thầu xin mọi giấy phép vận chuyển; chi phí nằm trong giá hợp đồng.</li>
+<li>Nhà thầu mua bảo hiểm hàng hóa từ kho người bán đến công trường, điều kiện Institute Cargo Clauses (A) hoặc tương đương. Đây là bộ điều kiện bảo hiểm hàng hóa mọi rủi ro của thị trường London. Số tiền bảo hiểm không thấp hơn 110% giá trị lô hàng; mức này là lựa chọn của Quy chế, không phải quy tắc ICC.</li>
+<li>TCT là người được bảo hiểm bổ sung, nhận tiền bồi thường cho phần giá trị đã thanh toán.</li>
+</ul>
+<p><strong class="nhan nhan-tl">Thông lệ quốc tế.</strong> Theo Incoterms® 2020, với CIP người bán mua bảo hiểm theo Institute Cargo Clauses (A) hoặc tương đương; với CIF, mức tối thiểu vẫn là Institute Cargo Clauses (C). Với DAP, hợp đồng nên ghi rõ bên mua bảo hiểm.</p>
+<h4 id="c17-m30">Người chịu trách nhiệm<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Người làm</th>
+<th>Người kiểm tra</th>
+<th>Người phê duyệt</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Yêu cầu kê kiện lớn trong HSMT</td>
+<td>Phòng Kỹ thuật – Công nghệ</td>
+<td>Phòng Mua sắm</td>
+<td>TGĐ (cùng HSMT)</td>
+</tr>
+<tr class="even">
+<td>Duyệt kế hoạch chi tiết; làm việc với cảng, khu công nghiệp</td>
+<td>Ban QLDA</td>
+<td>Phòng Kỹ thuật – Công nghệ</td>
+<td>Giám đốc Ban QLDA</td>
+</tr>
+<tr class="odd">
+<td>Kiểm đơn bảo hiểm trước mỗi đợt</td>
+<td>Phòng Tài chính – Kế toán</td>
+<td>Ban Pháp chế</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="c17-m31">Trình tự<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p><strong>Bước 1. Biết kiện lớn nhất từ khi lập HSMT.</strong> Biểu mẫu dự thầu có bảng: mã kiện, kích thước, trọng lượng, cảng dỡ dự kiến, phương tiện. Đủ để biết kiện nào vượt khả năng đường, cầu, cẩu thông thường.</p>
+<p><strong>Bước 2. Đánh giá kế hoạch vận chuyển sơ bộ.</strong> Tổ chuyên gia kiểm cẩu ở cảng dỡ, cầu, cống, đường dây điện trên tuyến, thời gian, người xin phép. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Kế hoạch sơ sài nên được hỏi làm rõ (xem 11.4), không phải lý do loại.</p>
+<p><strong>Bước 3. Yêu cầu khảo sát tuyến sau khi ký.</strong> <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Hợp đồng nên buộc nhà thầu nộp khảo sát tuyến, kế hoạch chi tiết ít nhất 6 tháng trước đợt có kiện lớn. Ban QLDA mời khu công nghiệp, cảng cùng xem.</p>
+<p><strong>Bước 4. Kiểm bảo hiểm trước mỗi đợt.</strong> Đối chiếu giấy chứng nhận bảo hiểm với Điều 23 Quy chế (giả định): điều kiện, số tiền, hành trình kể cả lưu kho tạm ở cảng, tên TCT. Thiếu một điểm là bộ chứng từ chưa đủ (17.3).</p>
+<p><strong>Bước 5. Khi có tổn thất.</strong> Giữ hiện trường, lập biên bản, báo công ty bảo hiểm và nhà thầu trong ngày, mời giám định (tình huống ở 17.2). Không để nhà thầu tự sửa trước khi giám định.</p>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Gói TB-01: kiện A-01 và bảo hiểm đợt 2</strong></p>
+<ul>
+<li>Kiện lớn nhất: thân thiết bị lõi A-01, khoảng 9,5 m × 4,8 m × 4,6 m, 182 tấn (theo HSDT).</li>
+<li>Công trường cách cảng biển khoảng 15 km. Khảo sát tuyến tháng 3/2028 cho thấy một cầu có tải trọng thấp hơn tổ hợp xe và hàng. Beta – Gamma gia cố tạm, có chấp thuận của đơn vị quản lý cầu. Chi phí nằm trong giá trọn gói vì là việc của người bán theo DAP.</li>
+<li>Đợt 2 (hai lô) trị giá 26,0 triệu EUR và 120 tỷ đồng. Số tiền bảo hiểm tối thiểu (110%): <strong>28,6 triệu EUR và 132 tỷ đồng</strong>. Hành trình ghi: <em>từ xưởng của nhà sản xuất đến công trường Nhà máy Alpha, kể cả lưu kho tạm tại cảng không quá 30 ngày</em>.</li>
+<li>Phòng Tài chính – Kế toán phát hiện bản nháp giấy chứng nhận ghi điều kiện (C), yêu cầu sửa thành (A) trước khi tàu chạy.</li>
+</ul>
+</div>
+<div class="hop tinhhuong">
+<div class="hop-nhan">
+Tình huống
+</div>
+<p><strong>Tình huống. Cầu bị hạ tải trọng sau khi ký hợp đồng, nhà thầu đòi chi phí phát sinh</strong></p>
+<p><strong>Câu hỏi.</strong> Giả sử (khác ví dụ xuyên suốt ở 17.4) tháng 6/2028, cơ quan quản lý đường bộ hạ tải trọng cây cầu duy nhất trên tuyến, không chấp thuận gia cố tạm. Beta – Gamma chuyển kiện A-01 bằng xà lan, làm bến tạm, tốn thêm khoảng 18 tỷ đồng. Nhà thầu đòi TCT trả và gia hạn 45 ngày.</p>
+<p><strong>Phân tích.</strong></p>
+<ul>
+<li>Hợp đồng trọn gói và điều kiện DAP đặt rủi ro vận chuyển cho người bán. Đó là điểm xuất phát.</li>
+<li>Nhưng đây là quyết định của cơ quan có thẩm quyền sau khi ký. Câu trả lời nằm ở điều khoản thay đổi, hành động của cơ quan nhà nước, bất khả kháng của hợp đồng và Điều 34 Quy chế TCT Alpha (giả định). Luật Đấu thầu chỉ là chuẩn tham chiếu (xem 15.4).</li>
+<li><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Tách hai câu hỏi: có được gia hạn không; có được trả thêm không. Nhiều hợp đồng cho gia hạn nhưng không cho trả thêm. Nhà thầu đã khảo sát tuyến (Bước 3) nên cần chứng minh sự kiện xảy ra sau khảo sát.</li>
+</ul>
+<p><strong>Cách xử lý từng bước.</strong></p>
+<ol type="1">
+<li>Ban QLDA xác minh với cơ quan quản lý đường bộ ngày ra quyết định, lý do, phạm vi.</li>
+<li>Ban Pháp chế đọc điều khoản hành động của cơ quan nhà nước, bất khả kháng, hạn thông báo khiếu nại của hợp đồng TB-01 (xem 15.2, 15.7).</li>
+<li>Phòng Kỹ thuật – Công nghệ kiểm phương án xà lan và 18 tỷ đồng; Ban QLDA đánh giá ảnh hưởng của 45 ngày tới hai gói XL-02, EPC-03.</li>
+<li>Phòng Mua sắm đề xuất theo hợp đồng: gia hạn, chi phí hoặc cả hai; lập <a class="bm" href="https://drive.google.com/file/d/1fFyeAQcgyZ4vOfwlGRRtO2yGkIndjDBW/view" target="_blank">BM-37</a>. Theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>, TGĐ quyết định gia hạn (dòng 11). Phần làm tăng giá: TGĐ quyết định đến 5% giá hợp đồng (cộng dồn), vượt mức trình HĐTV (dòng 9; xem 15.1).</li>
+</ol>
+<p><strong>Căn cứ.</strong> Điều khoản thay đổi, khiếu nại của hợp đồng TB-01. <strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 11, Điều 34 Quy chế TCT Alpha (giả định); <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>.</p>
+</div>
+<div class="hop saisot">
+<div class="hop-nhan">
+Sai sót thường gặp
+</div>
+<p><strong>Sai sót thường gặp</strong></p>
+<ul>
+<li><strong>Không biết kiện lớn nhất nặng bao nhiêu cho đến khi tàu sắp chạy.</strong> Cách phòng: bảng kiện lớn trong HSDT.</li>
+<li><strong>Bảo hiểm chỉ đến cảng.</strong> Chặng nội địa và thời gian nằm cảng không được bảo hiểm. Cách phòng: hành trình ghi <em>đến công trường, kể cả lưu kho tạm</em>.</li>
+<li><strong>TCT không có tên trên đơn bảo hiểm</strong> dù đã trả 40% giá trị lô hàng. Cách phòng: TCT là người được bảo hiểm bổ sung.</li>
+</ul>
+</div>
+<h4 id="c17-m32">Hồ sơ<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Bảng kiện lớn (biểu mẫu dự thầu); kế hoạch vận chuyển; báo cáo khảo sát tuyến; giấy phép vận chuyển; giấy chứng nhận bảo hiểm từng đợt; biên bản tổn thất (nếu có).</p>
+<h4 id="c17-m33">Thời hạn<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mốc</th>
+<th>Thời hạn</th>
+<th>Nguồn</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Khảo sát tuyến, kế hoạch chi tiết</td>
+<td>Ít nhất 6 tháng trước đợt có kiện lớn</td>
+<td>Khuyến nghị thực hành</td>
+</tr>
+<tr class="even">
+<td>Giấy chứng nhận bảo hiểm</td>
+<td>Trước khi hàng rời xưởng</td>
+<td>Hợp đồng TB-01 (giả định)</td>
+</tr>
+<tr class="odd">
+<td>Báo tổn thất</td>
+<td>Trong ngày; thời hạn chính xác theo đơn bảo hiểm</td>
+<td>Đơn bảo hiểm</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="c17-m34">Điểm kiểm soát<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<ul>
+<li><strong>Phòng Tài chính – Kế toán</strong> không đưa bộ chứng từ đợt vào thanh toán khi giấy chứng nhận bảo hiểm thiếu điều kiện, số tiền, hành trình hoặc tên TCT.</li>
+<li><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Mời người làm logistics vào tổ chuyên gia chấm kế hoạch vận chuyển. Với công trường ven biển miền Trung, đợt có kiện siêu trọng không nên rơi vào cao điểm mưa bão.</li>
+</ul>
+<h4 id="c17-m35">Rủi ro<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<ul>
+<li><em>Cho TCT.</em> Kiện lớn kẹt ở cảng làm chậm lắp đặt; nhà thầu XL-02 có thể đòi chi phí chờ. Không có tên trên đơn bảo hiểm thì khó đòi trực tiếp.</li>
+<li><em>Cho cá nhân.</em> Không kiểm bảo hiểm trước khi thanh toán là lỗ hổng kiểm soát mà Ban Kiểm toán nội bộ sẽ hỏi.</li>
+</ul>
+<h4 id="c17-m36">Đầu ra<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Bảng kiện lớn trong HSDT; kế hoạch vận chuyển đã duyệt; giấy chứng nhận bảo hiểm từng đợt đúng điều kiện, số tiền, hành trình, có tên TCT.</p>
+<h2 id="s17-5">17.5. Thông quan, thuế nhập khẩu; thiết bị đã qua sử dụng – VV-15<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<h4 id="c17-m37">Việc cần làm<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Với DAP, <strong>TCT Alpha là người nhập khẩu</strong>. TCT khai hải quan, nộp thuế nhập khẩu và thuế GTGT khâu nhập khẩu. Hai khoản này nằm ngoài giá gói thầu, ở dòng riêng của tổng mức đầu tư (xem 5.4, TH-38). Nhà thầu nộp thuế nhà thầu nước ngoài và thuế thuộc nghĩa vụ của mình (xem 14.9).</p>
+<p>Hàng của nhà thầu nhưng <strong>thủ tục là của TCT</strong>; chứng từ sai một chữ thì hàng nằm cảng. Việc của mục này: buộc nhà thầu giao chứng từ đúng, kịp; giữ cửa <em>thiết bị mới 100%</em>. Phần chung: xem 14.10.</p>
+<h4 id="c17-m38">Căn cứ<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p><strong>Ngoài phạm vi đấu thầu – cần tư vấn chuyên ngành.</strong> Cần ý kiến tư vấn thuế, đại lý hải quan; khi cần, xin xác nhận của cơ quan thuế, hải quan.</p>
+<ul>
+<li><strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Khoản 11 Điều 16 Luật Thuế xuất khẩu, thuế nhập khẩu số 107/2016/QH13 (đã được sửa đổi, bổ sung) miễn thuế cho “Hàng hóa nhập khẩu để tạo tài sản cố định của đối tượng được hưởng ưu đãi đầu tư theo quy định của pháp luật về đầu tư, bao gồm:” các nhóm hàng ghi tại khoản này. Ban Pháp chế kiểm tra văn bản sửa đổi hiện hành trước khi làm hồ sơ miễn thuế.</li>
+<li><strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Thuế GTGT khâu nhập khẩu: Luật Thuế giá trị gia tăng số 48/2024/QH15, được sửa đổi, bổ sung bởi Luật 90/2025/QH15 và Luật 09/2026/QH16. Ban Pháp chế kiểm tra đối tượng không chịu thuế tại Điều 5 trước khi dẫn số khoản.</li>
+<li>Thuế nhà thầu nước ngoài: theo thông tin đang được công bố, Thông tư 103/2014/TT-BTC hết hiệu lực từ 01/7/2026 (do Thông tư 89/2026/TT-BTC bãi bỏ). Văn bản, tỷ lệ áp dụng: xem 14.9.</li>
+<li><strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Luật số 11/2026/QH16 sửa đổi, bổ sung một số điều của Luật Hải quan, ngày 23/8/2026, có hiệu lực từ 01/3/2027. TB-01 nhập khẩu năm 2028–2029 nên theo luật đã sửa. Ban Pháp chế soát toàn văn trước khi lập quy trình thông quan (xem 2.10.7, Vấn đề 11).</li>
+</ul>
+<p><strong class="nhan nhan-cl">Vấn đề chưa có kết luận.</strong> Văn bản nào điều chỉnh việc nhập khẩu thiết bị đã qua sử dụng cho HSMT TB-01 (phát hành 22/3/2027)? Phân tích đầy đủ: 2.10.7, Vấn đề 7.</p>
+<ul>
+<li><em>Các cách hiểu.</em> (1) Thông tư 56/2026/TT-BKHCN ngày 05/9/2026 (hiệu lực cùng ngày) quy định lại việc này. Theo thông tin đang được công bố, Quyết định 18/2019/QĐ-TTg chỉ còn áp dụng cho hàng đã khai hải quan trước 05/9/2026. (2) Quyết định 18/2019/QĐ-TTg (Văn bản hợp nhất số 14/2026/VBHN-QĐ-BKHCN ngày 27/8/2026) còn hiệu lực ở phần chưa bị thay. Khoản 1 Điều 6 Quyết định này: “Tuổi thiết bị không vượt quá 10 năm.” Quyết định này còn yêu cầu chứng thư giám định (điểm b khoản 1 Điều 7).</li>
+<li><em>Rủi ro.</em> HSMT dẫn căn cứ đã bị thay; hàng bị giữ ở cảng.</li>
+<li><em>Phương án an toàn tạm thời.</em> HSMT ghi yêu cầu <em>hàng mới 100%</em> như yêu cầu kỹ thuật của TCT, không dẫn Quyết định 18/2019 làm căn cứ hiện hành. Ban Pháp chế soát Thông tư 56/2026 (Điều 6, 17, 18) trước ngày TGĐ duyệt HSMT (17/3/2027).</li>
+<li><em>Việc cần xin ý kiến.</em> Bộ Khoa học và Công nghệ: Quyết định 18/2019 còn áp dụng đến khi nào, trong phạm vi nào.</li>
+</ul>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 23 Quy chế TCT Alpha (giả định) yêu cầu thiết bị mới 100%. Ngoại lệ phải có văn bản chấp thuận của TGĐ trước khi phát hành HSMT (xem 7.1). Điều 34 Quy chế (giả định) quy định nhà thầu gửi bản chụp bộ chứng từ thông quan đến TCT trước ngày tàu đến (số ngày ghi trong hợp đồng). Bản gốc đi theo luồng L/C hoặc cách ghi trong hợp đồng. Chi phí lưu kho, lưu bãi, thiệt hại do chứng từ sai hoặc chậm do nhà thầu chịu.</p>
+<h4 id="c17-m39">Người chịu trách nhiệm<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Người làm</th>
+<th>Người kiểm tra</th>
+<th>Người phê duyệt</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mã HS (mã phân loại hàng hóa), ước thuế, khai và nộp thuế</td>
+<td>Phòng Tài chính – Kế toán, đại lý hải quan do TCT thuê</td>
+<td>Ban Pháp chế</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>Hồ sơ miễn thuế (nếu có)</td>
+<td>Ban Pháp chế</td>
+<td>Phòng Tài chính – Kế toán</td>
+<td>TGĐ ký</td>
+</tr>
+<tr class="odd">
+<td>Kiểm hàng mới khi hàng về</td>
+<td>Ban QLDA, Phòng Kỹ thuật – Công nghệ</td>
+<td>–</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="c17-m40">Trình tự<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p><strong>Bước 1. Ước thuế ở khâu KHLCNT.</strong> Đại lý hải quan và Phòng Tài chính – Kế toán xếp mã HS sơ bộ cho từng cụm, ước thuế nhập khẩu, thuế GTGT. Số ước đưa vào dòng <em>ngoài gói</em> của <a class="bm" href="https://drive.google.com/file/d/1nJVhWWquClHWVugFlxgdGs453cRZVsCY/view" target="_blank">BM-06</a> (xem 5.4).</p>
+<p><strong>Bước 2. Kiểm khả năng miễn thuế.</strong> Nếu dự án hưởng ưu đãi đầu tư, Ban Pháp chế kiểm điều kiện, thủ tục miễn thuế hàng tạo tài sản cố định. Làm xong <strong>trước</strong> đợt hàng đầu tiên.</p>
+<p><strong>Bước 3. Đưa yêu cầu chứng từ vào hợp đồng.</strong> <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Mô tả hàng trên hóa đơn, phiếu đóng gói, vận đơn, C/O dùng cùng tên và mã của danh mục thiết bị (17.1). Với L/C trả ngay, vận đơn gốc đi qua ngân hàng nên có thể về sau tàu. HSMT nên chốt người nhận hàng trên vận đơn. HSMT cũng nên chốt cách TCT có chứng từ để thông quan, ghi rõ ai chịu phí. Có ba cách: bản chụp gửi trước; một bản gốc vận đơn gửi thẳng; bảo lãnh nhận hàng của ngân hàng.</p>
+<p><strong>Bước 4. Giữ cửa hàng mới.</strong> Khi mở kiện, đối chiếu số chế tạo, năm sản xuất trên nhãn với CQ và ảnh chụp ở FAT (17.3). Thiết bị có dấu hiệu đã qua sử dụng thì lập biên bản, chưa nhận.</p>
+<p><strong>Bước 5. Nếu có ngoại lệ cho thiết bị đã qua sử dụng.</strong> Ngoại lệ chỉ có khi TGĐ chấp thuận trước khi phát hành HSMT. Ban Pháp chế xác định văn bản áp dụng (Vấn đề chưa có kết luận ở trên); nhà thầu nộp chứng thư giám định trước khi giao hàng (xem 7.1).</p>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Gói TB-01: chứng từ đợt 2</strong></p>
+<p>Hợp đồng TB-01 ghi: bản chụp bộ chứng từ đến TCT trước ngày tàu đến ít nhất 7 ngày; một bản gốc vận đơn gửi thẳng TCT, các bản còn lại đi theo L/C. Lô cụm B dự kiến đến cảng ngày 26/9/2028; bản chụp đến ngày 18/9/2028 (sớm 8 ngày). Đại lý hải quan phát hiện phiếu đóng gói ghi <em>Gearbox</em> cho kiện B-03, hóa đơn ghi <em>Drive unit</em>. Phòng Mua sắm yêu cầu Beta – Gamma sửa đồng bộ theo mã danh mục <em>B-03 Gearbox</em> trong 2 ngày làm việc. Hàng thông quan đúng lịch.</p>
+</div>
+<div class="hop tinhhuong">
+<div class="hop-nhan">
+Tình huống
+</div>
+<p><strong>Tình huống. Nhà thầu chào máy đã qua sử dụng, kèm giảm giá</strong></p>
+<p><strong>Câu hỏi.</strong> Tháng 5/2028, Beta – Gamma đề nghị giao máy ép A-12 lấy từ dây chuyền trình diễn của Beta, đã vận hành khoảng ba năm. Máy giảm 8% giá, giao sớm bốn tháng. Ban QLDA thấy có lợi về tiến độ. Có nhận không?</p>
+<p><strong>Phân tích.</strong></p>
+<ul>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 23 Quy chế TCT Alpha (giả định) và hợp đồng TB-01 yêu cầu hàng mới 100%. Đề nghị này là thay đổi hợp đồng, không phải ưu đãi của nhà thầu.</li>
+<li><strong class="nhan nhan-cl">Vấn đề chưa có kết luận.</strong> Văn bản điều chỉnh việc nhập khẩu máy đã qua sử dụng (Thông tư 56/2026/TT-BKHCN hay Quyết định 18/2019/QĐ-TTg) chưa xác định chính thức (phần Căn cứ). Quyết định 18/2019 đặt tiêu chí tuổi thiết bị và yêu cầu giám định; theo thông tin đang được công bố, Thông tư 56/2026 giữ tiêu chí tuổi.</li>
+<li>Thay hàng mới bằng hàng cũ sau khi chọn nhà thầu theo giá hàng mới làm méo kết quả cạnh tranh (xem VV-15).</li>
+</ul>
+<p><strong>Cách xử lý từng bước.</strong></p>
+<ol type="1">
+<li>Phòng Mua sắm trả lời bằng văn bản: hợp đồng yêu cầu hàng mới, chưa chấp nhận.</li>
+<li>Nếu Ban QLDA vẫn muốn xem xét, lập tờ trình TGĐ: tuổi, tình trạng thiết bị, chứng thư giám định độc lập, bảo hành như hàng mới, mức giảm giá được thẩm định độc lập.</li>
+<li>Ban Pháp chế xác định văn bản áp dụng, điều kiện nhập khẩu, và xem thay đổi có làm đổi bản chất kết quả lựa chọn nhà thầu không.</li>
+<li>TGĐ quyết định bằng văn bản; chấp nhận thì lập <a class="bm" href="https://drive.google.com/file/d/1fFyeAQcgyZ4vOfwlGRRtO2yGkIndjDBW/view" target="_blank">BM-37</a>. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Mặc định <strong>không nhận</strong> với thiết bị lõi.</li>
+</ol>
+<p><strong>Căn cứ.</strong> Điều khoản hàng mới của hợp đồng TB-01. <strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 23, Điều 34 Quy chế TCT Alpha (giả định). <strong class="nhan nhan-cl">Vấn đề chưa có kết luận.</strong> Văn bản về nhập khẩu thiết bị đã qua sử dụng (2.10.7, Vấn đề 7).</p>
+</div>
+<div class="hop vuviec">
+<div class="hop-nhan">
+Vụ việc
+</div>
+<p><strong>Vụ việc điển hình – Vinashin: thiết bị cũ cho Nhiệt điện Sông Hồng (VV-15) [Án]</strong></p>
+<p><em>Diễn biến.</em> Theo kết luận điều tra được Tuổi Trẻ đưa tin (27/9/2011), dự án Nhiệt điện Sông Hồng của Tập đoàn Kinh tế Vinashin dùng thiết bị cũ mua của Hàn Quốc. Hồ sơ bị ghi lùi ngày. Thiệt hại ở phần này hơn 312 tỷ đồng.</p>
+<p><em>Khâu sai.</em> Mua sắm, tiếp nhận thiết bị: không giám định độc lập năm sản xuất, tình trạng thiết bị.</p>
+<p><em>Kết quả (của cả vụ Vinashin, gồm nhiều hành vi; Sông Hồng là một phần).</em> Ngày 30/8/2012, Tòa phúc thẩm Tòa án nhân dân tối cao y án sơ thẩm. Cựu Chủ tịch Hội đồng quản trị kiêm Tổng giám đốc Vinashin bị 20 năm tù. Tội danh: cố ý làm trái quy định của Nhà nước về quản lý kinh tế gây hậu quả nghiêm trọng.</p>
+<p><em>Bài học.</em> Thiết bị đã qua sử dụng nên được giám định độc lập trước khi nhận. Ngày tháng trên hồ sơ thiết bị là thứ thanh tra kiểm đầu tiên.</p>
+<p><em>Nguồn.</em> Tuổi Trẻ (27/9/2011); VTC News (30/8/2012). Hồ sơ đầy đủ ở 21.3.</p>
+</div>
+<div class="hop saisot">
+<div class="hop-nhan">
+Sai sót thường gặp
+</div>
+<p><strong>Sai sót thường gặp</strong></p>
+<ul>
+<li><strong>Quên TCT là người nhập khẩu.</strong> Không ai thuê đại lý hải quan, không ai làm hồ sơ miễn thuế trước đợt đầu. Cách phòng: giao đầu mối ngay khi ký hợp đồng.</li>
+<li><strong>Nhận hàng mà không kiểm năm sản xuất, số chế tạo.</strong> Cách phòng: đối chiếu với CQ và ảnh FAT.</li>
+</ul>
+</div>
+<h4 id="c17-m41">Hồ sơ<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Bảng mã HS, ước thuế; hồ sơ miễn thuế; bộ chứng từ thông quan; tờ khai hải quan; biên bản kiểm tra hàng mới; văn bản chấp thuận ngoại lệ (nếu có).</p>
+<h4 id="c17-m42">Thời hạn<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mốc</th>
+<th>Thời hạn</th>
+<th>Nguồn</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Bản chụp bộ chứng từ thông quan</td>
+<td>Đến TCT ít nhất 7 ngày trước ngày tàu đến</td>
+<td>Hợp đồng TB-01; Điều 34 Quy chế TCT Alpha (giả định)</td>
+</tr>
+<tr class="even">
+<td>Sửa chứng từ sai</td>
+<td>2 ngày làm việc</td>
+<td>Hợp đồng TB-01 (giả định)</td>
+</tr>
+<tr class="odd">
+<td>Hồ sơ miễn thuế</td>
+<td>Trước đợt hàng đầu tiên (15/6/2028)</td>
+<td>Khuyến nghị thực hành</td>
+</tr>
+<tr class="even">
+<td>Khai, nộp thuế</td>
+<td>Theo pháp luật hải quan, thuế hiện hành</td>
+<td>Ban Pháp chế xác định</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="c17-m43">Điểm kiểm soát<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<ul>
+<li><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Mời đại lý hải quan đọc phần chứng từ của HSMT; họ biết chứng từ nào hay bị trả lại.</li>
+<li><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Chạy thử bộ chứng từ với đợt 1 (hàng ít, giá trị nhỏ) để sửa quy trình trước đợt 2.</li>
+</ul>
+<h4 id="c17-m44">Rủi ro<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<ul>
+<li><em>Cho TCT.</em> Phí lưu kho, lưu bãi, chậm thông quan; mất ưu đãi miễn thuế nếu làm muộn. Khai sai có rủi ro bị xử lý theo pháp luật hải quan.</li>
+<li><em>Cho cá nhân.</em> Nhận thiết bị cũ thay hàng mới, làm sai lệch hồ sơ thiết bị có thể bị xem xét kỷ luật, bồi thường. Trách nhiệm hình sự chỉ đặt ra khi có đủ dấu hiệu tội phạm (VV-15; Chương 22). Hành vi từ 01/3/2027: chưa thể xác định điều tương ứng của BLHS (sửa đổi) cho đến khi có toàn văn chính thức (xem 2.10.6).</li>
+</ul>
+<h4 id="c17-m45">Đầu ra<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Bảng ước thuế (<a class="bm" href="https://drive.google.com/file/d/1nJVhWWquClHWVugFlxgdGs453cRZVsCY/view" target="_blank">BM-06</a>); hồ sơ miễn thuế trước đợt 1; điều khoản chứng từ thông quan; biên bản kiểm tra hàng mới; ý kiến Ban Pháp chế về hàng đã qua sử dụng.</p>
+<h2 id="s17-6">17.6. Lắp đặt, chạy thử, nghiệm thu thông số (BM-39); bảo hành, phụ tùng<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<h4 id="c17-m46">Việc cần làm<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Ở TB-01, người cung cấp thiết bị <strong>không</strong> lắp: nhà thầu XL-02 (Liên danh Mu – Nu) lắp cơ khí dưới giám sát của chuyên gia Beta – Gamma. Điện chạy thử lấy từ lưới khu công nghiệp; EPC-03 cấp hơi. Ba hợp đồng gặp nhau ở chuỗi mốc dưới.</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mốc</th>
+<th>Ai làm chính</th>
+<th>Ai xác nhận</th>
+<th>Đầu ra</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hoàn thành lắp đặt cơ khí</td>
+<td>Nhà thầu XL-02, dưới giám sát của nhà thầu TB-01</td>
+<td>Ban QLDA, chuyên gia TB-01</td>
+<td>Biên bản hoàn thành lắp đặt</td>
+</tr>
+<tr class="even">
+<td>Chạy thử đơn động, liên động (không tải)</td>
+<td>Nhà thầu XL-02</td>
+<td>Nhà thầu TB-01, Ban QLDA</td>
+<td>Biên bản chạy thử không tải</td>
+</tr>
+<tr class="odd">
+<td>Chạy thử có tải</td>
+<td>Nhà thầu TB-01 chủ trì; TCT cấp nguyên liệu, người vận hành; điện lưới; EPC-03 cấp hơi</td>
+<td>Ban QLDA</td>
+<td>Nhật ký</td>
+</tr>
+<tr class="even">
+<td>Thử nghiệm thông số bảo đảm</td>
+<td>Nhà thầu TB-01</td>
+<td>Ban QLDA, tư vấn</td>
+<td><strong><a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a></strong></td>
+</tr>
+<tr class="odd">
+<td>Kiểm định an toàn lao động</td>
+<td>Tổ chức kiểm định</td>
+<td>Ban QLDA</td>
+<td>Kết quả kiểm định</td>
+</tr>
+<tr class="even">
+<td>Bảo hành, phụ tùng</td>
+<td>Nhà thầu TB-01</td>
+<td>Ban QLDA</td>
+<td>Sổ bảo hành</td>
+</tr>
+</tbody>
+</table></div>
+<p>Nghiệm thu bàn giao toàn nhà máy, đào tạo, chuyển giao công nghệ: xem 15.11, 19.6, 19.7 (<a class="bm" href="https://drive.google.com/file/d/1qP53L4l3c5ECZipKvLXXeLC9SvwPRKRy/view" target="_blank">BM-40</a>).</p>
+<h4 id="c17-m47">Căn cứ<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p><strong class="nhan nhan-bb">Quy định bắt buộc</strong> với gói theo Luật Đấu thầu; với TCT Alpha là chuẩn tham chiếu.</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Nội dung</th>
+<th>Đến hết 28/02/2027 (đã kiểm chứng)</th>
+<th>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hiệu lực bảo đảm thực hiện</td>
+<td>Khoản 5 Điều 68 Luật Đấu thầu: “Thời gian có hiệu lực của bảo đảm thực hiện hợp đồng được tính từ ngày hợp đồng có hiệu lực …”</td>
+<td>Theo thông tin đang được công bố, Chính phủ quy định chi tiết nội dung này. Chưa thể kết luận cho đến khi có toàn văn chính thức.</td>
+</tr>
+<tr class="even">
+<td>Trường hợp không hoàn trả bảo đảm</td>
+<td>Câu dẫn khoản 6 Điều 68 Luật Đấu thầu: “Nhà thầu không được hoàn trả bảo đảm thực hiện hợp đồng trong các trường hợp sau đây:”</td>
+<td>Như dòng trên.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 34 Quy chế TCT Alpha (giả định) quy định cho gói thiết bị:</p>
+<ul>
+<li><a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a> là điều kiện của mốc thanh toán nghiệm thu thông số. Không nhận bàn giao khi thông số dưới mức từ chối.</li>
+<li>Nhận bàn giao khi chưa đạt mức bảo đảm phải có quyết định theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 19 (với TB-01 là HĐTV) và khoản bồi thường hiệu suất đã xác định.</li>
+<li>Hợp đồng có cơ chế xử lý khi chạy thử chậm vì lý do không thuộc nhà thầu.</li>
+<li>Phụ tùng hai năm thuộc phạm vi gói. Nhà thầu cam kết cung cấp phụ tùng tối thiểu 10 năm, báo trước 12 tháng khi ngừng sản xuất.</li>
+<li>Bảo hành 24 tháng kể từ ngày ký <a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a>, không quá 36 tháng kể từ ngày giao đợt cuối. Bảo đảm bảo hành 5% giá hợp đồng, hiệu lực đến hết bảo hành cộng 30 ngày.</li>
+</ul>
+<p>Văn bản ngoài Luật Đấu thầu (<strong class="nhan nhan-bb">Quy định bắt buộc</strong>). Luật Xây dựng 2025 và Nghị định 207/2026/NĐ-CP áp dụng cho phần lắp đặt thiết bị vào công trình; phần lắp đặt thuộc hợp đồng XL-02. Phạm vi theo nguồn vốn cần soát (xem 2.10.3).</p>
+<ul>
+<li>Khoản 10 Điều 15 Nghị định 207/2026/NĐ-CP (trách nhiệm của nhà thầu thi công, tức nhà thầu XL-02): “Thực hiện thí nghiệm, kiểm tra chạy thử đơn động và chạy thử liên động theo kế hoạch trước khi đề nghị nghiệm thu.”</li>
+<li>Khoản 2 Điều 57 Luật Xây dựng 2025: công trình, hạng mục công trình hoàn thành chỉ được đưa vào khai thác, sử dụng sau khi được nghiệm thu (trích ở 15.11).</li>
+<li>Khoản 1 Điều 31 Luật An toàn, vệ sinh lao động: “Các loại máy, thiết bị, vật tư có yêu cầu nghiêm ngặt về an toàn lao động phải được kiểm định trước khi đưa vào sử dụng và kiểm định định kỳ trong quá trình sử dụng bởi tổ chức hoạt động kiểm định kỹ thuật an toàn lao động.” Về kiểm tra sửa đổi: xem 17.3.</li>
+<li>Khoản 1 Điều 64 Luật Xây dựng 2025: “Nhà thầu cung ứng thiết bị công trình, thiết bị công nghệ có trách nhiệm bảo hành thiết bị do mình cung cấp.”</li>
+<li>Khoản 2 Điều 64: thời gian bảo hành thiết bị xác định theo loại, cấp công trình và quy định của nhà sản xuất hoặc hợp đồng (trích ở 15.11).</li>
+</ul>
+<h4 id="c17-m48">Người chịu trách nhiệm<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Người làm</th>
+<th>Người kiểm tra</th>
+<th>Người phê duyệt</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Kế hoạch chạy thử chung ba gói</td>
+<td>Ban QLDA</td>
+<td>Phòng Kỹ thuật – Công nghệ</td>
+<td>Giám đốc Ban QLDA</td>
+</tr>
+<tr class="even">
+<td>Quy trình thử thông số</td>
+<td>Nhà thầu TB-01</td>
+<td>Phòng Kỹ thuật – Công nghệ, tư vấn</td>
+<td>Giám đốc Ban QLDA</td>
+</tr>
+<tr class="odd">
+<td>Ký <a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a></td>
+<td>Ban QLDA, nhà thầu TB-01</td>
+<td>Tư vấn</td>
+<td>TGĐ hoặc người được ủy quyền; nhận khi chưa đạt: HĐTV (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 19)</td>
+</tr>
+<tr class="even">
+<td>Theo dõi bảo hành</td>
+<td>Ban QLDA, sau đó đơn vị vận hành</td>
+<td>Phòng Tài chính – Kế toán (<a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>)</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="c17-m49">Trình tự<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p><strong>Bước 1. Lập kế hoạch chạy thử chung từ khi ký TB-01.</strong> Ban QLDA lập một bảng cho ba gói. Bảng ghi ngày nhà thầu XL-02 xong lắp từng cụm, ngày có điện lưới khu công nghiệp, ngày EPC-03 cấp hơi (từ 01/4/2030, xem 4.2). Bảng ghi cả ngày TCT có nguyên liệu, người vận hành. Cập nhật mỗi tháng. Dự phòng: nồi hơi tạm cho hơi.</p>
+<p><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Hơi lúc đó là hơi của nhà máy EPC-03 chưa nghiệm thu bàn giao. Dùng hơi có rủi ro bị coi là TCT đã nhận một phần công trình EPC-03, kéo theo hệ quả về bảo hiểm, sửa chữa sai sót, bồi thường do chậm trễ (xem 19.7). TCT và Liên danh Theta – Tau (nhà thầu EPC-03) nên ký thỏa thuận sử dụng tạm bằng văn bản: cấp hơi cho chạy thử không làm phát sinh nghiệm thu bàn giao.</p>
+<p><strong>Bước 2. Chốt quy trình thử thông số trước khi chạy thử có tải.</strong> Quy trình ghi thông số, phương pháp đo, thiết bị đo đã hiệu chuẩn, điều kiện nguyên liệu, thời gian thử. Quy trình cũng ghi dung sai đo và cách hiệu chỉnh khi điều kiện thực tế khác thiết kế.</p>
+<p><strong>Bước 3. Thử và ký <a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a>.</strong> Ghi số đo thực, không chỉ ghi chữ đạt. So từng thông số với mức bảo đảm và mức từ chối. Thông số chưa đạt thì nhà thầu được thử lại trong thời hạn hợp đồng cho phép. Hết thời hạn mà nằm giữa mức bảo đảm và mức từ chối thì áp bồi thường hiệu suất theo bảng của hợp đồng (ví dụ dưới). Nhận bàn giao cần quyết định theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 19. Dưới mức từ chối thì không nhận.</p>
+<p><strong>Bước 4. Kiểm định trước khi đưa vào sử dụng.</strong> Đây là yêu cầu của khoản 1 Điều 31 Luật An toàn, vệ sinh lao động. Ban Pháp chế xác định thiết bị nào thuộc diện (ví dụ cầu trục cụm D). Đưa mốc này vào kế hoạch chạy thử.</p>
+<p><strong>Bước 5. Nhận phụ tùng, tài liệu; mở sổ bảo hành.</strong> Kiểm phụ tùng hai năm, sổ tay vận hành và bảo trì (O&amp;M); thiếu thì ghi vào danh sách tồn tại của <a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a>. Sổ bảo hành ghi ngày bắt đầu, kết thúc, đầu mối của nhà thầu; ngày hết hạn bảo đảm bảo hành đưa vào <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>.</p>
+<p><strong>Bước 6. Xử lý đề nghị thay thiết bị.</strong> Hãng ngừng sản xuất thiết bị trước khi giao thì theo thủ tục thay đổi (<a class="bm" href="https://drive.google.com/file/d/1fFyeAQcgyZ4vOfwlGRRtO2yGkIndjDBW/view" target="_blank">BM-37</a>; TH-53 ở 15.4). Tiêu chí: tương đương, không tăng giá, thẩm quyền chấp thuận rõ. Nghị định 24/2024/NĐ-CP đã hết hiệu lực (theo thông tin đang được công bố, từ 04/8/2025); đừng dẫn lại quy định của nghị định này về thay hàng hóa.</p>
+<div class="hop checklist" id="BM-39">
+<div class="hop-nhan">
+Checklist · <a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a>
+</div>
+<p><strong>Checklist – Nội dung tối thiểu của <a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a> Biên bản thử nghiệm, nghiệm thu thông số bảo đảm</strong></p>
+<div class="ds-kiem">
+<p>☐ Gói, cụm, mã thiết bị được thử; thời gian thử; quy trình thử đã duyệt; thiết bị đo đã hiệu chuẩn.</p>
+<p>☐ Điều kiện thực tế khi thử và cách hiệu chỉnh về điều kiện thiết kế.</p>
+<p>☐ Từng thông số: mức bảo đảm, mức từ chối, số đo thực, chênh lệch, kết luận.</p>
+<p>☐ Thông số chưa đạt: hạn thử lại hoặc khoản bồi thường hiệu suất theo bảng.</p>
+<p>☐ Danh sách tồn tại kèm hạn khắc phục; tình trạng kiểm định.</p>
+<p>☐ Ngày bắt đầu bảo hành; ngày nộp bảo đảm bảo hành.</p>
+<p>☐ Chữ ký: Ban QLDA, nhà thầu, tư vấn; người phê duyệt theo Điều 11 Quy chế TCT Alpha (giả định) và <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>.</p>
+</div>
+<p>Mẫu đầy đủ: xem PL1, <a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a>.</p>
+</div>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Gói TB-01: thông số bảo đảm và mốc chạy thử (giả định)</strong></p>
+<p>Giả sử hợp đồng TB-01 đặt mức từ chối, hệ số và trần bồi thường hiệu suất như bảng dưới (số minh họa).</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Thông số bảo đảm</th>
+<th>Mức bảo đảm</th>
+<th>Mức từ chối</th>
+<th>Bồi thường hiệu suất</th>
+<th>Thử</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Công suất dây chuyền</td>
+<td>Không nhỏ hơn 40 tấn/giờ</td>
+<td>Trùng mức bảo đảm (mức tối thiểu của HSMT): đạt hoặc không đạt</td>
+<td>Không áp; chưa đạt thì không nhận</td>
+<td>72 giờ liên tục</td>
+</tr>
+<tr class="even">
+<td>Tiêu hao điện</td>
+<td>Không lớn hơn 84 kWh/tấn (mức Beta – Gamma cam kết trong HSDT)</td>
+<td>Trên 85 kWh/tấn (mức tối đa của HSMT)</td>
+<td>5,6 tỷ đồng cho mỗi 1 kWh/tấn vượt, tính theo tỷ lệ</td>
+<td>Cùng đợt thử</td>
+</tr>
+<tr class="odd">
+<td>Tỷ lệ sản phẩm đạt chuẩn</td>
+<td>Không nhỏ hơn 98,5%</td>
+<td>Trùng mức bảo đảm: đạt hoặc không đạt</td>
+<td>Không áp; chưa đạt thì không nhận</td>
+<td>Cùng đợt thử</td>
+</tr>
+</tbody>
+</table></div>
+<p>Hệ số 5,6 tỷ đồng: 1 kWh/tấn × 40 tấn/giờ = 0,04 MW, nhân 140 tỷ đồng/MW, đúng hệ số tính giá đánh giá (xem 6.9). Trần bồi thường hiệu suất: 10% giá hợp đồng (hợp đồng TB-01, giả định).</p>
+<p>XL-02 hoàn thành lắp đặt cơ khí dự kiến quý IV/2029; EPC-03 cấp hơi từ 01/4/2030.</p>
+<p>Chạy thử có tải, thử thông số dự kiến quý II/2030, trước vận hành thương mại quý III/2030. Ngày ký <a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a> giả định: 28/6/2030. Bảo hành hết ngày <strong>15/3/2032</strong> (trần 36 tháng từ giao đợt cuối 15/3/2029).</p>
+</div>
+<div class="hop tinhhuong">
+<div class="hop-nhan">
+Tình huống
+</div>
+<p><strong>Tình huống. Thiết bị đã lắp xong, EPC-03 chưa cấp đủ hơi, nhà thầu TB-01 đòi coi như nghiệm thu</strong></p>
+<p><strong>Câu hỏi.</strong> Giả sử (khác ví dụ xuyên suốt ở 17.6) đến tháng 4/2030, nhà thầu XL-02 đã lắp xong, chạy thử không tải đạt. EPC-03 chưa cấp đủ hơi cho chạy thử có tải; nồi hơi tạm chỉ đủ thử từng cụm. Beta – Gamma đã sẵn sàng 90 ngày, đề nghị coi như đã nghiệm thu, thanh toán mốc nghiệm thu, trả chi phí chuyên gia chờ.</p>
+<p><strong>Phân tích.</strong></p>
+<ul>
+<li><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Chậm không do Beta – Gamma. Điều 34 Quy chế TCT Alpha (giả định) yêu cầu hợp đồng có cơ chế xử lý chạy thử chậm vì lý do không thuộc nhà thầu; áp đúng cơ chế đó.</li>
+<li><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Không để <em>coi như nghiệm thu</em> xóa nghĩa vụ đạt thông số. Theo kết luận thanh tra của Bộ Công Thương (Báo Đấu thầu, 17/01/2017), dự án Đạm Ninh Bình nhận bàn giao nguyên trạng khi thông số chưa đạt. Hơn 4 năm sau, dự án chưa nghiệm thu chính thức, chưa quyết toán (VV-4, SS-22; xem 19.4).</li>
+<li>Chi phí chuyên gia chờ là khiếu nại theo thủ tục, thời hạn của hợp đồng (xem 15.7). TCT có thể đòi lại EPC-03 nếu hợp đồng EPC-03 cho phép.</li>
+</ul>
+<p><strong>Cách xử lý từng bước.</strong></p>
+<ol type="1">
+<li>Ban QLDA xác nhận bằng văn bản ngày nhà thầu sẵn sàng, lý do chưa chạy thử. Ban Pháp chế đọc điều khoản chạy thử chậm (TB-01), chậm tiến độ (EPC-03).</li>
+<li>Phương án khuyến nghị: trả mốc 10% nghiệm thu thông số (5,8 triệu EUR và 52 tỷ đồng) <strong>đổi lấy</strong> bảo lãnh cùng số tiền. Bảo lãnh có hiệu lực đến 30 ngày sau ngày ký <a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a> thực tế. Đây là ngoại lệ của Điều 34 Quy chế TCT Alpha (giả định), cần văn bản sửa đổi hợp đồng. Nghĩa vụ thử thông số giữ nguyên; Ban QLDA yêu cầu nhà thầu gia hạn bảo đảm thực hiện tương ứng.</li>
+<li>Ghi nhận khiếu nại chi phí chờ của Beta – Gamma; gửi thông báo khiếu nại cho EPC-03 trong thời hạn của hợp đồng EPC-03.</li>
+<li>Trình theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>. Thanh toán trước mốc kèm bảo lãnh do HĐTV quyết định (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 23, ngoại lệ Điều 34). Chi phí chờ, nếu được chấp nhận, làm tăng giá: TGĐ quyết định đến 5% giá hợp đồng (cộng dồn), vượt mức trình HĐTV (dòng 9; xem 15.1).</li>
+</ol>
+<p><strong>Căn cứ.</strong> Điều khoản chạy thử, khiếu nại của hai hợp đồng. <strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 33, 34 Quy chế TCT Alpha (giả định): bảo đảm thực hiện giữ đến khi hoàn thành (tham chiếu khoản 5, 6 Điều 68 Luật Đấu thầu). <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 9, 23. <strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Khoản 2 Điều 57 Luật Xây dựng 2025.</p>
+</div>
+<div class="hop saisot">
+<div class="hop-nhan">
+Sai sót thường gặp
+</div>
+<p><strong>Sai sót thường gặp</strong></p>
+<ul>
+<li><strong>Ký nghiệm thu khi thông số chưa đạt</strong> để kịp mốc vận hành (SS-22, xem 19.4). Cách phòng: <a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a> chỉ ghi số đo. Dưới mức từ chối thì không nhận; giữa mức bảo đảm và mức từ chối thì cần quyết định theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 19 và khoản bồi thường đã xác định.</li>
+<li><strong>Không có kế hoạch chạy thử chung ba gói.</strong> Mỗi tiến độ riêng đều đẹp, cộng lại thì không chạy thử được. Cách phòng: kế hoạch chung, cập nhật hằng tháng.</li>
+<li><strong>Bảo hành tính từ ngày giao hàng</strong> trong khi chạy thử chậm một năm. Cách phòng: tính từ <a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a>, có trần theo ngày giao đợt cuối.</li>
+</ul>
+</div>
+<h4 id="c17-m50">Hồ sơ<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Kế hoạch chạy thử chung; thỏa thuận sử dụng hơi tạm; biên bản lắp đặt, chạy thử không tải; quy trình thử; kết quả kiểm định; danh mục phụ tùng; sổ bảo hành. Biểu mẫu: <strong><a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a></strong>; <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a> (10.6), <a class="bm" href="https://drive.google.com/file/d/1fFyeAQcgyZ4vOfwlGRRtO2yGkIndjDBW/view" target="_blank">BM-37</a>, <a class="bm" href="https://drive.google.com/file/d/1qP53L4l3c5ECZipKvLXXeLC9SvwPRKRy/view" target="_blank">BM-40</a> (19.7).</p>
+<h4 id="c17-m51">Thời hạn<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mốc</th>
+<th>Thời hạn</th>
+<th>Nguồn</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Duyệt quy trình thử</td>
+<td>Ít nhất 30 ngày trước chạy thử có tải</td>
+<td>Điều 34 Quy chế TCT Alpha (giả định); hợp đồng TB-01</td>
+</tr>
+<tr class="even">
+<td>Thử lại thông số chưa đạt</td>
+<td>Theo thời hạn hợp đồng</td>
+<td>Hợp đồng TB-01 (giả định)</td>
+</tr>
+<tr class="odd">
+<td>Bảo hành</td>
+<td>24 tháng từ <a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a>, không quá 36 tháng từ giao đợt cuối</td>
+<td>Điều 34 Quy chế TCT Alpha (giả định)</td>
+</tr>
+<tr class="even">
+<td>Cung cấp phụ tùng; báo ngừng sản xuất</td>
+<td>Tối thiểu 10 năm; báo trước 12 tháng</td>
+<td>Điều 34 Quy chế TCT Alpha (giả định)</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="c17-m52">Điểm kiểm soát<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<ul>
+<li><strong>Phòng Kỹ thuật – Công nghệ</strong> chốt trong quy trình thử: thiết bị đo của ai, ai hiệu chuẩn. Đây là câu hỏi đầu tiên khi tranh chấp thông số.</li>
+<li><strong>Ban QLDA</strong> chuẩn bị sớm nguyên liệu thử do TCT cấp; nguyên liệu sai chuẩn là lý do quen thuộc để giải thích thông số chưa đạt.</li>
+<li><strong>Ban Pháp chế</strong> soát thỏa thuận sử dụng hơi tạm trước 01/4/2030.</li>
+</ul>
+<h4 id="c17-m53">Rủi ro<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<ul>
+<li><em>Cho TCT.</em> Nhận dây chuyền chưa đạt thông số có thể mất quyền đòi bồi thường hiệu suất, tùy hợp đồng, và kéo dài quyết toán (VV-4). Đưa thiết bị chưa kiểm định vào sử dụng có thể vi phạm khoản 1 Điều 31 Luật An toàn, vệ sinh lao động.</li>
+<li><em>Cho cá nhân.</em> Người ký nghiệm thu khi thông số chưa đạt, không có quyết định đúng thẩm quyền, có thể bị xem xét trách nhiệm kỷ luật, bồi thường (xem Chương 22).</li>
+</ul>
+<h4 id="c17-m54">Đầu ra<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Kế hoạch chạy thử chung; thỏa thuận sử dụng hơi tạm; <a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a> kèm số liệu thô; kết quả kiểm định; sổ bảo hành; hạn bảo đảm bảo hành trong <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>.</p>
+<h2 id="s17-7">17.7. Gói TB-01 trên một trang: lịch, bảo lãnh, L/C, mốc thanh toán<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<h4 id="c17-m55">Việc cần làm<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Trang này gom mọi con số của TB-01 về một chỗ, để <strong>soát</strong> HSMT với hợp đồng và <strong>theo dõi</strong> mốc, giấy tờ khi đã ký. Mỗi khoản tiền ra nên đi kèm một chứng từ kiểm được và một bảo lãnh còn hiệu lực.</p>
+<h4 id="c17-m56">Căn cứ<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p><strong class="nhan nhan-bb">Quy định bắt buộc</strong> với gói theo Luật Đấu thầu; với TCT Alpha là chuẩn tham chiếu.</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Nội dung</th>
+<th>Đến hết 28/02/2027 (đã kiểm chứng)</th>
+<th>Từ 01/3/2027 – theo thông tin đang được công bố (chưa có toàn văn chính thức)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nội dung tạm ứng trong hợp đồng</td>
+<td>Khoản 2 Điều 118 NĐ 214: xem đoạn dưới bảng</td>
+<td>Chưa có thông tin công bố về nội dung này.</td>
+</tr>
+<tr class="even">
+<td>Thời hạn xử lý hồ sơ thanh toán</td>
+<td>Khoản 8 Điều 120 NĐ 214: xem đoạn dưới bảng</td>
+<td>Chưa có thông tin công bố về nội dung này.</td>
+</tr>
+<tr class="odd">
+<td>Thanh toán bằng ngoại tệ cho thành viên nước ngoài</td>
+<td>Câu hỏi còn mở khi gói theo Quy chế (giả định); xem 14.7, TH-14</td>
+<td>Theo thông tin đang được công bố, Chính phủ quy định việc sử dụng đồng tiền thanh toán trong đấu thầu quốc tế. Chưa thể kết luận cho đến khi có toàn văn chính thức.</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Khoản 2 Điều 118 NĐ 214: “Hợp đồng phải quy định về mức tạm ứng, thời điểm tạm ứng, bảo lãnh tạm ứng, thu hồi tạm ứng; trách nhiệm của các bên trong việc quản lý, sử dụng kinh phí tạm ứng; thu giá trị của bảo lãnh tạm ứng trong trường hợp sử dụng kinh phí tạm ứng không đúng mục đích.”</li>
+<li>Khoản 8 Điều 120 NĐ 214: “Việc xử lý hồ sơ thanh toán được thực hiện trong thời hạn 14 ngày kể từ ngày nhà thầu nộp đủ chứng từ, hồ sơ thanh toán cho chủ đầu tư.”</li>
+</ul>
+<p><strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Quy chế TCT Alpha (giả định) quy định:</p>
+<ul>
+<li>Điều 33: bảo đảm thực hiện 10%, một thư bằng đồng Việt Nam, làm tròn lên.</li>
+<li>Điều 34: tạm ứng tối đa 10%, chỉ chuyển sau khi xác minh bảo lãnh; mốc thanh toán gắn chứng từ; thu hồi hết tạm ứng chậm nhất ở đợt giao cuối.</li>
+<li>Điều 34: xử lý hồ sơ thanh toán phần đồng Việt Nam trong 14 ngày (tham chiếu khoản 8 Điều 120 NĐ 214).</li>
+<li>Điều 19: đồng tiền thanh toán theo đồng tiền dự thầu.</li>
+</ul>
+<p><strong class="nhan nhan-tl">Thông lệ quốc tế.</strong> UCP 600 (bản sửa đổi năm 2007 của ICC) áp dụng khi L/C dẫn chiếu; không phải văn bản pháp luật. Theo Điều 4, 5 UCP 600, L/C là giao dịch tách biệt với hợp đồng mua bán; ngân hàng chỉ xử lý chứng từ.</p>
+<p><strong>Ngoài phạm vi đấu thầu – cần tư vấn chuyên ngành.</strong> Thanh toán ngoại tệ, mở L/C: cần ý kiến ngân hàng thương mại. Khi cần, xin hướng dẫn của Ngân hàng Nhà nước về ngoại hối.</p>
+<h4 id="c17-m57">Người chịu trách nhiệm<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Người làm</th>
+<th>Người kiểm tra</th>
+<th>Người phê duyệt</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Giữ trang tóm tắt; soát dự thảo L/C với hợp đồng</td>
+<td>Phòng Mua sắm</td>
+<td>Ban Pháp chế</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>Mở, sửa L/C; kiểm trước thanh toán (<a class="bm" href="https://drive.google.com/file/d/13__61DDaKEo5wIqpaDpPfcNK-EaW0ZiO/view" target="_blank">BM-36</a>); theo dõi bảo lãnh (<a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>)</td>
+<td>Phòng Tài chính – Kế toán</td>
+<td>Phòng Mua sắm</td>
+<td>TGĐ hoặc người được ủy quyền (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 22)</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="c17-m58">Trình tự<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p><strong>Bước 1. Điền trang tóm tắt.</strong> Điền bảng lịch, bảo lãnh, thanh toán dưới đây ngay khi ký hợp đồng.</p>
+<p><strong>Bước 2. Soát chéo ba điều.</strong> Tổng tỷ lệ thanh toán bằng 100% cho từng đồng tiền. Tạm ứng thu hồi hết trước khi bảo lãnh tạm ứng hết hạn. Bảo đảm thực hiện còn hiệu lực sau mốc <a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a> dự kiến.</p>
+<p><strong>Bước 3. Mở L/C khớp hợp đồng.</strong> Bộ chứng từ của L/C trùng <strong>đúng</strong> danh mục chứng từ của hợp đồng (17.3). Thừa một chứng từ thì nhà thầu không xuất trình được; thiếu thì TCT trả tiền khi chưa đủ kiểm soát.</p>
+<p><strong>Bước 4. Cập nhật đều.</strong> Cập nhật trang mỗi tháng và trước mỗi lần thanh toán. Chỉ <strong>một người</strong> cập nhật; người khác chỉ đọc.</p>
+<div class="hop vidu">
+<div class="hop-nhan">
+Ví dụ
+</div>
+<p><strong>Ví dụ TCT Alpha – Gói TB-01 trên một trang</strong></p>
+<p><em>Giá hợp đồng.</em> 58,0 triệu EUR và 520 tỷ đồng. Quy đổi theo tỷ giá ngày 26/4/2027 ghi trong HSMT (1 EUR = 30.800 đồng): <strong>2.306,4 tỷ đồng</strong>, dưới giá gói thầu 2.650 tỷ đồng. Bảo lãnh quy đổi theo tỷ giá này.</p>
+<p><em>Lịch.</em></p>
+<div class="cuon"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mốc</th>
+<th>Ngày</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Phát hành HSMT</td>
+<td>22/3/2027</td>
+</tr>
+<tr class="even">
+<td>Đóng thầu 10 giờ 00; mở thầu 10 giờ 30</td>
+<td>24/5/2027</td>
+</tr>
+<tr class="odd">
+<td>HĐTV phê duyệt kết quả</td>
+<td>11/8/2027</td>
+</tr>
+<tr class="even">
+<td>Ký hợp đồng</td>
+<td>06/9/2027</td>
+</tr>
+<tr class="odd">
+<td>Nộp bảo đảm thực hiện (Ngân hàng TMCP Zeta)</td>
+<td>14/9/2027</td>
+</tr>
+<tr class="even">
+<td>Hợp đồng có hiệu lực</td>
+<td>15/9/2027</td>
+</tr>
+<tr class="odd">
+<td>Nộp bảo lãnh tạm ứng; chuyển tạm ứng</td>
+<td>20/9/2027; 04/10/2027</td>
+</tr>
+<tr class="even">
+<td>Mở L/C</td>
+<td>Trước 15/10/2027</td>
+</tr>
+<tr class="odd">
+<td>Số liệu móng cho tư vấn thiết kế XL-02</td>
+<td>Trước 14/11/2027</td>
+</tr>
+<tr class="even">
+<td>Giao đợt 1 / 2 / 3 / 4 (muộn nhất)</td>
+<td>15/6/2028 / 15/10/2028 / 15/01/2029 / 15/3/2029</td>
+</tr>
+<tr class="odd">
+<td>Chạy thử có tải, <a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a></td>
+<td>Dự kiến quý II/2030; ngày giả định 28/6/2030 (dùng ở 10.3)</td>
+</tr>
+<tr class="even">
+<td>Hết bảo hành</td>
+<td>15/3/2032 (24 tháng sau <a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a>, không quá 36 tháng từ giao đợt cuối)</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Bảo lãnh (bằng đồng Việt Nam, làm tròn lên đến tỷ đồng).</em></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Bảo lãnh</th>
+<th>Mức</th>
+<th>Số tiền</th>
+<th>Hiệu lực tối thiểu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Bảo đảm dự thầu</td>
+<td>Số tiền cố định</td>
+<td>40 tỷ đồng</td>
+<td>Đến hết 20/12/2027; hoàn trả từ 15/9/2027</td>
+</tr>
+<tr class="even">
+<td>Bảo đảm thực hiện hợp đồng</td>
+<td>10% giá hợp đồng</td>
+<td>231 tỷ đồng</td>
+<td>Đến hết 26/9/2030 (<a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a> giả định cộng 90 ngày); <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a> nhắc ngày 26/7/2030 (thứ Sáu; ngày thứ 60 là Chủ nhật 28/7/2030); gia hạn khi chạy thử chậm (10.3)</td>
+</tr>
+<tr class="odd">
+<td>Bảo lãnh tạm ứng</td>
+<td>Bằng tiền tạm ứng (10%)</td>
+<td>231 tỷ đồng, giảm theo số đã thu hồi</td>
+<td>Thu hồi hết ở đợt 4 (15/3/2029); thư đến hết 14/5/2029</td>
+</tr>
+<tr class="even">
+<td>Bảo đảm bảo hành</td>
+<td>5% giá hợp đồng</td>
+<td>116 tỷ đồng</td>
+<td>Đến hết 14/4/2032 (hết bảo hành cộng 30 ngày)</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Mốc thanh toán.</em></p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mốc</th>
+<th>Tỷ lệ</th>
+<th>EUR (triệu)</th>
+<th>VND (tỷ đồng)</th>
+<th>Chứng từ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tạm ứng</td>
+<td>10%</td>
+<td>5,8</td>
+<td>52</td>
+<td>Bảo lãnh tạm ứng đã xác minh; bản chụp đơn đặt hàng thiết bị chính</td>
+</tr>
+<tr class="even">
+<td>Theo đợt giao hàng</td>
+<td>50%</td>
+<td>29,0</td>
+<td>260</td>
+<td>Bộ chứng từ đợt (17.3); mỗi lần trừ 10% giá trị đợt để thu hồi tạm ứng</td>
+</tr>
+<tr class="odd">
+<td>Hàng đến công trường</td>
+<td>10%</td>
+<td>5,8</td>
+<td>52</td>
+<td>Biên bản giao nhận kiện hàng sau khi dỡ (17.2)</td>
+</tr>
+<tr class="even">
+<td>Hoàn thành lắp đặt, chạy thử không tải đạt</td>
+<td>15%</td>
+<td>8,7</td>
+<td>78</td>
+<td>Biên bản hoàn thành lắp đặt, chạy thử không tải (17.6)</td>
+</tr>
+<tr class="odd">
+<td>Nghiệm thu thông số</td>
+<td>10%</td>
+<td>5,8</td>
+<td>52</td>
+<td><a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a></td>
+</tr>
+<tr class="even">
+<td>Đổi lấy bảo đảm bảo hành</td>
+<td>5%</td>
+<td>2,9</td>
+<td>26</td>
+<td>Bảo đảm bảo hành đã xác minh</td>
+</tr>
+<tr class="odd">
+<td><strong>Cộng</strong></td>
+<td><strong>100%</strong></td>
+<td><strong>58,0</strong></td>
+<td><strong>520</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Thu hồi tạm ứng.</em> 10% giá trị mỗi đợt: 0,2 / 2,6 / 2,2 / 0,8 triệu EUR và 18 / 12 / 14 / 8 tỷ đồng; hết ở đợt 4.</p>
+<p><em>L/C.</em> Phần EUR của mốc <em>theo đợt giao hàng</em>, sau khi trừ thu hồi tạm ứng: 29,0 − 5,8 = <strong>23,2 triệu EUR</strong>. L/C không hủy ngang, trả ngay, cho giao hàng từng phần, dẫn chiếu UCP 600. Ngân hàng TMCP Zeta mở, Ngân hàng Delta (Frankfurt) thông báo; hết hiệu lực 30/4/2029. Mỗi đợt rút 40% giá trị EUR của đợt: 0,8 / 10,4 / 8,8 / 3,2 triệu EUR. Phần VND trả Gamma bằng chuyển khoản, cùng tỷ lệ.</p>
+<p><em>Phạt chậm giao.</em> 0,5% giá trị lô mỗi tuần, trần 8% giá trị lô, theo Điều 301 LTM tại ngày ký (06/9/2027). Theo thông tin đang được công bố, Luật Thương mại (sửa đổi) bãi bỏ Chương VII (gồm Điều 301) từ 01/01/2028; chưa thể kết luận cho đến khi có toàn văn chính thức. <strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Hợp đồng TB-01 (mua bán hàng hóa) giữ trần phạt 8% giá trị phần nghĩa vụ vi phạm. Vi phạm năm 2028–2029: xem 2.10.5 và 14.6.</p>
+</div>
+<div class="hop tinhhuong">
+<div class="hop-nhan">
+Tình huống
+</div>
+<p><strong>Tình huống. Ngân hàng báo bộ chứng từ đợt 3 có điểm bất hợp lệ</strong></p>
+<p><strong>Câu hỏi.</strong> Ngân hàng TMCP Zeta báo: trong bộ chứng từ đợt 3, biên bản FAT của bộ điều khiển C-04 thiếu chữ ký người chứng kiến của TCT. Ngân hàng hỏi TCT có chấp nhận bất hợp lệ để thanh toán 8,8 triệu EUR không. Nhà thầu nói kỹ sư của TCT có mặt hôm đó, chỉ quên ký.</p>
+<p><strong>Phân tích.</strong></p>
+<ul>
+<li><strong class="nhan nhan-tl">Thông lệ quốc tế.</strong> Theo Điều 4, 5 UCP 600, ngân hàng xét chứng từ, không xét hàng. Theo thực hành thông dụng, ngân hàng hỏi người yêu cầu mở L/C (TCT) có chấp nhận bất hợp lệ không, với thời hạn ngắn. Ban Pháp chế nên đối chiếu bản UCP 600.</li>
+<li>Chứng từ này là bằng chứng thiết bị đã đạt FAT (17.3). Chấp nhận thiếu chữ ký là trả tiền khi chưa có bằng chứng. Từ chối không có căn cứ thì TCT có thể chậm thanh toán theo hợp đồng.</li>
+</ul>
+<p><strong>Cách xử lý từng bước.</strong></p>
+<ol type="1">
+<li>Phòng Mua sắm hỏi Ban QLDA trong ngày: người được cử có chứng kiến FAT của C-04 không, kết quả thế nào; lấy xác nhận bằng văn bản.</li>
+<li>Đã chứng kiến và đạt: người được cử ký bổ sung, nhà thầu xuất trình lại; không kịp thì mới đề xuất chấp nhận bất hợp lệ. Không chứng kiến hoặc chưa đạt: từ chối; phần tiền của C-04 chờ biên bản hợp lệ.</li>
+<li>TGĐ hoặc người được ủy quyền theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> trả lời ngân hàng trong 1–2 ngày làm việc, trong thời hạn ngân hàng yêu cầu.</li>
+</ol>
+<p><strong>Căn cứ.</strong> Điều khoản L/C và danh mục chứng từ của hợp đồng TB-01. <strong class="nhan nhan-tl">Thông lệ quốc tế.</strong> UCP 600. <strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 11, Điều 34 Quy chế TCT Alpha (giả định); <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>.</p>
+</div>
+<div class="hop saisot">
+<div class="hop-nhan">
+Sai sót thường gặp
+</div>
+<p><strong>Sai sót thường gặp</strong></p>
+<ul>
+<li><strong>Bảo lãnh tạm ứng hết hạn trước khi thu hồi hết tạm ứng</strong> vì giao hàng chậm. Cách phòng: Phòng Tài chính – Kế toán nhắc từ <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a> trước 60 ngày. Ban QLDA yêu cầu nhà thầu gia hạn; không gia hạn thì cân nhắc yêu cầu thanh toán (TGĐ ký, <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 12; xem 10.4).</li>
+<li><strong>Bảo đảm thực hiện hết hạn khi chạy thử chưa xong.</strong> Mốc này phụ thuộc gói khác. Cách phòng: hiệu lực tính theo tiến độ nhà máy; Ban QLDA yêu cầu gia hạn từ mốc nhắc của <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>.</li>
+</ul>
+</div>
+<h4 id="c17-m59">Hồ sơ<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Trang tóm tắt gói; hợp đồng và phụ lục; L/C và các lần sửa; <a class="bm" href="https://drive.google.com/file/d/16Exk0mvaXRvi_L_BuX0YkLr--SDb-JgD/view" target="_blank">BM-27</a> (14.2), <a class="bm" href="https://drive.google.com/file/d/1GvWwtdhTdCaafpKp69RTKPGe8lsuPuoJ/view" target="_blank">BM-28</a> (10.2), <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>, <a class="bm" href="https://drive.google.com/file/d/13__61DDaKEo5wIqpaDpPfcNK-EaW0ZiO/view" target="_blank">BM-36</a>.</p>
+<h4 id="c17-m60">Thời hạn<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Xem bảng lịch ở ví dụ trên. <strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Điều 34 Quy chế TCT Alpha (giả định): xử lý hồ sơ thanh toán phần đồng Việt Nam trong 14 ngày từ khi nhà thầu nộp đủ chứng từ. Phần EUR thanh toán qua L/C khi bộ chứng từ phù hợp, theo điều khoản của L/C.</p>
+<h4 id="c17-m61">Điểm kiểm soát<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<ul>
+<li><strong>Phòng Tài chính – Kế toán</strong> chạy <a class="bm" href="https://drive.google.com/file/d/13__61DDaKEo5wIqpaDpPfcNK-EaW0ZiO/view" target="_blank">BM-36</a> Phần B, Phần C trước mỗi đợt; số dư tạm ứng chưa thu hồi không lớn hơn giá trị còn lại của bảo lãnh tạm ứng.</li>
+<li><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Đặt tên tệp theo mốc, ví dụ <em>TB-01_Dot3_BoChungTu_LC.pdf</em>, để mở được ngay khi kiểm toán hỏi.</li>
+<li><strong class="nhan nhan-kn">Khuyến nghị thực hành.</strong> Chứng từ do TCT ký trong L/C nên có phương án thay. Ví dụ: biên bản FAT do nhà sản xuất ký kèm chứng thư giám định độc lập; văn bản TCT miễn chứng kiến.</li>
+</ul>
+<h4 id="c17-m62">Rủi ro<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<ul>
+<li><em>Cho TCT.</em> Trả tiền khi chứng từ chưa đủ thì mất công cụ kiểm soát. Chậm thanh toán không có căn cứ thì nhà thầu có quyền theo hợp đồng (tạm dừng, đòi lãi, chấm dứt; xem 15.10). Hợp đồng TB-01 nên quy định việc thu bảo lãnh tạm ứng khi tạm ứng bị dùng sai mục đích (tham chiếu khoản 2 Điều 118 NĐ 214).</li>
+<li><em>Cho cá nhân.</em> Duyệt tạm ứng, thanh toán không đủ điều kiện là sai phạm đã xuất hiện trong nhiều vụ án (VV-2, VV-9; xem 10.4, Chương 22).</li>
+</ul>
+<h4 id="c17-m63">Đầu ra<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h4>
+<p>Trang tóm tắt TB-01 cập nhật hằng tháng; L/C khớp danh mục chứng từ; <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a> đủ bốn thư và mốc nhắc.</p>
+<h2 id="c17-m64">Không được nhầm<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<ul>
+<li><strong>Không phải</strong> DAP mặc định người bán dỡ hàng, <strong>mà là</strong> người mua dỡ; TB-01 có điều kiện riêng của DAP giao Beta – Gamma dỡ tại vị trí chỉ định (17.2).</li>
+<li><strong>Không phải</strong> FAT đạt là đã nghiệm thu, <strong>mà là</strong> bằng chứng thiết bị đạt tại xưởng; nghiệm thu thông số ở <a class="bm" href="https://drive.google.com/file/d/1jCRElJ-qyAgC7s-qPXGLzvJmy-5my9DJ/view" target="_blank">BM-39</a> (17.3, 17.6).</li>
+<li><strong>Không phải</strong> cùng hãng là cùng xuất xứ, <strong>mà là</strong> giao khác bảng kê xuất xứ là giao khác hợp đồng (17.3).</li>
+<li><strong>Không phải</strong> Quyết định 18/2019/QĐ-TTg chắc chắn là căn cứ cho HSMT TB-01, <strong>mà là</strong> vấn đề chưa có kết luận sau khi Thông tư 56/2026/TT-BKHCN có hiệu lực (17.5).</li>
+<li><strong>Không phải</strong> EPC-03 cấp cả điện lẫn hơi cho chạy thử, <strong>mà là</strong> EPC-03 chỉ cấp hơi từ 01/4/2030; điện lấy từ lưới khu công nghiệp (17.6).</li>
+<li><strong>Không phải</strong> TGĐ tự quyết nhận bàn giao TB-01 khi thông số chưa đạt, <strong>mà là</strong> HĐTV quyết định theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 19, kèm khoản bồi thường đã xác định (17.6).</li>
+<li><strong>Không phải</strong> cột <em>Từ 01/3/2027</em> là quy định đã có hiệu lực, <strong>mà là</strong> thông tin đang được công bố.</li>
+</ul>
+<h2 id="c17-m65">Việc phải làm ngay<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<ol type="1">
+<li><strong>Phòng Mua sắm</strong> – ghi điều kiện giao hàng đủ địa điểm, điều kiện riêng về dỡ hàng, người nhập khẩu – khi lập KHLCNT – <a class="bm" href="https://drive.google.com/file/d/1V6RcL5HDulDUVBJ9zxokULnQkw9atSn0/view" target="_blank">BM-05</a>, <a class="bm" href="https://drive.google.com/file/d/1nJVhWWquClHWVugFlxgdGs453cRZVsCY/view" target="_blank">BM-06</a>.</li>
+<li><strong>Phòng Kỹ thuật – Công nghệ</strong> – lập danh mục thiết bị có mã, đánh dấu thiết bị thuộc diện kiểm định, quản lý chất lượng – trước khi trình HSMT – <a class="bm" href="https://drive.google.com/file/d/16q4KYspqljM2Xe9QJLu1LqB2NbuvKcTO/view" target="_blank">BM-10</a>.</li>
+<li><strong>Ban Pháp chế</strong> – soát Thông tư 56/2026/TT-BKHCN, cho ý kiến về CISG, lệnh trừng phạt – trước ngày TGĐ duyệt HSMT (17/3/2027) – văn bản ý kiến.</li>
+<li><strong>Ban QLDA</strong> – rà ma trận chuyển rủi ro, đưa vào HSMT XL-02 – trước khi trình HSMT XL-02 – <a class="bm" href="https://drive.google.com/file/d/16q4KYspqljM2Xe9QJLu1LqB2NbuvKcTO/view" target="_blank">BM-10</a>.</li>
+<li><strong>Phòng Tài chính – Kế toán</strong> – mở L/C khớp danh mục chứng từ; ghi bốn thư bảo lãnh vào Sổ – trước 15/10/2027; trong ngày nhận thư – <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>.</li>
+<li><strong>Ban QLDA</strong> – cử người chứng kiến FAT, cho ký cam kết – ngay khi có thông báo dự kiến – <a class="bm" href="https://drive.google.com/file/d/1QUdovU1p6_mdne8CeapuDSQjmPstmwRt/view" target="_blank">BM-22</a>.</li>
+<li><strong>Ban Pháp chế</strong> – làm hồ sơ miễn thuế (nếu có), soát Luật số 11/2026/QH16 – trước đợt 1 (15/6/2028) – hồ sơ miễn thuế.</li>
+<li><strong>Ban QLDA</strong> – lập kế hoạch chạy thử chung, ký thỏa thuận sử dụng hơi tạm với Theta – Tau – cập nhật hằng tháng; thỏa thuận trước 01/4/2030 – kế hoạch chạy thử.</li>
+<li><strong>Phòng Tài chính – Kế toán</strong> nhắc từ <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>; <strong>Ban QLDA</strong> yêu cầu Beta – Gamma gia hạn bảo đảm thực hiện nếu chạy thử chậm – ngày 26/7/2030 – <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a>.</li>
+</ol>
+<h2 id="c17-m66">Checklist chương<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<div class="ds-kiem">
+<p>☐ KHLCNT ghi lý do đấu thầu quốc tế, điều kiện giao hàng đủ địa điểm và Incoterms® 2020, người nhập khẩu, người dỡ hàng.</p>
+<p>☐ HSMT có danh mục thiết bị có mã, bảng kê nhà cung cấp phụ và xuất xứ, lịch giao theo đợt.</p>
+<p>☐ Ma trận chuyển rủi ro dùng chung cho gói thiết bị và gói lắp đặt, có chặng chờ thông quan.</p>
+<p>☐ Ban Pháp chế đã có ý kiến về CISG, lệnh trừng phạt, thanh toán ngoại tệ, văn bản về thiết bị đã qua sử dụng.</p>
+<p>☐ Hợp đồng có ITP, quyền chứng kiến FAT; chi phí người chứng kiến do TCT trả.</p>
+<p>☐ Danh mục chứng từ trùng bộ chứng từ của L/C; đã chốt cách TCT có chứng từ để thông quan.</p>
+<p>☐ HSDT có bảng kiện lớn; bảo hiểm điều kiện (A) hoặc tương đương, đến công trường, có tên TCT.</p>
+<p>☐ Thiết bị thuộc diện kiểm định, quản lý chất lượng nhập khẩu đã được đánh dấu, có người làm thủ tục.</p>
+<p>☐ Có kế hoạch chạy thử chung; thông số bảo đảm có mức từ chối, bảng bồi thường hiệu suất.</p>
+<p>☐ Tỷ lệ thanh toán cộng đủ 100% từng đồng tiền; tạm ứng thu hồi hết trước khi bảo lãnh hết hạn.</p>
+</div>
+<h2 id="c17-m67">Dành cho lãnh đạo<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<ol type="1">
+<li><strong>Quyết định:</strong> điều kiện giao hàng, người nhập khẩu (HĐTV, cùng KHLCNT); HSMT có danh mục thiết bị, ma trận chuyển rủi ro, yêu cầu hàng mới (TGĐ).</li>
+<li><strong>Quyết định:</strong> mọi thay đổi qua <a class="bm" href="https://drive.google.com/file/d/1fFyeAQcgyZ4vOfwlGRRtO2yGkIndjDBW/view" target="_blank">BM-37</a> theo <a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a>; nhận bàn giao khi thông số chưa đạt thuộc HĐTV (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 19); dưới mức từ chối thì không nhận.</li>
+<li><strong>Rủi ro lớn nhất:</strong> khoảng hở rủi ro giữa TB-01 và XL-02; chậm hơi của EPC-03 làm chậm chạy thử; bảo lãnh hết hạn trước mốc.</li>
+<li><strong>Căn cứ chưa chắc chắn:</strong> văn bản về thiết bị đã qua sử dụng; thủ tục chất lượng hàng tự dùng; NĐ 214 từ 01/3/2027.</li>
+<li><strong>Câu hỏi nên đặt:</strong> từ lúc dỡ xong đến lúc nhà thầu XL-02 nhận lắp, ai chịu rủi ro, ai mua bảo hiểm? Bộ chứng từ L/C có trùng danh mục hợp đồng?</li>
+<li><strong>Dấu hiệu bất thường:</strong> đổi xuất xứ sau khi ký; giao sớm kèm thanh toán sớm; FAT kèm tham quan do nhà thầu trả; chào hàng đã qua sử dụng; ép ký nghiệm thu.</li>
+</ol>
+<h2 id="c17-m68">Tóm tắt 10 dòng<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<ol type="1">
+<li>Gói thiết bị là chuỗi cung ứng; hợp đồng nên buộc nhà thầu chịu trách nhiệm cả chuỗi.</li>
+<li>Danh mục thiết bị có mã là xương sống của HSMT, chứng từ, nghiệm thu, phụ tùng.</li>
+<li>Bảng kê nhà cung cấp phụ, xuất xứ là phụ lục hợp đồng; đổi nhà sản xuất cần TCT chấp thuận (Quy chế giả định).</li>
+<li>Lịch giao theo đợt tính ngược từ công trường, tính đủ hải trình; về sớm không mặc nhiên là tốt.</li>
+<li>TB-01 dùng DAP công trường, có điều kiện riêng người bán dỡ hàng; ma trận chuyển rủi ro lấp khoảng hở với XL-02.</li>
+<li>FAT, giám định trước giao hàng, bộ chứng từ là ba lớp kiểm tra; FAT đạt không phải là nghiệm thu.</li>
+<li>Kiện siêu trường, siêu trọng phải biết từ HSDT; bảo hiểm liền mạch đến công trường, có tên TCT.</li>
+<li>TCT là người nhập khẩu; văn bản về thiết bị đã qua sử dụng là vấn đề chưa có kết luận; Quy chế (giả định) đòi hàng mới.</li>
+<li>EPC-03 chỉ cấp hơi; không nhận bàn giao khi dưới mức từ chối; chưa đạt mức bảo đảm thì HĐTV quyết định.</li>
+<li>Mỗi khoản tiền ra đi kèm chứng từ kiểm được và bảo lãnh còn hiệu lực; <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a> nhắc ngày 26/7/2030.</li>
+</ol>
+<h2 id="c17-m69">Tự kiểm tra<button aria-label="Đọc to mục này" class="doc khong-doc" title="Đọc to mục này" type="button">🔊</button></h2>
+<ol type="1">
+<li>Hợp đồng TB-01 dùng DAP công trường. Ai dỡ hàng, ai chịu rủi ro khi dỡ? Vì sao?</li>
+<li>Biên bản FAT ghi 41/43 thông số đạt. Có được giao đợt hàng chứa hai thiết bị chưa đạt không? Có phải TCT đã nghiệm thu không?</li>
+<li>HSMT TB-01 có nên dẫn Quyết định 18/2019/QĐ-TTg làm căn cứ cho yêu cầu hàng mới không?</li>
+<li>Ngày 28/6/2030, tiêu hao điện đo được 84,5 kWh/tấn sau thời hạn thử lại. Xử lý thế nào, ai quyết định nhận bàn giao?</li>
+<li>Bảo đảm thực hiện TB-01 hết hiệu lực ngày 26/9/2030. <a class="bm" href="https://drive.google.com/file/d/1xE_cbeWCqtKGfkOf17uUjTJlns1bJr6s/view" target="_blank">BM-33</a> nhắc ngày nào, vì sao không phải 28/7/2030?</li>
+</ol>
+<div class="hop dapan">
+<div class="hop-nhan">
+Đáp án
+</div>
+<ol type="1">
+<li>Mặc định DAP thì người mua dỡ. TB-01 có điều kiện riêng của DAP: Beta – Gamma dỡ tại vị trí chỉ định, chịu rủi ro đến khi dỡ xong (17.2).</li>
+<li>Không giao thiết bị chưa đạt cho đến khi thử lại đạt (Điều 34 Quy chế, giả định). FAT không phải nghiệm thu; người chứng kiến ký <em>đã chứng kiến</em> (17.3).</li>
+<li>Không. Tình trạng Quyết định 18/2019 sau khi Thông tư 56/2026/TT-BKHCN có hiệu lực chưa xác định; HSMT ghi yêu cầu hàng mới như yêu cầu kỹ thuật (17.5).</li>
+<li>Nằm giữa mức bảo đảm 84 và mức từ chối 85: bồi thường 0,5 × 5,6 = 2,8 tỷ đồng theo bảng giả sử ở 17.6. Nhận bàn giao cần HĐTV quyết định (<a class="bm" href="https://drive.google.com/file/d/1IZ_cFoB16vtEDcnwYQpOHJ3axei0YA6u/view" target="_blank">BM-45</a> dòng 19).</li>
+<li>Ngày 26/7/2030 (thứ Sáu): ngày thứ 60 trước hạn là Chủ nhật 28/7/2030, nên nhắc ở ngày làm việc liền trước (17.7).</li>
+</ol>
+</div>
+
+</main>
+<footer class="chan"><p>Hãng luật Capital - www.luatcapital.com - 0918762086 · info@luatcapital.com</p><p>Tác giả: ThS. LS Lê Văn Lên · v1.0 · Cập nhật văn bản đến ngày 28/11/2026</p></footer>
+</div>
+<nav class="duoi khong-doc" aria-label="Các mục của trang"><a href="#muc-luc">Mục lục</a><a href="#">Đầu trang</a></nav>
+<script>
+(function(){
+"use strict";
+var D=document,W=window,MOBI=D.documentElement.getAttribute('data-che-do')==='mobile';
+var SS=null;try{SS=W.speechSynthesis||null;}catch(e){SS=null;}
+var SEL='h1,h2,h3,h4,h5,h6,p,li,tr,summary,dt,dd,.hop-nhan,.doc-don,caption,blockquote,figcaption';
+var S={q:[],i:0,dang:false,tam:false,toc:1,giong:null,tok:0,el:null};
+function $(s,r){return (r||D).querySelector(s);}
+function $$(s,r){return [].slice.call((r||D).querySelectorAll(s));}
+function hien(el){return !!(el.offsetWidth||el.offsetHeight||el.getClientRects().length);}
+function thanhTren(){var t=$('#tts');var tb=$('.tabs');var h=0;if(t)h+=t.offsetHeight;if(tb&&hien(tb))h+=tb.offsetHeight;return h+8;}
+function cuonToi(el){try{var y=el.getBoundingClientRect().top+(W.pageYOffset||D.documentElement.scrollTop)-thanhTren();W.scrollTo(0,Math.max(0,y));}catch(e){}}
+function moRa(el){var sec=el.closest?el.closest('section.tab'):null;if(sec&&sec.hidden)chonTab(sec.id);for(var p=el;p;p=p.parentElement){if(p.tagName==='DETAILS')p.open=true;}}
+/* ---------- chữ để đọc ---------- */
+function chuRieng(el){var t='';(function di(n){for(var c=n.firstChild;c;c=c.nextSibling){if(c.nodeType===3){t+=c.nodeValue;}else if(c.nodeType===1){var tg=c.tagName;if(tg==='SCRIPT'||tg==='STYLE'||tg==='svg'||tg==='SVG'||tg==='BUTTON'||tg==='INPUT'||tg==='SELECT')continue;if(c.classList&&c.classList.contains('khong-doc'))continue;if(el.tagName!=='TR'&&c.matches&&c.matches(SEL))continue;if(tg==='TD'||tg==='TH'){t+=' ';di(c);t+='. ';continue;}if(tg==='BR'){t+=' ';continue;}di(c);}}})(el);return t;}
+function sach(t){t=t.replace(/[│┃┌┐└┘├┤┬┴┼─━═║╔╗╚╝|•▪►▶◆◇■□☐☒✓✔✗✘#*_~`^<>{}\[\]]/g,' ').replace(/[→⇒]/g,', ').replace(/[←↑↓]/g,' ');
+ t=t.replace(/\b([A-ZĐ]{1,6})-(\d)/g,'$1 $2').replace(/\s*\.\s*(\.\s*)+/g,'. ').replace(/\s+/g,' ').trim();return t;}
+function cat(t){var ra=[];var cau=t.match(/[^.!?;:]+[.!?;:]*\s*/g)||[t];var bo='';
+ function day(s){s=s.trim();if(!s)return;while(s.length>200){var k=s.lastIndexOf(', ',200);if(k<60)k=s.lastIndexOf(' ',200);if(k<60)k=200;ra.push(s.slice(0,k+1).trim());s=s.slice(k+1).trim();}if(s)ra.push(s);}
+ cau.forEach(function(c){if((bo+c).length<=200){bo+=c;}else{day(bo);bo=c;}});day(bo);return ra;}
+function khoi(goc,hienThoi){var ds=$$(SEL,goc);if(goc.matches&&goc.matches(SEL))ds.unshift(goc);
+ return ds.filter(function(el){if(el.closest('.khong-doc'))return false;if(el.tagName!=='TR'&&el.parentElement&&el.parentElement.closest('tr'))return false;if(hienThoi&&!hien(el))return false;return true;});}
+function hangDoi(ds){var q=[];ds.forEach(function(el){var t=sach(chuRieng(el));if(!/[0-9A-Za-zÀ-ỹ]/.test(t))return;cat(t).forEach(function(c){q.push({t:c,el:el});});});return q;}
+/* ---------- giọng ---------- */
+function chonGiong(){if(!SS)return;try{var vs=SS.getVoices()||[];var vi=vs.filter(function(v){return /^vi([-_]|$)/i.test(v.lang||'');});
+ vi.sort(function(a,b){function d(v){var n=v.name||'';return (/HoaiMy|NamMinh/i.test(n)?0:/Google/i.test(n)?1:/Natural|Online/i.test(n)?2:3);}return d(a)-d(b);});
+ S.giong=vi[0]||null;var tt=$('.tts-tt');if(tt)tt.textContent=S.giong?('Giọng: '+S.giong.name):'';var c=$('#tts-canh');if(c&&vs.length)c.hidden=!!S.giong;}catch(e){}}
+function danhDau(el){if(S.el&&S.el!==el)S.el.classList.remove('dang-doc');S.el=el;if(!el)return;el.classList.add('dang-doc');
+ try{var r=el.getBoundingClientRect();var tren=thanhTren();var duoi=MOBI?80:10;if(r.top<tren||r.bottom>W.innerHeight-duoi)cuonToi(el);}catch(e){}}
+function noi(){if(!S.dang||S.tam||!SS)return;if(S.i>=S.q.length){dung();return;}var m=S.q[S.i];danhDau(m.el);
+ var tok=++S.tok;try{var u=new SpeechSynthesisUtterance(m.t);u.lang='vi-VN';if(S.giong)u.voice=S.giong;u.rate=S.toc;
+ u.onend=function(){if(tok!==S.tok)return;S.i++;noi();};
+ u.onerror=function(ev){if(tok!==S.tok)return;if(ev&&(ev.error==='interrupted'||ev.error==='canceled'))return;S.i++;setTimeout(noi,50);};
+ SS.speak(u);}catch(e){S.i++;setTimeout(noi,50);}}
+function batDau(q){dung();if(!SS){var c=$('#tts-canh');if(c)c.hidden=false;return;}if(!q.length)return;S.q=q;S.i=0;S.dang=true;S.tam=false;try{SS.cancel();}catch(e){}setTimeout(noi,60);}
+function tamDung(){if(!S.dang)return;S.tam=true;S.tok++;try{SS.cancel();}catch(e){}}
+function tiep(){if(S.dang&&S.tam){S.tam=false;noi();}}
+function dung(){S.dang=false;S.tam=false;S.tok++;try{if(SS)SS.cancel();}catch(e){}danhDau(null);if(S.el)S.el.classList.remove('dang-doc');}
+function gocTrang(){var t=$('section.tab:not([hidden])');return t||$('main')||D.body;}
+function docTrang(tuViTri){var ds=khoi(gocTrang(),true);if(tuViTri){var tren=thanhTren();var k=0;for(var i=0;i<ds.length;i++){if(ds[i].getBoundingClientRect().bottom>tren){k=i;break;}}ds=ds.slice(k);}batDau(hangDoi(ds));}
+function docMuc(nut){var h=nut.closest('h1,h2,h3,h4,h5,h6');var dich=nut.getAttribute('data-doc');var goc;
+ if(dich){goc=D.getElementById(dich);}else if(!h){goc=nut.closest('details,article,section,.the,li')||nut.parentElement;}
+ if(h&&!dich){var cap=+h.tagName[1];var tat=khoi(gocTrang(),false);var i=tat.indexOf(h);var ra=[h];for(var j=i+1;j<tat.length;j++){var x=tat[j];if(/^H[1-6]$/.test(x.tagName)&&+x.tagName[1]<=cap)break;if(hien(x))ra.push(x);}batDau(hangDoi(ra));return;}
+ if(!goc)return;if(goc.tagName==='DETAILS')goc.open=true;moRa(goc);setTimeout(function(){batDau(hangDoi(khoi(goc,true)));},30);}
+/* ---------- tab (bản gộp) ---------- */
+function chonTab(id){$$('section.tab').forEach(function(s){s.hidden=(s.id!==id);});$$('.tabs button').forEach(function(b){b.setAttribute('aria-selected',b.getAttribute('data-tab')===id?'true':'false');});dung();W.scrollTo(0,0);}
+/* ---------- hỏi đáp theo khâu ---------- */
+function hoiKhau(nut){var k=nut.getAttribute('data-hoi-khau');var hop=D.getElementById('fk-'+k);if(!hop)return;
+ if(!hop.getAttribute('data-da')){var nguon=$$('#faq-kho .faq[data-khau="'+k+'"]');if(!nguon.length)nguon=$$('.ds-faq .faq[data-khau="'+k+'"]');
+  if(!nguon.length){hop.innerHTML='<p>Đang cập nhật.</p>';}nguon.forEach(function(f){var c=f.cloneNode(true);c.removeAttribute('id');c.open=false;$$('[id]',c).forEach(function(x){x.removeAttribute('id');});hop.appendChild(c);});hop.setAttribute('data-da','1');}
+ hop.hidden=!hop.hidden;nut.setAttribute('aria-expanded',hop.hidden?'false':'true');if(!hop.hidden)cuonToi(nut);}
+/* ---------- lọc, tìm ---------- */
+function boDau(s){return (s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();}
+function locKhoi(bl){var pv=D.getElementById(bl.getAttribute('data-pham-vi'))||D;var muc=$$(bl.getAttribute('data-muc'),pv);
+ var o=$('.loc-tim',bl);var tu=o?boDau(o.value).split(/\s+/).filter(Boolean):[];var dk={};
+ $$('select[data-truong]',bl).forEach(function(s){if(s.value)dk[s.getAttribute('data-truong')]=s.value;});var n=0;
+ muc.forEach(function(m){if(!m._i)m._i=boDau(m.textContent);var ok=true;
+  for(var k in dk){var v=(m.getAttribute('data-'+k)||'').split('|');if(v.indexOf(dk[k])<0){ok=false;break;}}
+  if(ok)for(var i=0;i<tu.length;i++){if(m._i.indexOf(tu[i])<0){ok=false;break;}}
+  m.classList.toggle('an',!ok);if(ok)n++;});
+ var dem=$('.loc-dem',bl);if(dem)dem.textContent='Đang hiện '+n+' / '+muc.length+' mục';
+ var r=$('.loc-rong',pv.parentElement||D);if(r)r.hidden=n>0;}
+function chuDe(bl){var s=$('select[data-truong=chude]',bl);if(!s)return;var pv=D.getElementById(bl.getAttribute('data-pham-vi'))||D;var muc=$$(bl.getAttribute('data-muc'),pv);
+ var sk=$('select[data-truong=khau]',bl);var k=sk?sk.value:'';var cu=s.value;var dem={};
+ muc.forEach(function(m){if(k&&(m.getAttribute('data-khau')||'').split('|').indexOf(k)<0)return;var c=m.getAttribute('data-chude');if(c)dem[c]=(dem[c]||0)+1;});
+ var ds=Object.keys(dem).sort(function(a,b){return a.localeCompare(b,'vi');});s.innerHTML='';var o0=D.createElement('option');o0.value='';o0.textContent='Tất cả chủ đề ('+ds.length+')';s.appendChild(o0);
+ ds.forEach(function(c){var o=D.createElement('option');o.value=c;o.textContent=c+' ('+dem[c]+')';if(c===cu)o.selected=true;s.appendChild(o);});}
+/* ---------- bảng: nhãn cột cho thẻ (điện thoại), gợi ý cuộn ---------- */
+function bang(){$$('table.the-bang').forEach(function(t){var th=$$('thead th',t).map(function(x){return x.textContent.trim();});
+ $$('tbody tr',t).forEach(function(tr){$$('td',tr).forEach(function(td,i){if(th[i])td.setAttribute('data-nhan',th[i]);});});});
+ $$('.cuon').forEach(function(c){var tran=c.scrollWidth>c.clientWidth+4;c.classList.toggle('tran',tran);
+  if(tran&&!(c.nextElementSibling&&c.nextElementSibling.classList.contains('cuon-goi-y'))){var p=D.createElement('p');p.className='cuon-goi-y khong-doc';p.textContent='Vuốt hoặc cuộn ngang để xem hết bảng →';c.parentNode.insertBefore(p,c.nextSibling);}});}
+/* ---------- sự kiện ---------- */
+D.addEventListener('click',function(ev){var t=ev.target;if(!t||!t.closest)return;var x;
+ if((x=t.closest('[data-tts]'))){ev.preventDefault();var l=x.getAttribute('data-tts');
+  if(l==='trang')docTrang(false);else if(l==='choi'){if(S.dang&&S.tam)tiep();else if(!S.dang)docTrang(true);}
+  else if(l==='tam')tamDung();else if(l==='tiep')tiep();else if(l==='dung')dung();return;}
+ if((x=t.closest('.doc'))){ev.preventDefault();ev.stopPropagation();docMuc(x);return;}
+ if((x=t.closest('[data-tab]'))){ev.preventDefault();chonTab(x.getAttribute('data-tab'));return;}
+ if((x=t.closest('[data-den-khau]'))){ev.preventDefault();var el=D.getElementById('khau-'+x.getAttribute('data-den-khau'));if(el){moRa(el);el.open=true;cuonToi(el);}return;}
+ if((x=t.closest('[data-hoi-khau]'))){ev.preventDefault();hoiKhau(x);return;}
+ if((x=t.closest('[data-mo-het]'))){ev.preventDefault();var mo=x.getAttribute('data-trang')!=='mo';$$(x.getAttribute('data-mo-het')).forEach(function(d){if(!d.classList.contains('an'))d.open=mo;});x.setAttribute('data-trang',mo?'mo':'dong');x.textContent=mo?'Thu gọn tất cả':'Mở tất cả';return;}
+ if((x=t.closest('[data-mo-muc]'))){ev.preventDefault();var m=D.getElementById(x.getAttribute('data-mo-muc'));if(m){moRa(m);if(m.tagName==='DETAILS')m.open=true;cuonToi(m);}return;}
+ if((x=t.closest('a[href^="#"]'))){var id=decodeURIComponent(x.getAttribute('href').slice(1));if(!id){ev.preventDefault();W.scrollTo(0,0);return;}var el2=D.getElementById(id);if(el2){ev.preventDefault();moRa(el2);cuonToi(el2);}return;}
+},false);
+D.addEventListener('keydown',function(ev){var t=ev.target;if((ev.key==='Enter'||ev.key===' ')&&t&&t.getAttribute&&t.getAttribute('data-den-khau')&&t.tagName!=='BUTTON'){ev.preventDefault();t.dispatchEvent(new MouseEvent('click',{bubbles:true}));}});
+function khoiDong(){
+ var r=$('#tts-toc');if(r){var o=$('#tts-toc-so');r.addEventListener('input',function(){S.toc=parseFloat(r.value)||1;if(o)o.textContent=S.toc.toFixed(1).replace('.',',');});}
+ if(!SS){var c=$('#tts-canh');if(c){c.hidden=false;}$$('[data-tts],.doc').forEach(function(b){b.disabled=true;});}
+ else{chonGiong();try{SS.addEventListener?SS.addEventListener('voiceschanged',chonGiong):(SS.onvoiceschanged=chonGiong);}catch(e){}
+  setTimeout(function(){chonGiong();var c=$('#tts-canh');if(c&&!S.giong)c.hidden=false;},1800);}
+ $$('.bo-loc').forEach(function(bl){chuDe(bl);var h=function(ev){if(ev&&ev.target&&ev.target.getAttribute('data-truong')==='khau')chuDe(bl);locKhoi(bl);};
+  $$('input,select',bl).forEach(function(i){i.addEventListener('input',h);i.addEventListener('change',h);});locKhoi(bl);});
+ bang();W.addEventListener('resize',function(){clearTimeout(W.__b);W.__b=setTimeout(bang,200);});
+ W.addEventListener('pagehide',dung);
+}
+if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',khoiDong);else khoiDong();
+})();
+</script>
+</body>
+</html>
