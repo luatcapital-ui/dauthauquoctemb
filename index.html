@@ -1,22 +1,134 @@
-<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sổ tay đấu thầu mua sắm quốc tế – Hãng Luật Capital</title><style>
-:root{--xanh:#1b3f32;--xanh2:#122e24;--vang:#c99a45;--vang-dam:#94681f;--vang-nhat:#f5e9d2;--kem:#f4f2ec;--ke:#e2dccf;--chu:#1f2a24;
---serif:"Noto Serif",Cambria,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
-*{box-sizing:border-box}html,body{height:100%}
-body{margin:0;font-family:var(--sans);background:var(--kem);color:var(--chu);display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:hidden}
-iframe{display:block;width:100%;flex:1 1 auto;min-height:0;border:0;background:var(--kem)}
-button{font:inherit;cursor:pointer}
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#1f3d31"><title>Sổ tay đấu thầu mua sắm quốc tế – Hãng Luật Capital</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:wght@600;700&display=swap"><style>
+:root{--giay:#f6f1e7;--giay2:#efe7d6;--muc:#23211c;--muc2:#4b463d;--xam:#6b655a;--xanh:#1f3d31;--xanh2:#163026;--xanh3:#2b5243;--vang:#a8843f;--vang2:#8a6a2c;--vang-nhat:#f3ead6;--ke:#e2d8c4;--ke2:#cfc2a8;--the:#fffdf8;
+--tieu:"Playfair Display","Noto Serif",Georgia,serif;--serif:"Noto Serif",Georgia,serif;--sans:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{font-family:var(--sans);background:var(--giay);color:var(--muc);overflow:hidden}
+button{font:inherit;cursor:pointer;color:inherit}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+iframe#f{display:block;border:0;width:100%;height:100%;background:var(--giay)}
+.an{display:none !important}
+/* kết quả tìm */
+.kq{list-style:none;margin:0;padding:0}
+.kq li a{display:block;padding:.6em .8em;border-bottom:1px solid var(--ke);color:var(--muc);text-decoration:none;cursor:pointer}
+.kq li a:hover,.kq li a:focus{background:var(--vang-nhat);outline:none}
+.kq .kq-t{display:block;font-family:var(--serif);font-size:.92rem;line-height:1.4}
+.kq .kq-m{display:block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--vang2);margin-top:.15em}
+.kq-rong{padding:.8em;color:var(--xam);font-size:.88rem}
+input[type=search]::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+mark{background:var(--vang-nhat);color:inherit;padding:0 .1em}
 
-.dau{background:var(--xanh);color:#fff;padding:10px 14px 9px;display:flex;align-items:center;gap:10px;flex:0 0 auto}
-.dau .ten{flex:1;min-width:0}
-.dau .hang{font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.85;margin:0}
-.dau .sach{font-family:var(--serif);font-weight:700;font-size:18px;line-height:1.25;margin:1px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.dau a{flex:0 0 auto;color:#fff;text-decoration:none;font-size:13px;font-weight:600;border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:7px 12px;white-space:nowrap}
-.dau a:hover{background:rgba(255,255,255,.12)}
-.the-tab{background:#fff;border-bottom:1px solid var(--ke);display:flex;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;flex:0 0 auto;padding:0 6px}
-.the-tab::-webkit-scrollbar{display:none}
-.the-tab button{flex:0 0 auto;min-height:46px;padding:0 12px;border:0;background:none;color:#33443b;font-size:15px;font-weight:600;border-bottom:3px solid transparent;white-space:nowrap}
-.the-tab button.on{color:var(--xanh);border-bottom-color:var(--vang)}
-@media (min-width:700px){.dau .sach{font-size:20px}.the-tab{justify-content:center}}
-</style></head><body><header class="dau"><div class="ten"><p class="hang">Hãng Luật Capital</p><p class="sach">Sổ tay đấu thầu quốc tế</p></div><a href="https://luatcapital-ui.github.io/dauthauquoctemb/" target="_blank" rel="noopener">Toàn màn hình</a></header><nav class="the-tab" aria-label="Mục chính"><button type="button" data-u="01_trang_chu.html?v=202611292120" class="on" aria-current="page">Trang chủ</button><button type="button" data-u="hub_luu_do.html?v=202611292120">Lưu đồ</button><button type="button" data-u="03_bieu_mau.html?v=202611292120">Biểu mẫu</button><button type="button" data-u="hub_hoi_dap.html?v=202611292120">Hỏi đáp</button><button type="button" data-u="05_tinh_huong.html?v=202611292120">Tình huống</button><button type="button" data-u="06_vu_viec_bai_hoc.html?v=202611292120">Vụ việc</button><button type="button" data-u="08_mau_hsmt.html?v=202611292120">Mẫu HSMT</button><button type="button" data-u="09_van_ban_phap_luat.html?v=202611292120">Văn bản</button><button type="button" data-u="10_chon_hinh_thuc.html?v=202611292120">Chọn hình thức</button><button type="button" data-u="hub_cam_nang.html?v=202611292120">Cẩm nang</button></nav><iframe id="f" src="01_trang_chu.html?v=202611292120" title="Nội dung sổ tay"></iframe><script>(function(){var bs=document.querySelectorAll('[data-u]'),f=document.getElementById('f');
-bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.classList.remove('on');x.removeAttribute('aria-current');});
-b.classList.add('on');b.setAttribute('aria-current','page');f.src=b.getAttribute('data-u');try{b.scrollIntoView({inline:'center',block:'nearest'});}catch(e){}});});})();</script></body></html>
+body{display:flex;flex-direction:column;height:100vh;height:100dvh}
+.dau-m{display:flex;align-items:center;gap:4px;padding:8px 6px 8px 14px;background:var(--xanh);color:#fff;flex:0 0 auto}
+.dau-m .ten{flex:1;min-width:0}
+.dau-m .ten b{display:block;font-family:var(--tieu);font-weight:700;font-size:1.06rem;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dau-m .ten small{display:block;font-size:.6rem;letter-spacing:.22em;text-transform:uppercase;color:#cdb27a;margin-bottom:2px}
+.dau-m button{width:42px;height:42px;display:inline-flex;align-items:center;justify-content:center;border:0;background:transparent;color:#fff;border-radius:50%}
+.dau-m button:active{background:rgba(255,255,255,.12)}
+.con-m{display:flex;gap:8px;overflow-x:auto;padding:9px 12px;background:var(--giay);border-bottom:1px solid var(--ke);flex:0 0 auto;scrollbar-width:none}
+.con-m::-webkit-scrollbar{display:none}
+.con-m button{flex:0 0 auto;height:34px;padding:0 14px;border:1px solid var(--ke2);border-radius:999px;background:var(--the);color:var(--xanh);font-size:.84rem;font-weight:600;white-space:nowrap}
+.con-m button.on{background:var(--xanh);border-color:var(--xanh);color:#fff}
+.con-m select{flex:1;height:38px;border:1px solid var(--ke2);border-radius:6px;background:var(--the);font:inherit;font-size:.92rem;color:var(--muc);padding:0 10px}
+.khung-f{flex:1;min-height:0}
+.duoi-m{display:flex;background:var(--the);border-top:1px solid var(--ke2);flex:0 0 auto;padding-bottom:env(safe-area-inset-bottom)}
+.duoi-m button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;height:60px;border:0;background:transparent;color:var(--xam);font-size:.68rem;font-weight:600;letter-spacing:.01em;position:relative}
+.duoi-m button svg{width:22px;height:22px}
+.duoi-m button.on{color:var(--xanh)}
+.duoi-m button.on::before{content:"";position:absolute;top:0;left:28%;right:28%;height:2px;background:var(--vang)}
+/* tấm trượt */
+.man{position:fixed;inset:0;background:rgba(20,18,14,.42);z-index:50;opacity:0;pointer-events:none;transition:opacity .18s}
+.man.mo{opacity:1;pointer-events:auto}
+.tam{position:fixed;left:0;right:0;bottom:0;z-index:51;background:var(--giay);border-radius:14px 14px 0 0;max-height:82vh;display:flex;flex-direction:column;transform:translateY(105%);transition:transform .22s ease;box-shadow:0 -8px 30px rgba(0,0,0,.2);padding-bottom:env(safe-area-inset-bottom)}
+.tam.mo{transform:none}
+.tam-dau{display:flex;align-items:center;padding:14px 10px 10px 18px;border-bottom:1px solid var(--ke)}
+.tam-dau h2{flex:1;margin:0;font-family:var(--tieu);font-size:1.2rem;color:var(--xanh)}
+.tam-dau button{width:40px;height:40px;border:0;background:transparent;color:var(--xam);display:inline-flex;align-items:center;justify-content:center}
+.tam-than{overflow-y:auto;padding:6px 0 14px}
+.ds-them{list-style:none;margin:0;padding:0 8px}
+.ds-them button{display:flex;width:100%;text-align:left;gap:14px;align-items:baseline;padding:.85em .8em;border:0;border-bottom:1px solid var(--ke);background:transparent}
+.ds-them .so{font-family:var(--tieu);color:var(--vang2);min-width:1.5em}
+.ds-them b{display:block;font-family:var(--serif);font-size:1rem;color:var(--muc)}
+.ds-them small{display:block;font-size:.78rem;color:var(--xam);margin-top:.1em}
+.ds-them .on b{color:var(--xanh)}
+.lk-them{display:flex;gap:10px;flex-wrap:wrap;padding:14px 16px 4px}
+.lk-them a{font-size:.82rem;color:var(--xanh);border:1px solid var(--ke2);border-radius:999px;padding:.45em .9em;text-decoration:none;background:var(--the)}
+.ds-tt{list-style:none;margin:0;padding:0 8px}
+.ds-tt a{display:block;padding:.7em .8em;border-bottom:1px solid var(--ke);color:var(--muc);text-decoration:none;font-family:var(--serif);font-size:.95rem;cursor:pointer}
+.tim-m{padding:10px 14px;border-bottom:1px solid var(--ke)}
+.tim-m label{display:flex;align-items:center;gap:8px;border:1px solid var(--ke2);border-radius:8px;background:var(--the);padding:0 10px;color:var(--xam)}
+.tim-m input{flex:1;min-width:0;height:44px;border:0;background:transparent;font:inherit;font-size:1rem;outline:none;color:var(--muc)}
+.tam.tam-tim{top:0;max-height:none;border-radius:0}
+</style></head><body><header class="dau-m"><div class="ten"><small>Hãng Luật Capital</small><b>Sổ tay đấu thầu quốc tế</b></div><button type="button" data-tam="tam-tim" aria-label="Tìm trong sổ tay"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button><button type="button" data-tam="tam-tt" aria-label="Mục lục trang đang xem"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></svg></button><button type="button" data-doc-to aria-label="Đọc to trang đang xem"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg></button></header><nav class="con-m an" aria-label="Trang con"></nav><div class="khung-f"><iframe id="f" title="Nội dung sổ tay"></iframe></div><nav class="duoi-m" aria-label="Mục chính"><button type="button" data-k="t1"><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Trang chủ</button><button type="button" data-k="t2"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="5" rx="1"/><rect x="14" y="16" width="7" height="5" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/><path d="M6.5 8v8M10 18.5h4"/></svg>Lưu đồ</button><button type="button" data-k="t4"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7v.5"/><path d="M12 17h.01"/></svg>Hỏi đáp</button><button type="button" data-k="t3"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h7"/></svg>Biểu mẫu</button><button type="button" data-them data-tam="tam-them"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Thêm</button></nav><div class="man"></div><section class="tam" id="tam-them" aria-label="Các mục khác"><div class="tam-dau"><h2>Các mục khác</h2><button type="button" data-dong aria-label="Đóng"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div class="tam-than"><ul class="ds-them"><li><button type="button" data-k="t5"><span class="so">05</span><span><b>Tình huống</b><small>93 tình huống, xử lý từng bước</small></span></button></li><li><button type="button" data-k="t6"><span class="so">06</span><span><b>Vụ việc – bài học</b><small>33 vụ việc đã công bố</small></span></button></li><li><button type="button" data-k="t8"><span class="so">07</span><span><b>Mẫu HSMT</b><small>Khung hồ sơ mời thầu song ngữ</small></span></button></li><li><button type="button" data-k="t9"><span class="so">08</span><span><b>Văn bản pháp luật</b><small>Văn bản trong nước và quốc tế</small></span></button></li><li><button type="button" data-k="t10"><span class="so">09</span><span><b>Chọn hình thức</b><small>Công cụ chọn hình thức, phương thức</small></span></button></li><li><button type="button" data-k="t7"><span class="so">10</span><span><b>Cẩm nang</b><small>Đọc sổ tay theo chương</small></span></button></li></ul><div class="lk-them"><a href="https://sites.google.com/view/dauthauquocte" target="_blank" rel="noopener">Bản máy tính</a><a href="https://luatcapital-ui.github.io/dauthauquoctemb/" target="_blank" rel="noopener">Toàn màn hình</a><a href="tel:0918762086">Hãng Luật Capital · 0918762086</a></div></div></section><section class="tam" id="tam-tt" aria-label="Trong trang này"><div class="tam-dau"><h2>Trong trang này</h2><button type="button" data-dong aria-label="Đóng"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div class="tam-than"><ol class="ds-tt ds-tt-ol"></ol></div></section><section class="tam tam-tim" id="tam-tim" aria-label="Tìm kiếm"><div class="tam-dau"><h2>Tìm trong sổ tay</h2><button type="button" data-dong aria-label="Đóng"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div class="tim-m"><label><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="o-tim" type="search" placeholder="Câu hỏi, biểu mẫu, tình huống…" aria-label="Tìm trong sổ tay" autocomplete="off"></label></div><div class="tam-than"><ul class="kq" id="kq-tim"></ul></div></section><script>
+(function(){
+var M=[{"k": "t1", "ten": "Trang chủ", "u": "01_trang_chu.html", "con": null, "chon": null}, {"k": "t2", "ten": "Lưu đồ 12 khâu", "u": "02a_luu_do_khau_0-3.html", "con": [["02a_luu_do_khau_0-3.html", "Khâu 0–3"], ["02b_luu_do_khau_4-7.html", "Khâu 4–7"], ["02c_luu_do_khau_8-11.html", "Khâu 8–11"]], "chon": null}, {"k": "t4", "ten": "Hỏi đáp", "u": "04a_hoi_dap_khau_0-3.html", "con": [["04a_hoi_dap_khau_0-3.html", "Khâu 0–3"], ["04b_hoi_dap_khau_4-6.html", "Khâu 4–6"], ["04c_hoi_dap_khau_7-8.html", "Khâu 7–8"], ["04d_hoi_dap_khau_9-11.html", "Khâu 9–11"]], "chon": null}, {"k": "t3", "ten": "Biểu mẫu", "u": "03_bieu_mau.html", "con": null, "chon": null}, {"k": "t5", "ten": "Tình huống", "u": "05a_tinh_huong_khau_0-6.html", "con": [["05a_tinh_huong_khau_0-6.html", "Khâu 0–6"], ["05b_tinh_huong_khau_7-11.html", "Khâu 7–11"]], "chon": null}, {"k": "t6", "ten": "Vụ việc – bài học", "u": "06_vu_viec_bai_hoc.html", "con": null, "chon": null}, {"k": "t8", "ten": "Mẫu HSMT", "u": "08_mau_hsmt.html", "con": null, "chon": null}, {"k": "t9", "ten": "Văn bản pháp luật", "u": "09_van_ban_phap_luat.html", "con": null, "chon": null}, {"k": "t10", "ten": "Chọn hình thức", "u": "10_chon_hinh_thuc.html", "con": null, "chon": null}, {"k": "t7", "ten": "Cẩm nang", "u": "07_00b_phan_dau.html", "con": [["07_00_doc_pdf.html", "Đọc PDF"], ["07_00b_phan_dau.html", "Phần đầu"], ["07_01_Ch01.html", "Chương 1"], ["07_02_Ch02.html", "Chương 2"], ["07_03_Ch03.html", "Chương 3"], ["07_04_Ch04.html", "Chương 4"], ["07_05_Ch05.html", "Chương 5"], ["07_06_Ch06.html", "Chương 6"], ["07_07_Ch07.html", "Chương 7"], ["07_08_Ch08.html", "Chương 8"], ["07_09_Ch09.html", "Chương 9"], ["07_10_Ch10.html", "Chương 10"], ["07_11_Ch11.html", "Chương 11"], ["07_12_Ch12.html", "Chương 12"], ["07_13_Ch13.html", "Chương 13"], ["07_14_Ch14.html", "Chương 14"], ["07_15_Ch15.html", "Chương 15"], ["07_16_Ch16.html", "Chương 16"], ["07_17_Ch17.html", "Chương 17"], ["07_18_Ch18.html", "Chương 18"], ["07_19_Ch19.html", "Chương 19"], ["07_20_Ch20.html", "Chương 20"], ["07_21_Ch21.html", "Chương 21"], ["07_22_Ch22.html", "Chương 22"], ["07_23_Ch23.html", "Chương 23"], ["07_24_PL2.html", "Phụ lục 2"], ["07_25_PL3.html", "Phụ lục 3"], ["07_26_PL4.html", "Phụ lục 4"], ["07_27_PL5.html", "Phụ lục 5"], ["07_28_PL6.html", "Phụ lục 6"], ["07_29_PL7.html", "Phụ lục 7"]], "chon": true}],PHIEN='202611292144',PC=false,f=document.getElementById('f'),D=document;
+function $(s,r){return (r||D).querySelector(s);}function $$(s,r){return Array.prototype.slice.call((r||D).querySelectorAll(s));}
+function bo(s){return (s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();}
+var hien=null,trangHien='',choDen='';
+function timMuc(u){var p=u.split('#')[0];for(var i=0;i<M.length;i++){var m=M[i];if(m.u===p)return m;if(m.con)for(var j=0;j<m.con.length;j++)if(m.con[j][0]===p)return m;}return null;}
+function mo(u,giuCuon){var m=timMuc(u);if(!m)return;var p=u.split('#')[0],h=u.indexOf('#')>=0?u.slice(u.indexOf('#')):'';
+ var cung=(p===trangHien);hien=m;trangHien=p;
+ if(cung&&h){denTT(decodeURIComponent(h.slice(1)),true);}else{choDen=h?decodeURIComponent(h.slice(1)):'';f.src=p+'?v='+PHIEN;}
+ try{history.replaceState(null,'','#'+encodeURIComponent(u));}catch(e){}
+ veMuc();}
+function tenCon(m,p){if(!m.con)return '';for(var j=0;j<m.con.length;j++)if(m.con[j][0]===p)return m.con[j][1];return '';}
+function veMuc(){
+ $$('[data-k]').forEach(function(a){var on=hien&&a.getAttribute('data-k')===hien.k;a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
+ $$('[data-con]').forEach(function(a){a.classList.toggle('on',a.getAttribute('data-con')===trangHien);});
+ if(PC){$$('.dm .con').forEach(function(c){c.classList.toggle('an',!hien||c.getAttribute('data-cua')!==hien.k);});
+  var v=$('.vet');if(v){var t=tenCon(hien,trangHien);v.innerHTML='Sổ tay<span>›</span><b>'+hien.ten+'</b>'+(t?'<span>›</span>'+t:'');}
+  var ac=$('.dm a.on[data-con]')||$('.dm a.on');if(ac&&ac.scrollIntoViewIfNeeded)ac.scrollIntoViewIfNeeded(false);}
+ else{var c=$('.con-m');c.innerHTML='';
+  if(hien.con){c.classList.remove('an');
+   if(hien.chon){var s=D.createElement('select');s.setAttribute('aria-label','Chọn chương');hien.con.forEach(function(x){var o=D.createElement('option');o.value=x[0];o.textContent=x[1];if(x[0]===trangHien)o.selected=true;s.appendChild(o);});s.onchange=function(){mo(s.value);};c.appendChild(s);}
+   else hien.con.forEach(function(x){var b=D.createElement('button');b.type='button';b.textContent=x[1];b.setAttribute('data-con',x[0]);if(x[0]===trangHien)b.className='on';b.onclick=function(){mo(x[0]);};c.appendChild(b);});
+   var on=$('.con-m .on');if(on)try{on.scrollIntoView({inline:'center',block:'nearest'});}catch(e){}}
+  else c.classList.add('an');
+  $$('.duoi-m [data-k]').forEach(function(b){b.classList.remove('on');});
+  var bt=$('.duoi-m [data-k="'+hien.k+'"]')||$('.duoi-m [data-them]');if(bt)bt.classList.add('on');}
+}
+// mục lục trang đang xem
+var TT=[];
+function veTT(){var d;try{d=f.contentDocument;}catch(e){d=null;}TT=[];
+ if(d){$$('main h2',d).forEach(function(h,i){if(h.closest('details:not([open])'))return;if(!h.id)h.id='tt-'+i;var t=(h.textContent||'').replace(/🔊/g,'').trim();if(t)TT.push([h.id,t]);});}
+ var o=TT.map(function(x){return '<li><a data-tt="'+x[0]+'">'+x[1].replace(/</g,'&lt;')+'</a></li>';}).join('');
+ $$('.ds-tt-ol').forEach(function(ol){ol.innerHTML=o||'<li class="kq-rong">Trang này không chia mục.</li>';});
+ var w=$('.tt-trang');if(w)w.classList.toggle('an',TT.length<2);
+}
+function denTT(id,nhay){try{var d=f.contentDocument,w=f.contentWindow,el=d.getElementById(id);if(!el)return;var p=el.closest('details');while(p){p.open=true;p=p.parentElement&&p.parentElement.closest('details');}if(el.tagName==='DETAILS')el.open=true;
+ var den=function(muot){var bl=d.querySelector('.bo-loc'),off=12;if(bl&&w.getComputedStyle(bl).position==='sticky')off+=bl.offsetHeight;var y=el.getBoundingClientRect().top+w.pageYOffset-off;w.scrollTo({top:Math.max(0,y),behavior:muot?'smooth':'auto'});};
+ den(false);setTimeout(function(){den(false);},500);setTimeout(function(){den(true);},1200);
+ if(nhay){el.classList.add('nhay');setTimeout(function(){el.classList.remove('nhay');},2600);}}catch(e){}}
+D.addEventListener('click',function(ev){var a=ev.target.closest('[data-tt]');if(a){ev.preventDefault();denTT(a.getAttribute('data-tt'));dongTam();}});
+f.addEventListener('load',function(){var d;try{d=f.contentDocument;}catch(e){return;}
+ veTT();
+ if(choDen){var h=choDen;choDen='';setTimeout(function(){denTT(h,true);},150);}
+ $$('.chip-tab[data-muc]',d).forEach(function(c){var go=function(){var m=M.filter(function(x){return x.k===c.getAttribute('data-muc');})[0];if(m)mo(m.u);};c.addEventListener('click',go);c.addEventListener('keydown',function(ev){if(ev.key==='Enter')go();});});
+});
+// tìm kiếm chung
+var CM=null;
+function napCM(cb){if(CM)return cb();fetch('tim.json?v='+PHIEN).then(function(r){return r.json();}).then(function(j){CM=j.map(function(x){x.b=bo(x.t+' '+x.m);return x;});cb();}).catch(function(){CM=[];cb();});}
+function tim(q,ul){q=bo(q).trim();if(!q){ul.innerHTML='';return;}napCM(function(){var tu=q.split(/\s+/),kq=[];
+ for(var i=0;i<CM.length&&kq.length<40;i++){var x=CM[i],ok=true;for(var j=0;j<tu.length;j++)if(x.b.indexOf(tu[j])<0){ok=false;break;}if(ok)kq.push(x);}
+ ul.innerHTML=kq.length?kq.map(function(x){return '<li><a tabindex="0" data-u="'+x.u+'"><span class="kq-t">'+x.t.replace(/</g,'&lt;')+'</span><span class="kq-m">'+x.m+'</span></a></li>';}).join(''):'<li class="kq-rong">Không tìm thấy. Thử từ khác, có dấu hoặc không dấu.</li>';});}
+D.addEventListener('click',function(ev){var a=ev.target.closest('.kq [data-u]');if(a){ev.preventDefault();mo(a.getAttribute('data-u'));dongTam();var k=$('.ket-tim');if(k)k.classList.add('an');var i=$('#o-tim');if(i)i.value='';}});
+D.addEventListener('keydown',function(ev){if(ev.key==='Enter'&&ev.target.matches&&ev.target.matches('.kq [data-u]'))ev.target.click();if(ev.key==='Escape'){var k=$('.ket-tim');if(k)k.classList.add('an');dongTam();}});
+// đọc to
+function docTo(){try{f.contentWindow.moDocTo&&f.contentWindow.moDocTo();}catch(e){}}
+$$('[data-doc-to]').forEach(function(b){b.onclick=docTo;});
+// điều hướng chính
+$$('[data-k]').forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault();var m=M.filter(function(x){return x.k===a.getAttribute('data-k');})[0];if(m){mo(m.u);dongTam();}});});
+$$('.dm [data-con]').forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault();mo(a.getAttribute('data-con'));});});
+// tấm trượt (điện thoại)
+var man=$('.man');
+function moTam(id){dongTam();var t=D.getElementById(id);if(!t)return;t.classList.add('mo');if(man)man.classList.add('mo');var i=$('input',t);if(i)setTimeout(function(){i.focus();},230);}
+function dongTam(){$$('.tam.mo').forEach(function(t){t.classList.remove('mo');});if(man)man.classList.remove('mo');}
+$$('[data-tam]').forEach(function(b){b.addEventListener('click',function(){moTam(b.getAttribute('data-tam'));});});
+$$('[data-dong]').forEach(function(b){b.addEventListener('click',dongTam);});if(man)man.addEventListener('click',dongTam);
+// ô tìm
+var oi=$('#o-tim');if(oi){var hen;oi.addEventListener('input',function(){clearTimeout(hen);hen=setTimeout(function(){var ul=$('#kq-tim'),k=$('.ket-tim');tim(oi.value,ul);if(k)k.classList.toggle('an',!oi.value.trim());},120);});oi.addEventListener('focus',function(){napCM(function(){});});}
+D.addEventListener('click',function(ev){var k=$('.ket-tim');if(k&&!ev.target.closest('.tim'))k.classList.add('an');});
+// mở trang ban đầu
+var h0='';try{h0=decodeURIComponent((location.hash||'').slice(1));}catch(e){}
+mo(timMuc(h0)?h0:M[0].u);
+})();
+</script></body></html>
