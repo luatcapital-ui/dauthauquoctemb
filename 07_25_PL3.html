@@ -1129,6 +1129,126 @@ Khối mở chương
 <script>
 (function(){
 "use strict";
+/* ---------- chuẩn hóa chữ để đọc to (doc_tu_nhien.js) ---------- */
+var DTN=(function(){
+var BANG={"VT": {"ADB": "Ngân hàng Phát triển châu Á", "ALB": "HSDT có giá thấp bất thường", "APG": "Bảo lãnh tạm ứng", "B/L": "Vận đơn", "BCTC": "Báo cáo tài chính", "BDL": "Bảng dữ liệu đấu thầu", "BĐDT": "Bảo đảm dự thầu", "BLDS": "Bộ luật Dân sự", "BLHS": "Bộ luật Hình sự", "BLTTDS": "Bộ luật Tố tụng dân sự", "BoQ": "Bảng tiên lượng mời thầu", "BTC": "Bộ Tài chính", "C/O": "Giấy chứng nhận xuất xứ", "CDNT": "Chỉ dẫn nhà thầu", "CIF": "Tiền hàng, bảo hiểm và cước", "CIP": "Cước phí và bảo hiểm trả tới", "COA": "Giấy chứng nhận phân tích", "CP": "cổ phần", "CPTPP": "Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương", "CQ": "Giấy chứng nhận chất lượng", "DAAB": "Ban xử lý và phòng tránh tranh chấp", "DAP": "Giao tại nơi đến", "DDP": "Giao hàng đã nộp thuế", "DNNN": "Doanh nghiệp nhà nước", "DNP": "Thời hạn thông báo sai sót", "DOA": "Bảng phân quyền phê duyệt", "DPU": "Giao tại nơi đến đã dỡ xuống", "EBRD": "Ngân hàng Tái thiết và Phát triển châu Âu", "EC": "Thiết kế và xây lắp", "ĐDCSH": "Đại diện chủ sở hữu", "ĐKC": "Điều kiện chung của hợp đồng", "ĐKCT": "Điều kiện cụ thể của hợp đồng", "EOT": "Gia hạn thời gian hoàn thành", "EP": "Thiết kế và cung cấp hàng hóa", "EPC": "Thiết kế – cung cấp thiết bị – xây lắp", "ER": "Yêu cầu của Chủ đầu tư", "EU": "Liên minh châu Âu", "EVFTA": "Hiệp định Thương mại tự do Việt Nam – Liên minh châu Âu", "FAT": "Thử nghiệm tại xưởng", "FCA": "Giao cho người chuyên chở", "FCPA": "Luật Chống tham nhũng ở nước ngoài của Hoa Kỳ", "FCT": "Thuế nhà thầu nước ngoài", "FEED": "Thiết kế kỹ thuật tổng thể", "FOB": "Giao lên tàu", "FTA": "Hiệp định thương mại tự do", "GP": "nguyên tắc vàng", "GTGT": "Giá trị gia tăng", "HĐQT": "Hội đồng quản trị", "HĐTV": "Hội đồng thành viên", "HSDST": "Hồ sơ dự sơ tuyển", "HSDT": "Hồ sơ dự thầu", "HSMST": "Hồ sơ mời sơ tuyển", "HSMT": "Hồ sơ mời thầu", "HTMĐTQG": "Hệ thống mạng đấu thầu quốc gia", "IDB": "Ngân hàng Phát triển Liên Mỹ", "IPF": "Khoản vay tài trợ dự án đầu tư", "ITP": "Kế hoạch kiểm tra và thử nghiệm", "KHLCNT": "Kế hoạch lựa chọn nhà thầu", "KTNN": "Kiểm toán nhà nước", "L/C": "Thư tín dụng", "LCNT": "Lựa chọn nhà thầu", "LOA": "Thư chấp thuận HSDT", "LTM": "Luật Thương mại", "MAB": "HSDT có lợi nhất", "MAF": "Giấy ủy quyền bán hàng của nhà sản xuất", "MTV": "Một thành viên", "NĐ": "Nghị định", "NHNN": "Ngân hàng Nhà nước", "NOD": "Thông báo không đồng ý", "NOITA": "Thông báo ý định trao hợp đồng", "NSNN": "Ngân sách nhà nước", "O&M": "Vận hành và bảo trì", "ODA": "Hỗ trợ phát triển chính thức", "OECD": "Tổ chức Hợp tác và Phát triển Kinh tế", "OFAC": "Văn phòng Kiểm soát tài sản nước ngoài", "PC": "Cung cấp hàng hóa và xây lắp", "PCTN": "Phòng, chống tham nhũng", "PPP": "Đối tác công tư", "QCVN": "Quy chuẩn kỹ thuật quốc gia", "QĐ": "Quyết định", "QLDA": "quản lý dự án", "RACI": "Ma trận phân vai", "RFB": "Mời thầu", "RFQ": "Yêu cầu chào giá", "SBD": "Mẫu hồ sơ mời thầu", "SDN": "Danh sách công dân bị chỉ định đặc biệt", "TAND": "Tòa án nhân dân", "TBMT": "Thông báo mời thầu", "TCT": "Tổng công ty", "TGĐ": "Tổng giám đốc", "TMCP": "Thương mại cổ phần", "TNDN": "Thu nhập doanh nghiệp", "TNHH": "Trách nhiệm hữu hạn", "TT": "Thông tư", "TTTM": "Trọng tài thương mại", "UK": "Vương quốc Anh", "UKVFTA": "Hiệp định Thương mại tự do Việt Nam – Vương quốc Anh", "UN": "Liên hợp quốc", "VBHN": "Văn bản hợp nhất", "VfM": "Giá trị đồng tiền", "WB": "Ngân hàng Thế giới", "WTO": "Tổ chức Thương mại Thế giới", "KC": "đã kiểm chứng trên nguồn chính thức", "CTV": "chưa có toàn văn chính thức", "VPQH": "Văn phòng Quốc hội", "BQLDA": "Ban quản lý dự án", "BLDA": "Ban quản lý dự án", "LQ": "luật", "TTg": "Thủ tướng Chính phủ", "BKHCN": "Bộ Khoa học và Công nghệ", "BKHĐT": "Bộ Kế hoạch và Đầu tư", "BNV": "Bộ Nội vụ", "BNG": "Bộ Ngoại giao", "UBND": "Ủy ban nhân dân", "CTN": "Chủ tịch nước", "STT": "số thứ tự", "LS": "Luật sư", "TP": "Thành phố", "HCM": "Hồ Chí Minh", "USD": "đô la Mỹ", "EUR": "ơ rô", "VND": "đồng", "JPY": "yên Nhật", "MW": "mê ga oát", "MWh": "mê ga oát giờ", "kWh": "ki lô oát giờ", "kW": "ki lô oát", "GJ": "gi ga jun", "kJ": "ki lô jun", "FAQ": "câu hỏi", "VCCI": "Phòng Thương mại và Công nghiệp Việt Nam", "SGGP": "Sài Gòn Giải Phóng", "NĐ-CP": "Nghị định Chính phủ", "V/v": "về việc", "PL": "Phụ lục", "NQ": "Nghị quyết", "BCT": "Bộ Công Thương", "BXD": "Bộ Xây dựng", "BTP": "Bộ Tư pháp", "VBQPPL": "văn bản quy phạm pháp luật"}, "EN": {"BDS": "Bid Data Sheet", "ITB": "Instructions to Bidders", "GCC": "General Conditions", "PCC": "Particular Conditions"}, "GIU": ["FIDIC", "ICC", "SIAC", "ISO", "SWIFT", "UCP", "URDG", "ISP98", "CISG", "UNCITRAL"]};
+var VT=BANG.VT,EN=BANG.EN,GIU=BANG.GIU;
+var CHU='A-Za-zÀ-ỹĐđ';
+function esc(s){return s.replace(/[.*+?^${}()|[\]\\\/&-]/g,'\\$&');}
+/* mã trong số hiệu văn bản */
+var MA={'NĐ':'Nghị định','CP':'Chính phủ','TT':'Thông tư','QĐ':'Quyết định','NQ':'Nghị quyết','TTg':'Thủ tướng Chính phủ',
+ 'BTC':'Bộ Tài chính','NHNN':'Ngân hàng Nhà nước','BKHCN':'Bộ Khoa học và Công nghệ','BKHĐT':'Bộ Kế hoạch và Đầu tư',
+ 'BNV':'Bộ Nội vụ','BNG':'Bộ Ngoại giao','BCT':'Bộ Công Thương','BXD':'Bộ Xây dựng','BTP':'Bộ Tư pháp',
+ 'VBHN':'Văn bản hợp nhất','VPQH':'Văn phòng Quốc hội','LQ':'luật','UBND':'Ủy ban nhân dân','CTN':'Chủ tịch nước',
+ 'L':'Lệnh','HĐTP':'Hội đồng Thẩm phán','TANDTC':'Tòa án nhân dân tối cao','UBTVQH':'Ủy ban Thường vụ Quốc hội'};
+function bo0(s){return String(+s);}
+function docMa(ma){return ma.split('-').map(function(p){var m=p.match(/^(QH|UBTVQH)(\d+)$/);if(m)return (m[1]==='QH'?'Quốc hội':'Ủy ban Thường vụ Quốc hội')+' khóa '+m[2];return MA[p]||p;}).join(' ');}
+/* từ điển viết tắt: bung lồng nhau một lần */
+var KHOA=Object.keys(VT).sort(function(a,b){return b.length-a.length;});
+var RE_VT=new RegExp('(^|[^'+CHU+'0-9])('+KHOA.map(esc).join('|')+')(?=$|[^'+CHU+'0-9])','g');
+function bungVT(s){return s.replace(RE_VT,function(_,a,k){return a+VT[k];});}
+KHOA.forEach(function(k){VT[k]=bungVT(VT[k]);});
+var KHOA_EN=Object.keys(EN).concat(GIU).sort(function(a,b){return b.length-a.length;});
+var RE_EN=new RegExp('(^|[^'+CHU+'0-9])('+KHOA_EN.map(esc).join('|')+')(?=$|[^'+CHU+'0-9])','g');
+/* La Mã */
+var LM={I:1,II:2,III:3,IV:4,V:5,VI:6,VII:7,VIII:8,IX:9,X:10,XI:11,XII:12};
+/* nhận biết tiếng Anh */
+var HAM={the:1,of:1,and:1,for:1,with:1,from:1,shall:1,will:1,is:1,are:1,be:1,this:1,that:1,any:1,all:1,under:1,into:1,by:1,at:1,on:1,or:1,'not':1,per:1,its:1,which:1,has:1,have:1,was:1};
+var VIET={ban:1,an:1,anh:1,ba:1,bao:1,cho:1,chi:1,con:1,cung:1,da:1,gia:1,hai:1,hang:1,khi:1,la:1,lam:1,lan:1,ma:1,mai:1,nam:1,nay:1,ngay:1,nhan:1,nhu:1,sau:1,tai:1,tam:1,tan:1,thi:1,tin:1,tong:1,trong:1,va:1,vi:1,xa:1,theo:1,gian:1,giao:1,hanh:1,minh:1,sinh:1,thanh:1,thu:1,tra:1,binh:1,long:1,phu:1,son:1,quang:1,hay:1,thay:1,pha:1,tab:1,model:1,do:1,sang:1,sai:1,quy:1,qua:1,chung:1,ghi:1,quan:1,khai:1,tham:1,hoa:1,khoa:1,nhung:1,cua:1,mua:1,ban:1,hon:1,dan:1,doc:1,nu:1,ky:1,ngo:1,van:1,tuy:1,hung:1,alpha:1,beta:1,gamma:1,delta:1,sigma:1,omega:1,theta:1,eta:1,epsilon:1,kappa:0};
+function laViet(tk){var c=tk.replace(/[^A-Za-z]/g,'');return !!c&&c!==c.toUpperCase()&&!!VIET[c.toLowerCase()];}
+var KHONG_ANH={ThS:1,TS:1,PGS:1,GS:1,TTg:1,MWh:1,kWh:1,kW:1,kJ:1,BoQ:1,VfM:1,Ch:1};
+function laAnh(w){var l=w.toLowerCase();if(HAM[l])return true;if(VIET[l])return false;if(w.length<3)return false;
+ if(/[fjwz]/.test(l))return true;if(/([bcdfglmnprst])\1/.test(l))return true;
+ if(/[bdgklqrsvx]$/.test(l)&&!/ng$/.test(l))return true;
+ if(/^(bl|br|cl|cr|dr|fl|fr|gl|gr|pl|pr|sc|sk|sl|sm|sn|sp|st|sw|tw)/.test(l))return true;
+ if(l.length>=4&&/[bcdgklmnprstvz]e$/.test(l))return true;
+ if(/(tion|sion|ment|ness|ance|ence|ity|ship|able|ible|ous|ive|ure|ly)$/.test(l))return true;return false;}
+var TOK_A=/^[("'“‘\[\u0006]*[A-Za-z0-9][A-Za-z0-9'’.,;:\-\/%±()\]"”\u0005\u0006\u0007]*$/;
+function danhDauAnh(t){var w=t.split(/(\s+)/);var ra=[],i=0;
+ while(i<w.length){if(/^\s*$/.test(w[i])||!TOK_A.test(w[i])){ra.push(w[i]);i++;continue;}
+  var j=i,chu=[];while(j<w.length&&(/^\s+$/.test(w[j])||(TOK_A.test(w[j])&&!(j>i&&laViet(w[j]))))){if(!/^\s+$/.test(w[j])){var c=w[j].replace(/[^A-Za-z'’]/g,'');if(/^[A-Za-z]/.test(c))chu.push(c);}j++;}
+  while(j>i&&/^\s+$/.test(w[j-1]))j--;
+  /* cắt hai đầu: số, chữ viết tắt, từ Việt không dấu */
+  function bo(tk){if(tk.indexOf('\u0006')>=0)return false;var c=tk.replace(/[^A-Za-z'’]/g,'');if(!c)return true;if(c===c.toUpperCase())return true;var l=c.toLowerCase();
+   if(VIET[l]||KHONG_ANH[c])return true;if(c===l&&!laAnh(c)&&!HAM[l])return true;return false;}
+  var a=i,b=j;while(a<b&&(/^\s+$/.test(w[a])||bo(w[a])))a++;while(b>a&&(/^\s+$/.test(w[b-1])||bo(w[b-1])))b--;
+  if(a>=b){ra.push(w.slice(i,j).join(''));i=j;continue;}
+  ra.push(w.slice(i,a).join(''));chu=[];for(var q=a;q<b;q++){if(!/^\s+$/.test(w[q])){var c2=w[q].replace(/[^A-Za-z'’]/g,'');if(w[q].indexOf('\u0006')>=0){chu.push('Ee');chu.push('Ee');}else if(/^[A-Za-z]/.test(c2)&&c2!==c2.toUpperCase()&&!KHONG_ANH[c2])chu.push(c2);}}
+  var thuong=chu.filter(function(c){return c.length>=2;});
+  var co=thuong.some(function(c){return c==='Ee'||laAnh(c);})||chu.some(function(c){return HAM[c.toLowerCase()];});
+  var nVi=chu.filter(function(c){return VIET[c.toLowerCase()];}).length;
+  var dat=co&&nVi*2<chu.length&&(chu.length>=2||(thuong.length===1&&thuong[0].length>=4));
+  var doan=w.slice(a,b).join('');
+  ra.push(dat?'\u0001'+doan.replace(/[\u0006\u0007]/g,'')+'\u0002':doan);ra.push(w.slice(b,j).join(''));i=j;}
+ return ra.join('').replace(/\u0006/g,'\u0001').replace(/\u0007/g,'\u0002').replace(/\u0005/g,' ');}
+function chuanHoaViet(t){
+ /* ký hiệu */
+ t=t.replace(/[®™©]/g,'').replace(/±/g,' cộng trừ ').replace(/≥/g,' lớn hơn hoặc bằng ').replace(/≤/g,' nhỏ hơn hoặc bằng ').replace(/·/g,', ').replace(/§/g,' mục ');
+ /* số hiệu văn bản: 178/2021/NĐ-CP, 22/2023/QH15, 01/VBHN-VPQH */
+ t=t.replace(/\b(\d{1,4})\/(\d{4})\/([A-ZĐ][A-Za-zĐđ0-9]*(?:-[A-ZĐ][A-Za-zĐđ0-9]*)*)/g,function(_,s,n,m){return bo0(s)+', '+n+', '+docMa(m);});
+ t=t.replace(/\b(\d{1,4})\/((?:VBHN|NĐ|QĐ|TT|NQ|L)-[A-Za-zĐđ0-9-]+)/g,function(_,s,m){return bo0(s)+', '+docMa(m);});
+ t=t.replace(/\b((?:VBHN|NĐ|QĐ|TT|NQ)(?:-[A-ZĐ][A-Za-zĐđ0-9]*)+)/g,function(_,m){return docMa(m);});
+ /* ngày tháng */
+ function ngay(tr,d,m,y){var c=(tr&&/ngày\s*$/i.test(tr))?tr:(tr||'')+'ngày ';return c+bo0(d)+' tháng '+bo0(m)+(y?' năm '+y:'');}
+ t=t.replace(/(ngày\s*)?\b(\d{1,2})\/(\d{1,2})\/(\d{4})\b/gi,function(_,tr,d,m,y){if(+m>12||+d>31)return _;return ngay(tr,d,m,y);});
+ t=t.replace(/\b(I{1,3}|IV)\/(\d{4})\b/g,function(_,q,y){return LM[q]+' năm '+y;});
+ t=t.replace(/(tháng\s*)?\b(\d{1,2})\/(\d{4})\b/gi,function(_,tr,m,y){if(+m>12)return _;return (tr||'tháng ')+bo0(m)+' năm '+y;});
+ t=t.replace(/(ngày\s*)?\b(\d{1,2})\/(\d{1,2})\b(?![\/\d%])/gi,function(_,tr,d,m){if(+m>12||+d>31||+d<1||+m<1)return _;if(!tr&&d.length<2&&m.length<2)return _;return ngay(tr,d,m,'');});
+ /* số/năm còn lại: Nghị định 68/2025 */
+ t=t.replace(/\b(\d{1,4})\/(\d{4})\b/g,function(_,s,n){return bo0(s)+', '+n;});
+ /* đơn vị */
+ t=t.replace(/m³/g,'mét khối').replace(/m²/g,'mét vuông').replace(/([a-zà-ỹ])\/(phút|giờ|h|ngày|tháng|năm|tấn|kg)\b/g,function(_,a,b){return a+' trên '+(b==='h'?'giờ':b);});
+ /* mã trong sách */
+ t=t.replace(/\bBM-?(\d+)/g,function(_,n){return 'Biểu mẫu '+bo0(n);});
+ t=t.replace(/\bTH-(\d+)/g,function(_,n){return 'Tình huống '+bo0(n);});
+ t=t.replace(/\bSS-(\d+)/g,function(_,n){return 'Sai sót '+bo0(n);});
+ t=t.replace(/\bVV-(\d+)/g,function(_,n){return 'Vụ việc '+bo0(n);});
+ t=t.replace(/\bQT-(\d+)/g,function(_,n){return 'Vụ quốc tế '+bo0(n);});
+ t=t.replace(/\bFAQ-([A-Z])-(\d+)/g,function(_,k,n){return 'Câu hỏi '+k+' '+bo0(n);});
+ t=t.replace(/\bPL(\d)\b/g,'Phụ lục $1').replace(/\bGP(\d)\b/g,'nguyên tắc vàng $1').replace(/\bCh\.?\s?0?(\d+)\b/g,'Chương $1');
+ t=t.replace(/\b(Chương|Mục|Phần|Phụ lục|quý|Quý)\s+(I{1,3}|IV|V|VI{1,3}|IX|X|XI{0,2})\b/g,function(_,a,r){return a+' '+(LM[r]||r);});
+ t=t.replace(/\bThS\.\s?/g,'Thạc sĩ ').replace(/\bTS\.\s?/g,'Tiến sĩ ').replace(/\bPGS\.\s?/g,'Phó Giáo sư ');
+ t=t.replace(/\bv(\d+)\.(\d+)\b/g,'phiên bản $1 chấm $2');
+ /* chữ viết tắt có ký tự đặc biệt trước khi xử lý gạch chéo */
+ t=t.replace(/\b(L\/C|C\/O|B\/L|V\/v|O&M)(?![A-Za-z])/g,function(k){return VT[k]||k;});
+ /* bỏ ngoặc lặp lại: "Hồ sơ mời thầu (HSMT)" */
+ t=t.replace(/\s*\(([A-ZĐ][A-Za-zĐđ0-9&\/]*(?:\s*,\s*[A-ZĐ][A-Za-zĐđ0-9&\/]*)*)\)/g,function(m0,trong,vt,goc){
+  var ds=trong.split(/\s*,\s*/);if(!ds.every(function(k){return VT[k]||EN[k];}))return m0;
+  var truoc=goc.slice(Math.max(0,vt-120),vt).toLowerCase();
+  var lap=ds.every(function(k){return VT[k]&&truoc.indexOf(VT[k].toLowerCase())>=0||EN[k];});return lap?'':m0;});
+ /* gạch chéo giữa chữ */
+ t=t.replace(new RegExp('(['+CHU+'0-9])\\/(?=['+CHU+'])','g'),'$1 hoặc ');
+ /* viết tắt */
+ t=bungVT(t);
+ /* số mục 1.2.3 (không đụng số có dấu chấm hàng nghìn) */
+ t=t.replace(/\b\d+(?:\.\d{1,2})+\b(?!\.\d)/g,function(m){return m.split('.').join(' chấm ');});
+ /* gạch nối */
+ t=t.replace(/(\d)\s*[–—]\s*(\d)/g,'$1 đến $2').replace(/\s[–—]\s/g,', ').replace(/[–—]/g,', ');
+ t=t.replace(/\b([A-ZĐ]{1,6})-(\d)/g,'$1 $2');
+ /* bỏ ngoặc lặp lại sau khi bung: "Ban quản lý dự án (Ban quản lý dự án)" */
+ t=t.replace(/\s*\(([^()]{2,80})\)/g,function(m0,trong,vt,goc){var tr=trong.trim().toLowerCase();if(!tr)return '';return goc.slice(Math.max(0,vt-160),vt).toLowerCase().indexOf(tr)>=0?'':m0;});
+ t=t.replace(/\s+([,.;:])/g,'$1').replace(/([,.;:])(\s*,)+/g,'$1').replace(/^\s*,\s*/,'').replace(/\s{2,}/g,' ');
+ return t;}
+/* tên giả định trong sách: đọc theo phiên âm tiếng Việt */
+var TEN={Alpha:'An pha',Beta:'Bê ta',Gamma:'Gam ma',Delta:'Đen ta',Epsilon:'Ép xi lon',Zeta:'Dê ta',Eta:'Ê ta',Theta:'Tê ta',Iota:'I ô ta',Kappa:'Káp pa',Lambda:'Lam đa',Omicron:'Ô mi crôn',Rho:'Rô',Sigma:'Xích ma',Upsilon:'Úp xi lon',Psi:'Pờ xi',Omega:'Ô mê ga',Vega:'Vê ga',Orion:'Ô ri ôn',Antares:'An ta rét',Altair:'An tai',Sirius:'Xi ri út',Rigel:'Ri gen',Deneb:'Đê nép',Capella:'Ca pe la'};
+var RE_TEN=new RegExp('(^|[^'+CHU+'])('+Object.keys(TEN).join('|')+')(?=$|[^'+CHU+'])','g');
+function docTen(t){t=t.replace(RE_TEN,function(_,a,k){return a+TEN[k];});
+ return t.replace(/(Phi|Pi)\s*[–-]\s*Chi\b/g,'$1, Khi').replace(/(Công ty|Liên danh|danh)\s+Chi\b/g,'$1 Khi');}
+function tach(t){
+ t=docTen(t);
+ /* tách đoạn tiếng Anh trước, phần còn lại chuẩn hóa tiếng Việt */
+ t=t.replace(/\bkJ\/kWh\b/g,'ki lô jun trên ki lô oát giờ').replace(/\bMW\/h\b/g,'mê ga oát giờ');
+ t=t.replace(RE_EN,function(_,a,k){return a+'\u0006'+(EN[k]||k).replace(/ /g,'\u0005')+'\u0007';});
+ t=danhDauAnh(t);
+ var ds=[];t.split(/(\u0001[^\u0002]*\u0002)/).forEach(function(p){if(!p)return;
+  if(p.charAt(0)==='\u0001'){var e=p.slice(1,-1).replace(/[®™©]/g,'').replace(/±/g,' plus or minus ').trim();if(e)ds.push({t:e,en:true});}
+  else{var v=chuanHoaViet(p);if(/[0-9A-Za-zÀ-ỹ]/.test(v))ds.push({t:v,en:false});}});
+ /* gộp đoạn cùng giọng */
+ var ra=[];ds.forEach(function(d){var c=ra[ra.length-1];if(c&&c.en===d.en)c.t+=' '+d.t;else ra.push(d);});
+ return ra;}
+return {tach:tach,chuanHoaViet:chuanHoaViet};
+})();
+
 var D=document,W=window,MOBI=D.documentElement.getAttribute('data-che-do')==='mobile';
 var SS=null;try{SS=W.speechSynthesis||null;}catch(e){SS=null;}
 var SEL='h1,h2,h3,h4,h5,h6,p,li,tr,summary,dt,dd,.hop-nhan,.doc-don,caption,blockquote,figcaption';
@@ -1142,21 +1262,23 @@ function moRa(el){var sec=el.closest?el.closest('section.tab'):null;if(sec&&sec.
 /* ---------- chữ để đọc ---------- */
 function chuRieng(el){var t='';(function di(n){for(var c=n.firstChild;c;c=c.nextSibling){if(c.nodeType===3){t+=c.nodeValue;}else if(c.nodeType===1){var tg=c.tagName;if(tg==='SCRIPT'||tg==='STYLE'||tg==='svg'||tg==='SVG'||tg==='BUTTON'||tg==='INPUT'||tg==='SELECT')continue;if(c.classList&&c.classList.contains('khong-doc'))continue;if(el.tagName!=='TR'&&c.matches&&c.matches(SEL))continue;if(tg==='TD'||tg==='TH'){t+=' ';di(c);t+='. ';continue;}if(tg==='BR'){t+=' ';continue;}di(c);}}})(el);return t;}
 function sach(t){t=t.replace(/[│┃┌┐└┘├┤┬┴┼─━═║╔╗╚╝|•▪►▶◆◇■□☐☒✓✔✗✘#*_~`^<>{}\[\]]/g,' ').replace(/[→⇒]/g,', ').replace(/[←↑↓]/g,' ');
- t=t.replace(/\b([A-ZĐ]{1,6})-(\d)/g,'$1 $2').replace(/\s*\.\s*(\.\s*)+/g,'. ').replace(/\s+/g,' ').trim();return t;}
-function cat(t){var ra=[];var cau=t.match(/[^.!?;:]+[.!?;:]*\s*/g)||[t];var bo='';
+ t=t.replace(/\s*\.\s*(\.\s*)+/g,'. ').replace(/\s+/g,' ').trim();return t;}
+function cat(t){var ra=[];var cau=t.replace(/([.!?;:])\s+/g,'$1\u0003').split('\u0003');var bo='';
  function day(s){s=s.trim();if(!s)return;while(s.length>200){var k=s.lastIndexOf(', ',200);if(k<60)k=s.lastIndexOf(' ',200);if(k<60)k=200;ra.push(s.slice(0,k+1).trim());s=s.slice(k+1).trim();}if(s)ra.push(s);}
- cau.forEach(function(c){if((bo+c).length<=200){bo+=c;}else{day(bo);bo=c;}});day(bo);return ra;}
+ cau.forEach(function(c){if((bo+' '+c).length<=200){bo+=(bo?' ':'')+c;}else{day(bo);bo=c;}});day(bo);return ra;}
 function khoi(goc,hienThoi){var ds=$$(SEL,goc);if(goc.matches&&goc.matches(SEL))ds.unshift(goc);
  return ds.filter(function(el){if(el.closest('.khong-doc'))return false;if(el.tagName!=='TR'&&el.parentElement&&el.parentElement.closest('tr'))return false;if(hienThoi&&!hien(el))return false;return true;});}
-function hangDoi(ds){var q=[];ds.forEach(function(el){var t=sach(chuRieng(el));if(!/[0-9A-Za-zÀ-ỹ]/.test(t))return;cat(t).forEach(function(c){q.push({t:c,el:el});});});return q;}
+function hangDoi(ds){var q=[];ds.forEach(function(el){var t=sach(chuRieng(el));if(!/[0-9A-Za-zÀ-ỹ]/.test(t))return;var ph;try{ph=DTN.tach(t);}catch(e){ph=[{t:t,en:false}];}
+ ph.forEach(function(p){cat(p.t).forEach(function(c){if(/[0-9A-Za-zÀ-ỹ]/.test(c))q.push({t:c,el:el,en:p.en});});});});return q;}
 /* ---------- giọng ---------- */
 function chonGiong(){if(!SS)return;try{var vs=SS.getVoices()||[];var vi=vs.filter(function(v){return /^vi([-_]|$)/i.test(v.lang||'');});
  vi.sort(function(a,b){function d(v){var n=v.name||'';return (/HoaiMy|NamMinh/i.test(n)?0:/Google/i.test(n)?1:/Natural|Online/i.test(n)?2:3);}return d(a)-d(b);});
- S.giong=vi[0]||null;var tt=$('.tts-tt');if(tt)tt.textContent=S.giong?('Giọng: '+S.giong.name):'';var c=$('#tts-canh');if(c&&vs.length)c.hidden=!!S.giong;}catch(e){}}
+ S.giong=vi[0]||null;var en=vs.filter(function(v){return /^en([-_]|$)/i.test(v.lang||'');});
+ en.sort(function(a,b){function d(v){var n=v.name||'',l=v.lang||'';return (/Google/i.test(n)?0:/Natural|Online|Samantha|Daniel|Karen/i.test(n)?1:2)+(/en[-_]US/i.test(l)?0:/en[-_]GB/i.test(l)?0.5:1);}return d(a)-d(b);});S.giongEn=en[0]||null;var tt=$('.tts-tt');if(tt)tt.textContent=S.giong?('Giọng: '+S.giong.name):'';var c=$('#tts-canh');if(c&&vs.length)c.hidden=!!S.giong;}catch(e){}}
 function danhDau(el){if(S.el&&S.el!==el)S.el.classList.remove('dang-doc');S.el=el;if(!el)return;el.classList.add('dang-doc');
  try{var r=el.getBoundingClientRect();var tren=thanhTren();var duoi=MOBI?80:10;if(r.top<tren||r.bottom>W.innerHeight-duoi)cuonToi(el);}catch(e){}}
 function noi(){if(!S.dang||S.tam||!SS)return;if(S.i>=S.q.length){dung();return;}var m=S.q[S.i];danhDau(m.el);
- var tok=++S.tok;try{var u=new SpeechSynthesisUtterance(m.t);u.lang='vi-VN';if(S.giong)u.voice=S.giong;u.rate=S.toc;
+ var tok=++S.tok;try{var u=new SpeechSynthesisUtterance(m.t);if(m.en&&S.giongEn){u.lang=S.giongEn.lang||'en-US';u.voice=S.giongEn;}else{u.lang='vi-VN';if(S.giong)u.voice=S.giong;}u.rate=S.toc;
  u.onend=function(){if(tok!==S.tok)return;S.i++;noi();};
  u.onerror=function(ev){if(tok!==S.tok)return;if(ev&&(ev.error==='interrupted'||ev.error==='canceled'))return;S.i++;setTimeout(noi,50);};
  SS.speak(u);}catch(e){S.i++;setTimeout(noi,50);}}
