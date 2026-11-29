@@ -170,6 +170,16 @@ a{color:#1d5a45}
 .goi-nghe{flex-basis:100%;margin:0;font-size:.88rem;color:var(--nau);background:var(--vang-nhat);border-radius:8px;padding:.35em .7em}
 .tts .tts-giong{display:flex;align-items:center;gap:6px;font-size:.92rem;color:var(--xam)}.tts .tts-giong[hidden]{display:none}.tts select{max-width:10em;font:inherit;font-size:.88rem;border:1px solid var(--ke);border-radius:8px;padding:.25em .3em;background:#fff;color:var(--chu)}
 
+.vb-quoc-te,.vb-dieu-uoc{border-top-color:#2f6b66 !important}.vb-het-hieu-luc{border-top-color:#9a948a !important;opacity:.92}.vb-sap-hieu-luc{border-top-color:var(--vang) !important}
+.vb-dc{font-size:.9rem;color:var(--xam)}
+.the-mo{margin:.6em 0;border:1px solid var(--ke);border-radius:10px;background:#fff;padding:.4em .8em}.the-mo>summary{cursor:pointer;font-weight:600;color:var(--nau)}
+
+.hs-en{font-weight:400;color:var(--xam);font-size:.9em}
+.hs summary .nhan{margin-left:.4em}
+table.hs-mau td{width:50%;vertical-align:top}table.hs-goi th{width:5.5em;white-space:nowrap;text-align:left}
+.hs-bando>li{margin-bottom:.5em}.hs-tai{margin:.8em 0}
+h2.hs-phan{margin-top:1.6em;border-bottom:3px solid var(--vang)}
+
 html{font-size:18px;line-height:1.6}
 body{padding-top:64px;padding-bottom:76px}
 .khung{padding:0 12px 24px;max-width:640px}
@@ -1588,7 +1598,7 @@ function dung(){S.dang=false;S.tam=false;S.tok++;try{if(SS)SS.cancel();}catch(e)
 function gocTrang(){var t=$('section.tab:not([hidden])');return t||$('main')||D.body;}
 function docTrang(tuViTri){var ds=khoi(gocTrang(),true);if(tuViTri){var tren=thanhTren();var k=0;for(var i=0;i<ds.length;i++){if(ds[i].getBoundingClientRect().bottom>tren){k=i;break;}}ds=ds.slice(k);}batDau(hangDoi(ds));}
 function docMuc(nut){if(S.dang&&S.nut===nut){dung();return;}
- var muc=nut.classList.contains('doc-chu')?nut.closest('details.faq,details.th,details.vu,details.khau,article.the'):null;
+ var muc=nut.classList.contains('doc-chu')?nut.closest('details.faq,details.the,details.khau,article.the,section.hs-muc'):null;
  if(muc){muc.open=true;moRa(muc);setTimeout(function(){batDau(hangDoi(khoi(muc,true)));danhNut(nut);},30);return;}
  var h=nut.closest('h1,h2,h3,h4,h5,h6');var dich=nut.getAttribute('data-doc');var goc;
  if(dich){goc=D.getElementById(dich);}else if(!h){goc=nut.closest('details,article,section,.the,li')||nut.parentElement;}
