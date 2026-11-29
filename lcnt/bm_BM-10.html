@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="vi" data-che-do="mobile">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BM-10. Cam kết trung thực, bảo mật, không xung đột lợi ích – Sổ tay lựa chọn nhà thầu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:wght@600;700&display=swap">
+<style>
+:root{--nau:#1b3f32;--nau2:#122e24;--nau-nhat:#e9f0eb;--xam:#5e6660;--ke:#e2dccf;--nen:#f8f5ee;--chu:#1f2a24;--vang:#c99a45;--vang-dam:#94681f;--vang-nhat:#f5e9d2;--kem:#f4f2ec;--serif:"Noto Serif",Cambria,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+html{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--chu);background:var(--kem);-webkit-text-size-adjust:100%}
+body{margin:0}
+td.stt{text-align:center;font-weight:700;width:3em}.stt-mb{display:none}.dem{background:#fff;border-left:4px solid var(--vang,#c99a45);padding:.45em .8em}
+.khung{max-width:none;margin:0 auto;padding:0 clamp(18px,2.5vw,40px) 32px}
+a{color:var(--nau);text-underline-offset:2px}a:visited{color:var(--nau2)}
+:focus-visible{outline:3px solid #b5651d;outline-offset:2px}
+button,input,select{font:inherit;color:inherit}
+h1{font-size:1.55rem;line-height:1.25;color:var(--nau);margin:.6em 0 .4em}
+h2{font-size:1.3rem;line-height:1.3;color:var(--nau);margin:1.3em 0 .5em}
+h3{font-size:1.12rem;line-height:1.3;margin:1.1em 0 .4em}
+h4{font-size:1.02rem;font-style:italic;margin:1em 0 .3em}
+h5,h6{font-size:1rem;margin:.8em 0 .3em}
+p{margin:0 0 .65em}
+ul,ol{margin:0 0 .7em;padding-left:1.4em}li{margin:0 0 .3em}
+.dau{border-bottom:3px solid var(--nau);padding:10px 0 6px;margin-bottom:6px}
+.dau .ten-sach{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--xam);margin:0}
+.dau h1{margin:.15em 0 .1em}
+.phu{color:var(--xam);font-size:.92rem}
+.nut{display:inline-flex;align-items:center;justify-content:center;gap:.35em;min-height:40px;padding:.3em .85em;border:1px solid var(--nau);background:#fff;color:var(--nau);border-radius:6px;cursor:pointer;text-decoration:none;line-height:1.2}
+.nut:hover{background:var(--nau-nhat)}.nut:visited{color:var(--nau)}
+.nut.dam{background:var(--nau);color:#fff}.nut.dam:hover{background:var(--nau2)}.nut.dam:visited{color:#fff}
+.doc{border:1px solid var(--ke);background:#fff;border-radius:50%;width:34px;height:34px;min-width:34px;cursor:pointer;font-size:15px;line-height:1;padding:0;vertical-align:middle;margin-left:.35em}
+.doc:hover{background:var(--nau-nhat);border-color:var(--nau)}
+.tts{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--ke);display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:6px 0}
+.tts button{min-height:38px;padding:.2em .7em;border:1px solid var(--nau);background:#fff;color:var(--nau);border-radius:6px;cursor:pointer}
+.tts button:hover{background:var(--nau-nhat)}
+.tts .tts-toc{display:flex;align-items:center;gap:6px;font-size:.92rem;color:var(--xam)}
+.tts input[type=range]{accent-color:#c99a45;width:110px}
+.tts .tts-tt{font-size:.85rem;color:var(--xam)}
+.tts-canh{background:#fbefd9;border:1px solid #d9b77a;border-radius:6px;padding:8px 12px;font-size:.92rem;margin:8px 0}
+.dang-doc{background:#fbe8c8 !important;box-shadow:0 0 0 3px #fbe8c8;border-radius:2px}
+.chan{border-top:2px solid var(--nau);margin-top:36px;padding:12px 0 18px;font-size:.9rem;color:#333;text-align:center}
+.chan p{margin:.2em 0}
+.ve-dau{position:fixed;right:14px;bottom:14px;z-index:15}
+.nhan{display:inline-block;font-size:.8rem;font-weight:bold;padding:.05em .5em;border-radius:4px;border:1px solid;line-height:1.5;white-space:nowrap}
+strong.nhan{font-size:.85em}
+.nhan-bb{background:#f6ddd6;color:#6b1f12;border-color:#e2b7ab}
+.nhan-nb{background:#ece7e0;color:#463c33;border-color:#cfc5b9}
+.nhan-kn{background:#e2eedb;color:#2d4c1e;border-color:#bcd3ae}
+.nhan-tl{background:#f0e1ec;color:#5b2749;border-color:#d9bcd0}
+.nhan-cl{background:#fce6cb;color:#6e3a00;border-color:#e9c493}
+.nhan-khac{background:#eee;color:#333;border-color:#ccc}
+.tt{display:inline-block;font-size:.78rem;padding:.05em .45em;border-radius:4px;background:#f3f1ee;color:#444;border:1px dashed #bdb5ac;white-space:nowrap}
+.cuon{overflow-x:auto;margin:.4em 0 1em;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.93rem;line-height:1.4}
+th,td{border:1px solid #b9b0a7;padding:5px 7px;vertical-align:top;text-align:left}
+th{background:#efe8e1}
+td p,th p{margin:0 0 .3em}
+.cuon-goi-y{display:none;font-size:.82rem;color:var(--xam);margin:.2em 0 0}
+.cuon.tran+.cuon-goi-y,.cuon.tran .cuon-goi-y{display:block}
+.hop{border:1px solid #d5cabf;border-left:4px solid var(--nau);background:var(--nen);padding:.6em .9em .2em;margin:.8em 0 1em;border-radius:3px}
+.hop>.hop-nhan{font-size:.78rem;font-weight:bold;letter-spacing:.06em;text-transform:uppercase;color:var(--nau);margin:0 0 .35em}
+.hop table{background:#fff}
+.mochuong{background:#f3ede7;border-left-color:#5c4033}.canhbao{border-left-color:#8b1e1e}
+.saisot{border-left-color:#8b1e1e}.lanhdao{background:#f5f0ea}
+.sodo{text-align:center}.sodo-nhom{border:1px solid #999;background:#fff;padding:.5em;margin:0 auto;max-width:640px}
+.sodo-mui{font-size:1.3rem}
+.ds-chu p,.ds-kiem p{margin:0 0 .35em;padding-left:1em}
+.bia{text-align:center;border:1px solid var(--ke);padding:1em;background:var(--nen)}
+details>summary{cursor:pointer}
+.the{border:1px solid var(--ke);border-radius:8px;padding:.7em 1em;margin:0 0 .9em;background:#fff}
+.the h3{margin-top:.1em}
+.meta{font-size:.9rem;color:var(--xam)}
+.tieu{font-weight:bold;color:var(--nau);margin:.6em 0 .2em}
+.bo-loc{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;background:var(--nen);border:1px solid var(--ke);border-radius:8px;padding:10px 12px;margin:10px 0 14px}
+.bo-loc label{display:flex;flex-direction:column;font-size:.85rem;color:var(--xam);gap:2px;flex:1 1 160px;min-width:140px}
+.bo-loc input,.bo-loc select{width:100%;min-height:40px;border:1px solid #b9b0a7;border-radius:6px;padding:4px 8px;background:#fff;font-size:1rem;max-width:100%}
+.bo-loc .loc-tim-o{flex:2 1 260px}
+.loc-dem{font-size:.9rem;color:var(--xam);flex-basis:100%}
+.an{display:none !important}
+.faq{border:1px solid var(--ke);border-radius:8px;margin:0 0 .6em;background:#fff}
+.faq>summary{padding:.55em .8em;list-style-position:inside}
+.faq[open]>summary{border-bottom:1px solid var(--ke);background:var(--nen);border-radius:8px 8px 0 0}
+.faq-ma{font-size:.78rem;color:var(--xam);margin-right:.3em}
+.faq-hoi{font-weight:bold}
+.the-tag{display:block;font-size:.8rem;color:var(--xam);margin-top:.15em}
+.faq-than{padding:.5em .9em .6em}
+.cc{list-style:none;padding:0}.cc li{border-left:3px solid var(--ke);padding:.15em .6em;margin:.3em 0}
+.cc-vb{font-weight:bold}.cc .nhan,.cc .tt{margin-left:.3em}
+.goi-y{font-size:.85rem;color:var(--xam)}
+.bm-ds a{margin-right:.5em}
+.khau{border:1px solid var(--ke);border-radius:8px;margin:0 0 .9em;background:#fff;scroll-margin-top:70px}
+.khau>summary{padding:.6em .9em;font-size:1.1rem;font-weight:bold;color:var(--nau)}
+.khau[open]>summary{border-bottom:1px solid var(--ke);background:var(--nen)}
+.khau-than{padding:.6em 1em .8em}
+.buoc>li{margin:0 0 .9em;padding-left:.2em}
+.buoc-viec{font-weight:bold;margin-bottom:.2em}
+dl.tt-buoc{display:grid;grid-template-columns:9.5em 1fr;gap:2px 10px;margin:.2em 0 .4em;font-size:.95rem}
+dl.tt-buoc dt{color:var(--xam);font-style:italic}dl.tt-buoc dd{margin:0}
+.sai{font-weight:bold;color:#8b1e1e}.dung{font-weight:bold;color:#2d4c1e}
+.ndn p{margin:0 0 .15em}.ndn{border-left:3px solid var(--ke);padding-left:.6em;margin:0 0 .6em}
+.faq-khau{margin:.6em 0 0;padding:.6em;border:1px dashed var(--ke);border-radius:8px;background:var(--nen)}
+.luoi-tab{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:.6em 0 1em}
+.chip-tab{display:block;border:1px solid var(--nau);border-radius:8px;padding:.6em .8em;background:#fff;color:var(--nau);font-weight:bold;text-align:left}
+.chip-tab small{display:block;font-weight:normal;color:var(--xam);font-size:.85rem}
+button.chip-tab{cursor:pointer;font:inherit;font-weight:bold;width:100%}
+button.chip-tab:hover{background:var(--nau-nhat)}
+.muc-luc ol,.muc-luc ul{padding-left:1.2em}.muc-luc li{margin:.15em 0}
+.muc-luc>summary{font-weight:bold;color:var(--nau);padding:.4em 0}
+.muc-luc{border:1px solid var(--ke);border-radius:8px;padding:.2em 1em .5em;background:var(--nen);margin:.6em 0 1em}
+.bao-cho{background:#f3f1ee;border:1px dashed #a9a097;border-radius:8px;padding:1em;text-align:center;color:#444}
+.ld-svg{width:100%;max-width:1100px;height:auto;display:block;margin:0 auto}
+.ld-svg .nut-ld{cursor:pointer}.ld-svg .nut-ld:hover rect,.ld-svg .nut-ld:hover polygon,.ld-svg .nut-ld:focus rect,.ld-svg .nut-ld:focus polygon{fill:#f5e9d2}
+.ld-svg text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.vu{scroll-margin-top:70px}
+.pdf-khung{width:100%;height:640px;border:1px solid var(--ke);border-radius:6px;background:#f3f1ee}
+.hang-nut{display:flex;flex-wrap:wrap;gap:8px;margin:.4em 0 .8em}
+.tabs{position:sticky;top:51px;z-index:19;background:#fff;display:flex;flex-wrap:wrap;gap:4px;border-bottom:2px solid var(--nau);padding:6px 0}
+.tabs button{border:1px solid var(--ke);background:#fff;border-radius:6px 6px 0 0;padding:.35em .8em;cursor:pointer;min-height:38px}
+.tabs button[aria-selected=true]{background:var(--nau);color:#fff;border-color:var(--nau)}
+.th>summary{padding:.6em .9em}
+.th .hoi-th{font-weight:bold}
+
+/* ---- giao diện xanh – vàng – kem (theo mẫu sổ tay DNNVV) ---- */
+h1,h2,h3,.khau>summary,.dau .ten-sach+h1,.muc-luc>summary{font-family:var(--serif)}
+h1{color:var(--nau);font-weight:700}h2{color:var(--nau);font-weight:700;padding-bottom:.25em;border-bottom:1px solid var(--ke)}
+h3{color:#24352d}h4{color:#33443b}
+.khung{background:transparent}
+.dau{border-bottom:3px solid var(--vang)}
+.dau .ten-sach{color:var(--vang-dam);font-weight:700;letter-spacing:.12em;font-size:.78rem}
+.nut{border-color:var(--ke);color:var(--nau);border-radius:999px;font-weight:600;background:#fff}
+.nut:hover{background:var(--nau-nhat);border-color:var(--nau)}
+.nut.dam{background:var(--vang);border-color:var(--vang);color:#2a1f0c}.nut.dam:hover{background:#b8873a}.nut.dam:visited{color:#2a1f0c}
+.doc{border-color:var(--ke)}.doc:hover{background:var(--vang-nhat);border-color:var(--vang)}
+.tts{background:#fff;border-bottom:1px solid var(--ke)}
+.tts button{border-color:var(--nau);color:var(--nau);border-radius:999px;font-weight:600}
+.tts button:hover{background:var(--nau-nhat)}
+.dang-doc{background:var(--vang-nhat) !important;box-shadow:0 0 0 3px var(--vang-nhat)}
+.chan{border-top:2px solid var(--vang);color:#3a443e}
+th{background:#f3ecdf;color:#2a2f2b}th,td{border-color:#d9d1c2}
+table{background:#fff}
+.hop{background:#fff;border:1px solid var(--ke);border-left:4px solid var(--nau);border-radius:10px}
+.hop>.hop-nhan{color:var(--vang-dam);letter-spacing:.12em}
+.mochuong{background:#fff;border-left-color:var(--vang)}.lanhdao{background:#fbf8f2}
+.canhbao,.saisot{border-left-color:#a4552e}
+.the,.faq,.khau,.muc-luc,.bo-loc,.faq-khau{border:1px solid var(--ke);border-radius:12px;background:#fff;box-shadow:0 1px 2px rgba(27,63,50,.05)}
+.the,.khau{border-top:3px solid var(--nau)}
+.the:nth-of-type(6n+2),.khau:nth-of-type(6n+2){border-top-color:var(--vang)}
+.the:nth-of-type(6n+3),.khau:nth-of-type(6n+3){border-top-color:#2f6b66}
+.the:nth-of-type(6n+4),.khau:nth-of-type(6n+4){border-top-color:#a4552e}
+.the:nth-of-type(6n+5),.khau:nth-of-type(6n+5){border-top-color:#6b7a2f}
+.the:nth-of-type(6n+6),.khau:nth-of-type(6n+6){border-top-color:#7a4a6b}
+.faq{border-left:3px solid var(--vang)}
+.faq[open]>summary,.khau[open]>summary{background:#fbf8f2;border-radius:12px 12px 0 0}
+.faq-hoi{color:#1f2a24}
+.bo-loc{background:#fff}
+.bo-loc input,.bo-loc select{border-color:#d9d1c2;border-radius:10px}
+.chip-tab{border:1px solid var(--ke);border-top:3px solid var(--nau);border-radius:12px;color:var(--nau);background:#fff}
+button.chip-tab:hover{background:#fbf8f2}
+.tieu{color:var(--nau)}
+.muc-luc{background:#fff}
+.bia{background:#fff;border-radius:12px}
+.tabs{border-bottom:2px solid var(--vang)}
+.tabs button{border-radius:999px}
+.tabs button[aria-selected=true]{background:var(--nau);border-color:var(--nau)}
+.cc li{border-left-color:var(--vang)}
+a{color:#1d5a45}
+
+.doc.doc-chu{width:auto;min-width:0;height:auto;min-height:34px;border-radius:999px;padding:.2em .85em;font-size:.85rem;font-weight:600;color:var(--nau);border:1px solid var(--nau);background:#fff;margin:.25em 0 .25em .5em;white-space:nowrap;line-height:1.2}
+.doc.doc-chu:hover{background:var(--nau-nhat)}
+.doc.doc-chu.dang-nghe{background:var(--nau);color:#fff;border-color:var(--nau)}
+.goi-nghe{flex-basis:100%;margin:0;font-size:.88rem;color:var(--nau);background:var(--vang-nhat);border-radius:8px;padding:.35em .7em}
+.tts .tts-giong{display:flex;align-items:center;gap:6px;font-size:.92rem;color:var(--xam)}.tts .tts-giong[hidden]{display:none}.tts select{max-width:10em;font:inherit;font-size:.88rem;border:1px solid var(--ke);border-radius:8px;padding:.25em .3em;background:#fff;color:var(--chu)}
+
+.vb-quoc-te,.vb-dieu-uoc{border-top-color:#2f6b66 !important}.vb-het-hieu-luc{border-top-color:#9a948a !important;opacity:.92}.vb-sap-hieu-luc{border-top-color:var(--vang) !important}
+.vb-dc{font-size:.9rem;color:var(--xam)}
+.the-mo{margin:.6em 0;border:1px solid var(--ke);border-radius:10px;background:#fff;padding:.4em .8em}.the-mo>summary{cursor:pointer;font-weight:600;color:var(--nau)}
+
+.hs-en{font-weight:400;color:var(--xam);font-size:.9em}
+.hs summary .nhan{margin-left:.4em}
+table.hs-mau td{width:50%;vertical-align:top}table.hs-goi th{width:5.5em;white-space:nowrap;text-align:left}
+.hs-bando>li{margin-bottom:.5em}.hs-tai{margin:.8em 0}
+h2.hs-phan{margin-top:1.6em;border-bottom:3px solid var(--vang)}
+
+html{font-size:18px;line-height:1.6}
+body{padding-top:64px;padding-bottom:76px}
+.khung{padding:0 12px 24px;max-width:640px}
+h1{font-size:1.35rem}h2{font-size:1.18rem}h3{font-size:1.06rem}
+.nut{min-height:44px;min-width:44px;padding:.35em .9em}
+.doc{width:44px;height:44px;min-width:44px;font-size:18px}
+.tts{position:fixed;top:0;left:0;right:0;padding:8px 10px;gap:6px;flex-wrap:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.tts button{min-height:44px;min-width:48px;font-size:1.05rem;padding:0 .5em}
+.tts .tts-toc{flex:1;min-width:0}
+.tts input[type=range]{width:100%;min-width:60px;height:44px}
+.tts .tts-tt{display:none}
+.duoi{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:2px solid var(--nau);display:flex;box-shadow:0 -1px 4px rgba(0,0,0,.1)}
+.duoi a,.duoi button{flex:1;min-height:56px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:.8rem;line-height:1.15;color:var(--nau);text-decoration:none;border:0;border-right:1px solid var(--ke);background:#fff;padding:2px 3px;cursor:pointer}
+.duoi a:last-child,.duoi button:last-child{border-right:0}
+.ve-dau{display:none}
+.bo-loc{flex-direction:column;align-items:stretch}.bo-loc label{flex:0 0 auto;min-width:0}.bo-loc input,.bo-loc select{width:100%}
+main{overflow-wrap:break-word}.tts .tts-toc span{font-size:.8rem;white-space:nowrap}.bo-loc .loc-tim-o{flex:0 0 auto}
+.bo-loc input,.bo-loc select{min-height:48px}
+dl.tt-buoc{display:block}dl.tt-buoc dt{margin-top:.3em}
+table{font-size:.95rem}
+table.the-bang thead{display:none}
+table.the-bang td.stt{display:none !important}.stt-mb{display:inline}
+table.the-bang,table.the-bang tbody,table.the-bang tr,table.the-bang td{display:block;width:100% !important}
+table.the-bang tr{border:1px solid #b9b0a7;border-radius:8px;margin:0 0 .6em;padding:.3em .1em;background:#fff}
+table.the-bang td{border:0;border-bottom:1px dotted #d3cbc3;padding:4px 8px}
+table.the-bang td:last-child{border-bottom:0}
+table.the-bang td[data-nhan]::before{content:attr(data-nhan);display:block;font-size:.78rem;font-weight:bold;color:var(--nau);text-transform:uppercase;letter-spacing:.03em}
+table.the-bang colgroup{display:none}
+.luong{list-style:none;padding:0;margin:.4em 0 1em}
+.luong li{margin:0}
+.luong .o{display:block;width:100%;text-align:left;border:2px solid var(--nau);border-radius:10px;background:#fff;padding:.6em .8em;min-height:48px;cursor:pointer;font:inherit;color:inherit}
+.luong .o b{color:var(--nau)}
+.luong .o small{display:block;color:var(--xam);font-size:.85rem}
+.luong .o.qd{border-style:dashed;background:var(--nau-nhat)}
+.luong .o.xl{border:1px dashed #777;background:#f3f1ee;margin-left:1.2em;width:calc(100% - 1.2em)}
+.luong .mui{text-align:center;color:var(--xam);font-size:.85rem;padding:.15em 0}
+.luong .nhanh{font-size:.88rem;margin:.25em 0 .4em 1.2em;color:#4a3b33}
+.pdf-khung{display:none}
+.tabs{display:none}
+
+.duoi{background:var(--nau);border-top:0}
+.duoi a,.duoi button{background:var(--nau);color:#fff;border-right:1px solid rgba(255,255,255,.15)}
+.luong .o{border:1px solid var(--ke);border-left:4px solid var(--nau);border-radius:12px}
+.luong .o b{color:var(--nau)}
+.luong .o.qd{border-left-color:var(--vang);background:#fbf8f2}
+table.the-bang tr{border-color:var(--ke);border-radius:12px}
+table.the-bang td[data-nhan]::before{color:var(--vang-dam)}
+html.trong-khung body{padding-bottom:16px}html.trong-khung .duoi{display:none}
+
+.doc.doc-chu{min-height:40px;width:auto;height:auto;font-size:.9rem;padding:.25em .9em}
+/* Công cụ chọn hình thức */
+.cc-form fieldset{border:1px solid var(--ke);border-radius:10px;padding:.6em .9em .8em;margin:0 0 .9em;background:#fff}
+.cc-form legend{font-weight:bold;color:var(--nau);padding:0 .3em}
+.cc-form label{display:block;margin:.45em 0}
+.cc-form select,.cc-form input[type=text],.cc-form input[type=date]{display:block;width:100%;max-width:560px;min-height:40px;margin-top:.2em;font:inherit;padding:.3em .5em;border:1px solid #b9b0a7;border-radius:6px;background:#fff}
+.cc-form .cc-r,.cc-form .cc-ck{display:flex;gap:.5em;align-items:flex-start;text-align:left}
+.cc-form .cc-ck input,.cc-form .cc-r input{margin-top:.3em;min-width:18px;min-height:18px}
+.cc-form .cc-ck small{display:block;color:var(--xam)}
+.cc-form .cc-con{margin-left:1.6em}
+.cc-vd .nut{margin:0 .3em .4em 0;font-size:.88rem;min-height:34px;padding:.2em .7em}
+.cc-tom{border:2px solid var(--nau);border-radius:12px;padding:.8em 1em;background:#fbf8f2;margin:.4em 0 1em}
+.cc-nhan{font-size:.85rem;text-transform:uppercase;letter-spacing:.04em;color:var(--xam);margin:0 0 .4em;text-align:left}
+.cc-dong{display:flex;gap:.8em;margin:.25em 0;text-align:left}.cc-dong span{min-width:6.5em;color:var(--xam)}
+.cc-ly{font-style:italic}
+.cc-bang{display:grid;gap:.5em}
+.cc-ht{border:1px solid var(--ke);border-left:5px solid #9aa39d;border-radius:8px;padding:.45em .7em;background:#fff}
+.cc-ht p{margin:.15em 0}
+.cc-ht.cc-ok{border-left-color:#2f7d4f}.cc-ht.cc-xem{border-left-color:#c99a45}.cc-ht.cc-khong{border-left-color:#b5463a;opacity:.8}
+.cc-ht.cc-chon{box-shadow:0 0 0 2px #c99a45 inset;background:#fffaf0}
+.cc-tt{font-size:.82rem;color:var(--xam)}
+.cc-cc{font-size:.9rem;color:#3d3a36}
+.cc-nguon{font-size:.8rem;color:var(--xam)}
+.cc-luu{background:#f3f1ee;border-radius:6px;padding:.4em .6em}
+.cc-canh{background:#fbe8e4;border-left:4px solid #b5463a;border-radius:6px;padding:.4em .6em}
+/* Căn đều chữ (justify) cho toàn bộ thân văn */
+p,li,dd,blockquote,td,.phu,.the p,.hs-muc p{text-align:justify;text-justify:inter-word;-webkit-hyphens:none;hyphens:none;word-spacing:normal}
+.chan,.chan p,.bia,.bia p,.sodo,.sodo p,.bao-cho,.bao-cho p,.luong .mui,th,td.giua{text-align:center}
+
+/* ===== Giao diện ấn phẩm (v1.1, 29/11/2026) ===== */
+:root{--giay:#f6f1e7;--giay2:#efe7d6;--muc:#23211c;--muc2:#4b463d;--xanh:#1f3d31;--xanh2:#163026;--xanh-nhat:#e8eee8;--vang:#a8843f;--vang2:#8a6a2c;--vang-nhat:#f3ead6;--ke:#e2d8c4;--ke2:#cfc2a8;--the:#fffdf8;
+--tieu:"Playfair Display","Noto Serif",Georgia,serif;--serif:"Noto Serif",Georgia,"Times New Roman",serif;--sans:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--nau:var(--xanh);--nau2:var(--xanh2);--nau-nhat:var(--xanh-nhat);--xam:#6b655a;--chu:var(--muc);--kem:var(--giay);--nen:#faf6ee}
+html{font-family:var(--serif);background:var(--giay);color:var(--muc);font-size:17px;line-height:1.7}
+body{padding-top:0 !important}
+.khung{padding:0 clamp(18px,4vw,64px) 48px}
+main{max-width:1180px}
+a{color:var(--xanh);text-decoration-color:rgba(168,132,63,.55);text-underline-offset:3px}a:hover{text-decoration-color:var(--vang)}a:visited{color:var(--xanh2)}
+.dau{border:0;padding:28px 0 18px;margin-bottom:18px;position:relative}
+.dau::after{content:"";display:block;height:4px;margin-top:16px;border-top:1px solid var(--vang);border-bottom:1px solid var(--vang)}
+.dau .ten-sach{font-family:var(--sans);font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--vang2);margin:0 0 .5em}
+h1,.dau h1{font-family:var(--tieu);font-weight:700;font-size:2.15rem;line-height:1.15;color:var(--xanh);margin:.1em 0 .15em;letter-spacing:-.005em}
+.dau .phu{font-style:italic;color:var(--muc2);font-size:1rem}
+h2{font-family:var(--tieu);font-weight:700;font-size:1.55rem;line-height:1.25;color:var(--xanh);border:0;padding:0;margin:1.8em 0 .6em}
+h2::before{content:"";display:block;width:44px;height:2px;background:var(--vang);margin:0 0 .55em}
+h3{font-family:var(--serif);font-weight:700;font-size:1.15rem;color:var(--muc);margin:1.3em 0 .4em}
+h4{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--muc2)}
+p,li{color:var(--muc)}
+.phu,.meta,.the-tag,.loc-dem,.goi-y,.faq-ma,.vb-dc{font-family:var(--sans);color:var(--xam)}
+.meta,.the-tag{font-size:.82rem;letter-spacing:.01em}
+.nut,.tts button,.doc.doc-chu,.chip-tab,.bo-loc,.bo-loc input,.bo-loc select,.tabs button,.hang-nut,.cc-form,.nhan,.tt,th,.cc-vd,.luoi-tab{font-family:var(--sans)}
+.nut{min-height:38px;padding:.35em 1.05em;border:1px solid var(--ke2);border-radius:999px;background:var(--the);color:var(--xanh);font-weight:600;font-size:.9rem;letter-spacing:.01em}
+.nut:hover{background:var(--xanh-nhat);border-color:var(--xanh)}
+.nut.dam{background:var(--xanh);border-color:var(--xanh);color:#fff}.nut.dam:hover{background:var(--xanh2)}.nut.dam:visited{color:#fff}
+.doc{border:1px solid var(--ke2);background:var(--the);color:var(--vang2);width:30px;height:30px;min-width:30px;font-size:13px}
+.doc.doc-chu{min-height:30px;font-size:.78rem;padding:.15em .75em;border-color:var(--ke2);color:var(--xanh);background:var(--the)}
+.doc.doc-chu.dang-nghe{background:var(--xanh);color:#fff}
+/* nhãn */
+.nhan{font-family:var(--sans);font-size:.72rem;font-weight:600;letter-spacing:.02em;border-radius:3px;padding:.1em .55em;border-width:1px}
+.nhan-bb{background:#f7e6df;color:#7a2a17;border-color:#e3c1b3}
+.nhan-nb{background:#efebe3;color:#4b4338;border-color:#d6cdbd}
+.nhan-kn{background:#e7efe3;color:#2f4d24;border-color:#c5d6bb}
+.nhan-tl{background:#f1e6ee;color:#5b2a4c;border-color:#dcc6d5}
+.nhan-cl{background:#f8ead3;color:#6e4300;border-color:#e6cb9c}
+/* thẻ, mục mở rộng */
+.the,.faq,.khau,.muc-luc,.bo-loc,.faq-khau,.the-mo,.bia{background:var(--the);border:1px solid var(--ke);border-radius:6px;box-shadow:none}
+.the,.khau,.the:nth-of-type(n),.khau:nth-of-type(n){border-top:1px solid var(--ke)}
+.faq{border-left:1px solid var(--ke)}
+.the{padding:1em 1.25em;margin:0 0 1em}
+.faq>summary,.the>summary,.khau>summary{padding:.85em 1.1em;list-style:none;position:relative;padding-left:2.4em}
+.faq>summary::-webkit-details-marker,.the>summary::-webkit-details-marker,.khau>summary::-webkit-details-marker{display:none}
+.faq>summary::before,.the>summary::before,.khau>summary::before{content:"";position:absolute;left:1.05em;top:1.35em;width:7px;height:7px;border-right:1.5px solid var(--vang);border-bottom:1.5px solid var(--vang);transform:rotate(-45deg);transition:transform .15s}
+details.the{padding:0}
+details.the>:not(summary){margin-left:1.25em;margin-right:1.25em}
+details.the[open]>summary{margin-bottom:.6em}
+.faq[open]>summary::before,.the[open]>summary::before,.khau[open]>summary::before{transform:rotate(45deg)}
+.faq[open],.the[open],.khau[open]{border-color:var(--ke2);box-shadow:inset 3px 0 0 var(--vang)}
+.faq[open]>summary,.khau[open]>summary,details.the[open]>summary{background:transparent;border-bottom:1px solid var(--ke);border-radius:6px 6px 0 0}
+.faq-hoi{font-weight:600;color:var(--muc)}
+.khau>summary{font-family:var(--tieu);font-size:1.2rem;color:var(--xanh)}
+.the h3{font-family:var(--tieu);font-size:1.2rem;color:var(--xanh)}
+.faq-than,.khau-than{padding:.8em 1.25em 1em}
+/* hộp ghi chú */
+.hop{background:var(--the);border:1px solid var(--ke);border-left:3px solid var(--xanh);border-radius:4px;padding:.8em 1.15em .4em}
+.hop>.hop-nhan{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.18em;color:var(--vang2)}
+.mochuong,.lanhdao{background:#fbf7ee;border-left-color:var(--vang)}
+.canhbao,.saisot{border-left-color:#9a3f22}
+/* bảng */
+table{background:var(--the);font-size:.92rem;border-collapse:separate;border-spacing:0;border:1px solid var(--ke2);border-radius:6px;overflow:hidden}
+th{background:var(--giay2);color:var(--muc);font-weight:600;font-size:.82rem;letter-spacing:.02em;text-transform:none}
+th,td{border:0;border-bottom:1px solid var(--ke);border-right:1px solid var(--ke);padding:8px 10px}
+tr>:last-child{border-right:0}tbody tr:last-child>td{border-bottom:0}
+tbody tr:nth-child(even)>td{background:#fbf8f1}
+.dem{background:var(--the);border:1px solid var(--ke);border-left:3px solid var(--vang);font-family:var(--sans);font-size:.92rem}
+/* bộ lọc */
+.bo-loc{position:sticky;top:0;z-index:12;background:rgba(246,241,231,.96);backdrop-filter:blur(4px);border:0;border-bottom:1px solid var(--ke);border-radius:0;padding:12px 0;margin:0 0 18px}
+.bo-loc label{font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--vang2)}
+.bo-loc input,.bo-loc select{min-height:42px;border:1px solid var(--ke2);border-radius:4px;background:var(--the);font-size:.95rem;text-transform:none;letter-spacing:0;color:var(--muc);font-weight:400}
+.bo-loc input:focus,.bo-loc select:focus{border-color:var(--xanh);outline:2px solid rgba(31,61,49,.15)}
+.loc-them{flex:3 1 480px;display:flex}.loc-them:not(:has(select)){display:none}.loc-them>summary{display:none}.loc-them[open]>.loc-hang,.loc-hang{display:flex;flex-wrap:wrap;gap:8px;flex:1}
+.goi-nghe{font-family:var(--sans);font-size:.82rem;background:transparent;color:var(--xam);padding:0}
+/* lưới thẻ trang chủ */
+.chip-tab{border:1px solid var(--ke);border-top:1px solid var(--ke);border-radius:6px;background:var(--the);padding:1em 1.1em;color:var(--xanh)}
+.chip-tab b,.chip-tab{font-weight:600}
+.chip-tab[data-muc]{cursor:pointer}.chip-tab:hover,button.chip-tab:hover{background:#fff;border-color:var(--vang);box-shadow:0 2px 10px rgba(35,33,28,.06)}
+.luoi-tab{gap:14px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.muc-luc{background:var(--the)}
+.tabs{top:0;background:var(--giay);border-bottom:1px solid var(--ke)}
+.tabs button{border-color:var(--ke2)}
+/* chân trang */
+.chan{border-top:0;margin-top:56px;padding:22px 0 10px;font-family:var(--sans);font-size:.8rem;color:var(--xam);letter-spacing:.02em}
+.chan::before{content:"";display:block;width:64px;height:1px;background:var(--vang);margin:0 auto 14px}
+/* đọc to: thu gọn thành một nút */
+.tts{display:none !important}
+.tts.mo{display:flex !important;position:fixed;right:18px;bottom:72px;left:auto;top:auto;z-index:40;flex-wrap:wrap;gap:6px;max-width:min(560px,calc(100vw - 36px));background:var(--the);border:1px solid var(--ke2);border-radius:10px;padding:10px 12px;box-shadow:0 8px 28px rgba(35,33,28,.18)}
+.tts button{border-color:var(--ke2);color:var(--xanh);background:var(--the);font-size:.85rem;min-height:36px}
+.tts-mo{position:fixed;right:18px;bottom:18px;z-index:41;display:inline-flex;align-items:center;gap:.4em;font-family:var(--sans);font-weight:600;font-size:.85rem;color:#fff;background:var(--xanh);border:0;border-radius:999px;padding:.6em 1.05em;box-shadow:0 4px 16px rgba(31,61,49,.3);cursor:pointer}
+.tts-mo[aria-expanded=true]{background:var(--vang2)}
+html.trong-khung .tts-mo{display:none!important}
+.ve-dau{right:18px;bottom:66px;font-size:.8rem;min-height:34px;padding:.2em .8em;background:var(--the)}
+html.tts-dang-mo .ve-dau{display:none}
+.dang-doc{background:var(--vang-nhat) !important;box-shadow:0 0 0 3px var(--vang-nhat)}
+/* lưu đồ */
+.ld-svg text{font-family:var(--sans)}
+.luong .o{border:1px solid var(--ke);border-left:3px solid var(--xanh);border-radius:6px;background:var(--the)}
+.luong .o.qd{border-left-color:var(--vang);background:#fbf7ee}
+@media (max-width:760px){
+ html{font-size:17px}
+ .khung{padding:0 16px 32px}
+ .dau{padding:18px 0 12px;margin-bottom:12px}
+ h1,.dau h1{font-size:1.65rem}
+ h2{font-size:1.3rem}
+ .bo-loc{padding:10px 0;gap:6px}
+ .loc-them{flex-basis:100%;display:block}
+ .loc-them>summary{display:inline-flex;align-items:center;gap:.4em;font-family:var(--sans);font-size:.82rem;font-weight:600;color:var(--xanh);cursor:pointer;list-style:none;padding:.3em 0}
+ .loc-them>summary::-webkit-details-marker{display:none}
+ .loc-them>summary::after{content:"▾";color:var(--vang)}
+ .loc-them:not([open])>.loc-hang{display:none}
+ .loc-hang{flex-direction:column}
+ .tts.mo{right:10px;left:10px;bottom:64px;max-width:none}
+ .tts-mo{right:12px;bottom:12px;padding:.55em .9em}
+ .tts-mo span{display:none}
+ table.the-bang tr{border:1px solid var(--ke);border-radius:6px;background:var(--the)}
+ table.the-bang{border:0;background:transparent}
+ table.the-bang tbody tr:nth-child(even)>td{background:transparent}
+ table.the-bang td{border-right:0}
+ p,li,dd,blockquote,td,.phu,.the p,.hs-muc p{text-align:left}
+ html.trong-khung .dau .ten-sach{display:none}
+ html.trong-khung .dau{padding-top:14px}
+}
+html.trong-khung .tts.mo{bottom:12px}
+.tts-canh{font-family:var(--sans);font-size:.85rem;line-height:1.5}
+#tts .tts-canh{flex-basis:100%;margin:0 0 4px}
+input[type=search]::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+[id]{scroll-margin-top:16px}
+.nhay{outline:2px solid var(--vang)!important;outline-offset:3px;transition:outline-color 1.2s}
+
+/* khối màu theo loại – không dùng xanh dương */
+.hop.vidu{border-left-color:#2f6b4f;background:#f7faf5}.hop.vidu>.hop-nhan{color:#2f6b4f}
+.hop.tinhhuong{border-left-color:#6b7a2f;background:#fafaf2}.hop.tinhhuong>.hop-nhan{color:#5b6826}
+.hop.vuviec{border-left-color:#7a4a6b;background:#fbf6f9}.hop.vuviec>.hop-nhan{color:#6b3f5d}
+.hop.checklist{border-left-color:var(--xanh);background:#f6f8f4}.hop.checklist>.hop-nhan{color:var(--xanh)}
+.hop.mau{border-left-color:var(--vang);background:#fffdf6;border-style:solid dashed dashed solid}.hop.mau>.hop-nhan{color:var(--vang2)}
+.hop.luuy{border-left-color:#b07a1e;background:#fdf6e9}.hop.luuy>.hop-nhan{color:#8a5a10}
+.hop.canhbao,.hop.saisot{border-left-color:#9a3f22;background:#fbf1ec}.hop.canhbao>.hop-nhan{color:#8a3418}
+.hop.lanhdao{border-left-color:#5c4033;background:#f8f3ec}
+.hop.mochuong{border-left-color:var(--vang);background:#fbf7ee}
+.hop.checklist ul{list-style:none;padding-left:.2em}
+.hop-nhan-mau{margin:.4em 0 1em}.hop-nhan-mau .nhan{margin:0 .25em .3em 0}
+.hop-nhan-mau dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 10px;margin:.5em 0 .2em;font-size:.9rem}
+.hop-nhan-mau dt{margin:0}.hop-nhan-mau dd{margin:0;color:var(--muc2)}
+a.ma{text-decoration-style:dotted;white-space:nowrap}
+/* thẻ danh sách */
+.the .tag,.tag{display:inline-block;font-family:var(--sans);font-size:.72rem;font-weight:600;padding:.05em .55em;border-radius:3px;border:1px solid var(--ke2);background:var(--giay2);color:var(--muc2);margin:0 .25em .25em 0;white-space:nowrap}
+.tag.tag-qc{background:#efebe3}.tag.tag-luat{background:#f7e6df;border-color:#e3c1b3}.tag.tag-pt{background:#e7efe3;border-color:#c5d6bb}
+.tag.tag-chua{background:transparent;border-style:dashed;color:var(--xam)}
+.the.chua-co{opacity:.82}.the.chua-co summary b{color:var(--muc2)}
+.the-dau{display:flex;flex-wrap:wrap;gap:.3em .6em;align-items:baseline}
+.ma-to{font-family:var(--sans);font-weight:700;color:var(--vang2);letter-spacing:.02em}
+.nut.tat{opacity:.55;cursor:not-allowed;pointer-events:none}
+.ds-tl{margin:.3em 0 .6em;padding-left:1.3em}.ds-tl li{margin:.1em 0}
+.lui{font-family:var(--sans);font-size:.85rem;margin:0 0 .8em}.lui a{text-decoration:none}
+/* biểu mẫu: tờ giấy */
+.bm-than{background:#fff;border:1px solid var(--ke2);border-radius:4px;padding:28px clamp(16px,4vw,48px);margin:1em 0;box-shadow:0 2px 14px rgba(35,33,28,.06);font-family:var(--serif)}
+.bm-than p,.bm-than li{text-align:left}
+.bm-than table{font-size:.9rem}
+table.quoc-hieu,table.chu-ky{border:0;background:transparent}
+table.quoc-hieu th,table.quoc-hieu td,table.chu-ky th,table.chu-ky td{border:0;background:transparent !important;text-align:center;font-weight:600;padding:3px 6px}
+table.quoc-hieu thead th,table.chu-ky thead th{font-size:.88rem;letter-spacing:.02em;text-transform:none}
+.chuky{margin:.4em 0 1.4em}
+/* chuyển chương */
+.dieu-huong{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--ke);margin-top:2.4em;padding-top:1em;font-family:var(--sans);font-size:.88rem}
+.dieu-huong a{text-decoration:none;color:var(--xanh);font-weight:600}
+/* bảng tra, cây chọn */
+.cay fieldset{border:1px solid var(--ke);border-radius:6px;padding:.6em 1em .8em;margin:0 0 .9em;background:var(--the)}
+.cay legend{font-family:var(--sans);font-weight:700;color:var(--xanh);padding:0 .3em;font-size:.9rem}
+.cay label{display:flex;gap:.5em;align-items:flex-start;margin:.4em 0;font-size:.95rem}
+.cay label.cot{flex-direction:column;gap:.2em}
+.cay select,.cay input[type=text]{min-height:40px;border:1px solid var(--ke2);border-radius:4px;background:#fff;font:inherit;padding:.25em .5em;max-width:420px;width:100%}
+.cay input[type=checkbox],.cay input[type=radio]{margin-top:.35em;min-width:18px;min-height:18px;accent-color:#1f3d31}
+.cay small{display:block;color:var(--xam);font-size:.82rem}
+.kq-cay{display:grid;gap:.5em;margin:.6em 0 1em}
+.kq-ht{border:1px solid var(--ke);border-left:5px solid #9aa39d;border-radius:6px;padding:.5em .8em;background:var(--the)}
+.kq-ht p{margin:.15em 0;text-align:left}
+.kq-ht.ok{border-left-color:#2f7d4f}.kq-ht.xem{border-left-color:var(--vang)}.kq-ht.khong{border-left-color:#b5463a;opacity:.78}
+.kq-ht b.tt{font-family:var(--sans);font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;margin-right:.5em}
+.kq-ht.ok b.tt{color:#2f7d4f}.kq-ht.xem b.tt{color:var(--vang2)}.kq-ht.khong b.tt{color:#9a3f22}
+.cay-buoc{counter-reset:b;list-style:none;padding:0}.cay-buoc>li{counter-increment:b;position:relative;padding:.5em .8em .5em 2.6em;border:1px solid var(--ke);border-radius:6px;background:var(--the);margin:0 0 .5em}
+.cay-buoc>li::before{content:counter(b);position:absolute;left:.8em;top:.5em;font-family:var(--tieu);font-weight:700;color:var(--vang2)}
+.trang-thai{font-family:var(--sans);font-size:.78rem;color:var(--xam)}
+.trang-thai.co{color:#2f7d4f;font-weight:600}
+table.the-bang td a{white-space:nowrap}
+.bm-trang>.hop.bm-huongdan>.hop-nhan{display:none}
+</style>
+</head>
+<body>
+<button type="button" class="tts-mo khong-doc" aria-controls="tts" aria-expanded="false" title="Đọc to trang này">🔊 <span>Đọc to</span></button>
+<div id="tts" class="tts khong-doc" role="region" aria-label="Đọc to">
+<button type="button" data-tts="choi" aria-label="Đọc từ chỗ đang xem hoặc đọc tiếp">▶</button>
+<button type="button" data-tts="tam" aria-label="Tạm dừng">⏸</button>
+<button type="button" data-tts="dung" aria-label="Dừng">⏹</button>
+<label class="tts-toc"><span>Tốc độ</span> <input id="tts-toc" type="range" min="0.8" max="1.5" step="0.1" value="1" aria-label="Tốc độ đọc"> <output id="tts-toc-so">1,0</output></label>
+<label class="tts-giong" hidden><select id="tts-giong" aria-label="Chọn giọng đọc"></select></label>
+<span class="tts-tt" aria-live="polite"></span>
+</div>
+<div class="khung">
+<header class="dau"><p class="ten-sach">Sổ tay lựa chọn nhà thầu · Hãng Luật Capital · v1.0</p><h1 id="dau-trang">BM-10. Cam kết trung thực, bảo mật, không xung đột lợi ích</h1><p class="phu">Biểu mẫu</p></header>
+<p id="tts-canh" class="tts-canh khong-doc" hidden>Máy này chưa có giọng đọc tiếng Việt nên nút đọc to chưa dùng được. Hãy mở trang bằng Chrome hoặc Edge. Trên Windows: Cài đặt › Thời gian và ngôn ngữ › Giọng nói › Thêm giọng › Tiếng Việt. Trên Android: Cài đặt › Hệ thống › Ngôn ngữ › Đầu ra chuyển văn bản thành giọng nói › Công cụ của Google › cài dữ liệu giọng nói tiếng Việt. Trên iPhone, iPad: Cài đặt › Trợ năng › Nội dung được đọc › Giọng nói › Tiếng Việt.</p>
+<main>
+<p class="lui khong-doc"><a href="06_bieu_mau.html#BM-10">‹ Danh sách biểu mẫu</a></p><p class="meta">Bước: Bước 2 · Hướng dẫn trong <a href="cn_Ch06.html">Chương 6</a></p><p class="hang-nut"><a class="nut dam khong-doc" href="https://luatcapital-ui.github.io/dauthauquoctemb/lcnt/tai/BM-10.docx" target="_blank" rel="noopener" download>⬇ Tải Word</a></p><h2 id="bm-hd">Hướng dẫn điền<button aria-label="Nghe mục này" class="doc doc-chu khong-doc" data-nhan="🔊 Nghe" title="Nghe mục này" type="button">🔊 Nghe</button></h2><div class="hop bm-huongdan">
+
+<ul>
+<li><strong>Mục đích:</strong> mỗi thành viên tổ chuyên gia, tổ mua sắm, tổ thẩm định (và người tiếp cận hồ sơ nhà thầu) tự kê khai quan hệ với nhà thầu, cam kết trung thực, bảo mật</li>
+<li><strong>Dùng ở:</strong> bước 2 (ký trước khi nhận hồ sơ); ký bổ sung sau khi biết danh sách nhà thầu nộp hồ sơ; hướng dẫn ở Chương 6 (6.3); dùng ở Chương 10 đến Chương 14, Chương 27</li>
+<li><strong>Người lập:</strong> từng thành viên tự điền</li>
+<li><strong>Người kiểm tra:</strong> tổ trưởng; Phòng Pháp chế (khi có kê khai <em>Có</em>)</li>
+<li><strong>Người phê duyệt/ký:</strong> thành viên ký; người ký quyết định thành lập tổ (<a class="ma" href="bm_BM-09.html">BM-09</a>) quyết định thay thành viên nếu có xung đột</li>
+<li><strong>Đầu vào:</strong> quyết định thành lập tổ; danh sách nhà thầu đã nộp hồ sơ (phần B)</li>
+<li><strong>Đầu ra:</strong> bản cam kết lưu trong hồ sơ gói (<a class="ma" href="bm_BM-44.html">BM-44</a>)</li>
+<li><strong>Căn cứ:</strong> <strong class="nhan nhan-nb">Quy định nội bộ giả định.</strong> Quy chế đầu tư, mua sắm của Tổng công ty Alpha (giả định, gọi tắt TCT Alpha; quy định nội bộ giả định, không phải quy định pháp luật): thành viên tổ chuyên gia, tổ mua sắm lập hồ sơ, đánh giá trên cơ sở trung thực, khách quan, không chịu ràng buộc về lợi ích với các bên, chịu trách nhiệm về kết quả, bảo mật, giải trình (khoản 1 đến khoản 5 Điều 47); tổ thẩm định có trách nhiệm tương tự (Điều 48); vi phạm thì bị xử lý kỷ luật, xử phạt hoặc truy cứu trách nhiệm, bồi thường (khoản 1 Điều 49). <strong class="nhan nhan-bb">Quy định bắt buộc.</strong> Hành vi bị cấm trong đấu thầu (Điều 16 Luật Đấu thầu số 22/2023/QH15, Văn bản hợp nhất số 74/VBHN-VPQH); kiểm soát xung đột lợi ích (Điều 23 Luật Phòng, chống tham nhũng số 36/2018/QH14, đã được sửa đổi, bổ sung). Mẫu không bắt buộc; có thể điều chỉnh theo nhu cầu và thực tế doanh nghiệp.</li>
+</ul>
+<p><strong>Hướng dẫn điền:</strong></p>
+<ul>
+<li>Phần A ký khi nhận quyết định; phần B ký ngay sau khi biết tên các nhà thầu (sau đóng, mở thầu).</li>
+<li>Ghi <em>Có</em> khi có quan hệ gia đình, sở hữu, làm việc trong 3 năm gần nhất, nhận quà, lời hứa hẹn với nhà thầu, nhà sản xuất, đại lý của nhà thầu. Không chắc thì ghi <em>Có</em> và mô tả để Phòng Pháp chế xem.</li>
+<li><strong>Ví dụ TCT Alpha – Gói DK-10 (Mua 6 xe đầu kéo container):</strong> sau khi mở HSĐX lúc 10 giờ 00 ngày 26/4/2027, mỗi thành viên ký phần B với năm nhà thầu: Công ty CP Hydra Motors, Công ty TNHH Aquila, Công ty CP Atlas, Công ty TNHH Maia, Công ty CP Electra.</li>
+</ul>
+</div>
+<h2 id="bm-mau">Thân mẫu<button aria-label="Nghe mục này" class="doc doc-chu khong-doc" data-nhan="🔊 Nghe" title="Nghe mục này" type="button">🔊 Nghe</button></h2><div class="bm-than">
+<div class="cuon"><table class="quoc-hieu">
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>TỔNG CÔNG TY ALPHA</th>
+<th>CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>……………… (TỔ CHUYÊN GIA / TỔ MUA SẮM / TỔ THẨM ĐỊNH)</td>
+<td>Độc lập – Tự do – Hạnh phúc</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>……, ngày … tháng … năm 20…</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>BẢN CAM KẾT TRUNG THỰC, BẢO MẬT, KHÔNG XUNG ĐỘT LỢI ÍCH</strong></p>
+<p>Gói thầu: ……………… · Quyết định thành lập tổ số ……… ngày ……… · Người cam kết: chức danh ………, đơn vị ………, vai trò trong tổ ………</p>
+<p><strong>A. Cam kết chung.</strong> Tôi cam kết:</p>
+<ol type="1">
+<li>Thực hiện nhiệm vụ trung thực, khách quan, công bằng; không chịu bất kỳ ràng buộc nào về lợi ích với nhà thầu và các bên liên quan.</li>
+<li>Không thực hiện hành vi bị cấm trong đấu thầu; không nhận, đòi quà tặng, lợi ích dưới mọi hình thức từ nhà thầu hoặc người đại diện cho nhà thầu.</li>
+<li>Bảo mật thông tin, hồ sơ, tài liệu, kết quả đánh giá, thẩm định; không cung cấp cho người không có trách nhiệm trước khi công khai theo quy định.</li>
+<li>Chịu trách nhiệm về ý kiến của mình; ý kiến khác được ghi bằng văn bản; giải trình khi Người có thẩm quyền yêu cầu.</li>
+<li>Báo ngay cho tổ trưởng và Phòng Pháp chế khi phát sinh quan hệ, lời mời, sức ép có thể ảnh hưởng đến sự khách quan.</li>
+</ol>
+<p><strong>B. Kê khai quan hệ với nhà thầu</strong> (điền sau khi biết danh sách nhà thầu)</p>
+<div class="cuon"><table class="the-bang">
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>STT</th>
+<th>Nhà thầu</th>
+<th>Có quan hệ (gia đình, sở hữu, việc làm, lợi ích)</th>
+<th>Mô tả (nếu có)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>………</td>
+<td>☐ Có ☐ Không</td>
+<td>………</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>………</td>
+<td>☐ Có ☐ Không</td>
+<td>………</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>………</td>
+<td>☐ Có ☐ Không</td>
+<td>………</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>………</td>
+<td>☐ Có ☐ Không</td>
+<td>………</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>………</td>
+<td>☐ Có ☐ Không</td>
+<td>………</td>
+</tr>
+</tbody>
+</table></div>
+<p>Tôi hiểu rằng kê khai không đúng hoặc vi phạm cam kết sẽ bị xử lý theo khoản 1 Điều 49 Quy chế và pháp luật.</p>
+<p>Ý kiến xử lý (khi có kê khai <em>Có</em>): ☐ tiếp tục tham gia ☐ không tham gia phần đánh giá nhà thầu ……… ☐ đề nghị thay thành viên</p>
+</div>
+<div class="chuky">
+<div class="cuon"><table class="chu-ky">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>NGƯỜI CAM KẾT</th>
+<th>TỔ TRƯỞNG</th>
+<th>PHÒNG PHÁP CHẾ (khi có kê khai <em>Có</em>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><em>(ký, ghi rõ họ tên)</em></td>
+<td><em>(ký, ghi rõ họ tên)</em></td>
+<td><em>(ký, ghi rõ họ tên)</em></td>
+</tr>
+<tr class="even">
+<td>Ngày ký phần A: ……… · phần B: ………</td>
+<td>Ngày: ………</td>
+<td>Ngày: ………</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<p class="hang-nut"><a class="nut dam khong-doc" href="https://luatcapital-ui.github.io/dauthauquoctemb/lcnt/tai/BM-10.docx" target="_blank" rel="noopener" download>⬇ Tải Word</a></p>
+</main>
+<footer class="chan"><p>Hãng luật Capital - www.luatcapital.com - 0918762086 · info@luatcapital.com</p><p>Tác giả: ThS. Luật sư Lê Văn Lên – Giám đốc Hãng Luật Capital · v1.0 · Cập nhật văn bản đến ngày 30/11/2026</p></footer>
+</div>
+<nav class="duoi khong-doc" aria-label="Các mục của trang"><a href="#bm-hd">Hướng dẫn</a><a href="#bm-mau">Mẫu</a><a href="#">Đầu trang</a></nav>
+<script>
+(function(){
+"use strict";
+/* ---------- chuẩn hóa chữ để đọc to (doc_tu_nhien.js) ---------- */
+var DTN=(function(){
+var BANG={
+"VT": {
+"ADB": "Ngân hàng Phát triển châu Á",
+"ALB": "HSDT có giá thấp bất thường",
+"APG": "Bảo lãnh tạm ứng",
+"B/L": "Vận đơn",
+"BCTC": "Báo cáo tài chính",
+"BDL": "Bảng dữ liệu đấu thầu",
+"BĐDT": "Bảo đảm dự thầu",
+"BLDS": "Bộ luật Dân sự",
+"BLHS": "Bộ luật Hình sự",
+"BLTTDS": "Bộ luật Tố tụng dân sự",
+"BoQ": "Bảng tiên lượng mời thầu",
+"BTC": "Bộ Tài chính",
+"C/O": "Giấy chứng nhận xuất xứ",
+"CDNT": "Chỉ dẫn nhà thầu",
+"CIF": "Tiền hàng, bảo hiểm và cước",
+"CIP": "Cước phí và bảo hiểm trả tới",
+"COA": "Giấy chứng nhận phân tích",
+"CP": "cổ phần",
+"CPTPP": "Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+"CQ": "Giấy chứng nhận chất lượng",
+"DAAB": "Ban xử lý và phòng tránh tranh chấp",
+"DAP": "Giao tại nơi đến",
+"DDP": "Giao hàng đã nộp thuế",
+"DNNN": "Doanh nghiệp nhà nước",
+"DNP": "Thời hạn thông báo sai sót",
+"DOA": "Bảng phân quyền phê duyệt",
+"DPU": "Giao tại nơi đến đã dỡ xuống",
+"EBRD": "Ngân hàng Tái thiết và Phát triển châu Âu",
+"EC": "Thiết kế và xây lắp",
+"ĐDCSH": "Đại diện chủ sở hữu",
+"ĐKC": "Điều kiện chung của hợp đồng",
+"ĐKCT": "Điều kiện cụ thể của hợp đồng",
+"EOT": "Gia hạn thời gian hoàn thành",
+"EP": "Thiết kế và cung cấp hàng hóa",
+"EPC": "Thiết kế – cung cấp thiết bị – xây lắp",
+"ER": "Yêu cầu của Chủ đầu tư",
+"EU": "Liên minh châu Âu",
+"EVFTA": "Hiệp định Thương mại tự do Việt Nam – Liên minh châu Âu",
+"FAT": "Thử nghiệm tại xưởng",
+"FCA": "Giao cho người chuyên chở",
+"FCPA": "Luật Chống tham nhũng ở nước ngoài của Hoa Kỳ",
+"FCT": "Thuế nhà thầu nước ngoài",
+"FEED": "Thiết kế kỹ thuật tổng thể",
+"FOB": "Giao lên tàu",
+"FTA": "Hiệp định thương mại tự do",
+"GP": "nguyên tắc vàng",
+"GTGT": "Giá trị gia tăng",
+"HĐQT": "Hội đồng quản trị",
+"HĐTV": "Hội đồng thành viên",
+"HSDST": "Hồ sơ dự sơ tuyển",
+"HSDT": "Hồ sơ dự thầu",
+"HSMST": "Hồ sơ mời sơ tuyển",
+"HSMT": "Hồ sơ mời thầu",
+"HTMĐTQG": "Hệ thống mạng đấu thầu quốc gia",
+"IDB": "Ngân hàng Phát triển Liên Mỹ",
+"IPF": "Khoản vay tài trợ dự án đầu tư",
+"ITP": "Kế hoạch kiểm tra và thử nghiệm",
+"KHLCNT": "Kế hoạch lựa chọn nhà thầu",
+"KTNN": "Kiểm toán nhà nước",
+"L/C": "Thư tín dụng",
+"LCNT": "Lựa chọn nhà thầu",
+"LOA": "Thư chấp thuận HSDT",
+"LTM": "Luật Thương mại",
+"MAB": "HSDT có lợi nhất",
+"MAF": "Giấy ủy quyền bán hàng của nhà sản xuất",
+"MTV": "Một thành viên",
+"NĐ": "Nghị định",
+"NHNN": "Ngân hàng Nhà nước",
+"NOD": "Thông báo không đồng ý",
+"NOITA": "Thông báo ý định trao hợp đồng",
+"NSNN": "Ngân sách nhà nước",
+"O&M": "Vận hành và bảo trì",
+"ODA": "Hỗ trợ phát triển chính thức",
+"OECD": "Tổ chức Hợp tác và Phát triển Kinh tế",
+"OFAC": "Văn phòng Kiểm soát tài sản nước ngoài",
+"PC": "Cung cấp hàng hóa và xây lắp",
+"PCTN": "Phòng, chống tham nhũng",
+"PPP": "Đối tác công tư",
+"QCVN": "Quy chuẩn kỹ thuật quốc gia",
+"QĐ": "Quyết định",
+"QLDA": "quản lý dự án",
+"RACI": "Ma trận phân vai",
+"RFB": "Mời thầu",
+"RFQ": "Yêu cầu chào giá",
+"SBD": "Mẫu hồ sơ mời thầu",
+"SDN": "Danh sách công dân bị chỉ định đặc biệt",
+"TAND": "Tòa án nhân dân",
+"TBMT": "Thông báo mời thầu",
+"TCT": "Tổng công ty",
+"TGĐ": "Tổng giám đốc",
+"TMCP": "Thương mại cổ phần",
+"TNDN": "Thu nhập doanh nghiệp",
+"TNHH": "Trách nhiệm hữu hạn",
+"TT": "Thông tư",
+"TTTM": "Trọng tài thương mại",
+"UK": "Vương quốc Anh",
+"UKVFTA": "Hiệp định Thương mại tự do Việt Nam – Vương quốc Anh",
+"UN": "Liên hợp quốc",
+"VBHN": "Văn bản hợp nhất",
+"VfM": "Giá trị đồng tiền",
+"WB": "Ngân hàng Thế giới",
+"WTO": "Tổ chức Thương mại Thế giới",
+"KC": "đã kiểm chứng trên nguồn chính thức",
+"CTV": "chưa có toàn văn chính thức",
+"VPQH": "Văn phòng Quốc hội",
+"BQLDA": "Ban quản lý dự án",
+"BLDA": "Ban quản lý dự án",
+"LQ": "luật",
+"TTg": "Thủ tướng Chính phủ",
+"BKHCN": "Bộ Khoa học và Công nghệ",
+"BKHĐT": "Bộ Kế hoạch và Đầu tư",
+"BNV": "Bộ Nội vụ",
+"BNG": "Bộ Ngoại giao",
+"UBND": "Ủy ban nhân dân",
+"CTN": "Chủ tịch nước",
+"STT": "số thứ tự",
+"LS": "Luật sư",
+"TP": "Thành phố",
+"HCM": "Hồ Chí Minh",
+"USD": "đô la Mỹ",
+"EUR": "ơ rô",
+"VND": "đồng",
+"JPY": "yên Nhật",
+"MW": "mê ga oát",
+"MWh": "mê ga oát giờ",
+"kWh": "ki lô oát giờ",
+"kW": "ki lô oát",
+"GJ": "gi ga jun",
+"kJ": "ki lô jun",
+"FAQ": "câu hỏi",
+"VCCI": "Phòng Thương mại và Công nghiệp Việt Nam",
+"SGGP": "Sài Gòn Giải Phóng",
+"NĐ-CP": "Nghị định Chính phủ",
+"V/v": "về việc",
+"PL": "Phụ lục",
+"NQ": "Nghị quyết",
+"BCT": "Bộ Công Thương",
+"BXD": "Bộ Xây dựng",
+"BTP": "Bộ Tư pháp",
+"VBQPPL": "văn bản quy phạm pháp luật",
+"QC": "Quy chế",
+"TCVN": "Tiêu chuẩn quốc gia",
+"PCCC": "phòng cháy chữa cháy",
+"KHL": "kết luận",
+"BM": "biểu mẫu",
+"VV": "vụ việc",
+"TH": "tình huống",
+"SS": "sai sót",
+"HSYC": "hồ sơ yêu cầu",
+"HSĐX": "hồ sơ đề xuất",
+"HSĐXKT": "hồ sơ đề xuất về kỹ thuật",
+"HSĐXTC": "hồ sơ đề xuất về tài chính",
+"YCBG": "yêu cầu báo giá",
+"HSMQT": "hồ sơ mời quan tâm",
+"BCKTKT": "báo cáo kinh tế – kỹ thuật",
+"BCNCKT": "báo cáo nghiên cứu khả thi",
+"HSM": "hồ sơ mẫu",
+"KN": "kiến nghị",
+"HS": "hình sự",
+"HSBG": "hồ sơ báo giá"
+},
+"EN": {
+"BDS": "Bid Data Sheet",
+"ITB": "Instructions to Bidders",
+"GCC": "General Conditions",
+"PCC": "Particular Conditions"
+},
+"GIU": [
+"FIDIC",
+"ICC",
+"SIAC",
+"ISO",
+"SWIFT",
+"UCP",
+"URDG",
+"ISP98",
+"CISG",
+"UNCITRAL"
+]
+};
+var VT=BANG.VT,EN=BANG.EN,GIU=BANG.GIU,PA={"a": "ơ", "abnormally": "áp no mơ li", "accept": "ác xép", "acceptance": "ác xép tần", "access": "ác xét", "accordance": "ơ co đần", "accordingly": "ơ co đinh li", "accountable": "ơ cao tơ bồ", "acknowledge": "ác no lịt", "act": "ác", "action": "ác sần", "added": "át địt", "addenda": "ơ đen đa", "addendum": "ơ đen đâm", "adjudication": "ơ giu đi kê sần", "adjustable": "ơ giát tơ bồ", "adjustment": "ơ giát mần", "administered": "át min nít tợt", "administrative": "át min nít tra típ", "adb": "ây đi bi", "advance": "át van", "advanced": "át van", "advantageous": "át van tê giợt", "advised": "át vai", "after": "áp tơ", "agent": "ây giần", "agree": "ơ gri", "agreement": "ơ gri mần", "alfa": "an pha", "all": "on", "alternative": "on tơ na típ", "amendments": "ơ men mần", "amicable": "a mi cơ bồ", "analysis": "ơ na li xít", "and": "en", "android": "an đờ roi", "annex": "a néc", "anti-bribery": "an ti bờ rai bơ ri", "any": "e ni", "apostille": "a pốt tin", "appraisal": "ơ prây giồ", "april": "ây pờ rồ", "arbitral": "a bi trồ", "arbitration": "a bi trê sần", "arbitrators": "a bi trê tơ", "are": "a", "arithmetical": "e rít me ti cồ", "as-built": "ét biu", "aside": "ơ xai", "at": "ét", "auction": "óc sần", "audit": "o đít", "authority": "o tho ri ti", "authorization": "o thơ rai dê sần", "avoidance": "ơ voi đần", "award": "ơ uốt", "bac": "bắc", "bank": "banh", "bar": "ba", "base": "bết", "baseline": "bết lai", "basis": "bây xít", "battery": "bát tơ ri", "be": "bi", "before": "bi pho", "behalf": "bi háp", "beijing": "bây ging", "being": "bi inh", "beneficial": "be nơ phi sồ", "beneficiary": "be nơ phi si ơ ri", "between": "bi tuyn", "beyond": "bi giông", "bid": "bít", "bid-securing": "bít xi kiu rinh", "bidder": "bít đơ", "bidders": "bít đơ", "bidding": "bít đinh", "bids": "bít", "bill": "biu", "board": "bo", "book": "búc", "borrowers": "bo râu ơ", "bribery": "bờ rai bơ ri", "buildings": "biu đinh", "business": "bít nít", "but": "bát", "by": "bai", "calibration": "ca li bờ rê sần", "cap": "cáp", "capital": "ca pi tồ", "captive": "cáp típ", "cargo": "ca gô", "carriage": "ca rít", "carrier": "ca ri ơ", "case": "kết", "certificate": "xơ ti phi kịt", "change": "chên", "china": "chai na", "chinhphu": "chính phủ", "chrome": "cờ rôm", "city": "xi ti", "claim": "cờ lem", "clarification": "cờ la ri phi kê sần", "clarify": "cờ la ri phai", "class": "cờ lát", "clause": "cờ lo", "clauses": "cờ lo", "clyde": "cờ lai", "collusion": "cơ lu giần", "com": "com", "commencement": "cơ men mần", "committee": "cơ mít ti", "company": "com pa ni", "competitive": "com pét ti típ", "complaint": "com plên", "completion": "com pli sần", "complied": "com plai", "compliance": "com plai ần", "concurrent": "con cơ rần", "conditions": "cơn đi sần", "conducted": "con đắc tịt", "confirmation": "con phơ mê sần", "conflict": "con phờ líc", "consider": "con xi đơ", "considered": "con xi đợt", "consist": "con xít", "consortium": "con xo si âm", "construction": "con trắc sần", "construed": "con xờ trút", "consular": "con xiu lơ", "consultants": "con xăn tần", "consulted": "con xăn tịt", "contemporary": "con tem pơ re ri", "contingency": "con tin giần xi", "contract": "con trác", "contractor": "con trác tơ", "contracts": "con trác", "convenience": "con vi ni ần", "convention": "con ven sần", "corporation": "co pơ rê sần", "correct": "cơ réc", "correction": "cơ réc sần", "corrupt": "cơ rắp", "cost": "cót", "council": "cao xồ", "country": "căn tri", "credit": "cờ re đít", "crimea": "cờ rai mi a", "criteria": "cờ rai tia ri a", "critical": "cờ ri ti cồ", "cross-debarment": "cờ rốt đi ba mần", "daab": "đi ây ây bi", "damages": "đa mít", "dap": "đi ây pi", "dau": "đẩu", "data": "đây ta", "datafiles": "đây ta phai", "date": "đết", "day": "đây", "days": "đây", "deadline": "đét lai", "debarment": "đi ba mần", "debriefing": "đi bờ ri phinh", "december": "đi xem bơ", "decisions": "đi xi giần", "declaration": "đe cờ la rê sần", "defects": "đi phéc", "delay": "đi lây", "delegation": "đe li ghê sần", "delivered": "đi li vợt", "demand": "đi man", "design": "đi dai", "design-build": "đi dai biu", "designated": "đe dích nây tịt", "detailed": "đi têu", "determination": "đi tơ mi nê sần", "determine": "đi tơ min", "development": "đi ve lốp mần", "deviation": "đi vi ê sần", "deviations": "đi vi ê sần", "difficulties": "đíp phi cồ ti", "diligence": "đi li giần", "directive": "đai réc típ", "director": "đai réc tơ", "disciplinary": "đít xi pli nơ ri", "disclosure": "đít cờ lâu giơ", "discount": "đít cao", "discrepancy": "đít cờ rép pần xi", "dispute": "đít piu", "dissatisfaction": "đít xát tít phắc sần", "document": "đốc kiu mần", "documents": "đốc kiu mần", "domestic": "đơ mét tích", "drawing": "đờ ro inh", "drive": "đờ rai", "drives": "đờ rai", "dtinews": "đi ti ai niu", "due": "điu", "duplex": "điu pléc", "duty": "điu ti", "each": "ích", "edge": "ét", "edition": "ơ đi sần", "efficiency": "i phi sần xi", "e-gp": "i gi pi", "electronic": "i léc trô ních", "eligibility": "e li gi bi li ti", "elliott": "e li ợt", "email": "i meo", "employer": "em ploi ơ", "enforcement": "en pho mần", "engineer": "en gi nia", "engineering": "en gi nia rinh", "english": "inh lít", "entity": "en ti ti", "environment": "en vai rần mần", "eot": "i âu ti", "e-procurement": "i pờ rô kiu mần", "equipment": "i quíp mần", "errors": "e rơ", "escrow": "ét cờ râu", "estimate": "ét ti mết", "ethanol": "e tha non", "evaluated": "i va liu ê tịt", "evaluation": "i va liu ê sần", "event": "i ven", "examined": "ích xa min", "exceptional": "ếch xép sơ nồ", "excel": "ích xeo", "exclusive": "ích cờ lu xíp", "eximbank": "ếch xim banh", "expert": "ếch pớt", "expression": "ích pờ rét sần", "extend": "ích ten", "extended": "ích ten đít", "extension": "ích ten sần", "factory": "phéc tơ ri", "fenwick": "phen uých", "file": "phai", "final": "phai nồ", "finally": "phai nơ li", "financial": "phai nan sồ", "firms": "phơm", "first": "phớt", "fit": "phít", "flags": "phờ lác", "flycam": "phờ lai cam", "for": "pho", "force": "pho", "foreign": "pho rần", "form": "phom", "forms": "phom", "four-eyes": "pho ai", "framework": "phờ rem uớc", "frankfurt": "phờ ranh phớt", "fraud": "phờ rốt", "free": "phờ ri", "freight": "phờ rây", "frequency": "phờ ri quần xi", "from": "phờ rom", "front-end": "phờ rân en", "front-loaded": "phờ rân lâu đít", "fully": "phu li", "funds": "phăn", "gearbox": "gia bóc", "general": "gien nơ rồ", "ghella": "ghen la", "gives": "ghíp", "golden": "gâu đần", "golf": "gôn", "google": "gu gồ", "gov": "gáp", "governed": "ga vơn", "governing": "ga vơ ninh", "gross-up": "gờ rốt ắp", "group": "gờ rúp", "guarantee": "ga ran ti", "guaranteed": "ga ran tịt", "guarantees": "ga ran ti", "have": "hép", "heat": "hít", "heavy-lift": "he vi líp", "hold": "hâu", "if": "íp", "impact": "im pác", "in": "in", "including": "in cờ lu đinh", "incoterms": "in câu tơm", "individuals": "in đi vi giu ồ", "industrial": "in đát tri ồ", "ineligible": "in e li gi bồ", "informed": "in phom", "infrastructure": "in phờ ra trắc chơ", "inspection": "in péc sần", "installation": "in tơ lê sần", "institute": "in xti tút", "institution": "in xti tiu sần", "instructions": "in trắc sần", "insurance": "in su rần", "intention": "in ten sần", "interest": "in tơ rét", "interface": "in tơ phết", "international": "in tơ ne sơ nồ", "invitation": "in vi tê sần", "investment": "in vét mần", "ipad": "ai pét", "iphone": "ai phôn", "is": "ít", "issued": "i siu", "it": "ít", "item": "ai tầm", "its": "ít", "japan": "gia pan", "joint": "giôn", "key": "ki", "kick-off": "kích óp", "language": "leng guých", "lading": "lây đinh", "late": "lết", "laval": "la van", "law": "lo", "laws": "lo", "lead": "lít", "least": "lít", "legalization": "li gơ lai dê sần", "letter": "lét tơ", "level": "le vồ", "liability": "lai ơ bi li ti", "life-cycle": "lai phờ xai cồ", "likelihood": "lai cơ li hút", "limited": "li mi tịt", "limits": "li mít", "line": "lai", "list": "lít", "listing": "lít tinh", "logistics": "lô gít tích", "low": "lâu", "lowest": "lâu ít", "luatcapital": "luật ca pi tồ", "lump-sum": "lâm xâm", "machines": "mơ sin", "made": "mết", "main": "mên", "majeure": "ma giơ", "management": "ma nít mần", "manuals": "ma niu ồ", "manufacturer": "ma niu phéc chơ rơ", "material": "mơ tia ri ồ", "matrix": "mê trích", "measurement": "me giơ mần", "meeting": "mi tinh", "member": "mem bơ", "method": "me thợt", "mobifone": "mô bi phôn", "modification": "mo đi phi kê sần", "module": "mô điu", "money": "ma ni", "most": "mốt", "mutual": "miu chu ồ", "national": "ne sơ nồ", "nationals": "ne sơ nồ", "negotiation": "ni gâu si ê sần", "new": "niu", "news": "niu", "newstech": "niu téc", "no": "nâu", "no-objection": "nâu ốp giéc sần", "nominated": "no mi nê tịt", "not": "nót", "notice": "nâu tít", "notices": "nâu tít", "notification": "nâu ti phi kê sần", "number": "năm bơ", "obligation": "ốp bli ghê sần", "obstruction": "ốp trắc sần", "obtained": "ốp tên", "of": "ốp", "on": "on", "one": "oăn", "one-envelope": "oăn en vơ lốp", "open": "âu pần", "opening": "âu pần ninh", "option": "óp sần", "optional": "óp sơ nồ", "or": "o", "org": "o rơ", "origin": "o ri gin", "original": "ơ ri gi nồ", "out-of-gauge": "ao ốp ghết", "output": "ao pút", "overall": "âu vơ ron", "owner": "âu nơ", "ownership": "âu nơ síp", "pacific": "pa xi phích", "package": "pác kịt", "paid": "pết", "panel": "pa nồ", "part": "pát", "particular": "pơ tíc kiu lơ", "parties": "pa tì", "parts": "pát", "party": "pa ti", "path": "pát", "pay": "pây", "payment": "pây mần", "penalty": "pen nồ ti", "performance": "pơ pho mần", "performance-based": "pơ pho mần bết", "period": "pia ri ợt", "personnel": "pơ xơ nen", "petrochemical": "pét trâu ke mi cồ", "physical": "phi di cồ", "place": "pờ lây", "plan": "pờ lan", "plant": "pờ lan", "please": "pờ li", "policy": "po li xi", "polyester": "po li ét tơ", "post": "pốt", "power": "pao ơ", "practices": "pờ rác tít", "pre-bid": "pờ ri bít", "pre-shipment": "pờ ri síp mần", "preference": "pờ rép phơ rần", "prequalification": "pờ ri qua li phi kê sần", "prevail": "pờ ri vêu", "price": "pờ rai", "principle": "pờ rin xi pồ", "principles": "pờ rin xi pồ", "prior": "pờ rai ơ", "procurement": "pờ rô kiu mần", "procuring": "pờ rô kiu rinh", "production": "pờ rô đắc sần", "programme": "pờ râu gram", "project": "pờ rô giéc", "projects": "pờ rô giéc", "proposal": "pờ rơ pâu dồ", "provisional": "pờ rô vi giơ nồ", "public": "páp blíc", "publication": "páp bli kê sần", "purpose": "pơ pợt", "qualification": "qua li phi kê sần", "quality": "quo li ti", "quantities": "quan ti tì", "question": "quét sần", "quotations": "quâu tê sần", "railway": "rêu uây", "rate": "rết", "rated": "rê tịt", "receipt": "ri xít", "recognition": "re cốc ni sần", "records": "re cọt", "red": "rét", "refer": "ri phơ", "register": "re gít tơ", "regulations": "rê giu lê sần", "rejection": "ri giéc sần", "relieve": "ri líp", "remain": "ri mên", "representative": "rép pri den ta típ", "reprinted": "ri pờ rin tịt", "republic": "ri páp blíc", "request": "ri quét", "requested": "ri quét tịt", "requirements": "ri quai mần", "reservation": "re dơ vê sần", "reservations": "re dơ vê sần", "response": "rét pon", "responsibility": "rét pon xi bi li ti", "responsible": "rét pon xi bồ", "responsive": "rét pon xíp", "retention": "ri ten sần", "reverse": "ri vớt", "review": "ri viu", "revision": "ri vi giần", "right": "rai", "risk": "rít", "routine": "ru tin", "rules": "ru", "sanctions": "xanh sần", "sao": "sao", "scan": "xờ can", "schedule": "xờ ke điu", "schedules": "xờ ke điu", "search": "xớt", "seat": "xít", "second": "xe cần", "section": "xéc sần", "security": "xi kiu ri ti", "selection": "xơ léc sần", "serial": "xia ri ồ", "setting": "xét tinh", "settled": "xét tồ", "settlement": "xét tồ mần", "seventh": "xe vần", "shall": "seo", "sheet": "sít", "shortlist": "sót lít", "should": "sút", "signature": "xích na chơ", "silver": "xiu vơ", "similar": "xi mi lơ", "singapore": "xinh ga po", "single-stage": "xinh gồ xì tết", "site": "xai", "sixth": "xích", "socialist": "xâu sơ lít", "sole": "xâu", "source": "xo", "spare": "xì pe", "specially": "xì pe sơ li", "specialist": "xì pe sơ lít", "specific": "xì pơ xi phích", "specification": "xì pe xi phi kê sần", "specifications": "xì pe xi phi kê sần", "specified": "xì pe xi phai", "specifies": "xì pe xi phai", "standard": "xì tan đợt", "standby": "xì tan bai", "standstill": "xì tan xì tiu", "statement": "xì tết mần", "stock": "xì tốc", "strategy": "xì tra tơ gi", "sub-clauses": "xấp cờ lo", "subcontractor": "xấp con trác tơ", "subject": "xấp giéc", "submission": "xấp mi sần", "submit": "xấp mít", "submitted": "xấp mít tịt", "substance": "xấp xtần", "substantially": "xấp tan sơ li", "substitution": "xấp xti tiu sần", "sum": "xâm", "supply": "xơ plai", "supporting": "xơ po tinh", "swift": "xuýt", "system": "xít tầm", "table": "tê bồ", "taking-over": "tây kinh âu vơ", "tax": "tách", "team": "tim", "technical": "téc ni cồ", "technologies": "téc nô lô gi", "technology": "téc nô lô gi", "tender": "ten đơ", "termination": "tơ mi nê sần", "test": "tét", "tests": "tét", "that": "đát", "the": "đờ", "thedocs": "đờ đốc", "their": "đe", "this": "đít", "three": "thờ ri", "time": "tai", "times": "tai", "to": "tu", "tolerance": "to lơ rần", "trading": "tờ rây đinh", "trail": "tờ rêu", "translation": "tran lê sần", "transportation": "tran pót tê sần", "treasury": "tre giơ ri", "tribunal": "trai biu nồ", "turnkey": "tơn ki", "two": "tu", "two-envelope": "tu en vơ lốp", "two-stage": "tu xì tết", "type": "tai", "unbalanced": "ăn ba lần", "under": "ăn đơ", "unforeseeable": "ăn pho xi ơ bồ", "uniform": "iu ni phom", "unit": "iu nít", "unloaded": "ăn lâu đít", "until": "ăn tin", "use": "iu", "uzbekistan": "u dơ bê ki tan", "valid": "va lít", "validity": "va li đi ti", "value": "va liu", "variable": "ve ri ơ bồ", "variation": "ve ri ê sần", "vendor": "ven đơ", "venture": "ven chơ", "version": "vơ sần", "versions": "vơ sần", "viet": "việt", "vietnam": "việt nam", "vietnamese": "việt na mi", "vietnamnet": "việt nam nét", "vietnamplus": "việt nam plát", "visit": "vi dít", "vnexpress": "vi en ếch pờ rét", "vneid": "vi en i ai đi", "warranty": "uo rần ti", "water": "uo tơ", "we": "uy", "who": "hu", "will": "uyn", "windows": "uyn đâu", "with": "uýt", "withdrawal": "uýt đờ ro ồ", "within": "uýt đin", "witness": "uýt nét", "word": "uơt", "working": "uơ kinh", "works": "uớc", "world": "uơn", "worldbank": "uơn banh", "yellow": "ye lâu", "york": "doóc", "boq": "bi âu kiu", "cisg": "xi ai ét gi", "coi": "xi âu ai", "epc": "i pi xi", "fidic": "phi đích", "icc": "ai xi xi", "iccwbo": "ai xi xi đắp liu bi âu", "ifc": "ai ép xi", "ipf": "ai pi ép", "iso": "i xô", "isp": "ai ét pi", "oecd": "âu i xi đi", "ofac": "âu phác", "pdf": "pi đi ép", "pvtex": "pi vi téc", "sgca": "ét gi xi ây", "siac": "xi ai ây xi", "ucp": "iu xi pi", "uk": "iu kây", "un": "iu en", "uncitral": "an xi trồ", "urdg": "iu a đi gi", "www": "vê kép vê kép vê kép", "vn": "vê en"};
+var CHU='A-Za-zÀ-ỹĐđ';
+var DA_GD=false;
+function esc(s){return s.replace(/[.*+?^${}()|[\]\\\/&-]/g,'\\$&');}
+/* mã trong số hiệu văn bản */
+var MA={'NĐ':'Nghị định','CP':'Chính phủ','TT':'Thông tư','QĐ':'Quyết định','NQ':'Nghị quyết','TTg':'Thủ tướng Chính phủ',
+ 'BTC':'Bộ Tài chính','NHNN':'Ngân hàng Nhà nước','BKHCN':'Bộ Khoa học và Công nghệ','BKHĐT':'Bộ Kế hoạch và Đầu tư',
+ 'BNV':'Bộ Nội vụ','BNG':'Bộ Ngoại giao','BCT':'Bộ Công Thương','BXD':'Bộ Xây dựng','BTP':'Bộ Tư pháp',
+ 'VBHN':'Văn bản hợp nhất','VPQH':'Văn phòng Quốc hội','LQ':'luật','UBND':'Ủy ban nhân dân','CTN':'Chủ tịch nước',
+ 'L':'Lệnh','HĐTP':'Hội đồng Thẩm phán','TANDTC':'Tòa án nhân dân tối cao','UBTVQH':'Ủy ban Thường vụ Quốc hội'};
+var CHU_CAI={A:'a',B:'bê',C:'xê',D:'đê',E:'e',F:'ép',G:'giê',H:'hát',I:'i',J:'gi',K:'ca',L:'lờ',M:'em',N:'en',O:'ô',P:'pê',Q:'qui',R:'rờ',S:'ét',T:'tê',U:'u',V:'vê',W:'vê kép',X:'ích',Y:'i',Z:'dét'};
+function danhVan(k){return k.split('').map(function(c){return CHU_CAI[c]||c;}).join(' ');}
+function bo0(s){return String(+s);}
+function docMa(ma){return ma.split('-').map(function(p){var m=p.match(/^(QH|UBTVQH)(\d+)$/);if(m)return (m[1]==='QH'?'Quốc hội':'Ủy ban Thường vụ Quốc hội')+' khóa '+m[2];return MA[p]||p;}).join(' ');}
+/* từ điển viết tắt: bung lồng nhau một lần */
+var KHOA=Object.keys(VT).sort(function(a,b){return b.length-a.length;});
+var RE_VT=new RegExp('(^|[^'+CHU+'0-9])('+KHOA.map(esc).join('|')+')(?=$|[^'+CHU+'0-9])','g');
+function bungVT(s){return s.replace(RE_VT,function(_,a,k){return a+VT[k];});}
+KHOA.forEach(function(k){VT[k]=bungVT(VT[k]);});
+var KHOA_EN=Object.keys(EN).concat(GIU).sort(function(a,b){return b.length-a.length;});
+var GIU_SET={};GIU.concat(Object.keys(EN)).forEach(function(k){GIU_SET[k]=1;});
+var RE_EN=new RegExp('(^|[^'+CHU+'0-9])('+KHOA_EN.map(esc).join('|')+')(?=$|[^'+CHU+'0-9])','g');
+/* La Mã */
+var LM={I:1,II:2,III:3,IV:4,V:5,VI:6,VII:7,VIII:8,IX:9,X:10,XI:11,XII:12};
+/* nhận biết tiếng Anh */
+var HAM={the:1,of:1,and:1,for:1,with:1,from:1,shall:1,will:1,is:1,are:1,be:1,this:1,that:1,any:1,all:1,under:1,into:1,by:1,at:1,on:1,or:1,'not':1,per:1,its:1,which:1,has:1,have:1,was:1};
+var VIET={ban:1,an:1,anh:1,ba:1,bao:1,cho:1,chi:1,con:1,cung:1,da:1,gia:1,hai:1,hang:1,khi:1,la:1,lam:1,lan:1,ma:1,mai:1,nam:1,nay:1,ngay:1,nhan:1,nhu:1,sau:1,tai:1,tam:1,tan:1,thi:1,tin:1,tong:1,trong:1,va:1,vi:1,xa:1,theo:1,gian:1,giao:1,hanh:1,minh:1,sinh:1,thanh:1,thu:1,tra:1,binh:1,long:1,phu:1,son:1,quang:1,hay:1,thay:1,pha:1,tab:1,model:1,do:1,sang:1,sai:1,quy:1,qua:1,chung:1,ghi:1,quan:1,khai:1,tham:1,hoa:1,khoa:1,nhung:1,cua:1,mua:1,ban:1,hon:1,dan:1,doc:1,nu:1,ky:1,ngo:1,van:1,tuy:1,hung:1,alpha:1,beta:1,gamma:1,delta:1,sigma:1,omega:1,theta:1,eta:1,epsilon:1,kappa:0};
+function laViet(tk){var c=tk.replace(/[^A-Za-z]/g,'');return !!c&&c!==c.toUpperCase()&&!!VIET[c.toLowerCase()];}
+var KHONG_ANH={ThS:1,TS:1,PGS:1,GS:1,TTg:1,MWh:1,kWh:1,kW:1,kJ:1,BoQ:1,VfM:1,Ch:1};
+function laAnh(w){var l=w.toLowerCase();if(HAM[l])return true;if(VIET[l])return false;if(w.length<3)return false;
+ if(/[fjwz]/.test(l))return true;if(/([bcdfglmnprst])\1/.test(l))return true;
+ if(/[bdgklqrsvx]$/.test(l)&&!/ng$/.test(l))return true;
+ if(/^(bl|br|cl|cr|dr|fl|fr|gl|gr|pl|pr|sc|sk|sl|sm|sn|sp|st|sw|tw)/.test(l))return true;
+ if(l.length>=4&&/[bcdgklmnprstvz]e$/.test(l))return true;
+ if(/(tion|sion|ment|ness|ance|ence|ity|ship|able|ible|ous|ive|ure|ly)$/.test(l))return true;return false;}
+var TOK_A=/^[("'“‘\[\u0006]*[A-Za-z0-9][A-Za-z0-9'’.,;:\-\/%±()\]"”\u0005\u0006\u0007]*$/;
+function danhDauAnh(t){var w=t.split(/(\s+)/);var ra=[],i=0;
+ while(i<w.length){if(/^\s*$/.test(w[i])||!TOK_A.test(w[i])){ra.push(w[i]);i++;continue;}
+  var j=i,chu=[];while(j<w.length&&(/^\s+$/.test(w[j])||(TOK_A.test(w[j])&&!(j>i&&laViet(w[j]))))){if(!/^\s+$/.test(w[j])){var c=w[j].replace(/[^A-Za-z'’]/g,'');if(/^[A-Za-z]/.test(c))chu.push(c);}j++;}
+  while(j>i&&/^\s+$/.test(w[j-1]))j--;
+  /* cắt hai đầu: số, chữ viết tắt, từ Việt không dấu */
+  function bo(tk){if(tk.indexOf('\u0006')>=0)return false;var c=tk.replace(/[^A-Za-z'’]/g,'');if(!c)return true;if(c===c.toUpperCase())return true;var l=c.toLowerCase();
+   if(VIET[l]||KHONG_ANH[c])return true;if(c===l&&!laAnh(c)&&!HAM[l])return true;return false;}
+  var a=i,b=j;while(a<b&&(/^\s+$/.test(w[a])||bo(w[a])))a++;while(b>a&&(/^\s+$/.test(w[b-1])||bo(w[b-1])))b--;
+  if(a>=b){ra.push(w.slice(i,j).join(''));i=j;continue;}
+  ra.push(w.slice(i,a).join(''));chu=[];for(var q=a;q<b;q++){if(!/^\s+$/.test(w[q])){var c2=w[q].replace(/[^A-Za-z'’]/g,'');if(w[q].indexOf('\u0006')>=0){chu.push('Ee');chu.push('Ee');}else if(/^[A-Za-z]/.test(c2)&&c2!==c2.toUpperCase()&&!KHONG_ANH[c2])chu.push(c2);}}
+  var thuong=chu.filter(function(c){return c.length>=2;});
+  var co=thuong.some(function(c){return c==='Ee'||laAnh(c);})||chu.some(function(c){return HAM[c.toLowerCase()];});
+  var nVi=chu.filter(function(c){return VIET[c.toLowerCase()];}).length;
+  var dat=co&&nVi*2<chu.length&&(chu.length>=2||(thuong.length===1&&thuong[0].length>=4));
+  var doan=w.slice(a,b).join('');
+  ra.push(dat?'\u0001'+doan.replace(/[\u0006\u0007]/g,'')+'\u0002':doan);ra.push(w.slice(b,j).join(''));i=j;}
+ return ra.join('').replace(/\u0006/g,'\u0001').replace(/\u0007/g,'\u0002').replace(/\u0005/g,' ');}
+function chuanHoaViet(t){
+ /* ký hiệu */
+ t=t.replace(/[®™©]/g,'').replace(/±/g,' cộng trừ ').replace(/≥/g,' lớn hơn hoặc bằng ').replace(/≤/g,' nhỏ hơn hoặc bằng ').replace(/·/g,', ').replace(/§/g,' mục ');
+ /* số hiệu tiêu chuẩn: QCVN 01:2021/BXD, ISO 9001:2015 */
+ t=t.replace(/\b(\d{1,5}):(\d{4})\/([A-ZĐ][A-ZĐa-z]*)/g,function(_,a,b,c){return bo0(a)+' năm '+b+' '+(VT[c]||c);}).replace(/\b(\d{1,5}):(\d{4})\b/g,function(_,a,b){return a+' năm '+b;});
+ /* số hiệu văn bản: 178/2021/NĐ-CP, 22/2023/QH15, 01/VBHN-VPQH */
+ t=t.replace(/\b(\d{1,4})\/(\d{4})\/([A-ZĐ][A-Za-zĐđ0-9]*(?:-[A-ZĐ][A-Za-zĐđ0-9]*)*)/g,function(_,s,n,m){return bo0(s)+', '+n+', '+docMa(m);});
+ t=t.replace(/\b(\d{1,4})\/((?:VBHN|NĐ|QĐ|TT|NQ|L)-[A-Za-zĐđ0-9-]+)/g,function(_,s,m){return bo0(s)+', '+docMa(m);});
+ t=t.replace(/\b((?:VBHN|NĐ|QĐ|TT|NQ)(?:-[A-ZĐ][A-Za-zĐđ0-9]*)+)/g,function(_,m){return docMa(m);});
+ /* ngày tháng */
+ function ngay(tr,d,m,y){var c=(tr&&/ngày\s*$/i.test(tr))?tr:(tr||'')+'ngày ';return c+bo0(d)+' tháng '+bo0(m)+(y?' năm '+y:'');}
+ t=t.replace(/(ngày\s*)?\b(\d{1,2})\/(\d{1,2})\/(\d{4})\b/gi,function(_,tr,d,m,y){if(+m>12||+d>31)return _;return ngay(tr,d,m,y);});
+ t=t.replace(/\b(I{1,3}|IV)\/(\d{4})\b/g,function(_,q,y){return LM[q]+' năm '+y;});
+ t=t.replace(/(tháng\s*)?\b(\d{1,2})\/(\d{4})\b/gi,function(_,tr,m,y){if(+m>12)return _;return (tr||'tháng ')+bo0(m)+' năm '+y;});
+ t=t.replace(/(ngày\s*)?\b(\d{1,2})\/(\d{1,2})\b(?![\/\d%])/gi,function(_,tr,d,m){if(+m>12||+d>31||+d<1||+m<1)return _;if(!tr&&d.length<2&&m.length<2)return _;return ngay(tr,d,m,'');});
+ /* số/năm còn lại: Nghị định 68/2025 */
+ t=t.replace(/\b(\d{1,4})\/(\d{4})\b/g,function(_,s,n){return bo0(s)+', '+n;});
+ /* đơn vị */
+ t=t.replace(/m³/g,'mét khối').replace(/m²/g,'mét vuông').replace(/([a-zà-ỹ])\/(phút|giờ|h|ngày|tháng|năm|tấn|kg)\b/g,function(_,a,b){return a+' trên '+(b==='h'?'giờ':b);});
+ /* mã trong sách */
+ t=t.replace(/\bBM[-.\s]?(\d+)/g,function(_,n){return 'Biểu mẫu '+bo0(n);});
+ t=t.replace(/\bTH[-.]\s?(\d+)/g,function(_,n){return 'Tình huống '+bo0(n);});
+ t=t.replace(/\bSS[-.]\s?(\d+)/g,function(_,n){return 'Sai sót '+bo0(n);});
+ t=t.replace(/\bVV[-.\s]?\s?(\d+)/g,function(_,n){return 'Vụ việc '+bo0(n);});
+ t=t.replace(/\bQT[-.\s]?\s?(\d+)/g,function(_,n){return 'Vụ quốc tế '+bo0(n);});
+ t=t.replace(/\bFAQ[-.]([A-Z])[-.](\d+)/g,function(_,k,n){return 'Câu hỏi '+k+' '+bo0(n);});
+ t=t.replace(/\bPL[.\s]?(\d)\b/g,'Phụ lục $1').replace(/\bGP(\d)\b/g,'nguyên tắc vàng $1').replace(/\bCh\.?\s?0?(\d+)\b/g,'Chương $1');
+ t=t.replace(/\b(Chương|chương|Mục|mục|Phần|phần|Phụ lục|phụ lục|quý|Quý)\s+(I{1,3}|IV|V|VI{1,3}|IX|X|XI{0,2})\b/g,function(_,a,r){return a+' '+(LM[r]||r);});
+ t=t.replace(/\bThS\.\s?/g,'Thạc sĩ ').replace(/\bTS\.\s?/g,'Tiến sĩ ').replace(/\bPGS\.\s?/g,'Phó Giáo sư ');
+ t=t.replace(/\bv(\d+)\.(\d+)\b/g,'phiên bản $1 chấm $2');
+ /* chữ viết tắt có ký tự đặc biệt trước khi xử lý gạch chéo */
+ t=t.replace(/\b(L\/C|C\/O|B\/L|V\/v|O&M)(?![A-Za-z])/g,function(k){return VT[k]||k;});
+ /* bỏ ngoặc lặp lại: "Hồ sơ mời thầu (HSMT)", "Ban Quản lý dự án (Ban QLDA)" – chỉ khi trong ngoặc có chữ viết tắt */
+ t=t.replace(/\s*\(([^()]{1,80})\)/g,function(m0,trong,vt,goc){var lien=goc.slice(Math.max(0,vt-trong.length-2),vt).trim().toLowerCase();if(lien&&lien.slice(-trong.trim().length)===trong.trim().toLowerCase())return '';RE_VT.lastIndex=0;if(!RE_VT.test(trong))return m0;RE_VT.lastIndex=0;
+  var tr=bungVT(trong).trim().toLowerCase();var truoc=bungVT(goc.slice(Math.max(0,vt-160),vt)).toLowerCase();
+  var ds=tr.split(/\s*,\s*/);return ds.every(function(x){return x&&truoc.indexOf(x)>=0;})?'':m0;});
+ /* gạch chéo giữa chữ */
+ t=t.replace(new RegExp('(['+CHU+'0-9])\\/(?=['+CHU+'])','g'),'$1 hoặc ');
+ /* mã gói thầu: TB-01, EPC-03, XL-02 -> đánh vần chữ + số */
+ t=t.replace(/\b(TB|EPC|XL|HH|TV|PC|EP|EC|PK|CP)-(\d+)\b/g,function(_,a,n){return danhVan(a)+' '+bo0(n);});
+ t=t.replace(/([Kk]hóa)\s+QH(\d+)\b/g,'$1 $2').replace(/\bQH(\d+)\b/g,'Quốc hội khóa $1');
+ /* viết tắt */
+ t=bungVT(t);
+ /* chữ viết tắt lạ còn lại (PVN, PDF, GMT…): đọc từng chữ cái kiểu Việt */
+ t=t.replace(/(^|[^A-Za-z0-9\/\-À-ỹ])([A-Z]{2,4})(?=$|[^A-Za-z0-9\/\-À-ỹ])/g,function(m0,a,k){if(LM[k]||GIU_SET[k]||/^(I{1,3}|IV|VI{0,3}|IX|XI{0,3})$/.test(k))return m0;return a+danhVan(k);});
+ /* số mục 1.2.3 (không đụng số có dấu chấm hàng nghìn) */
+ t=t.replace(/\b\d+(?:\.\d{1,2})+\b(?!\.\d)/g,function(m){return m.split('.').join(' chấm ');});
+ /* gạch nối */
+ t=t.replace(/(\d)\s*[–—]\s*(\d)/g,'$1 đến $2').replace(/\s[–—]\s/g,', ').replace(/[–—]/g,', ');
+ t=t.replace(/\b([A-ZĐ]{1,6})-(\d)/g,'$1 $2');
+ /* "Quy" (Quy định, Quy chế): một số giọng đọc thành "Qờ"; viết theo lối cũ "qui", đọc giống hệt */
+ t=t.replace(/(^|[^A-Za-zÀ-ỹĐđ])([Qq])uy(?![A-Za-zÀ-ỹĐđ])/g,function(_,a){return a+'qui';});
+ /* "(giả định)": chỉ đọc lần đầu trong một lượt nghe */
+ t=t.replace(/\s*\(\s*giả định\s*\)/g,function(m){if(DA_GD)return '';DA_GD=true;return ' (giả định)';});
+ t=t.replace(/\s+([,.;:])/g,'$1').replace(/([,.;:])(\s*,)+/g,'$1').replace(/^\s*,\s*/,'').replace(/\s{2,}/g,' ');
+ return t;}
+/* tên giả định trong sách: đọc theo phiên âm tiếng Việt */
+var TEN={Alpha:'An pha',Beta:'Bê ta',Gamma:'Gam ma',Delta:'Đen ta',Epsilon:'Ép xi lon',Zeta:'Dê ta',Eta:'Ê ta',Theta:'Tê ta',Iota:'I ô ta',Kappa:'Káp pa',Lambda:'Lam đa',Omicron:'Ô mi crôn',Rho:'Rô',Sigma:'Xích ma',Upsilon:'Úp xi lon',Psi:'Pờ xi',Omega:'Ô mê ga',Vega:'Vê ga',Orion:'Ô ri ôn',Antares:'An ta rét',Altair:'An tai',Sirius:'Xi ri út',Rigel:'Ri gen',Deneb:'Đê nép',Capella:'Ca pe la'};
+var RE_TEN=new RegExp('(^|[^'+CHU+'])('+Object.keys(TEN).join('|')+')(?=$|[^'+CHU+'])','g');
+function docTen(t){t=t.replace(RE_TEN,function(_,a,k){return a+TEN[k];});
+ return t.replace(/(Phi|Pi)\s*[–-]\s*Chi\b/g,'$1, Khi').replace(/(Công ty|Liên danh|danh)\s+Chi\b/g,'$1 Khi');}
+function tach(t){
+ t=docTen(t);
+ /* tách đoạn tiếng Anh trước, phần còn lại chuẩn hóa tiếng Việt */
+ t=t.replace(/\bkJ\/kWh\b/g,'ki lô jun trên ki lô oát giờ').replace(/\bMW\/h\b/g,'mê ga oát giờ');
+ t=t.replace(RE_EN,function(_,a,k){return a+'\u0006'+(EN[k]||k).replace(/ /g,'\u0005')+'\u0007';});
+ t=danhDauAnh(t);
+ var ds=[];t.split(/(\u0001[^\u0002]*\u0002)/).forEach(function(p){if(!p)return;
+  if(p.charAt(0)==='\u0001'){var e=p.slice(1,-1).replace(/[®™©]/g,'').replace(/±/g,' plus or minus ').trim();if(e)ds.push({t:e,en:true});}
+  else{var v=chuanHoaViet(p);if(/[0-9A-Za-zÀ-ỹ]/.test(v))ds.push({t:v,en:false});}});
+ /* gộp đoạn cùng giọng */
+ var ra=[];ds.forEach(function(d){var c=ra[ra.length-1];if(c&&c.en===d.en)c.t+=' '+d.t;else ra.push(d);});
+ return ra;}
+/* đọc từ tiếng Anh bằng chính giọng tiếng Việt: phiên âm theo kiểu tiếng Anh */
+function tuPA(w){var l=w.toLowerCase().replace(/['’]s$/,'');if(PA[l])return PA[l];
+ if(l.indexOf('-')>0){var ps=l.split('-').filter(Boolean);if(ps.length&&ps.every(function(x){return PA[x];}))return ps.map(function(x){return PA[x];}).join(' ');}
+ if(/s$/.test(l)&&PA[l.slice(0,-1)])return PA[l.slice(0,-1)];return w;}
+function phienAm(t){t=t.replace(/([A-Za-z0-9])\.(?=[A-Za-z])/g,'$1 chấm ').replace(/&/g,' en ').replace(/\//g,' ');
+ return t.replace(/[A-Za-z][A-Za-z'’-]*[A-Za-z]|[A-Za-z]/g,tuPA).replace(/\s{2,}/g,' ');}
+return {moi:function(){DA_GD=false;},tach:tach,chuanHoaViet:chuanHoaViet,phienAm:phienAm};
+})();
+
+var D=document,W=window,MOBI=D.documentElement.getAttribute('data-che-do')==='mobile';try{if(W.top!==W.self)D.documentElement.classList.add('trong-khung');}catch(e){D.documentElement.classList.add('trong-khung');}
+var SS=null;try{SS=W.speechSynthesis||null;}catch(e){SS=null;}
+var SEL='h1,h2,h3,h4,h5,h6,p,li,tr,summary,dt,dd,.hop-nhan,.doc-don,caption,blockquote,figcaption';
+var S={q:[],i:0,dang:false,tam:false,toc:1,giong:null,tok:0,el:null};
+function $(s,r){return (r||D).querySelector(s);}
+function $$(s,r){return [].slice.call((r||D).querySelectorAll(s));}
+function hien(el){return !!(el.offsetWidth||el.offsetHeight||el.getClientRects().length);}
+function thanhTren(){var t=$('#tts');var tb=$('.tabs');var h=0;if(t)h+=t.offsetHeight;if(tb&&hien(tb))h+=tb.offsetHeight;return h+8;}
+function cuonToi(el){try{var y=el.getBoundingClientRect().top+(W.pageYOffset||D.documentElement.scrollTop)-thanhTren();W.scrollTo(0,Math.max(0,y));}catch(e){}}
+function moRa(el){var sec=el.closest?el.closest('section.tab'):null;if(sec&&sec.hidden)chonTab(sec.id);for(var p=el;p;p=p.parentElement){if(p.tagName==='DETAILS')p.open=true;}}
+/* ---------- chữ để đọc ---------- */
+function chuRieng(el){var t='';(function di(n){for(var c=n.firstChild;c;c=c.nextSibling){if(c.nodeType===3){t+=c.nodeValue;}else if(c.nodeType===1){var tg=c.tagName;if(tg==='SCRIPT'||tg==='STYLE'||tg==='svg'||tg==='SVG'||tg==='BUTTON'||tg==='INPUT'||tg==='SELECT')continue;if(c.classList&&c.classList.contains('khong-doc'))continue;if(el.tagName!=='TR'&&c.matches&&c.matches(SEL))continue;if(tg==='TD'||tg==='TH'){t+=' ';di(c);t+='. ';continue;}if(tg==='BR'){t+=' ';continue;}di(c);}}})(el);return t;}
+function sach(t){t=t.replace(/[│┃┌┐└┘├┤┬┴┼─━═║╔╗╚╝|•▪►▶◆◇■□☐☒✓✔✗✘#*_~`^<>{}\[\]]/g,' ').replace(/[→⇒]/g,', ').replace(/[←↑↓]/g,' ');
+ t=t.replace(/\s*\.\s*(\.\s*)+/g,'. ').replace(/\s+/g,' ').trim();return t;}
+function cat(t){var ra=[];var cau=t.replace(/([.!?;:])\s+/g,'$1\u0003').split('\u0003');var bo='';
+ function day(s){s=s.trim();if(!s)return;while(s.length>200){var k=s.lastIndexOf(', ',200);if(k<60)k=s.lastIndexOf(' ',200);if(k<60)k=200;ra.push(s.slice(0,k+1).trim());s=s.slice(k+1).trim();}if(s)ra.push(s);}
+ cau.forEach(function(c){if((bo+' '+c).length<=200){bo+=(bo?' ':'')+c;}else{day(bo);bo=c;}});day(bo);return ra;}
+function khoi(goc,hienThoi){var ds=$$(SEL,goc);if(goc.matches&&goc.matches(SEL))ds.unshift(goc);
+ return ds.filter(function(el){if(el.closest('.khong-doc'))return false;if(el.tagName!=='TR'&&el.parentElement&&el.parentElement.closest('tr'))return false;if(hienThoi&&!hien(el))return false;return true;});}
+function hangDoi(ds){var q=[];try{DTN.moi();}catch(e){}ds.forEach(function(el){var t=sach(chuRieng(el));if(!/[0-9A-Za-zÀ-ỹ]/.test(t))return;var ph;try{ph=DTN.tach(t);}catch(e){ph=[{t:t,en:false}];}
+ var da=laDaNgu();ph.forEach(function(p){var t=p.t;if(p.en&&!da){try{t=DTN.phienAm(t);}catch(e){}}cat(t).forEach(function(c){if(/[0-9A-Za-zÀ-ỹ]/.test(c))q.push({t:c,el:el});});});});return q;}
+function laDaNgu(){return !!(S.giong&&/Multilingual|Đa ngôn ngữ/i.test(S.giong.name||''));}
+/* ---------- giọng ---------- */
+function chonGiong(){if(!SS)return;try{var vs=SS.getVoices()||[];var vi=vs.filter(function(v){return /^vi([-_]|$)/i.test(v.lang||'');});
+ vi.sort(function(a,b){function d(v){var n=v.name||'';return (/HoaiMy|NamMinh/i.test(n)?0:/Google/i.test(n)?1:/Natural|Online/i.test(n)?2:3);}return d(a)-d(b);});
+ var ds=vi;var luu='';try{luu=W.localStorage.getItem('lcnt-giong')||'';}catch(e){}
+ S.giong=ds.filter(function(v){return v.name===luu;})[0]||vi[0]||null;S.dsGiong=ds;veChonGiong();var en=vs.filter(function(v){return /^en([-_]|$)/i.test(v.lang||'');});
+ en.sort(function(a,b){function d(v){var n=v.name||'',l=v.lang||'';return (/Google/i.test(n)?0:/Natural|Online|Samantha|Daniel|Karen/i.test(n)?1:2)+(/en[-_]US/i.test(l)?0:/en[-_]GB/i.test(l)?0.5:1);}return d(a)-d(b);});S.giongEn=en[0]||null;var tt=$('.tts-tt');if(tt)tt.textContent=S.giong?('Giọng: '+S.giong.name):'';var c=$('#tts-canh');if(c&&vs.length)c.hidden=!!S.giong;}catch(e){}}
+function tenNgan(v){return (v.name||'').replace(/\s*[-–(].*$/,'').replace(/^Microsoft\s+/,'')+(/Multilingual/i.test(v.name||'')?' (đa ngôn ngữ)':'');}
+function veChonGiong(){var sel=$('#tts-giong');if(!sel||!S.dsGiong)return;sel.innerHTML='';S.dsGiong.forEach(function(v,i){var o=D.createElement('option');o.value=i;o.textContent=tenNgan(v);if(v===S.giong)o.selected=true;sel.appendChild(o);});sel.parentElement.hidden=S.dsGiong.length<2;}
+function danhDau(el){if(S.el&&S.el!==el)S.el.classList.remove('dang-doc');S.el=el;if(!el)return;el.classList.add('dang-doc');
+ try{var r=el.getBoundingClientRect();var tren=thanhTren();var duoi=MOBI?80:10;if(r.top<tren||r.bottom>W.innerHeight-duoi)cuonToi(el);}catch(e){}}
+function noi(){if(!S.dang||S.tam||!SS)return;if(S.i>=S.q.length){dung();return;}var m=S.q[S.i];danhDau(m.el);
+ var tok=++S.tok;try{var u=new SpeechSynthesisUtterance(m.t);u.lang='vi-VN';if(S.giong)u.voice=S.giong;u.rate=S.toc;
+ u.onend=function(){if(tok!==S.tok)return;S.i++;noi();};
+ u.onerror=function(ev){if(tok!==S.tok)return;if(ev&&(ev.error==='interrupted'||ev.error==='canceled'))return;S.i++;setTimeout(noi,50);};
+ SS.speak(u);}catch(e){S.i++;setTimeout(noi,50);}}
+function batDau(q){dung();if(!SS){var c=$('#tts-canh');if(c)c.hidden=false;return;}if(!q.length)return;S.q=q;S.i=0;S.dang=true;S.tam=false;try{SS.cancel();}catch(e){}setTimeout(noi,60);}
+function tamDung(){if(!S.dang)return;S.tam=true;S.tok++;try{SS.cancel();}catch(e){}}
+function tiep(){if(S.dang&&S.tam){S.tam=false;noi();}}
+function danhNut(nut){if(!S.dang)return;S.nut=nut;nut.classList.add('dang-nghe');nut.textContent='⏹ Dừng';nut.setAttribute('aria-pressed','true');}
+function boNut(){var n=S.nut;if(!n)return;S.nut=null;n.classList.remove('dang-nghe');n.textContent=n.getAttribute('data-nhan')||'🔊';n.setAttribute('aria-pressed','false');}
+function dung(){S.dang=false;S.tam=false;S.tok++;try{if(SS)SS.cancel();}catch(e){}danhDau(null);if(S.el)S.el.classList.remove('dang-doc');boNut();}
+function gocTrang(){var t=$('section.tab:not([hidden])');return t||$('main')||D.body;}
+function docTrang(tuViTri){var ds=khoi(gocTrang(),true);if(tuViTri){var tren=thanhTren();var k=0;for(var i=0;i<ds.length;i++){if(ds[i].getBoundingClientRect().bottom>tren){k=i;break;}}ds=ds.slice(k);}batDau(hangDoi(ds));}
+function docMuc(nut){if(S.dang&&S.nut===nut){dung();return;}
+ var muc=nut.classList.contains('doc-chu')?nut.closest('details.faq,details.the,details.khau,article.the,section.hs-muc'):null;
+ if(muc){muc.open=true;moRa(muc);setTimeout(function(){batDau(hangDoi(khoi(muc,true)));danhNut(nut);},30);return;}
+ var h=nut.closest('h1,h2,h3,h4,h5,h6');var dich=nut.getAttribute('data-doc');var goc;
+ if(dich){goc=D.getElementById(dich);}else if(!h){goc=nut.closest('details,article,section,.the,li')||nut.parentElement;}
+ if(h&&!dich){var cap=+h.tagName[1];var tat=khoi(gocTrang(),false);var i=tat.indexOf(h);var ra=[h];for(var j=i+1;j<tat.length;j++){var x=tat[j];if(/^H[1-6]$/.test(x.tagName)&&+x.tagName[1]<=cap)break;if(hien(x))ra.push(x);}batDau(hangDoi(ra));return;}
+ if(!goc)return;if(goc.tagName==='DETAILS')goc.open=true;moRa(goc);setTimeout(function(){batDau(hangDoi(khoi(goc,true)));},30);}
+/* ---------- tab (bản gộp) ---------- */
+function chonTab(id){$$('section.tab').forEach(function(s){s.hidden=(s.id!==id);});$$('.tabs button').forEach(function(b){b.setAttribute('aria-selected',b.getAttribute('data-tab')===id?'true':'false');});dung();W.scrollTo(0,0);}
+/* ---------- hỏi đáp theo khâu ---------- */
+function hoiKhau(nut){var k=nut.getAttribute('data-hoi-khau');var hop=D.getElementById('fk-'+k);if(!hop)return;
+ if(!hop.getAttribute('data-da')){var nguon=$$('#faq-kho .faq[data-khau="'+k+'"]');if(!nguon.length)nguon=$$('.ds-faq .faq[data-khau="'+k+'"]');
+  if(!nguon.length){hop.innerHTML='<p>Đang cập nhật.</p>';}nguon.forEach(function(f){var c=f.cloneNode(true);c.removeAttribute('id');c.open=false;$$('[id]',c).forEach(function(x){x.removeAttribute('id');});hop.appendChild(c);});hop.setAttribute('data-da','1');}
+ hop.hidden=!hop.hidden;nut.setAttribute('aria-expanded',hop.hidden?'false':'true');if(!hop.hidden)cuonToi(nut);}
+/* ---------- lọc, tìm ---------- */
+function boDau(s){return (s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();}
+function locKhoi(bl){var pv=D.getElementById(bl.getAttribute('data-pham-vi'))||D;var muc=$$(bl.getAttribute('data-muc'),pv);
+ var o=$('.loc-tim',bl);var tu=o?boDau(o.value).split(/\s+/).filter(Boolean):[];var dk={};
+ $$('select[data-truong]',bl).forEach(function(s){if(s.value)dk[s.getAttribute('data-truong')]=s.value;});var n=0;
+ muc.forEach(function(m){if(!m._i)m._i=boDau(m.textContent);var ok=true;
+  for(var k in dk){var v=(m.getAttribute('data-'+k)||'').split('|');if(v.indexOf(dk[k])<0){ok=false;break;}}
+  if(ok)for(var i=0;i<tu.length;i++){if(m._i.indexOf(tu[i])<0){ok=false;break;}}
+  m.classList.toggle('an',!ok);if(ok)n++;});
+ var dem=$('.loc-dem',bl);if(dem)dem.textContent='Đang hiện '+n+' / '+muc.length+' mục';
+ var r=$('.loc-rong',pv.parentElement||D);if(r)r.hidden=n>0;}
+function chuDe(bl){var s=$('select[data-truong=chude]',bl);if(!s)return;var pv=D.getElementById(bl.getAttribute('data-pham-vi'))||D;var muc=$$(bl.getAttribute('data-muc'),pv);
+ var sk=$('select[data-truong=khau]',bl);var k=sk?sk.value:'';var cu=s.value;var dem={};
+ muc.forEach(function(m){if(k&&(m.getAttribute('data-khau')||'').split('|').indexOf(k)<0)return;var c=m.getAttribute('data-chude');if(c)dem[c]=(dem[c]||0)+1;});
+ var ds=Object.keys(dem).sort(function(a,b){return a.localeCompare(b,'vi');});s.innerHTML='';var o0=D.createElement('option');o0.value='';o0.textContent='Tất cả chủ đề ('+ds.length+')';s.appendChild(o0);
+ ds.forEach(function(c){var o=D.createElement('option');o.value=c;o.textContent=c+' ('+dem[c]+')';if(c===cu)o.selected=true;s.appendChild(o);});}
+/* ---------- bảng: nhãn cột cho thẻ (điện thoại), gợi ý cuộn ---------- */
+function bang(){$$('table.the-bang').forEach(function(t){var th=$$('thead th',t).map(function(x){return x.textContent.trim();});
+ $$('tbody tr',t).forEach(function(tr){$$('td',tr).forEach(function(td,i){if(th[i])td.setAttribute('data-nhan',th[i]);});});});
+ $$('.cuon').forEach(function(c){var tran=c.scrollWidth>c.clientWidth+4;c.classList.toggle('tran',tran);
+  if(tran&&!(c.nextElementSibling&&c.nextElementSibling.classList.contains('cuon-goi-y'))){var p=D.createElement('p');p.className='cuon-goi-y khong-doc';p.textContent='Vuốt hoặc cuộn ngang để xem hết bảng →';c.parentNode.insertBefore(p,c.nextSibling);}});}
+/* ---------- sự kiện ---------- */
+D.addEventListener('click',function(ev){var t=ev.target;if(!t||!t.closest)return;var x;
+ if((x=t.closest('[data-tts]'))){ev.preventDefault();var l=x.getAttribute('data-tts');
+  if(l==='trang')docTrang(false);else if(l==='choi'){if(S.dang&&S.tam)tiep();else if(!S.dang)docTrang(true);}
+  else if(l==='tam')tamDung();else if(l==='tiep')tiep();else if(l==='dung')dung();return;}
+ if((x=t.closest('.doc'))){ev.preventDefault();ev.stopPropagation();docMuc(x);return;}
+ if((x=t.closest('[data-tab]'))){ev.preventDefault();chonTab(x.getAttribute('data-tab'));return;}
+ if((x=t.closest('[data-den-khau]'))){ev.preventDefault();var el=D.getElementById('khau-'+x.getAttribute('data-den-khau'));if(el){moRa(el);el.open=true;cuonToi(el);}return;}
+ if((x=t.closest('[data-hoi-khau]'))){ev.preventDefault();hoiKhau(x);return;}
+ if((x=t.closest('[data-mo-het]'))){ev.preventDefault();var mo=x.getAttribute('data-trang')!=='mo';$$(x.getAttribute('data-mo-het')).forEach(function(d){if(!d.classList.contains('an'))d.open=mo;});x.setAttribute('data-trang',mo?'mo':'dong');x.textContent=mo?'Thu gọn tất cả':'Mở tất cả';return;}
+ if((x=t.closest('[data-mo-muc]'))){ev.preventDefault();var m=D.getElementById(x.getAttribute('data-mo-muc'));if(m){moRa(m);if(m.tagName==='DETAILS')m.open=true;cuonToi(m);}return;}
+ if((x=t.closest('a[href^="#"]'))){var id=decodeURIComponent(x.getAttribute('href').slice(1));if(!id){ev.preventDefault();W.scrollTo(0,0);return;}var el2=D.getElementById(id);if(el2){ev.preventDefault();moRa(el2);cuonToi(el2);}return;}
+},false);
+D.addEventListener('keydown',function(ev){var t=ev.target;if((ev.key==='Enter'||ev.key===' ')&&t&&t.getAttribute&&t.getAttribute('data-den-khau')&&t.tagName!=='BUTTON'){ev.preventDefault();t.dispatchEvent(new MouseEvent('click',{bubbles:true}));}});
+function khoiDong(){
+ var sg=$('#tts-giong');if(sg){sg.addEventListener('change',function(){var v=S.dsGiong&&S.dsGiong[+sg.value];if(v){var dg=S.dang;dung();S.giong=v;try{W.localStorage.setItem('lcnt-giong',v.name);}catch(e){}}});}
+ var r=$('#tts-toc');if(r){var o=$('#tts-toc-so');r.addEventListener('input',function(){S.toc=parseFloat(r.value)||1;if(o)o.textContent=S.toc.toFixed(1).replace('.',',');});}
+ if(!SS){var c=$('#tts-canh');if(c){c.hidden=false;}$$('[data-tts],.doc').forEach(function(b){b.disabled=true;});}
+ else{chonGiong();try{SS.addEventListener?SS.addEventListener('voiceschanged',chonGiong):(SS.onvoiceschanged=chonGiong);}catch(e){}
+  setTimeout(function(){chonGiong();var c=$('#tts-canh');if(c&&!S.giong)c.hidden=false;},1800);}
+ $$('.bo-loc').forEach(function(bl){chuDe(bl);var h=function(ev){if(ev&&ev.target&&ev.target.getAttribute('data-truong')==='khau')chuDe(bl);locKhoi(bl);};
+  $$('input,select',bl).forEach(function(i){i.addEventListener('input',h);i.addEventListener('change',h);});locKhoi(bl);});
+ bang();W.addEventListener('resize',function(){clearTimeout(W.__b);W.__b=setTimeout(bang,200);});
+ W.addEventListener('pagehide',dung);
+}
+if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',khoiDong);else khoiDong();
+})();
+
+(function(){var b=document.querySelector('.tts-mo'),t=document.getElementById('tts');if(!b||!t)return;var cw=document.getElementById('tts-canh');if(cw)t.insertBefore(cw,t.firstChild);
+function dat(m){t.classList.toggle('mo',m);b.setAttribute('aria-expanded',m?'true':'false');document.documentElement.classList.toggle('tts-dang-mo',m);}
+b.addEventListener('click',function(){dat(!t.classList.contains('mo'));});
+window.moDocTo=function(){dat(!t.classList.contains('mo'));};
+document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&t.classList.contains('mo'))dat(false);});})();
+</script>
+</body>
+</html>
