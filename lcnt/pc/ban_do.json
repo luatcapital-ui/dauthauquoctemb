@@ -1,0 +1,375 @@
+{
+ "phien_ban": "v1.0",
+ "ngay": "30/11/2026",
+ "tab": [
+  {
+   "k": "t1",
+   "ten": "Trang chủ",
+   "mo": "Giới thiệu, cách dùng, nhãn",
+   "u": "01_trang_chu.html"
+  },
+  {
+   "k": "t2",
+   "ten": "Chọn hình thức",
+   "mo": "Bảng tra mọi hình thức, phương thức; cây chọn",
+   "u": "02_chon_hinh_thuc.html",
+   "con": [
+    [
+     "02_chon_hinh_thuc.html",
+     "Bảng tra, cây chọn"
+    ],
+    [
+     "cn_Ch02.html",
+     "Ch 2. Bản đồ hình thức và phương thức"
+    ],
+    [
+     "cn_Ch03.html",
+     "Ch 3. Chọn hình thức cho từng gói: cây quyết định"
+    ]
+   ]
+  },
+  {
+   "k": "t3",
+   "ten": "Hình thức theo Quy chế",
+   "mo": "Chương 7–15: từng hình thức của Quy chế TCT Alpha",
+   "u": "03_quy_che.html",
+   "con": [
+    [
+     "03_quy_che.html",
+     "Tổng quan Phần II"
+    ],
+    [
+     "cn_Ch07.html",
+     "Ch 7. Mua sắm nhỏ lẻ và sửa chữa nhỏ công trình (Điều 19)"
+    ],
+    [
+     "cn_Ch08.html",
+     "Ch 8. Mua sắm trực tiếp (Điều 20)"
+    ],
+    [
+     "cn_Ch09.html",
+     "Ch 9. Chỉ định thầu rút gọn (Điều 21)"
+    ],
+    [
+     "cn_Ch10.html",
+     "Ch 10. Chào giá cạnh tranh rút gọn (Điều 22)"
+    ],
+    [
+     "cn_Ch11.html",
+     "Ch 11. Chào giá cạnh tranh thông thường (Điều 23)"
+    ],
+    [
+     "cn_Ch12.html",
+     "Ch 12. Đàm phán trực tiếp (Điều 24)"
+    ],
+    [
+     "cn_Ch13.html",
+     "Ch 13. Đấu thầu hạn chế (Điều 25)"
+    ],
+    [
+     "cn_Ch14.html",
+     "Ch 14. Đấu thầu rộng rãi (Điều 26)"
+    ],
+    [
+     "cn_Ch15.html",
+     "Ch 15. Hình thức khác (Điều 27) và chuyển hình thức khi đấu thầu không thành"
+    ]
+   ]
+  },
+  {
+   "k": "t4",
+   "ten": "Hình thức theo Luật",
+   "mo": "Chương 16–20: Luật Đấu thầu và luật sửa đổi",
+   "u": "04_luat.html",
+   "con": [
+    [
+     "04_luat.html",
+     "Tổng quan Phần III"
+    ],
+    [
+     "cn_Ch16.html",
+     "Ch 16. Đấu thầu rộng rãi, đấu thầu hạn chế theo Luật"
+    ],
+    [
+     "cn_Ch17.html",
+     "Ch 17. Chỉ định thầu theo Luật: thông thường và rút gọn"
+    ],
+    [
+     "cn_Ch18.html",
+     "Ch 18. Chào hàng cạnh tranh và mua sắm trực tiếp theo Luật"
+    ],
+    [
+     "cn_Ch19.html",
+     "Ch 19. Tự thực hiện, cộng đồng, đàm phán giá, đặt hàng, trường hợp đặc biệt và các quy trình riêng"
+    ],
+    [
+     "cn_Ch20.html",
+     "Ch 20. Luật Đấu thầu (sửa đổi) từ 01/3/2027: hình thức, phương thức thay đổi gì"
+    ]
+   ]
+  },
+  {
+   "k": "t5",
+   "ten": "Phương thức",
+   "mo": "Chương 21–24: một túi, hai túi, hai giai đoạn, qua mạng",
+   "u": "05_phuong_thuc.html",
+   "con": [
+    [
+     "05_phuong_thuc.html",
+     "Tổng quan Phần IV"
+    ],
+    [
+     "cn_Ch21.html",
+     "Ch 21. Một giai đoạn một túi hồ sơ"
+    ],
+    [
+     "cn_Ch22.html",
+     "Ch 22. Một giai đoạn hai túi hồ sơ"
+    ],
+    [
+     "cn_Ch23.html",
+     "Ch 23. Hai giai đoạn một túi, hai giai đoạn hai túi (theo Luật)"
+    ],
+    [
+     "cn_Ch24.html",
+     "Ch 24. Trong nước, quốc tế; qua mạng, không qua mạng"
+    ]
+   ]
+  },
+  {
+   "k": "t6",
+   "ten": "Biểu mẫu",
+   "mo": "44 biểu mẫu, xem và tải Word",
+   "u": "06_bieu_mau.html",
+   "phu": [
+    "bm_BM-01.html",
+    "bm_BM-02.html",
+    "bm_BM-03.html",
+    "bm_BM-04.html",
+    "bm_BM-05.html",
+    "bm_BM-06.html",
+    "bm_BM-07.html",
+    "bm_BM-08.html",
+    "bm_BM-09.html",
+    "bm_BM-10.html",
+    "bm_BM-11.html",
+    "bm_BM-12.html",
+    "bm_BM-13.html",
+    "bm_BM-14.html",
+    "bm_BM-15.html",
+    "bm_BM-16.html",
+    "bm_BM-17.html",
+    "bm_BM-18.html",
+    "bm_BM-19.html",
+    "bm_BM-20.html",
+    "bm_BM-21.html",
+    "bm_BM-22.html",
+    "bm_BM-23.html",
+    "bm_BM-24.html",
+    "bm_BM-25.html",
+    "bm_BM-26.html",
+    "bm_BM-27.html",
+    "bm_BM-28.html",
+    "bm_BM-29.html",
+    "bm_BM-30.html",
+    "bm_BM-31.html",
+    "bm_BM-32.html",
+    "bm_BM-33.html",
+    "bm_BM-34.html",
+    "bm_BM-35.html",
+    "bm_BM-36.html",
+    "bm_BM-37.html",
+    "bm_BM-38.html",
+    "bm_BM-39.html",
+    "bm_BM-40.html",
+    "bm_BM-41.html",
+    "bm_BM-42.html",
+    "bm_BM-43.html",
+    "bm_BM-44.html"
+   ]
+  },
+  {
+   "k": "t7",
+   "ten": "Hồ sơ mẫu",
+   "mo": "20 bộ hồ sơ theo trình tự từng hình thức",
+   "u": "07_ho_so_mau.html",
+   "phu": [
+    "hsm_HSM-01.html",
+    "hsm_HSM-02.html",
+    "hsm_HSM-03.html",
+    "hsm_HSM-04.html",
+    "hsm_HSM-05.html",
+    "hsm_HSM-06.html",
+    "hsm_HSM-07.html",
+    "hsm_HSM-08.html",
+    "hsm_HSM-09.html",
+    "hsm_HSM-10.html",
+    "hsm_HSM-11.html",
+    "hsm_HSM-12.html",
+    "hsm_HSM-13.html",
+    "hsm_HSM-14.html",
+    "hsm_HSM-15.html",
+    "hsm_HSM-16.html",
+    "hsm_HSM-17.html",
+    "hsm_HSM-18.html",
+    "hsm_HSM-19.html",
+    "hsm_HSM-20.html"
+   ]
+  },
+  {
+   "k": "t8",
+   "ten": "Tình huống",
+   "mo": "75 tình huống, xử lý từng bước",
+   "u": "08_tinh_huong.html"
+  },
+  {
+   "k": "t9",
+   "ten": "Vụ việc",
+   "mo": "40 vụ kiến nghị, khởi kiện, hình sự",
+   "u": "09_vu_viec.html"
+  },
+  {
+   "k": "t10",
+   "ten": "Văn bản pháp luật",
+   "mo": "Số hiệu, hiệu lực, tình trạng",
+   "u": "10_van_ban.html"
+  },
+  {
+   "k": "t11",
+   "ten": "Cẩm nang",
+   "mo": "Đọc sổ tay theo chương, PDF, Word",
+   "u": "11_doc_pdf.html",
+   "con": [
+    [
+     "11_doc_pdf.html",
+     "Đọc PDF, tải Word"
+    ],
+    [
+     "cn_PD.html",
+     "Phần đầu sách"
+    ],
+    [
+     "cn_Ch01.html",
+     "Chương 1. Khung pháp lý: theo Quy chế hay theo Luật"
+    ],
+    [
+     "cn_Ch02.html",
+     "Chương 2. Bản đồ hình thức và phương thức"
+    ],
+    [
+     "cn_Ch03.html",
+     "Chương 3. Chọn hình thức cho từng gói: cây quyết định"
+    ],
+    [
+     "cn_Ch04.html",
+     "Chương 4. Trình tự chung 7 bước và ký kết hợp đồng"
+    ],
+    [
+     "cn_Ch05.html",
+     "Chương 5. KHLCNT: chia gói, giá gói thầu, loại hợp đồng, đăng tải"
+    ],
+    [
+     "cn_Ch06.html",
+     "Chương 6. Thẩm quyền và các bộ phận"
+    ],
+    [
+     "cn_Ch07.html",
+     "Chương 7. Mua sắm nhỏ lẻ và sửa chữa nhỏ công trình (Điều 19)"
+    ],
+    [
+     "cn_Ch08.html",
+     "Chương 8. Mua sắm trực tiếp (Điều 20)"
+    ],
+    [
+     "cn_Ch09.html",
+     "Chương 9. Chỉ định thầu rút gọn (Điều 21)"
+    ],
+    [
+     "cn_Ch10.html",
+     "Chương 10. Chào giá cạnh tranh rút gọn (Điều 22)"
+    ],
+    [
+     "cn_Ch11.html",
+     "Chương 11. Chào giá cạnh tranh thông thường (Điều 23)"
+    ],
+    [
+     "cn_Ch12.html",
+     "Chương 12. Đàm phán trực tiếp (Điều 24)"
+    ],
+    [
+     "cn_Ch13.html",
+     "Chương 13. Đấu thầu hạn chế (Điều 25)"
+    ],
+    [
+     "cn_Ch14.html",
+     "Chương 14. Đấu thầu rộng rãi (Điều 26)"
+    ],
+    [
+     "cn_Ch15.html",
+     "Chương 15. Hình thức khác (Điều 27) và chuyển hình thức khi đấu thầu không thành"
+    ],
+    [
+     "cn_Ch16.html",
+     "Chương 16. Đấu thầu rộng rãi, đấu thầu hạn chế theo Luật"
+    ],
+    [
+     "cn_Ch17.html",
+     "Chương 17. Chỉ định thầu theo Luật: thông thường và rút gọn"
+    ],
+    [
+     "cn_Ch18.html",
+     "Chương 18. Chào hàng cạnh tranh và mua sắm trực tiếp theo Luật"
+    ],
+    [
+     "cn_Ch19.html",
+     "Chương 19. Tự thực hiện, cộng đồng, đàm phán giá, đặt hàng, trường hợp đặc biệt và các quy trình riêng"
+    ],
+    [
+     "cn_Ch20.html",
+     "Chương 20. Luật Đấu thầu (sửa đổi) từ 01/3/2027: hình thức, phương thức thay đổi gì"
+    ],
+    [
+     "cn_Ch21.html",
+     "Chương 21. Một giai đoạn một túi hồ sơ"
+    ],
+    [
+     "cn_Ch22.html",
+     "Chương 22. Một giai đoạn hai túi hồ sơ"
+    ],
+    [
+     "cn_Ch23.html",
+     "Chương 23. Hai giai đoạn một túi, hai giai đoạn hai túi (theo Luật)"
+    ],
+    [
+     "cn_Ch24.html",
+     "Chương 24. Trong nước, quốc tế; qua mạng, không qua mạng"
+    ],
+    [
+     "cn_Ch25.html",
+     "Chương 25. Giải quyết kiến nghị trong lựa chọn nhà thầu"
+    ],
+    [
+     "cn_Ch26.html",
+     "Chương 26. Xử lý tình huống và hủy thầu (Điều 29, 30 Quy chế)"
+    ],
+    [
+     "cn_Ch27.html",
+     "Chương 27. Xử lý vi phạm và trách nhiệm pháp lý, trách nhiệm hình sự"
+    ],
+    [
+     "cn_Ch28.html",
+     "Chương 28. Bài học từ 40 vụ việc: phân tích theo nhóm sai phạm"
+    ],
+    [
+     "cn_PLD.html",
+     "PL-D. Hồ sơ 40 vụ việc"
+    ],
+    [
+     "cn_PLF.html",
+     "PL-F. Thuật ngữ"
+    ]
+   ],
+   "chon": true
+  }
+ ]
+}
